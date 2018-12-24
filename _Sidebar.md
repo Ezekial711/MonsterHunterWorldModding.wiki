@@ -12,6 +12,7 @@
   * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
   * [How To Fix UVs Sharing a Seam](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams)
   * [How To Separate Mesh Parts in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Separate-Mesh-Parts-in-Blender)
+  * [Rotating, Moving and Resizing in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Rotating,-Moving-and-Resizing-in-Blender)
   * [Expanding mrl3 Reference List](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Expanding-MRL3-Reference-List)
 # Miscellaneous Tutorials:
   * [Making a Green Screen](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Green-Screen)
