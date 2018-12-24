@@ -1,6 +1,6 @@
 # [Home](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki)
 # General Tutorials:
-  * [Extracting Game Files](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Extracting-Game-Files)
+  * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
   * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
 # Texture Tutorials:
   * [How to Obtain Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/How-to-obtain-textures)
