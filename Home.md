@@ -5,6 +5,7 @@ Welcome to the MonsterHunterWorldModding wiki!
 **1. WHERE DO I DROP MODS?**
 
 Usually mods come in zip folders, you extract them using programs like 7zip https://www.7-zip.org/download.html and dropping the nativePC folder inside into the monster hunter world directory: 
+
 ![](https://i.imgur.com/uimaCme.png) 
 
 **2. WHERE DO I FIND MODS?**
