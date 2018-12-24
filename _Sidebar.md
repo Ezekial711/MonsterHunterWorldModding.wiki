@@ -1,4 +1,4 @@
-# [Home](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki)
+# [Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
 # General Tutorials:
   * [Quick Questions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Questions)
   * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
