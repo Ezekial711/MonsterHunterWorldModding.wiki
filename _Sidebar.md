@@ -9,7 +9,7 @@
   * [Editing Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Editing-Armor-Textures-(PS---Gimp))
   * [Exporting Textures with Transparency](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Exporting-Textures-with-Alpha-(Transparency))
 # Model Tutorials:
-  * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-a-.mod3-File)
+  * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
   * [Expanding mrl3 Reference List](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Expanding-MRL3-Reference-List)
 # Miscellaneous Tutorials:
   * [Making a Green Screen](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Green-Screen)
