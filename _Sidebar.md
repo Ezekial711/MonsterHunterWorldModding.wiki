@@ -19,4 +19,5 @@
   * [wwiseutil Audio Tool Download](https://github.com/hpxro7/wwiseutil/releases/tag/1.1)
   * [wwiseutil Audio Tool Tutorial](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
 # Miscellaneous Tutorials:
+  * [Monster Hunter World Save Editor Tutorial](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Hunter-World-Save-Editor)
   * [Making a Green Screen](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Green-Screen)
