@@ -1,4 +1,4 @@
-1. In my case I had a quiver that had arrows inside that were merged, so arrows were static. I wanted the arrows to bounce like in world, so I needed the bag and arrows to be separate. For this I started by changing to face mode:  
+1. In my case I had a quiver that had arrows inside that were merged, so arrows were static. I wanted the arrows to bounce like in world, so I needed the bag and arrows to be separate (also in world it has two mesh parts for this exact effect). For this I started by changing to face mode:  
 
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526821939533053954/unknown.png)
 
