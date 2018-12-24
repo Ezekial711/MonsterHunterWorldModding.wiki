@@ -37,3 +37,16 @@ XM.TEX – Specular Map which controls reflections.
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526831450914291712/unknown.png)
 
 6. To find textures, a good list is located here: https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Identifying-Textures 
+
+
+If you do this a lot, you may want to make Jodo's tool the default program for .tex files. To do this you would right click a tex file and select open with:
+
+![](https://cdn.discordapp.com/attachments/504364778630807562/526834087487602691/unknown.png)
+
+Then you would hit More Apps and scroll to the bottom to find "Look for another app on this PC"
+
+![](https://cdn.discordapp.com/attachments/504364778630807562/526834330463502336/unknown.png)
+
+Then you would find where you placed the jodo exe, and open that. In my case I just threw it in downloads, but it wouldn't be ill advised to put it in documents/program files/desktop.
+
+![](https://media.discordapp.net/attachments/504364778630807562/526834233918881804/unknown.png)
