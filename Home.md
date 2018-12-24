@@ -2,3 +2,25 @@ Welcome to the MonsterHunterWorldModding wiki!
 
 This is a page that is maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK)
 
+# [Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
+# General Tutorials:
+  * [Quick Questions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Questions)
+  * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
+  * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
+# Texture Tutorials:
+  * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
+  * [How to Obtain Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/How-to-obtain-textures)
+  * [Identifying Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Identifying-Textures)
+  * [Editing Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Editing-Armor-Textures-(PS---Gimp))
+  * [Exporting Textures with Transparency](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Exporting-Textures-with-Alpha-(Transparency))
+# Model Tutorials:
+  * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
+  * [How To Fix UVs Sharing a Seam](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams)
+  * [How To Separate Mesh Parts in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Separate-Mesh-Parts-in-Blender)
+  * [Rotating, Moving and Resizing in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Rotating,-Moving-and-Resizing-in-Blender)
+  * [Expanding mrl3 Reference List](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Expanding-MRL3-Reference-List)
+# Audio Tutorials:
+  * [wwiseutil Audio Tool Download](https://github.com/hpxro7/wwiseutil/releases/tag/1.1)
+  * [wwiseutil Audio Tool Tutorial](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
+# Miscellaneous Tutorials:
+  * [Making a Green Screen](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Green-Screen)
