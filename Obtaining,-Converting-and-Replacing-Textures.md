@@ -38,6 +38,7 @@ XM.TEX – Specular Map which controls reflections.
 
 6. To find textures, a good list is located here: https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Identifying-Textures 
 
+# Note:
 
 If you do this a lot, you may want to make Jodo's tool the default program for .tex files. To do this you would right click a tex file and select open with:
 
