@@ -34,7 +34,7 @@
 
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526817035708268605/unknown.png)
 
-13. You can see my object I brought in, “ID_0_SkinnedCharacter13…” and the two objects that are in LOD1 of the original MHW model labeled “MyObject.00000.f637401c” with the second being an increment up so 000001. In this particular model the arrows and quiver are separate, unlike my personal model, where they are a solid object, so I have some work to do personally, but I will handle that in a different section. For the purpose of this, I already have two mesh parts made from the other sections.
+13. You can see my object I brought in, “ID_0_SkinnedCharacter13…” and the two objects that are in LOD1 of the original MHW model labeled “MyObject.00000.f637401c” with the second being an increment up so 000001. In this particular model the arrows and quiver are separate. They are separate because the arrows actually bounce around in the quiver, unlike my personal model, where they are fused together into a solid object, so I have some work to do to split them, but I will handle that in a different section. For the purpose of this, I already have two mesh parts made from the other sections.
 
 14. Rename the 00000 part by double clicking the name, copying the name in the process. In my example, I named the original mod3 quiver “quiver” and named my personal quiver, “MyObject.00000.f637401c”
  
