@@ -34,6 +34,8 @@ So sometimes there are points where upon export your UVs get shot in weird direc
 
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526820444850880513/unknown.png)
 
+If you do not get the seam option, you need to be in line selection mode ![](https://cdn.discordapp.com/attachments/521438182311460879/529664999963099136/unknown.png)
+
 10. All seams will now be highlighted in the uv viewer now.  
 
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526820477658726404/unknown.png)
