@@ -1,4 +1,4 @@
-This is a wiki maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK)
+### This is a wiki maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK)
 
 
 
@@ -6,4 +6,4 @@ This is a wiki maintained by people from the [Monster Hunter World Modding Disco
 
 
 
-# Use the sidebar to the right to find the correct tutorial for your desired purpose.
+### Use the sidebar to the right to find the correct tutorial for your desired purpose.
