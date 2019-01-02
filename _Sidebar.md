@@ -15,6 +15,8 @@
   * [How To Separate Mesh Parts in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Separate-Mesh-Parts-in-Blender)
   * [Rotating, Moving and Resizing in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Rotating,-Moving-and-Resizing-in-Blender)
   * [Expanding mrl3 Reference List](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Expanding-MRL3-Reference-List)
+# MRL3 Tutorials:
+  * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
 # Audio Tutorials:
   * [wwiseutil Audio Tool Download](https://github.com/hpxro7/wwiseutil/releases/tag/1.1)
   * [wwiseutil Audio Tool Tutorial](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
