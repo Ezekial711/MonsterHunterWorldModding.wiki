@@ -1,6 +1,6 @@
 1. Install Blender to the default location. [Download Blender](https://www.blender.org/download/)
 
-2. Download CrazyT’s tool. [CrazyT's Tool Is Located Here](https://www.nexusmods.com/monsterhunterworld/mods/242)
+2. Download CrazyT’s tool. [CrazyT's Tool Is Located Here](https://github.com/TheCrazyT/BlenderMhwModelImporter)
 
 3. Unzip CrazyT’s tool, and double click the start.bat
 
