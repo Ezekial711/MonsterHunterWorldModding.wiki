@@ -10,7 +10,6 @@
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
-  * [Identifying Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Identifying-Textures)
   * [Editing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-Armor-Textures-(PS---Gimp))
   * [Exporting Textures with Transparency](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Exporting-Textures-with-Alpha-(Transparency))
 # Model Tutorials:
