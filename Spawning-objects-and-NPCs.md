@@ -5,8 +5,9 @@ A single `.sobj` file can contain multiple objects to spawn and is not exclusive
 
 ## Spawn types
 There are many more spawn types, hence only those explored will be listed below.
+
 |Descriptor|Use|
-|:---|:----|
+|:---|:---|
 |cAssetBasicSetObject|Interactive objects|
 |cSetAnimalArea|Wildlife|
 |cVillageNpcSetter|Village NPCs|
