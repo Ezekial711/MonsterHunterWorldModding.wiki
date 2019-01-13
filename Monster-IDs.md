@@ -3,7 +3,7 @@
 **em = enemy folder**
 
 | ID        | Monster       | Chunk number  |
-| --------- |-----------------| -------------|
+| ------------ |--------------------| -----------------|
 | EM001 | Rathian | Chunk0 | 
 | EM001_01 | Pink Rathian  | Chunk0 |
 | EM001_99 | ??? Rathian  | Chunk0 |
