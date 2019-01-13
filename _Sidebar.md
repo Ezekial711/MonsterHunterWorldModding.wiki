@@ -13,7 +13,7 @@
   * [How to Obtain Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/How-to-obtain-textures)
   * [Identifying Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Identifying-Textures)
   * [Editing Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Editing-Armor-Textures-(PS---Gimp))
-  * [Exporting Textures with Transparency](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Exporting-Textures-with-Alpha-(Transparency))
+  * [Exporting Textures with Transparency](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Exporting-Textures-with-Alpha-(Transparency))
 # Model Tutorials:
   * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
   * [How To Fix UVs Sharing a Seam](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams)
