@@ -1,4 +1,4 @@
-Looking at all the files in the chunk/nativePC folder can be confusing and hard to figure out what file is what in the start. These lists and resources are here for you to find the armor, monster, or weapon files you need to find to make your Monster Hunter World mod.
+Looking at all the files in the chunk/nativePC folder can be confusing and hard to figure out what file is what in the start. These lists and resources are here for you to find the armor, monster, or weapon files you need to find to make your Monster Hunter World mod. - ZephyAlurus
 
 - [List of Weapon Ids](#list-of-weapons)
   * [Bows](#bow)
