@@ -3,7 +3,7 @@
 **em = enemy folder**
 
 | ID        | Monster       | Chunk number  |
-| --------- |:-----------------:| -------------:|
+| --------- |-----------------| -------------|
 | EM001 | Rathian | Chunk0 | 
 | EM001_01 | Pink Rathian  | Chunk0 |
 | EM001_99 | ??? Rathian  | Chunk0 |
@@ -59,10 +59,10 @@
 | EMS056 | Girros  | Chunk0 |
 | EMS057 | Invalid messsage  | Chunk0 |
 | EMS058 | Gastodon  | Chunk0 |
-| EMS059 | Noios  | | Chunk0 |
-| EMS060_00 | Magmacore  | | Chunk0 |
-| EMS060_01 | Magmacore  | | Chunk0 |
-| EMS061 | Gajalaka  | | Chunk0 |
-| EMS061_02 | Golden Tribe  | | Chunk4 |
+| EMS059 | Noios   | Chunk0 |
+| EMS060_00 | Magmacore | Chunk0 |
+| EMS060_01 | Magmacore | Chunk0 |
+| EMS061 | Gajalaka  | Chunk0 |
+| EMS061_02 | Golden Tribe  | Chunk4 |
 
 _Credit to MHVuze and hexhexhex_
