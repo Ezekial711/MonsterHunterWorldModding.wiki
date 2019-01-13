@@ -33,7 +33,33 @@ typedef struct {
 
 #### cVillageNpcSetter
 ```
+typedef struct {
+    byte unk1<bgcolor=0x00a5ff>;
+    char spawnType[0x12]<bgcolor=0xa7db5f>;;
+    uint32 unk2<bgcolor=0x00a5ff>;           // Alway 0x04?
 
+    float coordX<bgcolor=0xa7db5f>;
+    float coordY<bgcolor=0xa7db5f>;
+    float coordZ<bgcolor=0xa7db5f>;
+
+    float rotationY<bgcolor=0xa7db5f>;
+    float rotationX<bgcolor=0xa7db5f>;
+    uint32 unk3<bgcolor=0x00a5ff>;
+
+    float scaleX<bgcolor=0xa7db5f>;
+    float scaleY<bgcolor=0xa7db5f>;
+    float scaleZ<bgcolor=0xa7db5f>;
+
+    byte unk4[0xF]<bgcolor=0x00a5ff>;
+    uint32 unk5<bgcolor=0x00a5ff>;            // Always 0x04?
+    char objectName[0x11]<bgcolor=0xa7db5f>;
+    byte unk6[0x40]<bgcolor=0x00a5ff>;        // Always 0xCD only?
+    byte unk7;
+
+    uint32 objectId<bgcolor=0xa7db5f>;        // determines model & function
+    uint32 animationId<bgcolor=0xa7db5f>;
+    uint32 unk8<bgcolor=0x00a5ff>;            // Usually matches objectId
+} cVillageNpcSetter;
 ```
 
 ## Spawn types
