@@ -654,7 +654,7 @@ op_swo008 | Glacial Shotel I/II | Legiana |
 op_swo009 | Hazak Grosser I/II | Vaal Hazak |   
 op_swo010 | Brazenridge I/II | Uragaan |   
 op_swo011 | Xeno Cipher | Xeno'jiiva |   
-op_swo011 | Magda Facultas I/II | Zorah Magdaros |   
+op_swo012 | Magda Facultas I/II | Zorah Magdaros |   
 
 ### Great Sword
 ![](https://cdn.discordapp.com/attachments/500939877551177730/507383197605298186/unknown.png)
