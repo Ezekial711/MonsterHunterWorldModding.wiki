@@ -220,6 +220,7 @@ bs_bow004 = Anja Arch (Bone II)
 bs_bow005 = Gold Piercer (Kulve Taroth R6)  
 bs_bow006 = Taroth Arrow (Kulve Taroth R7+)  
 bs_bow007 = Empress Arrow (Lunastra)
+bs_bow008 = Lunastra (All Variants)
 
 **Final Tier Models**  
 bow001 = Icesteel Bow + Daora's Sagittarii (Kushala)  
@@ -256,6 +257,7 @@ bs_caxe003 = Bone Strongarm (Bone)
 bs_caxe004 = Jagras Strongarm + Girros Strongarm (Bone II)  
 bs_caxe005 = Gold Cutter (Kulve Taroth R6)  
 bs_caxe006 = Taroth Strongarm (Kulve Taroth R7+)  
+bs_caxe007 = Lunastra (All Variants)
 
 **Final Tier Models**  
 caxe001 = Daora's Casca + Daora's Thwartoise (Kushala)  
@@ -294,6 +296,7 @@ bs_gun005 = Glutton Gunlance (Bone II)
 bs_gun006 = Deathfang Gunlance (Bone III)  
 bs_gun007 = Gold Exploder (Kulve Taroth R6)  
 bs_gun008 = Taroth Buster (Kulve Taroth R7+)  
+bs_gun009 = Lunastra (All Variants)
 
 **Final Tier Models**  
 gun001 = Princess Panoply + Princess Panoply+ (Rathian)  
@@ -331,6 +334,7 @@ bs_ham003 = Bone Bludgeon (Bone)
 bs_ham004 = Bone Spike (Bone II)  
 bs_ham005 = Gold Bludgeon (Kulve Taroth R6)  
 bs_ham006 = Taroth Hammer (Kulve Taroth R7+)  
+bs_ham007 = Lunastra (All Variants)
 
 **Final Tier Models**  
 ham001 = Icesteel Hammer + Daora's Colossus (Kushala Daora)  
@@ -363,7 +367,8 @@ op_ham011 = Xeno Maph'agarna (Xeno'jiiva)
 bs_hbg001 = Iron Assault (Ore)  
 bs_hbg002 = Bone Shooter (Bone)  
 bs_hbg003 = Gold Cannon (Kulve Taroth R6)  
-bs_hbg004 = Taroth Assault (Kulve Taroth R7+)  
+bs_hbg004 = Taroth Assault (Kulve Taroth R7+) 
+bs_hbg005 = Lunastra (All Variants) 
 
 **Final Tier Models**  
 hbg001 = Teostra's Artillery + Teostra's Flames (Teostra)  
@@ -399,7 +404,8 @@ bs_hue002 = Thunder Drum (Ore II)
 bs_hue003 = Bone Horn (Bone)  
 bs_hue004 = Anja Barone (Bone II)  
 bs_hue005 = Gold Flute (Kulve Taroth R6)  
-bs_hue006 = Taroth Pipe (Kulve Taroth R7+)  
+bs_hue006 = Taroth Pipe (Kulve Taroth R7+) 
+bs_hue007 = Lunastra (All Variants) 
 
 **Final Tier Models**  
 hue001 = Teostra's Tiple + Teostra's Orphée (Teostra)  
@@ -437,7 +443,8 @@ bs_lan004 = Bone Lance (Bone)
 bs_lan005 = Water Spike (Bone II)  
 bs_lan006 = Dark Stinger (Bone III)  
 bs_lan007 = Gold Defender (Kulve Taroth R6)  
-bs_lan008 = Taroth Crest (Kulve Taroth R7+)  
+bs_lan008 = Taroth Crest (Kulve Taroth R7+) 
+bs_lan009 = Lunastra (All Variants) 
   
 **Final Tier Models**  
 lan001 = Red Tail (Rathalos)  
@@ -473,6 +480,7 @@ bs_lbg001 = Chain Blitz (Ore)
 bs_lbg002 = Hunter's RIfle (Bone)  
 bs_lbg003 = Gold Razer (Kulve Taroth R6)  
 bs_lbg004 = Taroth Blitz (Kulve Taroth R7+)  
+bs_lbg005 = Lunastra (All Variants)
 
 **Final Tier Models**  
 lbg001 = Onigashima + Dai-Onigashima (Workshop Weapon)  
@@ -509,6 +517,7 @@ bs_rod003 = Bone Rod (Bone)
 bs_rod004 = Water Glaive (Bone II)  
 bs_rod005 = Gold Naginata (Kulve Taroth R6)  
 bs_rod006 = Taroth Glaive (Kulve Taroth R7+)  
+bs_rod007 = Lunastra (All Variants)
 
 **Final Tier Models**  
 rod001 = Indigo Flash + Azure Bolt + Verdant Levin (Kirin)  
@@ -518,6 +527,7 @@ rod004 = Catastrophe's Light (Nergigante)
 rod005 = Flammenkaefer + Flammenkaefer+ + Gnashing Flammenkaefer (Anjanath)  
 rod006 = Temptation's Trident + Vice (Odogaron)  
 rod007 = Bad Wing + Grunge Storm (Deviljho)  
+rod008 = Gae Bolg (Behemoth)
 
 **Parts**  
 op_rod001 = Kulu Blade I/II/III + Ya-Ku Wrath I/II/III (Kulu-Ya-Ku)  
@@ -555,6 +565,7 @@ mus019 = Arkmaiden
 mus020 = Gullshad  
 mus021 = Bullshroud  
 mus022 = Whispervesp  
+mus023 = Dragon Soul
 
 ### Sword and Shield
 ![](https://cdn.discordapp.com/attachments/500939877551177730/507385423249670144/unknown.png)
@@ -568,7 +579,8 @@ bs_one004 = Bone Kukri (Bone)
 bs_one005 = Grand Barong (Bone II)  
 bs_one006 = Baan Claw (Bone III)  
 bs_one006 = Gold Scimitar (Kulve Taroth R6)  
-bs_one006 = Taroth Slicer (Kulve Taroth R7+)  
+bs_one006 = Taroth Slicer (Kulve Taroth R7+)
+bs_one007 = Lunastra (All Variants)  
 
 **Final Tier Models**  
 one001 = Teostra's Spada + Teostra's Emblem (Teostra)  
@@ -606,6 +618,7 @@ bs_saxe003 = Bone Axe (Bone)
 bs_saxe004 = Jyura Drought (Bone II)  
 bs_saxe005 = Gold Chopper (Kulve Taroth R6)  
 bs_saxe006 = Taroth Axe (Kulve Taroth R7+)  
+bs_saxe007 = Lunastra (all variants)
 
 **Final Tier Models**  
 saxe001 = Teostra's Arx + Teostra's Castle (Teostra)  
@@ -644,7 +657,7 @@ bs_sou005 = Bone Hatchets (Bone II)
 bs_sou006 = Diablos Clubs (Bone III)  
 bs_sou007 = Gold Twinblades (Kulve Taroth R6)
 bs_sou008 = Taroth Daggers (Kulve Taroth R7+)
-bs_sou009 = Lunastra (Styx)
+bs_sou009 = Lunastra (all variants)
 
 **Final Tier Models**  
 sou001 = Twin Nails + Fire and Ice (Workshop Weapon)  
@@ -684,7 +697,7 @@ bs_swo005 = Dark Scimitar (Bone II)
 bs_swo006 = Bone Reaper (Bone III)  
 bs_swo007 = Gold Katana (Kulve Taroth R6)  
 bs_swo008 = Taroth Sword (Kulve Taroth R7+)  
-bs_swo009 = Lunastra (Styx) 
+bs_swo009 = Lunastra (all variants) 
 
 **Final Tier Models**  
 swo001 = Supremacy Blade + Divine Slasher (Workshop Weapon)  
@@ -725,7 +738,7 @@ bs_two005 = Bone Blade (Bone II)
 bs_two006 = Giant Jawblade (Bone III)  
 bs_two007 = Gold Fellsword (Kulve Taroth R6)  
 bs_two008 = Taroth Blaze (Kulve Taroth R7+)  
-bs_two009 = Lunastra (Styx)
+bs_two009 = Lunastra (all variants)
 
 **Final Tier Models**  
 two001 = Icesteel Edge + Daora's Decimator (Kushala Daora)  
