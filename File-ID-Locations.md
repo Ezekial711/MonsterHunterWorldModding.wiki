@@ -1,0 +1,765 @@
+Looking at all the files in the chunk/nativePC folder can be confusing and hard to figure out what file is what in the start. These lists and resources are here for you to find the armor, monster, or weapon files you need to find to make your Monster Hunter World mod.
+
+- [List of Armor Ids](#list-of-armors)
+- [List of Monster Ids](#list-of-monsters)
+- [List of Weapon Ids](#list-of-weapons)
+  * [Bows](#bow)
+  * [Charge Blade](#charge-blade)
+  * [Gunlance](#gunlance)
+  * [Hammer](#hammer)
+  * [Heavy Bowgun](#heavy-bowgun)
+  * [Hunting Horn](#hunting-horn)
+  * [Lance](#lance)
+  * [Light Bowgun](#light-bowgun)
+  * [Insect Glaive](#insect-glaive)
+  * [Kinsect](#kinsect)
+  * [Sword and Shield](#sword-and-shield)
+  * [Switch Axe](#switch-axe)
+  * [Dual Blades](#dual-blades)
+  * [Long Sword](#long-sword)
+  * [Great Sword](#great-sword)
+<!-- toc -->
+
+### Types of Files
+
+BML.Tex - Bitmap texture, generally the bulk of what you'll see in game.  
+BM.Tex - Bitmap textures that uses semi-transparent material.  
+CMM.Tex - For amours: textures that determine what areas can be color customizable. (For other things they do different things including tinting and emission animations). 
+NM.Tex - Normal Map textures, Used to create depth on textures without changing the model.  
+EM.Tex - Emissions map textures, controls the intensity of light emitting from the object.  
+RMT.Tex - Roughness, Metallic, Transparency/SSS.  
+(Red is SSS, Green is metallic and Blue is roughness - thanks to *& and Dallagen).  
+FM.Tex - Fur textures.  
+(Blue is presence of fur, Red and Green determine directions of fur - thanks to *&).  
+XM.Tex - Specular Map, reflections of a texture.
+
+## List of Armors  
+
+**pl = player armor folder**
+
+pl001_0000 = Leather α + ß  
+pl002_0000 = Hunter's α + ß  
+pl003_0000 = Bone α + ß  
+pl004_0000 = Alloy α + ß  
+pl005_0000 = Kestodon α + ß  
+pl006_0000 = Gajau α + ß  
+pl007_0000 = Vespoid α + ß  
+pl008_0000 = Jagras α + ß  
+pl009_0000 = Kulu α + ß  
+pl010_0000 = Pukei α  
+pl010_0010 = Pukei ß  
+pl011_0000 = Jyura α + ß  
+pl012_0000 = Barroth α + ß  
+pl013_0000 = Kadachi α + ß  
+pl014_0000 = Chainmail α + ß  
+pl015_0000 = Gastodon α + ß  
+pl016_0000 = Barnos α + ß  
+pl017_0000 = Hornetaur α + ß  
+pl018_0000 = Origin  
+pl019_0000 = Butterfly α + ß  
+pl020_0000 = Anja α  
+pl020_0010 = Anja ß  
+pl021_0000 = Rathian α  
+pl021_0010 = Rathian ß  
+pl021_0100 = Rath Heart α  
+pl021_0110 = Rath Heart ß  
+pl022_0000 = Jirros α + ß  
+pl023_0000 = Tzitzi α + ß  
+pl024_0000 = Lumu α + ß  
+pl025_0000 = High Metal α + ß  
+pl026_0000 = Death Stench α + ß  
+pl027_0000 = Legiana α  
+pl027_0010 = Legiana ß  
+pl028_0000 = Baan α  
+pl028_0010 = Baan ß  
+pl029_0000 = Odogaron α  
+pl029_0010 = Odogaron ß  
+pl030_0000 = Nergigante α  
+pl030_0010 = Nergigante ß  
+pl031_0000 = Ingot α + ß  
+pl032_0000 = Vaal Hazak α  
+pl032_0010 = Vaal Hazak ß  
+pl032_0020 = Vaal Hazak γ  
+pl033_0000 = Rathalos α  
+pl033_0010 = Rathalos ß  
+pl033_0100 = Rath Soul α  
+pl033_0110 = Rath Soul ß  
+pl034_0000 = Diablos α  
+pl034_0010 = Diablos ß  
+pl034_0100 = Diablos Nero α  
+pl034_0110 = Diablos Nero ß  
+pl035_0000 = Kirin α  
+pl035_0010 = Kirin ß  
+pl035_0020 = Kirin γ  
+pl036_0000 = Brigade α + ß  
+pl037_0000 = Pulverizing Feather α  
+pl038_0000 = Zorah α  
+pl038_0010 = Zorah ß  
+pl039_0000 = Dodogama α + ß  
+pl040_0000 = Lavasioth α  
+pl040_0010 = Lavasioth ß  
+pl041_0000 = Uragaan α  
+pl041_0010 = Uragaan ß  
+pl042_0000 = Bazel α  
+pl042_0010 = Bazel ß  
+pl043_0000 = Damascus α  
+pl043_0010 = Damascus ß  
+pl044_0000 = Dober α + ß  
+pl045_0000 = Xeno'jiiva α  
+pl045_0010 = Xeno'jiiva ß  
+pl046_0000 = Teostra α  
+pl046_0010 = Teostra ß  
+pl046_0020 = Teostra γ  
+pl047_0000 = Kushala α  
+pl047_0010 = Kushala ß  
+pl047_0020 = Kushala γ  
+pl048_0000 = Guild Cross α + ß  
+pl049_0000 = Kulve Taroth α  
+pl049_0010 = Kulve Taroth ß  
+pl050_0000 = Deviljho α  
+pl050_0010 = Deviljho ß  
+pl051_0000 = Lunastra α  
+pl051_0000 = Lunastra ß  
+pl053_0000 = Commission α + ß  
+pl054_0000 = Skull α  
+pl055_0000 = Faux Felyne α  
+pl056_0000 = Mosswine Mask α  
+pl056_0010 = Mosswine Mask ß  
+pl057_0000 = Butterfly/Queen Beetle α + ß  
+pl058_0000 = Shamos α + ß  
+pl059_0000 = Dragonseal Earrings α  
+pl060_0000 = Strategist α  
+pl061_0000 = Dragonking α  
+pl062_0000 = Shadow Shades α  
+pl063_0000 = Sealed Eyepatch α  
+pl064_0000 = Wiggler Head α  
+pl065_0000 = Kulu-Ya-Ku Head α  
+pl066_0000 = Bushi "Sabi" (Layered)  
+pl066_0010 = Bushi "Homura" (Layered)  
+pl067_0000 = Samurai (Layered)  
+pl071_0000 = Dante α  
+pl072_0000 = Azure Starlord α  
+pl073_0000 = Drachen α  
+pl074_0000 = Blossom α  
+pl075_0000 = Diver α  
+pl076_0000 = Harvest α  
+pl077_0000 = Orion α  
+pl117_0000 = Butterfly (Layered)  
+pl500_0000 = Underwear α  
+pl501_0010 = Underwear ß  
+
+_Credit to 6M6D6, Hakim3i, and ZephyAlurus_
+
+## List of Monsters
+
+**em = enemy folder**
+
+EM001 = Rathian  
+EM001_01 = Pink Rathian  
+EM001_99 = ??? Rathian  
+EM002 = Rathalos  
+EM002_01 = Azure Rathalos  
+EM007 = Diablos  
+EM007_01 = Black Diablos  
+EM011 = Kirin  
+EM024 = Kushala Daora  
+EM026 = Lunastra  
+EM027 = Teostra  
+EM036 = Lavasioth  
+EM043 = Deviljho  
+EM044 = Barroth  
+EM045 = Uragaan  
+EM050 = Unavailable  
+EM100 = Anjanath  
+EM101 = Great Jagras  
+EM102 = Pukei-Pukei  
+EM103 = Nergigante  
+EM105 = Xeno'jiiva  
+EM106 = Zorah Magdaros  
+EM107 = Kulu-Ya-Ku  
+EM108 = Jyuratodus  
+EM109 = Tobi-Kadachi  
+EM110 = Paolumu  
+EM111 = Legiana  
+EM112 = Great Girros  
+EM113 = Odogaron  
+EM114 = Radobaan  
+EM115 = Vaal Hazak  
+EM116 = Dodogama  
+EM117 = Kulve Taroth  
+EM118 = Bazelgeuse  
+EM120 = Tzitzi-Ya-Ku  
+EM121 = Behemoth  
+EMS001 = Aptonoth  
+EMS002 = Apceros  
+EMS003 = Kelbi  
+EMS003_05 = Kelbi  
+EMS004 = Mosswine  
+EMS005 = Hornetaur  
+EMS006 = Vespoid  
+EMS029 = Gajau  
+EMS049 = Jagras  
+EMS050 = Mernos  
+EMS051 = Kestodon (Male)  
+EMS051_05 = Kestodon (Female)  
+EMS051_99 = Kestodon  
+EMS053 = Raphinos  
+EMS054 = Shamos  
+EMS055 = Barnos  
+EMS056 = Girros  
+EMS057 = Invalid messsage  
+EMS058 = Gastodon  
+EMS059 = Noios  
+EMS060_00 = Magmacore  
+EMS060_01 = Magmacore  
+EMS061 = Gajalaka  
+EMS061_02 = Golden Tribe  
+
+_Credit to MHVuze and hexhexhex_
+
+## List of Weapons
+
+**wp = weapons folder**
+
+### Bow
+![](https://cdn.discordapp.com/attachments/500939877551177730/507390946854436924/unknown.png)
+**bow = Bow folder**
+
+**Base Models**  
+bs_bow001 = Iron Bow I (Ore)  
+bs_bow002 = Blacksteel Bow I (Ore II)  
+bs_bow003 = Hunter's Bow I (Bone)  
+bs_bow004 = Anja Arch (Bone II)  
+bs_bow005 = Gold Piercer (Kulve Taroth R6)  
+bs_bow006 = Taroth Arrow (Kulve Taroth R7+)  
+bs_bow007 = Empress Arrow (Lunastra)
+
+**Final Tier Models**  
+bow001 = Icesteel Bow + Daora's Sagittarii (Kushala)  
+bow002 = Diablos Coilbender (Diablos)  
+bow003 = Gigacles (Uragaan)  
+bow004 = Doom's Shaft (Nergigante)  
+bow005 = Snowfletcher + Legia Snowfletcher (Legiana)  
+bow006 = Kadachi Strikebow + Flying Kadachi Strikebow (Tobi-Kadachi)  
+bow007 = Cross Hunter's Bow + Great Hunter's Bow (Workshop Weapon)  
+bow008 = Galebender + Cera Coilbender (Black Diablos)  
+bow009 = Insurgent's Bow + Villainous Brace (Deviljho)
+
+**Parts**  
+op_bow001 = Nergal Whisper (Nergigante)  + Empress Arrow "Ruin" (Lunastra)
+op_bow002 = Hazak Velos I/II (Vaal Hazak)  
+op_bow003 = Xeno Metora (Xeno'jiiva)  + Empress Arrow "Styx" (Lunastra)
+op_bow004 = Rathslinger I/II/III (Rathalos)  
+op_bow005 = Kulu Arrow I/II/III + Archer's Dance I/II/III (Kulu-Ya-Ku)  
+op_bow006 = Glacial Arrow I/II (Legiana)  
+op_bow007 = Diablos Bow I/II (Diablos)  
+op_bow008 = Blooming Arch I/II/III + Datura String I/II/III (Pukei-Pukei)  
+op_bow009 = Princess Arrow I/II/III (Rathian)  
+op_bow010 = Pulsar Bow I/II/III (Tobi-Kadachi)  
+op_bow011 = Blazing Bow I/II + Anja Arch I/II/III (Anjanath)  
+
+### Charge Blade  
+![](https://cdn.discordapp.com/attachments/500939877551177730/507390634567663626/unknown.png)
+**caxe = Charge Blade folder**
+
+**Base Models**  
+bs_caxe001 = Proto Commission Axe (Ore)  
+bs_caxe002 = Jyura Depth (Ore II)  
+bs_caxe003 = Bone Strongarm (Bone)  
+bs_caxe004 = Jagras Strongarm + Girros Strongarm (Bone II)  
+bs_caxe005 = Gold Cutter (Kulve Taroth R6)  
+bs_caxe006 = Taroth Strongarm (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+caxe001 = Daora's Casca + Daora's Thwartoise (Kushala)  
+caxe002 = Dear Lutemis + Dear Lutemia (Rathian)  
+caxe003 = Axelion Blade + Halberion Blade (Rathalos)  
+caxe004 = Devastation's Thorn (Nergigante)  
+caxe005 = Hate's Undying Flame + Odium (Odogaron)  
+caxe006 = Magda Manus + Avenging Magda Manus (Zorah Magdaros)  
+caxe007 = Dear Hecatel + Dear Hecatelia (Pink Rathian)  
+caxe008 = Tyrant's Charge Blade + Oppressor's Charge Blade (Deviljho)  
+caxe009 = Dante's Devil Sword (Dante)  
+
+**Parts**  
+op_caxe001 = Jagras Strongarm I/II/III + Jagras Escudo I/II/III (Great Jagras)  
+op_caxe002 = Mudslide Blade I/II/III + Jyura Depth I/II/III (Jyuradotus)  
+op_caxe003 = Pulsar Strongarm I/II/III + Kadachi Kaina I/II/III (Tobi-Kadachi)  
+op_caxe004 = Nergal Lacerator (Nergigante)  
+op_caxe005 = Girros Strongarm I/II + Girros Nadja I/II/III (Great Girros)  
+op_caxe006 = Garon Strongarm I/II (Odogaron)  
+op_caxe007 = Hazak Aspida I/II (Vaal Hazak)  
+op_caxe008 = Rathsblade I/II (Rathalos)  
+op_caxe009 = Diablos Wall I/II + Diablos Tyrannis I/II (Diablos)  
+op_caxe010 = Gama Silt I/II (Dodogama)  
+op_caxe011 = Xeno Ra'atz (Xeno'jiiva)
+
+### Gunlance
+![](https://cdn.discordapp.com/attachments/500939877551177730/507390288449503243/unknown.png)
+**gun = Gunlance folder**  
+
+**Base Models**  
+bs_gun001 = Iron Gunlance (Ore)  
+bs_gun002 = Jyura Buster (Ore II)  
+bs_gun003 = Legiana Cannon (Ore III)   
+bs_gun004 = Bone Gunlance (Bone)  
+bs_gun005 = Glutton Gunlance (Bone II)  
+bs_gun006 = Deathfang Gunlance (Bone III)  
+bs_gun007 = Gold Exploder (Kulve Taroth R6)  
+bs_gun008 = Taroth Buster (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+gun001 = Princess Panoply + Princess Panoply+ (Rathian)  
+gun002 = Red Rook (Rathalos)  
+gun003 = Icesteel Gunlance + Daora's Brigia (Kushala Daora)  
+gun004 = Eradication Flame (Nergigante)  
+gun005 = Kadachi Striker + Kadachi Striker+ + Mythic Kadachi Striker (Tobi-Kadachi)  
+gun006 = Magda Lahat + Earthshaker Magda Lahat (Zorah Magdaros)  
+gun007 = Rose Burst + Royal Burst (Pink Rathian)  
+gun008 = Blue Rook + Blue Chariot (Azure Rathalos)  
+gun009 = Ravenous Gunlance + Insatiable Gunlance (Deviljho)  
+
+**Parts**  
+op_gun001 = Jagras Gunlance I/II/III + Glutton Gunlance I/II/III (Great Jagras)  
+op_gun002 = Carapace Cannon I/II/III + Barroth Blaster I/II/III (Barroth)  
+op_gun003 = Pulsar Gunlance I/II/III (Tobi-Kadachi)  
+op_gun004 = Blazing Gunlance I/II + Anja Cannon I/II/III (Anjanath)  
+op_gun005 = Nergal Ram (Nergigante)  
+op_gun006 = Girros Gunlance I/II + Deathfang Gunlance I/II/III (Great Girros)  
+op_gun007 = Glacial Gunlance I/II + Legiana Cannon I/II (Legiana)  
+op_gun008 = Hazak Spysa I/II (Vaal Hazak)  
+op_gun009 = Rath Gunlance I/II (Rathalos)  
+op_gun010 = Madness Gunlance I/II/III + Jyura Buster I/II/III (Jyuratodus)  
+op_gun011 = Xeno Hemta (Xeno'jiiva)  
+op_gun012 = Bazel Buster I/II (Bezelgeuse)  
+
+### Hammer
+![](https://cdn.discordapp.com/attachments/500939877551177730/507389963516772353/unknown.png)
+**ham = Hammer folder**  
+
+**Base Models**  
+bs_ham001 = Iron Hammer (Ore)  
+bs_ham002 = Iron Demon (Ore II)  
+bs_ham003 = Bone Bludgeon (Bone)  
+bs_ham004 = Bone Spike (Bone II)  
+bs_ham005 = Gold Bludgeon (Kulve Taroth R6)  
+bs_ham006 = Taroth Hammer (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+ham001 = Icesteel Hammer + Daora's Colossus (Kushala Daora)  
+ham002 = Buon Flore + Buona Flora (Pukei-Pukei)  
+ham003 = Jail Hammer + Binder Mace (Workshop Weapon)  
+ham004 = Oblivion's Footfall (Nergigante)  
+ham005 = Pandemonium's Root (Vaal Hazak)  
+ham006 = Magda Floga + Ragefire Magda Floga (Zorah Magdaros)  
+ham007 = Frozen Core + Frozen Core+ + Cocytus (Workshop Weapon)  
+ham008 = Devil's Due + Devil's Crush (Deviljho)  
+
+**Parts**  
+op_ham001 = Kulu Beak I/II/III + Crushing Beak I/II/III (Kulu-Ya-Ku)  
+op_ham002 = Blooming Hammer I/II/III (Pukei-Pukei)  
+op_ham003 = Carapace Siege I/II/III + Barroth Breaker I/II/III (Barroth)  
+op_ham004 = Blazing Hammer I/II + Anja Striker I/II/III (Anjanath)  
+op_ham005 = Nergal Crusher (Nergigante)  
+op_ham006 = Girros Hammer I/II + Malady's Fist I/II/III (Great Girros)  
+op_ham007 = Bone Spike I/II + Baan Strike I/II/III (Radobaan)  
+op_ham008 = Hazak Vlafos (Vaal Hazak)  
+op_ham009 = Diablos Sledge I/II + Diablos Shatterer I/II (Diablos)  
+op_ham010 = Brazenbreak I/II (Uragaan)  
+op_ham011 = Xeno Maph'agarna (Xeno'jiiva)  
+
+### Heavy Bowgun 
+![](https://cdn.discordapp.com/attachments/500939877551177730/507389620237893632/unknown.png)
+**hbg = Heavy Bowgun folder**
+
+**Base Models**  
+bs_hbg001 = Iron Assault (Ore)  
+bs_hbg002 = Bone Shooter (Bone)  
+bs_hbg003 = Gold Cannon (Kulve Taroth R6)  
+bs_hbg004 = Taroth Assault (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+hbg001 = Teostra's Artillery + Teostra's Flames (Teostra)  
+hbg002 = Dual Threat (Diablos)  
+hbg003 = Quickcaster + Quickcaster+ + Quickquiver (Kirin)  
+hbg004 = Destruction's Fusillade (Nergigante)  
+hbg005 = Flammenkanone + Gnashing Flammenkanone (Anjanath)  
+hbg006 = Shattercryst + Shattercryst+ + Legia Shattercryst (Legiana)  
+hbg007 = Nero's Blazooka + Griffon Blazooka (Black Diablos)  
+hbg008 = Gluttonous Fangcannon (Great Jagras)  
+hbg009 = Gluttonous Cannon + Dark Devourer (Deviljho)  
+
+**Parts**  
+op_hbg001 = Nergal Roar (Nergigante)  
+op_hbg002 = Xeno Jiiqa (Xeno'jiiva)  
+op_hbg003 = Jagras Assault I/II/III + Jagras Cannon I/II (Great Jagras)  
+op_hbg004 = Gama Cannon I/II (Dodogama)  
+op_hbg005 = Luminous Assault I/II + Arma Destroyer I/II/III (Tzitzi-Ya-Ku)  
+op_hbg006 = Diablos Shooter I/II (Diablos)  
+op_hbg007 = Blooming Shooter I/II/III + Datura Blaster I/II/III (Pukei-Pukei)  
+op_hbg008 = Spiked Shooter I/II + Baan Roar I/II/III (Radobaan)  
+op_hbg009 = Pulsar Shooter I/II/III + Kadachi Lion I/II/III (Tobi-Kadachi)  
+op_hbg010 = Blazing Assault I/II (Anjanath)  
+op_hbg011 = Magda Gemitus I/II (Zorah Magdaros)  
+
+### Hunting Horn 
+![](https://cdn.discordapp.com/attachments/500939877551177730/507388755506757643/unknown.png)
+**hue = Hunting Horn folder**
+
+**Base Models**  
+bs_hue001 = Metal Bagpipe (Ore)  
+bs_hue002 = Thunder Drum (Ore II)  
+bs_hue003 = Bone Horn (Bone)  
+bs_hue004 = Anja Barone (Bone II)  
+bs_hue005 = Gold Flute (Kulve Taroth R6)  
+bs_hue006 = Taroth Pipe (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+hue001 = Teostra's Tiple + Teostra's Orphée (Teostra)  
+hue002 = Valkyrie Chordmaker + Queen Chordmaker (Rathian)  
+hue003 = Glass Royale + Glass Royale+ + Queen Vespoid Horn (Vespoid)  
+hue004 = Desolation's Overture (Nergigante)  
+hue005 = Sectored + Legia Sectored (Legiana)  
+hue006 = Rookslayer Drum + Bazelraid Rookslayer (Bazelgeuse)  
+hue007 = Coral Chordmaker + Royal Chordmaker (Pink Rathian)  
+hue008 = Devil's Maestro + Deep Vero (Deviljho)  
+
+**Parts**  
+op_hue001 = Nergal Groove (Nergigante)  
+op_hue002 = Xeno Manasheena (Xeno'jiiva)  
+op_hue003 = Kulu Dala I/II/III + Dancing Davul I/II/III (Kulu-Ya-Ku)  
+op_hue004 = Glacial Bagpipe I/II (Legiana)  
+op_hue005 = Blooming Horn I/II/III + Datura Horn I/II/III (Pukei-Pukei)  
+op_hue006 = Gama Horn I/II (Dodogama)  
+op_hue007 = Lumu Horn I/II + Lumu Barone I/II/III (Paolumu)  
+op_hue008 = Blazing Horn I/II + Anja Barone I/II/III (Anjanath)  
+op_hue009 = Sonic Horn I/II/III (Vespoid)  
+op_hue010 = Spiked Horn I/II + Baan Horn I/II/III (Radobaan)  
+op_hue011 = Thundercry Horn + Thunderbolt Horn I/II (Kirin)  
+op_hue012 = Rookslayer Drum + Bazelraid Rookslayer (Bazelgeuse)  
+
+### Lance 
+![](https://cdn.discordapp.com/attachments/500939877551177730/507388381257531392/unknown.png)
+**lan = Lance folder** 
+
+**Base Models**  
+bs_lan001 = Iron Lance (Ore)  
+bs_lan002 = Kulu Hasta (Ore II)  
+bs_lan003 = Chrome Lance (Ore III)  
+bs_lan004 = Bone Lance (Bone)  
+bs_lan005 = Water Spike (Bone II)  
+bs_lan006 = Dark Stinger (Bone III)  
+bs_lan007 = Gold Defender (Kulve Taroth R6)  
+bs_lan008 = Taroth Crest (Kulve Taroth R7+)  
+  
+**Final Tier Models**  
+lan001 = Red Tail (Rathalos)  
+lan002 = Icesteel Spear + Daora's Fang (Kushala Daora)  
+lan003 = Thunderpike + Thunderspear + Thunderpiercer (Kirin)  
+lan004 = Perdition's Hand (Nergigante)  
+lan005 = Love's Sorrow (Vaal Hazak)  
+lan006 = Rookslayer Lance + Bazel Myniad Rookslayer (Bazelgeuse)  
+lan007 = Babel Spear + Elder Babel Spear (Workshop Weapon)  
+lan008 = Blue Tail + Blue Prominence (Azure Rathalos)  
+lan009 = Grief Lance + Fiendish Tower (Deviljho)  
+lan018 = Shooting Star Lance + Sapphire Star Lance (Workshop Weapon)  
+
+**Parts**  
+op_lan001 = Kulu Lance I/II/III + Kulu Hasta I/II/III (Kulu-Ya-Ku)  
+op_lan002 = Blooming Lance I/II/III + Datura Pike I/II/III (Pukei-Pukei)  
+op_lan003 = Carapace Lance I/II/III + Barroth Stinger I/II/III (Barroth)  
+op_lan004 = Nergal Impaler (Nergigante)  
+op_lan005 = Taurus Lance I/II + Dark Stinger I/II/III (Hornetaur)  
+op_lan006 = Glacial Lance I/II + Legiana Halbred I/II (Legiana)  
+op_lan007 = Garon Lance I/II + Garon Dhara I/II (Odogaron)  
+op_lan008 = Hazak Wächter (Vaal Hazak)  
+op_lan009 = Flame Lance I/II (Rathalos)  
+op_lan010 = Gama Pilebunker I/II (Dodogama)  
+op_lan011 = Xeno Zauta (Xeno'jiiva)  
+
+### Light Bowgun
+![](https://cdn.discordapp.com/attachments/500939877551177730/507386503463305226/unknown.png)
+**lbg = Light Bowgun folder**
+ 
+**Base Models**  
+bs_lbg001 = Chain Blitz (Ore)  
+bs_lbg002 = Hunter's RIfle (Bone)  
+bs_lbg003 = Gold Razer (Kulve Taroth R6)  
+bs_lbg004 = Taroth Blitz (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+lbg001 = Onigashima + Dai-Onigashima (Workshop Weapon)  
+lbg002 = Mythical Horn + Mythical Horn+ + Mythical Three-Horn (Kirin)  
+lbg003 = Icesteel Wasp + Daora's Hornet (Kushala Daora)  
+lbg004 = Catalysm's Trigger (Nergigante)  
+lbg005 = Gulgoleth's Wail (Vaal Hazak)  
+lbg006 = Fate's Ember + Karma (Odogaron)  
+lbg007 = Cross Bowgun + Great Bowgun (Workshop Weapon)  
+lbg008 = Devil's Grin + Devil's Madness (Deviljho)
+
+**Parts**  
+op_lbg001 = Nergal Spitter (Nergigante)   
+op_lbg002 = Hazak Ereipia (Vaal Hazak)   
+op_lbg003 = Xeno Neqiina (Xeno'jiiva)  
+op_lbg004 = Lumu Blitz I/II + Lumu Typoon I/II/III (Paolumu)  
+op_lbg005 = Jagras Blitz I/II/III + Jagras Fire I/II/III (Great Jagras)  
+op_lbg006 = Garon Rifle I/II (Odogaron)  
+op_lbg007 = Flame Blitz I/II + Rathbuster I/II (Rathalos)  
+op_lbg008 = Madness Rifle I/II/III + Jyura Bullet I/II/III (Jyuratodus)  
+op_lbg009 = Lava Bullet I/II (Lavasioth)  
+op_lbg010 = Carapace Rifle I/II/III + Barroth Shot I/II/III (Barroth)  
+op_lbg011 = Blazing Rifle I/II + Anja Buster I/II/III (Anjanath)  
+op_lbg012 = Bazel Typhoon I/II (Bazelgeuse)  
+
+### Insect Glaive
+![](https://cdn.discordapp.com/attachments/500939877551177730/507386007654498304/unknown.png)
+**rod = Insect Glaive folder**
+
+**Base Models**  
+bs_rod001 = Iron Blade (Ore)  
+bs_rod002 = Destoryer Bo (Ore II)  
+bs_rod003 = Bone Rod (Bone)  
+bs_rod004 = Water Glaive (Bone II)  
+bs_rod005 = Gold Naginata (Kulve Taroth R6)  
+bs_rod006 = Taroth Glaive (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+rod001 = Indigo Flash + Azure Bolt + Verdant Levin (Kirin)  
+rod002 = Daora's Entom + Daora's Tethidine (Kushala Daora)  
+rod003 = Rathmaul + Firedance Rathmaul (Rathalos)  
+rod004 = Catastrophe's Light (Nergigante)  
+rod005 = Flammenkaefer + Flammenkaefer+ + Gnashing Flammenkaefer (Anjanath)  
+rod006 = Temptation's Trident + Vice (Odogaron)  
+rod007 = Bad Wing + Grunge Storm (Deviljho)  
+
+**Parts**  
+op_rod001 = Kulu Blade I/II/III + Ya-Ku Wrath I/II/III (Kulu-Ya-Ku)  
+op_rod002 = Blooming Glaive I/II/III + Datura Blade I/II/III (Pukei-Pukei)  
+op_rod003 = Pulsar Rod I/II/III + Kadachi Pillar I/II/III (Tobi-Kadachi)  
+op_rod004 = Nergal Reaper (Nergigante)  
+op_rod005 = Luminious Blade I/II + Destoryer Bo I/II/III (Tzitzi-Ya-Ku)  
+op_rod006 = Garon Rod I/II (Odorgaron)  
+op_rod007 = Hazak Entoma I/II (Vaal Hazak)  
+op_rod008 = Flame Glaive I/II (Rathalos)  
+op_rod009 = Diablos Rod I/II + Tyrannis Glaive I/II (Diablos)  
+op_rod010 = Gama Cane I/II (Dodogama)  
+op_rod011 = Xeno Shmaena (Xeno'jiiva)  
+
+### Kinsect
+**mus = Insect Glaive's Kinsect folder**
+
+mus001 = Culldrone  
+mus003 = Alucanid  
+mus004 = Monarch Alucanid  
+mus005 = Empresswing  
+mus006 = Rigiprayne  
+mus007 = Cancadaman  
+mus008 = Fiddlebrix  
+mus009 = Windchopper  
+mus010 = Grancathar  
+mus011 = Pseudocath  
+mus012 = Mauldrone  
+mus014 = Foebeetle  
+mus015 = Carnage Beetle  
+mus016 = Bonnetfille  
+mus017 = Ladytarge  
+mus018 = Ladypavise  
+mus019 = Arkmaiden  
+mus020 = Gullshad  
+mus021 = Bullshroud  
+mus022 = Whispervesp  
+
+### Sword and Shield
+![](https://cdn.discordapp.com/attachments/500939877551177730/507385423249670144/unknown.png)
+**one = Sword and Shield folder**
+
+**Base Models**  
+bs_one001 = Hunter's Knife (Ore)  
+bs_one002 = Rogue Wave (Ore II)  
+bs_one003 = Lumu Tabar (Ore III)  
+bs_one004 = Bone Kukri (Bone)  
+bs_one005 = Grand Barong (Bone II)  
+bs_one006 = Baan Claw (Bone III)  
+bs_one006 = Gold Scimitar (Kulve Taroth R6)  
+bs_one006 = Taroth Slicer (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+one001 = Teostra's Spada + Teostra's Emblem (Teostra)  
+one002 = Heat Edge + Corona (Rathalos)  
+one003 = Princess Rapier + Queen Rapier (Rathian)  
+one004 = Eradication Vanguard (Nergigante)  
+one005 = Rimespire + Legia Rimespire (Legiana)  
+one006 = Flammensucher + Gnashing Flammensucher (Anjanath)  
+one007 = Heavy Bang + Heavy Bang+ + Master Bang (Workshop Weapon)  
+one008 = Queen Rose + Royal Rose (Pink Rathian)  
+one009 = Fatal Jho + Fatal Bite (Deviljho)  
+
+**Parts**  
+op_one001 = Jagras Edge I/II/III + Jagras Garotte I/II/III (Great Jagras)  
+op_one002 = Blooming Knife I/II/III + Datura Blossom I/II/III (Pukei-Pukei)  
+op_one003 = Carapace Edge I/II/III + Barroth Edge I/II/III (Barroth)  
+op_one004 = Blazing Edge I/II (Anjanath)  
+op_one005 = Nergal Jack (Nergigante)  
+op_one006 = Lumu Knife I/II + Lumu Tabar I/II/III (Paolumu)  
+op_one007 = Glacial Grace I/II (Legiana)  
+op_one008 = Spiked Edge I/II + Baan Claw I/II/III (Radobaan)  
+op_one009 = Flame Knife I/II (Rathalos)  
+op_one010 = Fulminator + Thunderbolt Sword I/II (Kirin)  
+op_one011 = Xeno Mabura (Xeno'jiiva)  
+op_one013 = Girros Knife I/II + Malady's Tabar I/II/III (Great Girros)  
+
+### Switch Axe
+![](https://cdn.discordapp.com/attachments/500939877551177730/507384901453086720/unknown.png)
+**saxe = Switch Axe folder**
+
+**Base Models**  
+bs_saxe001 = Proto Iron Axe (Ore)  
+bs_saxe002 = Lightning Chopper (Ore II)  
+bs_saxe003 = Bone Axe (Bone)  
+bs_saxe004 = Jyura Drought (Bone II)  
+bs_saxe005 = Gold Chopper (Kulve Taroth R6)  
+bs_saxe006 = Taroth Axe (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+saxe001 = Teostra's Arx + Teostra's Castle (Teostra)  
+saxe002 = Peal + Peal+ + Kirin Thunderpeal (Kirin)  
+saxe003 = Axe Semper Tyrannis (Diablos)  
+saxe004 = Dying Light (Nergigante)  
+saxe005 = Flammenbeil + Flammenbeil+ + Gnashing Flammenbeil (Anjanath)  
+saxe006 = Frostreaver + Legia Frostreaver (Legiana)  
+saxe007 = Axe of Thanatos + Axe of Demons (Black Diablos)  
+saxe008 = Tyrannos + Terror Tyrannos (Deviljho)  
+
+**Parts**  
+op_saxe001 = Jagras Axe I/II/III + Jagras Raider I/II/III (Great Jagras)  
+op_saxe002 = Madness Axe I/II/III + Jyura Drought I/II/III (Jyuratodus)  
+op_saxe003 = Carapace Axe I/II/III + Barroth Grinder I/II/III (Barroth)  
+op_saxe004 = Nergal Gash (Nergigante)  
+op_saxe005 = Lumu Axe I/II + Lumu Smasher I/II/III (Paolumu)  
+op_saxe006 = Glacial Axe I/II (Legiana)  
+op_saxe007 = Hazak Demios I/II (Vaal Hazak)  
+op_saxe008 = Rathalos Axe I/II + Rathbringer Axe I/II (Rathalos)  
+op_saxe009 = Diablos Axe I/II (Diablos)  
+op_saxe010 = Motor Chopper I/II (Uragaan)  
+op_saxe011 = Xeno Martshu (Xeno'jiiva)  
+op_saxe012 = Bazel Raider I/II (Bazelgeuse)  
+
+### Dual Blades
+![](https://cdn.discordapp.com/attachments/500939877551177730/507384473327763466/unknown.png)
+**sou = Dual Blades folder**
+
+**Base Models**  
+bs_sou001 = Matched Slicers (Ore)  
+bs_sou002 = Dual Destroyers (Ore II)     
+bs_sou003 = Freeze Chain (Ore III)  
+bs_sou004 = Anja Cyclone (Bone)  
+bs_sou005 = Bone Hatchets (Bone II)  
+bs_sou006 = Diablos Clubs (Bone III)  
+bs_sou007 = Gold Twinblades (Kulve Taroth R6)
+bs_sou008 = Taroth Daggers (Kulve Taroth R7+)
+
+**Final Tier Models**  
+sou001 = Twin Nails + Fire and Ice (Workshop Weapon)  
+sou002 = Kirin Bolts + Kirin Bolts+ + Monarch (Kirin)  
+sou003 = Sworn Rapiers + Sword Rapiers+ + Holy Sabers (Workshop Weapon)  
+sou004 = Decimation Claws (Nergigante)  
+sou005 = Blood-drinker Chainblade + Sin (Odogaron)  
+sou006 = Rookslayer Handaxes + Bazelhawk Rookslayer (Bazelgeuse)  
+sou007 = Enduring Schism (Dragonbone)  
+sou008 = Wrath & Rancor + Wrathful Predation (Deviljho)  
+sou017 = Downy Crake Brooms + Downy Crake Love (Workshop Weapon)  
+
+**Parts**  
+op_sou001 = Rending Beaks I/II/III + Arcanaria I/II/III (Kulu-Ya-Ku)  
+op_sou002 = Madness Pangas I/II/III + Jyura Hatchets I/II/III (Jyuratodus)  
+op_sou003 = Pulsar Hatchets I/II/III + Kadachi Claws I/II/III (Tobi-Kadachi)  
+op_sou004 = Blazing Hatchets I/II + Anja Cyclone I/II/III (Anjanath)  
+op_sou005 = Nergal Gouge (Nergigante)  
+op_sou006 = Taurus Pangas I/II + Dark Ripper I/II/III (Hornetaur)  
+op_sou007 = Luminous Daggers I/II + Dual Destroyers I/II/III (Tzitzi-Ya-Ku)  
+op_sou008 = Garon Hatchets I/II (Odogaron)  
+op_sou009 = Diablos Hatchet I/II + Diablos Clubs I/II (Diablos)  
+op_sou010 = Lava Cyclone I/II (Lavasioth)
+op_sou011 = Xeno Raqs (Xeno'jiiva)  
+op_sou012 = Magda Ungulae I/II (Zorah Magdaros)  
+
+### Long Sword
+![](https://cdn.discordapp.com/attachments/500939877551177730/507383773852205066/unknown.png)
+**swo = Long Sword folder**
+
+**Base Models**  
+bs_swo001 = Iron Katana (Ore)  
+bs_swo002 = Last Dance (Ore II)  
+bs_swo003 = Dazzling Flash (Ore III)  
+bs_swo004 = Bone Shotel (Bone)  
+bs_swo005 = Dark Scimitar (Bone II)  
+bs_swo006 = Bone Reaper (Bone III)  
+bs_swo007 = Gold Katana (Kulve Taroth R6)  
+bs_swo008 = Taroth Sword (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+swo001 = Supremacy Blade + Divine Slasher (Workshop Weapon)  
+swo002 = Imperial Slasher + Imperial Shimmer (Teostra)  
+swo003 = Wyvern Blade "Fall" + Wyvern Blade "Blood" (Rathalos)  
+swo004 = Extermination's Edge (Nergigante)  
+swo005 = Stealer + Legia Stealer (Legiana)  
+swo006 = Rookslayer Long Sword + Bazel Varga Rookslayer (Bazelgeuse)  
+swo007 = Wyvern Blade "Leaf" + Wyvern Blade "Verde" + Wyvern Blade "Holly" (Rathian)  
+swo008 = Wyvern Blade "Azure" + Wyvern Blade "Indigo" (Azure Rathalos)  
+swo009 = Reaver "Cruelty" + Reaver "Calamity" (Deviljho)  
+
+**Parts**  
+op_swo001 = First Dance I/II/III + Last Dance I/II/III (Kulu-Ya-Ku)  
+op_swo002 = Jyura Shotel I/II/III + Dipterus I/II/III (Jyuratodus)  
+op_swo003 = Pulsar Shotel I/II/III + Kadachi Fang I/II/III (Tobi-Kadachi)  
+op_swo004 = Blazing Shotel I/II + Anja Scimitar I/II/III (Anjanath)  
+op_swo005 = Nergal Reaver (Nergigante)  
+op_swo006 = Dark Shotel I/II + Dark Scimitar I/II/III (Hornetaur)  
+op_swo007 = Flickering Glow I/II + Dazzling Flash I/II/III (Tzitzi-Ya-Ku)  
+op_swo008 = Glacial Shotel I/II (Legiana)  
+op_swo009 = Hazak Grosser I/II (Vaal Hazak)  
+op_swo010 = Brazenridge I/II (Uragaan)  
+op_swo011 = Xeno Cipher (Xeno'jiiva)  
+op_swo011 = Magda Facultas I/II (Zorah Magdaros)  
+
+### Great Sword
+![](https://cdn.discordapp.com/attachments/500939877551177730/507383197605298186/unknown.png)
+**two = Great Sword folder**
+
+**Base Models**  
+bs_two001 = Frost Blaze (Ore)  
+bs_two002 = Buster Sword (Ore II)  
+bs_two003 = Nergal Judicator (Ore III)  
+bs_two004 = Water Golem (Bone)  
+bs_two005 = Bone Blade (Bone II)  
+bs_two006 = Giant Jawblade (Bone III)  
+bs_two007 = Gold Fellsword (Kulve Taroth R6)  
+bs_two008 = Taroth Blaze (Kulve Taroth R7+)  
+
+**Final Tier Models**  
+two001 = Icesteel Edge + Daora's Decimator (Kushala Daora)  
+two002 = Thundersword + Kirin Thundersword + King Thundersword (Kirin)  
+two003 = Red Wing (Rathalos)  
+two004 = Purgation's Atrocity (Nergigante)  
+two005 = Flammenzahn + Flammenzahn+ + Gnashing Flammenzahn (Anjanath)  
+two006 = Leviathan's Fury (Vaal Hazak)  
+two007 = Wyvern Jawblade + Great Wyvern Jawblade (Workshop Weapon)  
+two008 = Blue Wing + Rathalos Glinsword (Blue Rathalos)  
+two009 = Berserker Sword + Anguish (Deviljho)  
+two010 = Wyvern Ignition "Steel" + Wyvern Ignition "Impact" (Wyvern Ignition)  
+
+**Parts**  
+op_two001 = Flame Blade I/II (Rathalos)  
+op_two002 = Blooming Blade I/II/III + Datura Blaze I/II/III (Pukei-Pukei)  
+op_two003 = Jagras Blade I/II/III + Jagras Hacker I/II/III (Great Jagras)  
+op_two004 = Carapace Buster I/II/III + Barroth Shredder I/II/III (Barroth)  
+op_two005 = Nergal Judicator (Nergigante)  
+op_two006 = Girros Blade I/II + Malady's Kiss I/II/III (Great Girros)  
+op_two007 = Spiked Blade I/II + Radobaan Slab I/II/III (Radobaan)  
+op_two008 = Hazak Kys (Vaal Hazak)  
+op_two009 = Lava Blaze I/II (Lavasioth)  
+op_two010 = Xeno Maliq (Xeno'jiiva)  
+op_two012 = Magda Potestas I/II (Zorah Magdaros)  
+
+
+_Credit to 6M6D6 and ZephyAlurus_
