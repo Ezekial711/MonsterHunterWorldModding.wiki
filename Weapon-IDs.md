@@ -55,7 +55,7 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 | op_bow001 | Nergal Whisper | Nergigante  + Empress Arrow "Ruin" | Lunastra |  | Chunk0 |
 | op_bow002 | Hazak Velos I/II | Vaal Hazak  |  | Chunk0 |
@@ -101,7 +101,7 @@ caxe009 = Dante's Devil Sword (Dante)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_caxe001 = Jagras Strongarm I/II/III + Jagras Escudo I/II/III (Great Jagras)  
 op_caxe002 = Mudslide Blade I/II/III + Jyura Depth I/II/III (Jyuradotus)  
@@ -149,7 +149,7 @@ gun009 = Ravenous Gunlance + Insatiable Gunlance (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_gun001 = Jagras Gunlance I/II/III + Glutton Gunlance I/II/III (Great Jagras)  
 op_gun002 = Carapace Cannon I/II/III + Barroth Blaster I/II/III (Barroth)  
@@ -195,7 +195,7 @@ ham008 = Devil's Due + Devil's Crush (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_ham001 = Kulu Beak I/II/III + Crushing Beak I/II/III (Kulu-Ya-Ku)  
 op_ham002 = Blooming Hammer I/II/III (Pukei-Pukei)  
@@ -239,7 +239,7 @@ hbg009 = Gluttonous Cannon + Dark Devourer (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_hbg001 = Nergal Roar (Nergigante)  
 op_hbg002 = Xeno Jiiqa (Xeno'jiiva)  
@@ -284,7 +284,7 @@ hue008 = Devil's Maestro + Deep Vero (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_hue001 = Nergal Groove (Nergigante)  
 op_hue002 = Xeno Manasheena (Xeno'jiiva)  
@@ -334,7 +334,7 @@ lan018 = Shooting Star Lance + Sapphire Star Lance (Workshop Weapon)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_lan001 = Kulu Lance I/II/III + Kulu Hasta I/II/III (Kulu-Ya-Ku)  
 op_lan002 = Blooming Lance I/II/III + Datura Pike I/II/III (Pukei-Pukei)  
@@ -377,7 +377,7 @@ lbg008 = Devil's Grin + Devil's Madness (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_lbg001 = Nergal Spitter (Nergigante)   
 op_lbg002 = Hazak Ereipia (Vaal Hazak)   
@@ -423,7 +423,7 @@ rod008 = Gae Bolg (Behemoth)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_rod001 = Kulu Blade I/II/III + Ya-Ku Wrath I/II/III (Kulu-Ya-Ku)  
 op_rod002 = Blooming Glaive I/II/III + Datura Blade I/II/III (Pukei-Pukei)  
@@ -498,7 +498,7 @@ one009 = Fatal Jho + Fatal Bite (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_one001 = Jagras Edge I/II/III + Jagras Garotte I/II/III (Great Jagras)  
 op_one002 = Blooming Knife I/II/III + Datura Blossom I/II/III (Pukei-Pukei)  
@@ -544,7 +544,7 @@ saxe008 = Tyrannos + Terror Tyrannos (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_saxe001 = Jagras Axe I/II/III + Jagras Raider I/II/III (Great Jagras)  
 op_saxe002 = Madness Axe I/II/III + Jyura Drought I/II/III (Jyuratodus)  
@@ -593,7 +593,7 @@ sou017 = Downy Crake Brooms + Downy Crake Love (Workshop Weapon)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_sou001 = Rending Beaks I/II/III + Arcanaria I/II/III (Kulu-Ya-Ku)  
 op_sou002 = Madness Pangas I/II/III + Jyura Hatchets I/II/III (Jyuratodus)  
@@ -643,7 +643,7 @@ swo010 = Azure Star "Dragon Dance" (USJ)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_swo001 = First Dance I/II/III + Last Dance I/II/III (Kulu-Ya-Ku)  
 op_swo002 = Jyura Shotel I/II/III + Dipterus I/II/III (Jyuratodus)  
@@ -693,7 +693,7 @@ two010 = Wyvern Ignition "Steel" + Wyvern Ignition "Impact" (Wyvern Ignition)
 
 **Parts**  
 
-| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_two001 = Flame Blade I/II (Rathalos)  
 op_two002 = Blooming Blade I/II/III + Datura Blaze I/II/III (Pukei-Pukei)  
