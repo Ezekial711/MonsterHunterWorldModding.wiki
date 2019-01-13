@@ -2,11 +2,10 @@
 
 **Accessory = Accessory folder**
 
+Basic Accessories
+
 | ID        | Accessory     | Chunk number  |
 | ------------ |--------------------| -----------------|
-
-	[Accesories]
-
 acc000 | Player Knife | Chunk0
 acc001 | Handler Spyglass | Chunk0
 acc002 | Rope + Hook  | Chunk0
@@ -22,11 +21,11 @@ acc011_001 | Capture net extended | Chunk0
 acc011_002 | Capture net projectile | Chunk0
 acc012 | Binoculars | Chunk0
 acc013 | ??? | Chunk0
-acc014 | ??? | Chunk0
+acc014 | Whetstone | Chunk0
 acc015 | a bag??? | Chunk0
 acc016 | Boomerang | Chunk0
 acc019 | Mug | Chunk0
-acc020 | ??? | Chunk0
+acc020 | Smoke Bomb | Chunk0
 acc021 | Rope | Chunk0
 acc022 | Necklace? | Chunk0
 acc023 | ??? | Chunk0
@@ -34,7 +33,10 @@ acc024 | Dante Gun | Chunk4
 acc025 | Shuriken | Chunk0
 acc026 | Dante Gun | Chunk4
 
-	[Otomo/Palico]
+Otomo/Palico Accessories
+
+| ID        | Accessory     | Chunk number  |
+| ------------ |--------------------| -----------------|
 ot_acc000 | Palico Bottle | Chunk0
 ot_acc001 | Palico Car | Chunk0
 ot_acc002 | Palico Boomerang | Chunk0
@@ -59,4 +61,4 @@ ot_acc019 |  | Chunk0
 
 	
 
-_Credit to  and Ezekial_
+_Credit to Deported and Ezekial_
