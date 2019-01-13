@@ -1,67 +1,68 @@
 ## List of Monsters
 
 **em = enemy folder**
+
 | ID        | Monster       | Chunk number  |
-| --------- |:-------------:| -------------:|
+| --------- |:-----------------:| -------------:|
 | EM001 | Rathian | Chunk0 | 
-| EM001_01 = Pink Rathian  
-| EM001_99 = ??? Rathian  
-| EM002 = Rathalos  
-| EM002_01 = Azure Rathalos  
-| EM007 = Diablos  
-| EM007_01 = Black Diablos  
-| EM011 = Kirin  
-| EM024 = Kushala Daora  
-| EM026 = Lunastra  
-| EM027 = Teostra  
-| EM036 = Lavasioth  
-| EM043 = Deviljho  
-| EM044 = Barroth  
-| EM045 = Uragaan  
-| EM050 = Unavailable  
-| EM100 = Anjanath  
-| EM101 = Great Jagras  
-| EM102 = Pukei-Pukei  
-| EM103 = Nergigante  
-| EM105 = Xeno'jiiva  
-| EM106 = Zorah Magdaros  
-| EM107 = Kulu-Ya-Ku  
-| EM108 = Jyuratodus  
-| EM109 = Tobi-Kadachi  
-| EM110 = Paolumu  
-| EM111 = Legiana  
-| EM112 = Great Girros  
-| EM113 = Odogaron  
-| EM114 = Radobaan  
-| EM115 = Vaal Hazak  
-| EM116 = Dodogama  
-| EM117 = Kulve Taroth  
-| EM118 = Bazelgeuse  
-| EM120 = Tzitzi-Ya-Ku  
-| EM121 = Behemoth  
-| EMS001 = Aptonoth  
-| EMS002 = Apceros  
-| EMS003 = Kelbi  
-| EMS003_05 = Kelbi  
-| EMS004 = Mosswine  
-| EMS005 = Hornetaur  
-| EMS006 = Vespoid  
-| EMS029 = Gajau  
-| EMS049 = Jagras  
-| EMS050 = Mernos  
-| EMS051 = Kestodon (Male)  
-| EMS051_05 = Kestodon (Female)  
-| EMS051_99 = Kestodon  
-| EMS053 = Raphinos  
-| EMS054 = Shamos  
-| EMS055 = Barnos  
-| EMS056 = Girros  
-| EMS057 = Invalid messsage  
-| EMS058 = Gastodon  
-| EMS059 = Noios  | 
-| EMS060_00 = Magmacore  | 
-| EMS060_01 = Magmacore  | 
-| EMS061 = Gajalaka  | 
-| EMS061_02 = Golden Tribe  | 
+| EM001_01 | Pink Rathian  | Chunk0 |
+| EM001_99 | ??? Rathian  | Chunk0 |
+| EM002 | Rathalos  | Chunk0 |
+| EM002_01 | Azure Rathalos  | Chunk0 |
+| EM007 | Diablos  | Chunk0 |
+| EM007_01 | Black Diablos  | Chunk0 |
+| EM011 | Kirin  | Chunk0 |
+| EM024 | Kushala Daora  | Chunk0 |
+| EM026 | Lunastra  | Chunk5 |
+| EM027 | Teostra  | Chunk0 |
+| EM036 | Lavasioth  | Chunk0 |
+| EM043 | Deviljho  | Chunk3 |
+| EM044 | Barroth  | Chunk0 |
+| EM045 | Uragaan  | Chunk0 |
+| EM050 | Unavailable  | Chunk0 |
+| EM100 | Anjanath  | Chunk0 |
+| EM101 | Great Jagras  | Chunk0 |
+| EM102 | Pukei-Pukei  | Chunk0 |
+| EM103 | Nergigante  | Chunk0 |
+| EM105 | Xeno'jiiva  | Chunk0 |
+| EM106 | Zorah Magdaros  | Chunk0 |
+| EM107 | Kulu-Ya-Ku  | Chunk0 |
+| EM108 | Jyuratodus  | Chunk0 |
+| EM109 | Tobi-Kadachi  | Chunk0 |
+| EM110 | Paolumu  | Chunk0 |
+| EM111 | Legiana  | Chunk0 |
+| EM112 | Great Girros  | Chunk0 |
+| EM113 | Odogaron  | Chunk0 |
+| EM114 | Radobaan  | Chunk0 |
+| EM115 | Vaal Hazak  | Chunk0 |
+| EM116 | Dodogama  | Chunk0 |
+| EM117 | Kulve Taroth  | Chunk4 |
+| EM118 | Bazelgeuse  | Chunk0 |
+| EM120 | Tzitzi-Ya-Ku  | Chunk0 |
+| EM121 | Behemoth  | Chunk6 |
+| EMS001 | Aptonoth  | Chunk0 |
+| EMS002 | Apceros  | Chunk0 |
+| EMS003 | Kelbi  | Chunk0 |
+| EMS003_05 | Kelbi  | Chunk0 |
+| EMS004 | Mosswine  | Chunk0 |
+| EMS005 | Hornetaur  | Chunk0 |
+| EMS006 | Vespoid  | Chunk0 |
+| EMS029 | Gajau  | Chunk0 |
+| EMS049 | Jagras  | Chunk0 |
+| EMS050 | Mernos  | Chunk0 |
+| EMS051 | Kestodon (Male)  | Chunk0 |
+| EMS051_05 | Kestodon (Female)  | Chunk0 |
+| EMS051_99 | Kestodon  | Chunk0 |
+| EMS053 | Raphinos  | Chunk0 |
+| EMS054 | Shamos  | Chunk0 |
+| EMS055 | Barnos  | Chunk0 |
+| EMS056 | Girros  | Chunk0 |
+| EMS057 | Invalid messsage  | Chunk0 |
+| EMS058 | Gastodon  | Chunk0 |
+| EMS059 | Noios  | | Chunk0 |
+| EMS060_00 | Magmacore  | | Chunk0 |
+| EMS060_01 | Magmacore  | | Chunk0 |
+| EMS061 | Gajalaka  | | Chunk0 |
+| EMS061_02 | Golden Tribe  | | Chunk4 |
 
 _Credit to MHVuze and hexhexhex_
