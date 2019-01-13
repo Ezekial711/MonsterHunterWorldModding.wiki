@@ -3,7 +3,8 @@ Spawning objects and NPCs is controlled in `.sobj` (rSetObject) files.
 
 A single `.sobj` file can contain multiple objects to spawn and is not exclusive to one spawn type (see below). `.sobj` files can be referenced in `.sobjl` (rSetObjectList).
 
-## rSetObjectList
+## File format analysis
+### rSetObjectList
 ```
 typedef struct {
     uint32 magic;
@@ -18,6 +19,21 @@ typedef struct {
     // path to .sobj file without extension relative to nativePC
     char referencePath[variableLength];
 } Entry;
+```
+
+### rSetObject
+```
+typedef struct {
+    uint32 magic;
+    uint32 unk1; // Always 0xA0
+    uint64 unk2;
+    uint64 entryCount;
+} Header;
+```
+
+#### cVillageNpcSetter
+```
+
 ```
 
 ## Spawn types
