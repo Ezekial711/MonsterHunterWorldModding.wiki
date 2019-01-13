@@ -3,6 +3,10 @@
   * [Quick Questions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Questions)
   * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
   * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
+# File IDs:
+  * [Armor IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
+  * [Monster IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
+  * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
   * [How to Obtain Textures](https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/How-to-obtain-textures)
