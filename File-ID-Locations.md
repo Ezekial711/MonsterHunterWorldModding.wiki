@@ -766,4 +766,4 @@ op_two010 = Xeno Maliq (Xeno'jiiva)
 op_two012 = Magda Potestas I/II (Zorah Magdaros)  
 
 
-_Credit to 6M6D6 and ZephyAlurus_
+_Credit to 6M6D6, ZephyAlurus and Ezekial_ 
