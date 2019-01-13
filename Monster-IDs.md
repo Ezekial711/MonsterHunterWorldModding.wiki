@@ -65,4 +65,4 @@
 | EMS061 | Gajalaka  | Chunk0 |
 | EMS061_02 | Golden Tribe  | Chunk4 |
 
-_Credit to MHVuze and hexhexhex_
+_Credit to MHVuze, hexhexhex and Ezekial_
