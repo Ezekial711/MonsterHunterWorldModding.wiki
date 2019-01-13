@@ -20,19 +20,6 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
   * [Great Sword](#great-sword)
 <!-- toc -->
 
-### Types of Files
-
-BML.Tex - Bitmap texture, generally the bulk of what you'll see in game.  
-BM.Tex - Bitmap textures that uses semi-transparent material.  
-CMM.Tex - For amours: textures that determine what areas can be color customizable. (For other things they do different things including tinting and emission animations). 
-NM.Tex - Normal Map textures, Used to create depth on textures without changing the model.  
-EM.Tex - Emissions map textures, controls the intensity of light emitting from the object.  
-RMT.Tex - Roughness, Metallic, Transparency/SSS.  
-(Red is SSS, Green is metallic and Blue is roughness - thanks to *& and Dallagen).  
-FM.Tex - Fur textures.  
-(Blue is presence of fur, Red and Green determine directions of fur - thanks to *&).  
-XM.Tex - Specular Map, reflections of a texture.
-
 ## List of Armors  
 
 **pl = player armor folder**
@@ -657,6 +644,7 @@ bs_sou005 = Bone Hatchets (Bone II)
 bs_sou006 = Diablos Clubs (Bone III)  
 bs_sou007 = Gold Twinblades (Kulve Taroth R6)
 bs_sou008 = Taroth Daggers (Kulve Taroth R7+)
+bs_sou009 = Lunastra (Styx)
 
 **Final Tier Models**  
 sou001 = Twin Nails + Fire and Ice (Workshop Weapon)  
@@ -696,6 +684,7 @@ bs_swo005 = Dark Scimitar (Bone II)
 bs_swo006 = Bone Reaper (Bone III)  
 bs_swo007 = Gold Katana (Kulve Taroth R6)  
 bs_swo008 = Taroth Sword (Kulve Taroth R7+)  
+bs_swo009 = Lunastra (Styx) 
 
 **Final Tier Models**  
 swo001 = Supremacy Blade + Divine Slasher (Workshop Weapon)  
@@ -706,7 +695,8 @@ swo005 = Stealer + Legia Stealer (Legiana)
 swo006 = Rookslayer Long Sword + Bazel Varga Rookslayer (Bazelgeuse)  
 swo007 = Wyvern Blade "Leaf" + Wyvern Blade "Verde" + Wyvern Blade "Holly" (Rathian)  
 swo008 = Wyvern Blade "Azure" + Wyvern Blade "Indigo" (Azure Rathalos)  
-swo009 = Reaver "Cruelty" + Reaver "Calamity" (Deviljho)  
+swo009 = Reaver "Cruelty" + Reaver "Calamity" (Deviljho)
+swo010 = Azure Star "Dragon Dance" (USJ)
 
 **Parts**  
 op_swo001 = First Dance I/II/III + Last Dance I/II/III (Kulu-Ya-Ku)  
@@ -735,6 +725,7 @@ bs_two005 = Bone Blade (Bone II)
 bs_two006 = Giant Jawblade (Bone III)  
 bs_two007 = Gold Fellsword (Kulve Taroth R6)  
 bs_two008 = Taroth Blaze (Kulve Taroth R7+)  
+bs_two009 = Lunastra (Styx)
 
 **Final Tier Models**  
 two001 = Icesteel Edge + Daora's Decimator (Kushala Daora)  
