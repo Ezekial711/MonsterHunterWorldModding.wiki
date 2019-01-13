@@ -4,6 +4,7 @@
   * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
   * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
 # File IDs:
+  * [Accessory IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-IDs)
   * [Armor IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
   * [Monster IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
