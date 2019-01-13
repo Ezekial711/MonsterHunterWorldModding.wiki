@@ -30,44 +30,44 @@ Looking at all the files in the chunk/nativePC folder can be confusing and hard 
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-| bs_bow001 | Iron Bow I (Ore)  |  | Chunk0 |
-| bs_bow002 | Blacksteel Bow I (Ore II)  |  | Chunk0 |
-| bs_bow003 | Hunter's Bow I (Bone)  |  | Chunk0 |
-| bs_bow004 | Anja Arch (Bone II)  |  | Chunk0 |
-| bs_bow005 | Gold Piercer (Kulve Taroth R6)  |  | Chunk4 |
-| bs_bow006 | Taroth Arrow (Kulve Taroth R7+)  |  | Chunk4 |
-| bs_bow007 | Empress Arrow (Lunastra) |  | Chunk5 |
+| bs_bow001 | Iron Bow I | Ore  |  | Chunk0 |
+| bs_bow002 | Blacksteel Bow I | Ore II  |  | Chunk0 |
+| bs_bow003 | Hunter's Bow I | Bone  |  | Chunk0 |
+| bs_bow004 | Anja Arch | Bone II  |  | Chunk0 |
+| bs_bow005 | Gold Piercer | Kulve Taroth R6  |  | Chunk4 |
+| bs_bow006 | Taroth Arrow | Kulve Taroth R7+  |  | Chunk4 |
+| bs_bow007 | Empress Arrow | Lunastra |  | Chunk5 |
 
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-| bow001 | Icesteel Bow + Daora's Sagittarii (Kushala)  |  | Chunk0 |
-| bow002 | Diablos Coilbender (Diablos)  |  | Chunk0 |
-| bow003 | Gigacles (Uragaan)  |  | Chunk0 |
-| bow004 | Doom's Shaft (Nergigante)  |  | Chunk0 |
-| bow005 | Snowfletcher + Legia Snowfletcher (Legiana)  |  | Chunk0 |
-| bow006 | Kadachi Strikebow + Flying Kadachi Strikebow (Tobi-Kadachi)  |  | Chunk0 |
-| bow007 | Cross Hunter's Bow + Great Hunter's Bow (Workshop Weapon)  |  | Chunk0 |
-| bow008 | Galebender + Cera Coilbender (Black Diablos)  |  | Chunk0 |
-| bow009 | Insurgent's Bow + Villainous Brace (Deviljho) |  | Chunk0 |
+| bow001 | Icesteel Bow + Daora's Sagittarii | Kushala  |  | Chunk0 |
+| bow002 | Diablos Coilbender | Diablos  |  | Chunk0 |
+| bow003 | Gigacles | Uragaan  |  | Chunk0 |
+| bow004 | Doom's Shaft | Nergigante  |  | Chunk0 |
+| bow005 | Snowfletcher + Legia Snowfletcher | Legiana  |  | Chunk0 |
+| bow006 | Kadachi Strikebow + Flying Kadachi Strikebow | Tobi-Kadachi  |  | Chunk0 |
+| bow007 | Cross Hunter's Bow + Great Hunter's Bow | Workshop Weapon  |  | Chunk0 |
+| bow008 | Galebender + Cera Coilbender | Black Diablos  |  | Chunk0 |
+| bow009 | Insurgent's Bow + Villainous Brace | Deviljho |  | Chunk0 |
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-| op_bow001 | Nergal Whisper (Nergigante)  + Empress Arrow "Ruin" (Lunastra) |  | Chunk0 |
-| op_bow002 | Hazak Velos I/II (Vaal Hazak)  |  | Chunk0 |
-| op_bow003 | Xeno Metora (Xeno'jiiva)  + Empress Arrow "Styx" (Lunastra) |  | Chunk0 |
-| op_bow004 | Rathslinger I/II/III (Rathalos)  |  | Chunk0 |
-| op_bow005 | Kulu Arrow I/II/III + Archer's Dance I/II/III (Kulu-Ya-Ku)  |  | Chunk0 |
-| op_bow006 | Glacial Arrow I/II (Legiana)  |  | Chunk0 |
-| op_bow007 | Diablos Bow I/II (Diablos)  |  | Chunk0 |
-| op_bow008 | Blooming Arch I/II/III + Datura String I/II/III (Pukei-Pukei)  |  | Chunk0 |
-| op_bow009 | Princess Arrow I/II/III (Rathian)  |  | Chunk0 |
-| op_bow010 | Pulsar Bow I/II/III (Tobi-Kadachi)  |  | Chunk0 |
-| op_bow011 | Blazing Bow I/II + Anja Arch I/II/III (Anjanath)  |  | Chunk0 |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
+| op_bow001 | Nergal Whisper | Nergigante  + Empress Arrow "Ruin" | Lunastra |  | Chunk0 |
+| op_bow002 | Hazak Velos I/II | Vaal Hazak  |  | Chunk0 |
+| op_bow003 | Xeno Metora | Xeno'jiiva  + Empress Arrow "Styx" | Lunastra |  | Chunk0 |
+| op_bow004 | Rathslinger I/II/III | Rathalos  |  | Chunk0 |
+| op_bow005 | Kulu Arrow I/II/III + Archer's Dance I/II/III | Kulu-Ya-Ku  |  | Chunk0 |
+| op_bow006 | Glacial Arrow I/II | Legiana  |  | Chunk0 |
+| op_bow007 | Diablos Bow I/II | Diablos  |  | Chunk0 |
+| op_bow008 | Blooming Arch I/II/III + Datura String I/II/III | Pukei-Pukei  |  | Chunk0 |
+| op_bow009 | Princess Arrow I/II/III | Rathian  |  | Chunk0 |
+| op_bow010 | Pulsar Bow I/II/III | Tobi-Kadachi  |  | Chunk0 |
+| op_bow011 | Blazing Bow I/II + Anja Arch I/II/III | Anjanath  |  | Chunk0 |
 
 ### Charge Blade  
 ![](https://cdn.discordapp.com/attachments/500939877551177730/507390634567663626/unknown.png)
@@ -101,8 +101,8 @@ caxe009 = Dante's Devil Sword (Dante)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_caxe001 = Jagras Strongarm I/II/III + Jagras Escudo I/II/III (Great Jagras)  
 op_caxe002 = Mudslide Blade I/II/III + Jyura Depth I/II/III (Jyuradotus)  
 op_caxe003 = Pulsar Strongarm I/II/III + Kadachi Kaina I/II/III (Tobi-Kadachi)  
@@ -149,8 +149,8 @@ gun009 = Ravenous Gunlance + Insatiable Gunlance (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_gun001 = Jagras Gunlance I/II/III + Glutton Gunlance I/II/III (Great Jagras)  
 op_gun002 = Carapace Cannon I/II/III + Barroth Blaster I/II/III (Barroth)  
 op_gun003 = Pulsar Gunlance I/II/III (Tobi-Kadachi)  
@@ -195,8 +195,8 @@ ham008 = Devil's Due + Devil's Crush (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_ham001 = Kulu Beak I/II/III + Crushing Beak I/II/III (Kulu-Ya-Ku)  
 op_ham002 = Blooming Hammer I/II/III (Pukei-Pukei)  
 op_ham003 = Carapace Siege I/II/III + Barroth Breaker I/II/III (Barroth)  
@@ -239,8 +239,8 @@ hbg009 = Gluttonous Cannon + Dark Devourer (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_hbg001 = Nergal Roar (Nergigante)  
 op_hbg002 = Xeno Jiiqa (Xeno'jiiva)  
 op_hbg003 = Jagras Assault I/II/III + Jagras Cannon I/II (Great Jagras)  
@@ -284,8 +284,8 @@ hue008 = Devil's Maestro + Deep Vero (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_hue001 = Nergal Groove (Nergigante)  
 op_hue002 = Xeno Manasheena (Xeno'jiiva)  
 op_hue003 = Kulu Dala I/II/III + Dancing Davul I/II/III (Kulu-Ya-Ku)  
@@ -334,8 +334,8 @@ lan018 = Shooting Star Lance + Sapphire Star Lance (Workshop Weapon)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_lan001 = Kulu Lance I/II/III + Kulu Hasta I/II/III (Kulu-Ya-Ku)  
 op_lan002 = Blooming Lance I/II/III + Datura Pike I/II/III (Pukei-Pukei)  
 op_lan003 = Carapace Lance I/II/III + Barroth Stinger I/II/III (Barroth)  
@@ -377,8 +377,8 @@ lbg008 = Devil's Grin + Devil's Madness (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_lbg001 = Nergal Spitter (Nergigante)   
 op_lbg002 = Hazak Ereipia (Vaal Hazak)   
 op_lbg003 = Xeno Neqiina (Xeno'jiiva)  
@@ -423,8 +423,8 @@ rod008 = Gae Bolg (Behemoth)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_rod001 = Kulu Blade I/II/III + Ya-Ku Wrath I/II/III (Kulu-Ya-Ku)  
 op_rod002 = Blooming Glaive I/II/III + Datura Blade I/II/III (Pukei-Pukei)  
 op_rod003 = Pulsar Rod I/II/III + Kadachi Pillar I/II/III (Tobi-Kadachi)  
@@ -498,8 +498,8 @@ one009 = Fatal Jho + Fatal Bite (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_one001 = Jagras Edge I/II/III + Jagras Garotte I/II/III (Great Jagras)  
 op_one002 = Blooming Knife I/II/III + Datura Blossom I/II/III (Pukei-Pukei)  
 op_one003 = Carapace Edge I/II/III + Barroth Edge I/II/III (Barroth)  
@@ -544,8 +544,8 @@ saxe008 = Tyrannos + Terror Tyrannos (Deviljho)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_saxe001 = Jagras Axe I/II/III + Jagras Raider I/II/III (Great Jagras)  
 op_saxe002 = Madness Axe I/II/III + Jyura Drought I/II/III (Jyuratodus)  
 op_saxe003 = Carapace Axe I/II/III + Barroth Grinder I/II/III (Barroth)  
@@ -593,8 +593,8 @@ sou017 = Downy Crake Brooms + Downy Crake Love (Workshop Weapon)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_sou001 = Rending Beaks I/II/III + Arcanaria I/II/III (Kulu-Ya-Ku)  
 op_sou002 = Madness Pangas I/II/III + Jyura Hatchets I/II/III (Jyuratodus)  
 op_sou003 = Pulsar Hatchets I/II/III + Kadachi Claws I/II/III (Tobi-Kadachi)  
@@ -643,8 +643,8 @@ swo010 = Azure Star "Dragon Dance" (USJ)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_swo001 = First Dance I/II/III + Last Dance I/II/III (Kulu-Ya-Ku)  
 op_swo002 = Jyura Shotel I/II/III + Dipterus I/II/III (Jyuratodus)  
 op_swo003 = Pulsar Shotel I/II/III + Kadachi Fang I/II/III (Tobi-Kadachi)  
@@ -693,8 +693,8 @@ two010 = Wyvern Ignition "Steel" + Wyvern Ignition "Impact" (Wyvern Ignition)
 
 **Parts**  
 
-| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
-| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+| Weapon ID | Monster | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------------------------------ | ---------- |
 op_two001 = Flame Blade I/II (Rathalos)  
 op_two002 = Blooming Blade I/II/III + Datura Blaze I/II/III (Pukei-Pukei)  
 op_two003 = Jagras Blade I/II/III + Jagras Hacker I/II/III (Great Jagras)  
