@@ -83,7 +83,7 @@ bs_caxe003 | Bone Strongarm | Bone |   |  | Chunk0 |
 bs_caxe004 | Jagras Strongarm + Girros Strongarm | Bone II |   |  | Chunk0 |
 bs_caxe005 | Gold Cutter | Kulve Taroth R6 |   |  | Chunk0 |
 bs_caxe006 | Taroth Strongarm | Kulve Taroth R7+ |   |  | Chunk0 |
-bs_caxe007 | Lunastra | Lunastra | |  | Chunk0 |
+bs_caxe007 | Empress Alma | Lunastra | |  | Chunk0 |
 
 **Final Tier Models**  
 
@@ -131,7 +131,7 @@ bs_gun005 | Glutton Gunlance | Bone II |
 bs_gun006 | Deathfang Gunlance | Bone III |   
 bs_gun007 | Gold Exploder | Kulve Taroth R6 |   
 bs_gun008 | Taroth Buster | Kulve Taroth R7+ |   
-bs_gun009 | Lunastra | All Variants | 
+bs_gun009 | Empress Howl | Lunastra | 
 
 **Final Tier Models**  
 
@@ -178,7 +178,7 @@ bs_ham003 | Bone Bludgeon | Bone |
 bs_ham004 | Bone Spike | Bone II |   
 bs_ham005 | Gold Bludgeon | Kulve Taroth R6 |   
 bs_ham006 | Taroth Hammer | Kulve Taroth R7+ |   
-bs_ham007 | Lunastra | All Variants | 
+bs_ham007 | Empress Mace | Lunastra | 
 
 **Final Tier Models** 
 
@@ -221,7 +221,7 @@ bs_hbg001 | Iron Assault | Ore |
 bs_hbg002 | Bone Shooter | Bone |   
 bs_hbg003 | Gold Cannon | Kulve Taroth R6 |   
 bs_hbg004 | Taroth Assault | Kulve Taroth R7+ |  
-bs_hbg005 | Lunastra | All Variants |  
+bs_hbg005 | Empress Cannon | Lunastra |  
 
 **Final Tier Models**  
 
@@ -267,7 +267,7 @@ bs_hue003 | Bone Horn | Bone |
 bs_hue004 | Anja Barone | Bone II |   
 bs_hue005 | Gold Flute | Kulve Taroth R6 |   
 bs_hue006 | Taroth Pipe | Kulve Taroth R7+ |  
-bs_hue007 | Lunastra | All Variants |  
+bs_hue007 | Empress Roar | Lunastra |  
 
 **Final Tier Models**  
 
@@ -315,7 +315,7 @@ bs_lan005 | Water Spike | Bone II |
 bs_lan006 | Dark Stinger | Bone III |   
 bs_lan007 | Gold Defender | Kulve Taroth R6 |   
 bs_lan008 | Taroth Crest | Kulve Taroth R7+ |  
-bs_lan009 | Lunastra | All Variants |  
+bs_lan009 | Empress Lance | Lunastra |  
   
 **Final Tier Models**  
 
@@ -360,7 +360,7 @@ bs_lbg001 | Chain Blitz | Ore |
 bs_lbg002 | Hunter's RIfle | Bone |   
 bs_lbg003 | Gold Razer | Kulve Taroth R6 |   
 bs_lbg004 | Taroth Blitz | Kulve Taroth R7+ |   
-bs_lbg005 | Lunastra | All Variants | 
+bs_lbg005 | Empress Shell | Lunastra | 
 
 **Final Tier Models**  
 
@@ -406,7 +406,7 @@ bs_rod003 | Bone Rod | Bone |
 bs_rod004 | Water Glaive | Bone II |   
 bs_rod005 | Gold Naginata | Kulve Taroth R6 |   
 bs_rod006 | Taroth Glaive | Kulve Taroth R7+ |   
-bs_rod007 | Lunastra | All Variants | 
+bs_rod007 | Empress Cane | Lunastra | 
 
 **Final Tier Models**  
 
@@ -480,7 +480,7 @@ bs_one005 | Grand Barong | Bone II |
 bs_one006 | Baan Claw | Bone III |   
 bs_one006 | Gold Scimitar | Kulve Taroth R6 |   
 bs_one006 | Taroth Slicer | Kulve Taroth R7+ | 
-bs_one007 | Lunastra | All Variants |   
+bs_one007 | Empress Edge | Lunastra |   
 
 **Final Tier Models**  
 
@@ -527,7 +527,7 @@ bs_saxe003 | Bone Axe | Bone |
 bs_saxe004 | Jyura Drought | Bone II |   
 bs_saxe005 | Gold Chopper | Kulve Taroth R6 |   
 bs_saxe006 | Taroth Axe | Kulve Taroth R7+ |   
-bs_saxe007 | Lunastra | all variants | 
+bs_saxe007 | Empress Axe | Lunastra | 
 
 **Final Tier Models**  
 
@@ -575,7 +575,7 @@ bs_sou005 | Bone Hatchets | Bone II |
 bs_sou006 | Diablos Clubs | Bone III |   
 bs_sou007 | Gold Twinblades | Kulve Taroth R6 | 
 bs_sou008 | Taroth Daggers | Kulve Taroth R7+ | 
-bs_sou009 | Lunastra | all variants | 
+bs_sou009 | Empress Daggers | Lunastra | 
 
 **Final Tier Models**  
 
@@ -624,7 +624,7 @@ bs_swo005 | Dark Scimitar | Bone II |
 bs_swo006 | Bone Reaper | Bone III |   
 bs_swo007 | Gold Katana | Kulve Taroth R6 |   
 bs_swo008 | Taroth Sword | Kulve Taroth R7+ |   
-bs_swo009 | Lunastra | all variants |  
+bs_swo009 | Empress Sword | Lunastra |  
 
 **Final Tier Models** 
 
@@ -674,7 +674,7 @@ bs_two005 | Bone Blade | Bone II |
 bs_two006 | Giant Jawblade | Bone III |   
 bs_two007 | Gold Fellsword | Kulve Taroth R6 |   
 bs_two008 | Taroth Blaze | Kulve Taroth R7+ |   
-bs_two009 | Lunastra | all variants | 
+bs_two009 | Empress Galea | Lunastra | 
 
 **Final Tier Models**
 
