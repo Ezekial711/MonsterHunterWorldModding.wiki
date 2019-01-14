@@ -1,0 +1,180 @@
+## List of NPCs
+
+**npc = npc folder**
+
+| ID        | Monster       | Chunk number  |
+| ------------ |--------------------| -----------------|
+| npc001 | Commander | |
+| npc002 | The Handler | |
+| npc003 | Field Team Leader | |
+| npc004 | Provisions Manager | |
+| npc005 | Analytics Director | |
+| npc006 | Tech Chief | |
+| npc007 | Provisions Stockpile | |
+| npc008 | ??? ||
+| npc009 | Chief Ecologist | |
+| npc010 | Chief Botanist | |
+| npc011 | Elder Melder | |
+| npc012 | Second Fleet Master | |
+| npc013 | ??? ||
+| npc014 | Armory | |
+| npc015 | Meowscular Chef | |
+| npc016 | Housekeeper | |
+| npc017 | The Huntsman | |
+| npc018 | The Tracker | |
+| npc019 | Admiral | |
+| npc020 | The Seeker | |
+| npc021 | Third Fleet Master | |
+| npc022 | Third Fleet Provisions | |
+| npc023 | Lynian Expert | |
+| npc024 | First Wyverian | |
+| npc025 | Excitable A-Lister | |
+| npc026 | Serious Handler | |
+| npc027 | Missing Scholar | |
+| npc028 | Jovial Scholar | |
+| npc029 | Upbeat Scholar | |
+| npc030 | Lively Scholar | |
+| npc032 | Captain | |
+| npc033 | Housekeeper | |
+| npc034 | Housekeeper | |
+| npc035 | Housekeeper | |
+| npc036 | First Wyverian | |
+| npc037 | Piscine Researcher | |
+| npc038 | Endemic Life Researcher | |
+| npc039 | Lynian Researcher | |
+| npc040 | First Wyverian | |
+| npc100 | ??? ||
+| npc101 | ??? ||
+| npc102 | Feisty Fiver | |
+| npc103 | Gentle Fourth | |
+| npc104 | Eager Fourth | |
+| npc105 | Cool Fiver | |
+| npc106 | Fun Fourth | |
+| npc107 | Forceful Fiver | |
+| npc108 | Timid Fiver | |
+| npc109 | Sisterly Fourth | |
+| npc110 | ??? | |
+| npc111 | Research Hunter | |
+| npc112 | Smart Biologist | |
+| npc113 | Impatient Biologist | |
+| npc114 | Laid-back Botanist | |
+| npc115 | ??? | |
+| npc116 | Fiver Bro | |
+| npc117 | Soup Felyne | |
+| npc118 | Oven Felyne | |
+| npc119 | ??? | |
+| npc120 | ??? | |
+| npc121 | Softspoken Fourth | |
+| npc122 | ??? | |
+| npc123 | Hotblooded Fourth | |
+| npc124 | Easygoing Fiver | |
+| npc125 | Airship Engineer | |
+| npc126 | ??? | |
+| npc127 | ??? | |
+| npc128 | ??? | |
+| npc129 | ??? | |
+| npc130 | Cheerful Scholar | |
+| npc131 | Shy Scholar | |
+| npc132 | ??? | |
+| npc133 | ??? | |
+| npc134 | Squad Manager | |
+| npc135 | ??? | |
+| npc136 | ??? | |
+| npc137 | ??? | |
+| npc138 | ??? | |
+| npc139 | ??? | |
+| npc140 | ??? | |
+| npc151 | ??? | |
+| npc152 | ??? | |
+| npc153 | ??? | |
+| npc154 | ??? | |
+| npc155 | ??? | |
+| npc156 | ??? | |
+| npc157 | ??? | |
+| npc158 | ??? | |
+| npc159 | ??? | |
+| npc160 | ??? | |
+| npc161 | ??? | |
+| npc162 | ??? | |
+| npc163 | ??? | |
+| npc164 | ??? | |
+| npc165 | ??? | |
+| npc166 | ??? | |
+| npc167 | ??? | |
+| npc168 | ??? | |
+| npc169 | ??? | |
+| npc201 | ??? | |
+| npc202 | ??? | |
+| npc203 | ??? | |
+| npc204 | ??? | |
+| npc205 | ??? | |
+| npc206 | ??? | |
+| npc207 | ??? | |
+| npc208 | ??? | |
+| npc209 | ??? | |
+| npc251 | Apple Enthusiast | |
+| npc252 | Engaged Fiver | |
+| npc253 | Fish Aficionado | |
+| npc254 | Hide Expert | |
+| npc255 | Occupied Fiver | |
+| npc256 | Busy Fiver | |
+| npc257 | Commission Member | |
+| npc258 | Commission Member | |
+| npc259 | ??? | |
+| npc260 | ??? | |
+| npc261 | ??? | |
+| npc262 | ??? | |
+| npc263 | ??? | |
+| npc264 | ??? | |
+| npc265 | ??? | |
+| npc301 | Hub Lass | |
+| npc302 | Arena Lass | |
+| npc303 | Hub Provisions | |
+| npc304 | Squad Manager | |
+| npc305 | Hopeful Felyne | |
+| npc306 | ??? | |
+| npc307 | Feeder Felyne | |
+| npc501 | ??? | |
+| npc502 | ??? | |
+| npc503 | ??? | |
+| npc517 | ??? | |
+| npc519 | ??? | |
+| npc520 | ??? | |
+| npc524 | ??? | |
+| npc539 | ??? | |
+| npc550 | ??? | |
+| npc601 | ??? | |
+| npc602 | ??? | |
+| npc603 | ??? | |
+| npc604 | ??? | |
+| npc605 | ??? | |
+| npc606 | ??? | |
+| npc607 | ??? | |
+| npc608 | ??? | |
+| npc609 | ??? | |
+| npc801 | ??? | |
+| npc801 | ??? | |
+| npc801 | ??? | |
+| npc801 | ??? | |
+| npc801 | ??? | |
+| npc801 | ??? | |
+| npc801 | ??? | |
+| npc801 | ??? | |
+| npc801 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc810 | ??? | |
+| npc820 | ??? | |
+| npc820 | ??? | |
+| npc820 | ??? | |
+| npc820 | ??? | |
+| npc820 | ??? | |
+| npc820 | ??? | |
+| npc820 | ??? | |
