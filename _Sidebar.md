@@ -7,6 +7,7 @@
   * [Accessory IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-IDs)
   * [Armor IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
   * [Monster IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
+  * [NPC IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NPC-IDs)
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
