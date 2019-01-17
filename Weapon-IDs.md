@@ -49,7 +49,7 @@
 | bow006 | Kadachi Strikebow + Flying Kadachi Strikebow | Tobi-Kadachi  |  | Chunk0 |
 | bow007 | Cross Hunter's Bow + Great Hunter's Bow | Workshop Weapon  |  | Chunk0 |
 | bow008 | Galebender + Cera Coilbender | Black Diablos  |  | Chunk0 |
-| bow009 | Insurgent's Bow + Villainous Brace | Deviljho |  | Chunk0 |
+| bow009 | Insurgent's Bow + Villainous Brace | Deviljho |  | Chunk3 |
 
 **Parts**  
 
@@ -81,37 +81,37 @@ bs_caxe003 | Bone Strongarm | Bone |   |  | Chunk0 |
 bs_caxe004 | Jagras Strongarm + Girros Strongarm | Bone II |   |  | Chunk0 |
 bs_caxe005 | Gold Cutter | Kulve Taroth R6 |   |  | Chunk0 |
 bs_caxe006 | Taroth Strongarm | Kulve Taroth R7+ |   |  | Chunk0 |
-bs_caxe007 | Empress Alma | Lunastra | |  | Chunk0 |
+bs_caxe007 | Empress Alma | Lunastra | |  | Chunk5 |
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-caxe001 | Daora's Casca + Daora's Thwartoise | Kushala |   
-caxe002 | Dear Lutemis + Dear Lutemia | Rathian |   
-caxe003 | Axelion Blade + Halberion Blade | Rathalos |   
-caxe004 | Devastation's Thorn | Nergigante |   
-caxe005 | Hate's Undying Flame + Odium | Odogaron |   
-caxe006 | Magda Manus + Avenging Magda Manus | Zorah Magdaros |   
-caxe007 | Dear Hecatel + Dear Hecatelia | Pink Rathian |   
-caxe008 | Tyrant's Charge Blade + Oppressor's Charge Blade | Deviljho |   
-caxe009 | Dante's Devil Sword | Dante |   
+caxe001 | Daora's Casca + Daora's Thwartoise | Kushala |   |  | Chunk0 |   
+caxe002 | Dear Lutemis + Dear Lutemia | Rathian |    |  | Chunk0 |  
+caxe003 | Axelion Blade + Halberion Blade | Rathalos |   |  | Chunk0 |   
+caxe004 | Devastation's Thorn | Nergigante |   |  | Chunk0 |  
+caxe005 | Hate's Undying Flame + Odium | Odogaron |      |  | Chunk0 |
+caxe006 | Magda Manus + Avenging Magda Manus | Zorah Magdaros |      |  | Chunk0 |
+caxe007 | Dear Hecatel + Dear Hecatelia | Pink Rathian |      |  | Chunk0 |
+caxe008 | Tyrant's Charge Blade + Oppressor's Charge Blade | Deviljho |      |  | Chunk0 |
+caxe009 | Dante's Devil Sword | Dante |      |  | Chunk4 |
 
 **Parts**  
 
 | Weapon ID | Weapon Names Sharing Model | Monster | Chunk |
 | ------------- | ----------------- | ------------------------------------------ | ---------- |
-op_caxe001 | Jagras Strongarm I/II/III + Jagras Escudo I/II/III | Great Jagras |   
-op_caxe002 | Mudslide Blade I/II/III + Jyura Depth I/II/III | Jyuradotus |   
-op_caxe003 | Pulsar Strongarm I/II/III + Kadachi Kaina I/II/III | Tobi-Kadachi |   
-op_caxe004 | Nergal Lacerator | Nergigante |   
-op_caxe005 | Girros Strongarm I/II + Girros Nadja I/II/III | Great Girros |   
-op_caxe006 | Garon Strongarm I/II | Odogaron |   
-op_caxe007 | Hazak Aspida I/II | Vaal Hazak |   
-op_caxe008 | Rathsblade I/II | Rathalos |   
-op_caxe009 | Diablos Wall I/II + Diablos Tyrannis I/II | Diablos |   
-op_caxe010 | Gama Silt I/II | Dodogama |   
-op_caxe011 | Xeno Ra'atz | Xeno'jiiva | 
+op_caxe001 | Jagras Strongarm I/II/III + Jagras Escudo I/II/III | Great Jagras |   |  | Chunk0 |   
+op_caxe002 | Mudslide Blade I/II/III + Jyura Depth I/II/III | Jyuradotus |     |  | Chunk0 |
+op_caxe003 | Pulsar Strongarm I/II/III + Kadachi Kaina I/II/III | Tobi-Kadachi |      |  | Chunk0 |
+op_caxe004 | Nergal Lacerator | Nergigante |      |  | Chunk0 |
+op_caxe005 | Girros Strongarm I/II + Girros Nadja I/II/III | Great Girros |    |  | Chunk0 |  
+op_caxe006 | Garon Strongarm I/II | Odogaron |      |  | Chunk0 |
+op_caxe007 | Hazak Aspida I/II | Vaal Hazak |      |  | Chunk0 |
+op_caxe008 | Rathsblade I/II | Rathalos |      |  | Chunk0 |
+op_caxe009 | Diablos Wall I/II + Diablos Tyrannis I/II | Diablos |    |  | Chunk0 |  
+op_caxe010 | Gama Silt I/II | Dodogama |      |  | Chunk0 |
+op_caxe011 | Xeno Ra'atz | Xeno'jiiva |    |  | Chunk0 |
 
 ### Gunlance
 ![](https://cdn.discordapp.com/attachments/500939877551177730/507390288449503243/unknown.png)
@@ -121,15 +121,15 @@ op_caxe011 | Xeno Ra'atz | Xeno'jiiva |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_gun001 | Iron Gunlance | Ore |   
-bs_gun002 | Jyura Buster | Ore II |   
-bs_gun003 | Legiana Cannon | Ore III |    
-bs_gun004 | Bone Gunlance | Bone |   
-bs_gun005 | Glutton Gunlance | Bone II |   
-bs_gun006 | Deathfang Gunlance | Bone III |   
-bs_gun007 | Gold Exploder | Kulve Taroth R6 |   
-bs_gun008 | Taroth Buster | Kulve Taroth R7+ |   
-bs_gun009 | Empress Howl | Lunastra | 
+bs_gun001 | Iron Gunlance | Ore |      |  | Chunk0 |
+bs_gun002 | Jyura Buster | Ore II |      |  | Chunk0 |
+bs_gun003 | Legiana Cannon | Ore III |       |  | Chunk0 |
+bs_gun004 | Bone Gunlance | Bone |      |  | Chunk0 |
+bs_gun005 | Glutton Gunlance | Bone II |      |  | Chunk0 |
+bs_gun006 | Deathfang Gunlance | Bone III |      |  | Chunk0 |
+bs_gun007 | Gold Exploder | Kulve Taroth R6 |      |  | Chunk4 |
+bs_gun008 | Taroth Buster | Kulve Taroth R7+ |      |  | Chunk4 |
+bs_gun009 | Empress Howl | Lunastra |    |  | Chunk5 |
 
 **Final Tier Models**  
 
