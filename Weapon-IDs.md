@@ -95,7 +95,7 @@ caxe005 | Hate's Undying Flame + Odium | Odogaron |        | Chunk0 |
 caxe006 | Magda Manus + Avenging Magda Manus | Zorah Magdaros       |  | Chunk0 |
 caxe007 | Dear Hecatel + Dear Hecatelia | Pink Rathian |        | Chunk0 |
 caxe008 | Tyrant's Charge Blade + Oppressor's Charge Blade | Deviljho       |  | Chunk0 |
-caxe009 | Dante's Devil Sword | Dante |        | Chunk5 |
+caxe009 | Dante's Devil Sword | Dante |        | Chunk4 |
 
 **Parts**  
 
@@ -328,7 +328,7 @@ lan006 | Rookslayer Lance + Bazel Myniad Rookslayer | Bazelgeuse |   | Chunk0 |
 lan007 | Babel Spear + Elder Babel Spear | Workshop Weapon |   | Chunk0 |
 lan008 | Blue Tail + Blue Prominence | Azure Rathalos |   | Chunk0 |
 lan009 | Grief Lance + Fiendish Tower | Deviljho |   | Chunk3 |
-lan018 | Shooting Star Lance + Sapphire Star Lance | Workshop Weapon | | Chunk5? |  
+lan018 | Shooting Star Lance + Sapphire Star Lance | Workshop Weapon | | Chunk5 |  
 
 **Parts**  
 
