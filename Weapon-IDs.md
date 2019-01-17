@@ -135,15 +135,15 @@ bs_gun009 | Empress Howl | Lunastra |    |  | Chunk5 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-gun001 | Princess Panoply + Princess Panoply+ | Rathian |   
-gun002 | Red Rook | Rathalos |   
-gun003 | Icesteel Gunlance + Daora's Brigia | Kushala Daora |   
-gun004 | Eradication Flame | Nergigante |   
-gun005 | Kadachi Striker + Kadachi Striker+ + Mythic Kadachi Striker | Tobi-Kadachi |   
-gun006 | Magda Lahat + Earthshaker Magda Lahat | Zorah Magdaros |   
-gun007 | Rose Burst + Royal Burst | Pink Rathian |   
-gun008 | Blue Rook + Blue Chariot | Azure Rathalos |   
-gun009 | Ravenous Gunlance + Insatiable Gunlance | Deviljho |   
+gun001 | Princess Panoply + Princess Panoply+ | Rathian |   | Chunk0 |
+gun002 | Red Rook | Rathalos |   | Chunk0 |
+gun003 | Icesteel Gunlance + Daora's Brigia | Kushala Daora |  | Chunk0 | 
+gun004 | Eradication Flame | Nergigante |   | Chunk0 |
+gun005 | Kadachi Striker + Kadachi Striker+ + Mythic Kadachi Striker | Tobi-Kadachi |   | Chunk0 |
+gun006 | Magda Lahat + Earthshaker Magda Lahat | Zorah Magdaros |   | Chunk0 |
+gun007 | Rose Burst + Royal Burst | Pink Rathian |   | Chunk0 |
+gun008 | Blue Rook + Blue Chariot | Azure Rathalos |   | Chunk0 |
+gun009 | Ravenous Gunlance + Insatiable Gunlance | Deviljho |   | Chunk3 |
 
 **Parts**  
 
@@ -170,26 +170,26 @@ op_gun012 | Bazel Buster I/II | Bezelgeuse |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_ham001 | Iron Hammer | Ore |   
-bs_ham002 | Iron Demon | Ore II |   
-bs_ham003 | Bone Bludgeon | Bone |   
-bs_ham004 | Bone Spike | Bone II |   
-bs_ham005 | Gold Bludgeon | Kulve Taroth R6 |   
-bs_ham006 | Taroth Hammer | Kulve Taroth R7+ |   
-bs_ham007 | Empress Mace | Lunastra | 
+bs_ham001 | Iron Hammer | Ore |   | Chunk0 |
+bs_ham002 | Iron Demon | Ore II |   | Chunk0 |
+bs_ham003 | Bone Bludgeon | Bone |   | Chunk0 |
+bs_ham004 | Bone Spike | Bone II |   | Chunk0 |
+bs_ham005 | Gold Bludgeon | Kulve Taroth R6 |   | Chunk4 |
+bs_ham006 | Taroth Hammer | Kulve Taroth R7+ |   | Chunk4 |
+bs_ham007 | Empress Mace | Lunastra | | Chunk5 |
 
 **Final Tier Models** 
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-ham001 | Icesteel Hammer + Daora's Colossus | Kushala Daora |   
-ham002 | Buon Flore + Buona Flora | Pukei-Pukei |   
-ham003 | Jail Hammer + Binder Mace | Workshop Weapon |   
-ham004 | Oblivion's Footfall | Nergigante |   
-ham005 | Pandemonium's Root | Vaal Hazak |   
-ham006 | Magda Floga + Ragefire Magda Floga | Zorah Magdaros |   
-ham007 | Frozen Core + Frozen Core+ + Cocytus | Workshop Weapon |   
-ham008 | Devil's Due + Devil's Crush | Deviljho |   
+ham001 | Icesteel Hammer + Daora's Colossus | Kushala Daora |   | Chunk0 |
+ham002 | Buon Flore + Buona Flora | Pukei-Pukei |   | Chunk0 |
+ham003 | Jail Hammer + Binder Mace | Workshop Weapon |   | Chunk0 |
+ham004 | Oblivion's Footfall | Nergigante |   | Chunk0 |
+ham005 | Pandemonium's Root | Vaal Hazak |   | Chunk0 |
+ham006 | Magda Floga + Ragefire Magda Floga | Zorah Magdaros |   | Chunk0 |
+ham007 | Frozen Core + Frozen Core+ + Cocytus | Workshop Weapon |  | Chunk0 | 
+ham008 | Devil's Due + Devil's Crush | Deviljho |   | Chunk3 |
 
 **Parts**  
 
@@ -215,25 +215,25 @@ op_ham011 | Xeno Maph'agarna | Xeno'jiiva |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_hbg001 | Iron Assault | Ore |   
-bs_hbg002 | Bone Shooter | Bone |   
-bs_hbg003 | Gold Cannon | Kulve Taroth R6 |   
-bs_hbg004 | Taroth Assault | Kulve Taroth R7+ |  
-bs_hbg005 | Empress Cannon | Lunastra |  
+bs_hbg001 | Iron Assault | Ore |   | Chunk0 |
+bs_hbg002 | Bone Shooter | Bone |   | Chunk0 |
+bs_hbg003 | Gold Cannon | Kulve Taroth R6 |   | Chunk4 |
+bs_hbg004 | Taroth Assault | Kulve Taroth R7+ |  | Chunk4 |
+bs_hbg005 | Empress Cannon | Lunastra |  | Chunk5 |
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-hbg001 | Teostra's Artillery + Teostra's Flames | Teostra |   
-hbg002 | Dual Threat | Diablos |   
-hbg003 | Quickcaster + Quickcaster+ + Quickquiver | Kirin |   
-hbg004 | Destruction's Fusillade | Nergigante |   
-hbg005 | Flammenkanone + Gnashing Flammenkanone | Anjanath |   
-hbg006 | Shattercryst + Shattercryst+ + Legia Shattercryst | Legiana |   
-hbg007 | Nero's Blazooka + Griffon Blazooka | Black Diablos |   
-hbg008 | Gluttonous Fangcannon | Great Jagras |   
-hbg009 | Gluttonous Cannon + Dark Devourer | Deviljho |   
+hbg001 | Teostra's Artillery + Teostra's Flames | Teostra |   | Chunk0 |
+hbg002 | Dual Threat | Diablos |   | Chunk0 |
+hbg003 | Quickcaster + Quickcaster+ + Quickquiver | Kirin |   | Chunk0 |
+hbg004 | Destruction's Fusillade | Nergigante |   | Chunk0 |
+hbg005 | Flammenkanone + Gnashing Flammenkanone | Anjanath |   | Chunk0 |
+hbg006 | Shattercryst + Shattercryst+ + Legia Shattercryst | Legiana | | Chunk0 |  
+hbg007 | Nero's Blazooka + Griffon Blazooka | Black Diablos |   | Chunk0 |
+hbg008 | Gluttonous Fangcannon | Great Jagras |   | Chunk0 |
+hbg009 | Gluttonous Cannon + Dark Devourer | Deviljho |   | Chunk3 |
 
 **Parts**  
 
@@ -259,26 +259,26 @@ op_hbg011 | Magda Gemitus I/II | Zorah Magdaros |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_hue001 | Metal Bagpipe | Ore |   
-bs_hue002 | Thunder Drum | Ore II |   
-bs_hue003 | Bone Horn | Bone |   
-bs_hue004 | Anja Barone | Bone II |   
-bs_hue005 | Gold Flute | Kulve Taroth R6 |   
-bs_hue006 | Taroth Pipe | Kulve Taroth R7+ |  
-bs_hue007 | Empress Roar | Lunastra |  
+bs_hue001 | Metal Bagpipe | Ore |   | Chunk0 |
+bs_hue002 | Thunder Drum | Ore II |   | Chunk0 |
+bs_hue003 | Bone Horn | Bone |   | Chunk0 |
+bs_hue004 | Anja Barone | Bone II |   | Chunk0 |
+bs_hue005 | Gold Flute | Kulve Taroth R6 |   | Chunk4 |
+bs_hue006 | Taroth Pipe | Kulve Taroth R7+ |  | Chunk4 |
+bs_hue007 | Empress Roar | Lunastra |  | Chunk5 |
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-hue001 | Teostra's Tiple + Teostra's Orphée | Teostra |   
-hue002 | Valkyrie Chordmaker + Queen Chordmaker | Rathian |   
-hue003 | Glass Royale + Glass Royale+ + Queen Vespoid Horn | Vespoid |   
-hue004 | Desolation's Overture | Nergigante |   
-hue005 | Sectored + Legia Sectored | Legiana |   
-hue006 | Rookslayer Drum + Bazelraid Rookslayer | Bazelgeuse |   
-hue007 | Coral Chordmaker + Royal Chordmaker | Pink Rathian |   
-hue008 | Devil's Maestro + Deep Vero | Deviljho |   
+hue001 | Teostra's Tiple + Teostra's Orphée | Teostra |   | Chunk0 |
+hue002 | Valkyrie Chordmaker + Queen Chordmaker | Rathian |   | Chunk0 |
+hue003 | Glass Royale + Glass Royale+ + Queen Vespoid Horn | Vespoid | | Chunk0 |  
+hue004 | Desolation's Overture | Nergigante |   | Chunk0 |
+hue005 | Sectored + Legia Sectored | Legiana |   | Chunk0 |
+hue006 | Rookslayer Drum + Bazelraid Rookslayer | Bazelgeuse |   | Chunk0 |
+hue007 | Coral Chordmaker + Royal Chordmaker | Pink Rathian |   | Chunk0 |
+hue008 | Devil's Maestro + Deep Vero | Deviljho |   | Chunk3 |
 
 **Parts**  
 
@@ -305,30 +305,30 @@ op_hue012 | Rookslayer Drum + Bazelraid Rookslayer | Bazelgeuse |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_lan001 | Iron Lance | Ore |   
-bs_lan002 | Kulu Hasta | Ore II |   
-bs_lan003 | Chrome Lance | Ore III |   
-bs_lan004 | Bone Lance | Bone |   
-bs_lan005 | Water Spike | Bone II |   
-bs_lan006 | Dark Stinger | Bone III |   
-bs_lan007 | Gold Defender | Kulve Taroth R6 |   
-bs_lan008 | Taroth Crest | Kulve Taroth R7+ |  
-bs_lan009 | Empress Lance | Lunastra |  
+bs_lan001 | Iron Lance | Ore |   | Chunk0 |
+bs_lan002 | Kulu Hasta | Ore II |   | Chunk0 |
+bs_lan003 | Chrome Lance | Ore III |   | Chunk0 |
+bs_lan004 | Bone Lance | Bone |   | Chunk0 |
+bs_lan005 | Water Spike | Bone II |   | Chunk0 |
+bs_lan006 | Dark Stinger | Bone III |   | Chunk0 |
+bs_lan007 | Gold Defender | Kulve Taroth R6 |   | Chunk4 |
+bs_lan008 | Taroth Crest | Kulve Taroth R7+ |  | Chunk4 |
+bs_lan009 | Empress Lance | Lunastra |  | Chunk5 |
   
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-lan001 | Red Tail | Rathalos |   
-lan002 | Icesteel Spear + Daora's Fang | Kushala Daora |   
-lan003 | Thunderpike + Thunderspear + Thunderpiercer | Kirin |   
-lan004 | Perdition's Hand | Nergigante |   
-lan005 | Love's Sorrow | Vaal Hazak |   
-lan006 | Rookslayer Lance + Bazel Myniad Rookslayer | Bazelgeuse |   
-lan007 | Babel Spear + Elder Babel Spear | Workshop Weapon |   
-lan008 | Blue Tail + Blue Prominence | Azure Rathalos |   
-lan009 | Grief Lance + Fiendish Tower | Deviljho |   
-lan018 | Shooting Star Lance + Sapphire Star Lance | Workshop Weapon |   
+lan001 | Red Tail | Rathalos |   | Chunk0 |
+lan002 | Icesteel Spear + Daora's Fang | Kushala Daora |   | Chunk0 |
+lan003 | Thunderpike + Thunderspear + Thunderpiercer | Kirin |  | Chunk0 | 
+lan004 | Perdition's Hand | Nergigante |   | Chunk0 |
+lan005 | Love's Sorrow | Vaal Hazak |   | Chunk0 |
+lan006 | Rookslayer Lance + Bazel Myniad Rookslayer | Bazelgeuse |   | Chunk0 |
+lan007 | Babel Spear + Elder Babel Spear | Workshop Weapon |   | Chunk0 |
+lan008 | Blue Tail + Blue Prominence | Azure Rathalos |   | Chunk0 |
+lan009 | Grief Lance + Fiendish Tower | Deviljho |   | Chunk3 |
+lan018 | Shooting Star Lance + Sapphire Star Lance | Workshop Weapon | | Chunk5? |  
 
 **Parts**  
 
@@ -354,24 +354,24 @@ op_lan011 | Xeno Zauta | Xeno'jiiva |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_lbg001 | Chain Blitz | Ore |   
-bs_lbg002 | Hunter's RIfle | Bone |   
-bs_lbg003 | Gold Razer | Kulve Taroth R6 |   
-bs_lbg004 | Taroth Blitz | Kulve Taroth R7+ |   
-bs_lbg005 | Empress Shell | Lunastra | 
+bs_lbg001 | Chain Blitz | Ore |   | Chunk0 |
+bs_lbg002 | Hunter's RIfle | Bone |   | Chunk0 |
+bs_lbg003 | Gold Razer | Kulve Taroth R6 |   | Chunk4 |
+bs_lbg004 | Taroth Blitz | Kulve Taroth R7+ |   | Chunk4 |
+bs_lbg005 | Empress Shell | Lunastra | | Chunk5 |
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-lbg001 | Onigashima + Dai-Onigashima | Workshop Weapon |   
-lbg002 | Mythical Horn + Mythical Horn+ + Mythical Three-Horn | Kirin |   
-lbg003 | Icesteel Wasp + Daora's Hornet | Kushala Daora |   
-lbg004 | Catalysm's Trigger | Nergigante |   
-lbg005 | Gulgoleth's Wail | Vaal Hazak |   
-lbg006 | Fate's Ember + Karma | Odogaron |   
-lbg007 | Cross Bowgun + Great Bowgun | Workshop Weapon |   
-lbg008 | Devil's Grin + Devil's Madness | Deviljho | 
+lbg001 | Onigashima + Dai-Onigashima | Workshop Weapon |   | Chunk0 |
+lbg002 | Mythical Horn + Mythical Horn+ + Mythical Three-Horn | Kirin |   | Chunk0 |
+lbg003 | Icesteel Wasp + Daora's Hornet | Kushala Daora |   | Chunk0 |
+lbg004 | Catalysm's Trigger | Nergigante |   | Chunk0 |
+lbg005 | Gulgoleth's Wail | Vaal Hazak |   | Chunk0 |
+lbg006 | Fate's Ember + Karma | Odogaron |   | Chunk0 |
+lbg007 | Cross Bowgun + Great Bowgun | Workshop Weapon |   | Chunk0 |
+lbg008 | Devil's Grin + Devil's Madness | Deviljho | | Chunk3 |
 
 **Parts**  
 
@@ -398,26 +398,26 @@ op_lbg012 | Bazel Typhoon I/II | Bazelgeuse |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_rod001 | Iron Blade | Ore |   
-bs_rod002 | Destoryer Bo | Ore II |   
-bs_rod003 | Bone Rod | Bone |   
-bs_rod004 | Water Glaive | Bone II |   
-bs_rod005 | Gold Naginata | Kulve Taroth R6 |   
-bs_rod006 | Taroth Glaive | Kulve Taroth R7+ |   
-bs_rod007 | Empress Cane | Lunastra | 
+bs_rod001 | Iron Blade | Ore |   | Chunk0 |
+bs_rod002 | Destoryer Bo | Ore II |   | Chunk0 |
+bs_rod003 | Bone Rod | Bone |   | Chunk0 |
+bs_rod004 | Water Glaive | Bone II |   | Chunk0 |
+bs_rod005 | Gold Naginata | Kulve Taroth R6 |   | Chunk4 |
+bs_rod006 | Taroth Glaive | Kulve Taroth R7+ |   | Chunk4 |
+bs_rod007 | Empress Cane | Lunastra | | Chunk5 |
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-rod001 | Indigo Flash + Azure Bolt + Verdant Levin | Kirin |   
-rod002 | Daora's Entom + Daora's Tethidine | Kushala Daora |   
-rod003 | Rathmaul + Firedance Rathmaul | Rathalos |   
-rod004 | Catastrophe's Light | Nergigante |   
-rod005 | Flammenkaefer + Flammenkaefer+ + Gnashing Flammenkaefer | Anjanath |   
-rod006 | Temptation's Trident + Vice | Odogaron |   
-rod007 | Bad Wing + Grunge Storm | Deviljho |   
-rod008 | Gae Bolg | Behemoth | 
+rod001 | Indigo Flash + Azure Bolt + Verdant Levin | Kirin |  | Chunk0 | 
+rod002 | Daora's Entom + Daora's Tethidine | Kushala Daora |   | Chunk0 |
+rod003 | Rathmaul + Firedance Rathmaul | Rathalos |   | Chunk0 |
+rod004 | Catastrophe's Light | Nergigante |   | Chunk0 |
+rod005 | Flammenkaefer + Flammenkaefer+ + Gnashing Flammenkaefer | Anjanath |   | Chunk0 |
+rod006 | Temptation's Trident + Vice | Odogaron |   | Chunk0 |
+rod007 | Bad Wing + Grunge Storm | Deviljho |   | Chunk3 |
+rod008 | Gae Bolg | Behemoth | | Chunk6 |
 
 **Parts**  
 
@@ -470,29 +470,29 @@ mus023 | Dragon Soul
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_one001 | Hunter's Knife | Ore |   
-bs_one002 | Rogue Wave | Ore II |   
-bs_one003 | Lumu Tabar | Ore III |   
-bs_one004 | Bone Kukri | Bone |   
-bs_one005 | Grand Barong | Bone II |   
-bs_one006 | Baan Claw | Bone III |   
-bs_one006 | Gold Scimitar | Kulve Taroth R6 |   
-bs_one006 | Taroth Slicer | Kulve Taroth R7+ | 
-bs_one007 | Empress Edge | Lunastra |   
+bs_one001 | Hunter's Knife | Ore |   | Chunk0 |
+bs_one002 | Rogue Wave | Ore II |   | Chunk0 |
+bs_one003 | Lumu Tabar | Ore III |   | Chunk0 |
+bs_one004 | Bone Kukri | Bone |   | Chunk0 |
+bs_one005 | Grand Barong | Bone II |   | Chunk0 |
+bs_one006 | Baan Claw | Bone III |   | Chunk0 |
+bs_one006 | Gold Scimitar | Kulve Taroth R6 |  | Chunk4 | 
+bs_one006 | Taroth Slicer | Kulve Taroth R7+ | | Chunk4 |
+bs_one007 | Empress Edge | Lunastra |   | Chunk5 |
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-one001 | Teostra's Spada + Teostra's Emblem | Teostra |   
-one002 | Heat Edge + Corona | Rathalos |   
-one003 | Princess Rapier + Queen Rapier | Rathian |   
-one004 | Eradication Vanguard | Nergigante |   
-one005 | Rimespire + Legia Rimespire | Legiana |   
-one006 | Flammensucher + Gnashing Flammensucher | Anjanath |   
-one007 | Heavy Bang + Heavy Bang+ + Master Bang | Workshop Weapon |   
-one008 | Queen Rose + Royal Rose | Pink Rathian |   
-one009 | Fatal Jho + Fatal Bite | Deviljho |   
+one001 | Teostra's Spada + Teostra's Emblem | Teostra |   | Chunk0 |
+one002 | Heat Edge + Corona | Rathalos |   | Chunk0 |
+one003 | Princess Rapier + Queen Rapier | Rathian |   | Chunk0 |
+one004 | Eradication Vanguard | Nergigante |   | Chunk0 |
+one005 | Rimespire + Legia Rimespire | Legiana |   | Chunk0 |
+one006 | Flammensucher + Gnashing Flammensucher | Anjanath | | Chunk0 |  
+one007 | Heavy Bang + Heavy Bang+ + Master Bang | Workshop Weapon |  | Chunk0 | 
+one008 | Queen Rose + Royal Rose | Pink Rathian |   | Chunk0 |
+one009 | Fatal Jho + Fatal Bite | Deviljho |   | Chunk3 |
 
 **Parts**  
 
@@ -519,26 +519,26 @@ op_one013 | Girros Knife I/II + Malady's Tabar I/II/III | Great Girros |   Chunk
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_saxe001 | Proto Iron Axe | Ore |   
-bs_saxe002 | Lightning Chopper | Ore II |   
-bs_saxe003 | Bone Axe | Bone |   
-bs_saxe004 | Jyura Drought | Bone II |   
-bs_saxe005 | Gold Chopper | Kulve Taroth R6 |   
-bs_saxe006 | Taroth Axe | Kulve Taroth R7+ |   
-bs_saxe007 | Empress Axe | Lunastra | 
+bs_saxe001 | Proto Iron Axe | Ore |   | Chunk0 |
+bs_saxe002 | Lightning Chopper | Ore II |   | Chunk0 |
+bs_saxe003 | Bone Axe | Bone |   | Chunk0 |
+bs_saxe004 | Jyura Drought | Bone II |   | Chunk0 |
+bs_saxe005 | Gold Chopper | Kulve Taroth R6 |   | Chunk4 |
+bs_saxe006 | Taroth Axe | Kulve Taroth R7+ |   | Chunk4 |
+bs_saxe007 | Empress Axe | Lunastra | | Chunk5 |
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-saxe001 | Teostra's Arx + Teostra's Castle | Teostra |   
-saxe002 | Peal + Peal+ + Kirin Thunderpeal | Kirin |   
-saxe003 | Axe Semper Tyrannis | Diablos |   
-saxe004 | Dying Light | Nergigante |   
-saxe005 | Flammenbeil + Flammenbeil+ + Gnashing Flammenbeil | Anjanath |   
-saxe006 | Frostreaver + Legia Frostreaver | Legiana |   
-saxe007 | Axe of Thanatos + Axe of Demons | Black Diablos |   
-saxe008 | Tyrannos + Terror Tyrannos | Deviljho |   
+saxe001 | Teostra's Arx + Teostra's Castle | Teostra | | Chunk0 |  
+saxe002 | Peal + Peal+ + Kirin Thunderpeal | Kirin |   | Chunk0 |
+saxe003 | Axe Semper Tyrannis | Diablos |   | Chunk0 |
+saxe004 | Dying Light | Nergigante |   | Chunk0 |
+saxe005 | Flammenbeil + Flammenbeil+ + Gnashing Flammenbeil | Anjanath |  | Chunk0 | 
+saxe006 | Frostreaver + Legia Frostreaver | Legiana |   | Chunk0 |
+saxe007 | Axe of Thanatos + Axe of Demons | Black Diablos |   | Chunk0 |
+saxe008 | Tyrannos + Terror Tyrannos | Deviljho |   | Chunk3 |
 
 **Parts**  
 
@@ -565,29 +565,29 @@ op_saxe012 | Bazel Raider I/II | Bazelgeuse |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_sou001 | Matched Slicers | Ore |   
-bs_sou002 | Dual Destroyers | Ore II |      
-bs_sou003 | Freeze Chain | Ore III |   
-bs_sou004 | Anja Cyclone | Bone |   
-bs_sou005 | Bone Hatchets | Bone II |   
-bs_sou006 | Diablos Clubs | Bone III |   
-bs_sou007 | Gold Twinblades | Kulve Taroth R6 | 
-bs_sou008 | Taroth Daggers | Kulve Taroth R7+ | 
-bs_sou009 | Empress Daggers | Lunastra | 
+bs_sou001 | Matched Slicers | Ore |   | Chunk0 |
+bs_sou002 | Dual Destroyers | Ore II |      | Chunk0 |
+bs_sou003 | Freeze Chain | Ore III |   | Chunk0 |
+bs_sou004 | Anja Cyclone | Bone |   | Chunk0 |
+bs_sou005 | Bone Hatchets | Bone II |   | Chunk0 |
+bs_sou006 | Diablos Clubs | Bone III |   | Chunk0 |
+bs_sou007 | Gold Twinblades | Kulve Taroth R6 | | Chunk4 |
+bs_sou008 | Taroth Daggers | Kulve Taroth R7+ | | Chunk4 |
+bs_sou009 | Empress Daggers | Lunastra | | Chunk5 |
 
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-sou001 | Twin Nails + Fire and Ice | Workshop Weapon |   
-sou002 | Kirin Bolts + Kirin Bolts+ + Monarch | Kirin |   
-sou003 | Sworn Rapiers + Sword Rapiers+ + Holy Sabers | Workshop Weapon |   
-sou004 | Decimation Claws | Nergigante |   
-sou005 | Blood-drinker Chainblade + Sin | Odogaron |   
-sou006 | Rookslayer Handaxes + Bazelhawk Rookslayer | Bazelgeuse |   
-sou007 | Enduring Schism | Dragonbone |   
-sou008 | Wrath & Rancor + Wrathful Predation | Deviljho |   
-sou017 | Downy Crake Brooms + Downy Crake Love | Workshop Weapon |   
+sou001 | Twin Nails + Fire and Ice | Workshop Weapon |  | Chunk0 | 
+sou002 | Kirin Bolts + Kirin Bolts+ + Monarch | Kirin |  | Chunk0 | 
+sou003 | Sworn Rapiers + Sword Rapiers+ + Holy Sabers | Workshop Weapon |   | Chunk0 |
+sou004 | Decimation Claws | Nergigante |   | Chunk0 |
+sou005 | Blood-drinker Chainblade + Sin | Odogaron |   | Chunk0 |
+sou006 | Rookslayer Handaxes + Bazelhawk Rookslayer | Bazelgeuse |   | Chunk0 |
+sou007 | Enduring Schism | Dragonbone |   | Chunk0 |
+sou008 | Wrath & Rancor + Wrathful Predation | Deviljho |   | Chunk3 |
+sou017 | Downy Crake Brooms + Downy Crake Love | Workshop Weapon |   | Chunk4 |
 
 **Parts**  
 
@@ -614,30 +614,30 @@ op_sou012 | Magda Ungulae I/II | Zorah Magdaros |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_swo001 | Iron Katana | Ore |   
-bs_swo002 | Last Dance | Ore II |   
-bs_swo003 | Dazzling Flash | Ore III |   
-bs_swo004 | Bone Shotel | Bone |   
-bs_swo005 | Dark Scimitar | Bone II |   
-bs_swo006 | Bone Reaper | Bone III |   
-bs_swo007 | Gold Katana | Kulve Taroth R6 |   
-bs_swo008 | Taroth Sword | Kulve Taroth R7+ |   
-bs_swo009 | Empress Sword | Lunastra |  
+bs_swo001 | Iron Katana | Ore |   | Chunk0 |
+bs_swo002 | Last Dance | Ore II |   | Chunk0 |
+bs_swo003 | Dazzling Flash | Ore III |   | Chunk0 |
+bs_swo004 | Bone Shotel | Bone |   | Chunk0 |
+bs_swo005 | Dark Scimitar | Bone II |   | Chunk0 |
+bs_swo006 | Bone Reaper | Bone III |   | Chunk0 |
+bs_swo007 | Gold Katana | Kulve Taroth R6 |   | Chunk4 |
+bs_swo008 | Taroth Sword | Kulve Taroth R7+ |   | Chunk4 |
+bs_swo009 | Empress Sword | Lunastra |  | Chunk5 |
 
 **Final Tier Models** 
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-swo001 | Supremacy Blade + Divine Slasher | Workshop Weapon |   
-swo002 | Imperial Slasher + Imperial Shimmer | Teostra |   
-swo003 | Wyvern Blade "Fall" + Wyvern Blade "Blood" | Rathalos |   
-swo004 | Extermination's Edge | Nergigante |   
-swo005 | Stealer + Legia Stealer | Legiana |   
-swo006 | Rookslayer Long Sword + Bazel Varga Rookslayer | Bazelgeuse |   
-swo007 | Wyvern Blade "Leaf" + Wyvern Blade "Verde" + Wyvern Blade "Holly" | Rathian |   
-swo008 | Wyvern Blade "Azure" + Wyvern Blade "Indigo" | Azure Rathalos |   
-swo009 | Reaver "Cruelty" + Reaver "Calamity" | Deviljho | 
-swo010 | Azure Star "Dragon Dance" | USJ | 
+swo001 | Supremacy Blade + Divine Slasher | Workshop Weapon |   | Chunk0 |
+swo002 | Imperial Slasher + Imperial Shimmer | Teostra |   | Chunk0 |
+swo003 | Wyvern Blade "Fall" + Wyvern Blade "Blood" | Rathalos |   | Chunk0 |
+swo004 | Extermination's Edge | Nergigante |   | Chunk0 |
+swo005 | Stealer + Legia Stealer | Legiana |   | Chunk0 |
+swo006 | Rookslayer Long Sword + Bazel Varga Rookslayer | Bazelgeuse |  | Chunk0 | 
+swo007 | Wyvern Blade "Leaf" + Wyvern Blade "Verde" + Wyvern Blade "Holly" | Rathian |   | Chunk0 |
+swo008 | Wyvern Blade "Azure" + Wyvern Blade "Indigo" | Azure Rathalos |   | Chunk0 |
+swo009 | Reaver "Cruelty" + Reaver "Calamity" | Deviljho | | Chunk3 |
+swo010 | Azure Star "Dragon Dance" | USJ | | Chunk5 |
 
 **Parts**  
 
@@ -664,30 +664,30 @@ op_swo012 | Magda Facultas I/II | Zorah Magdaros |   Chunk0 |
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
-bs_two001 | Frost Blaze | Ore |   
-bs_two002 | Buster Sword | Ore II |   
-bs_two003 | Nergal Judicator | Ore III |   
-bs_two004 | Water Golem | Bone |   
-bs_two005 | Bone Blade | Bone II |   
-bs_two006 | Giant Jawblade | Bone III |   
-bs_two007 | Gold Fellsword | Kulve Taroth R6 |   
-bs_two008 | Taroth Blaze | Kulve Taroth R7+ |   
-bs_two009 | Empress Galea | Lunastra | 
+bs_two001 | Frost Blaze | Ore |   | Chunk0 |
+bs_two002 | Buster Sword | Ore II |   | Chunk0 |
+bs_two003 | Nergal Judicator | Ore III |   | Chunk0 |
+bs_two004 | Water Golem | Bone |   | Chunk0 |
+bs_two005 | Bone Blade | Bone II |   | Chunk0 |
+bs_two006 | Giant Jawblade | Bone III |   | Chunk0 |
+bs_two007 | Gold Fellsword | Kulve Taroth R6 |   | Chunk4 |
+bs_two008 | Taroth Blaze | Kulve Taroth R7+ |   | Chunk4 |
+bs_two009 | Empress Galea | Lunastra | | Chunk5 |
 
 **Final Tier Models**
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- | 
-two001 | Icesteel Edge + Daora's Decimator | Kushala Daora |   
-two002 | Thundersword + Kirin Thundersword + King Thundersword | Kirin |   
-two003 | Red Wing | Rathalos |   
-two004 | Purgation's Atrocity | Nergigante |   
-two005 | Flammenzahn + Flammenzahn+ + Gnashing Flammenzahn | Anjanath |   
-two006 | Leviathan's Fury | Vaal Hazak |   
-two007 | Wyvern Jawblade + Great Wyvern Jawblade | Workshop Weapon |   
-two008 | Blue Wing + Rathalos Glinsword | Blue Rathalos |   
-two009 | Berserker Sword + Anguish | Deviljho |   
-two010 | Wyvern Ignition "Steel" + Wyvern Ignition "Impact" | Wyvern Ignition |   
+two001 | Icesteel Edge + Daora's Decimator | Kushala Daora |   | Chunk0 |
+two002 | Thundersword + Kirin Thundersword + King Thundersword | Kirin |   | Chunk0 |
+two003 | Red Wing | Rathalos |   | Chunk0 |
+two004 | Purgation's Atrocity | Nergigante |   | Chunk0 |
+two005 | Flammenzahn + Flammenzahn+ + Gnashing Flammenzahn | Anjanath |  | Chunk0 | 
+two006 | Leviathan's Fury | Vaal Hazak |   | Chunk0 |
+two007 | Wyvern Jawblade + Great Wyvern Jawblade | Workshop Weapon |   | Chunk0 |
+two008 | Blue Wing + Rathalos Glinsword | Blue Rathalos |   | Chunk0 |
+two009 | Berserker Sword + Anguish | Deviljho |   | Chunk3 |
+two010 | Wyvern Ignition "Steel" + Wyvern Ignition "Impact" | Wyvern Ignition | | Chunk0 |  
 
 **Parts**  
 
