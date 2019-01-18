@@ -23,3 +23,5 @@ The solution is to use photoshop. Bad news is that it's not cheap to get CS6 or 
 **8.** copy the 8bi file from the \IntelTextureWorks_1.0.4.zip\IntelTextureWorks_1.0.4\Plugins\Win32 to \Adobe Photoshop CS2\Plug-Ins\File Formats
 
 **9.** Go ahead and run photoshop, you should be good to go. 
+
+![](https://media.discordapp.net/attachments/521438182311460879/535835122780340224/unknown.png?width=400&height=238)
