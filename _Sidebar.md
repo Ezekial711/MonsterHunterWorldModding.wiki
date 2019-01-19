@@ -13,6 +13,7 @@
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
   * [How To Open DDS Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Open-DDS-Files)
   * [Editing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-Armor-Textures-(PS---Gimp))
+  * [Understanding Alpha Channels](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Understanding-Alpha-Channels)
   * [Exporting Textures with Transparency](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Exporting-Textures-with-Alpha-(Transparency))
   * [How To Achieve Glass Texture](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Achieve-Glass-Texture)
 # Model Tutorials:
