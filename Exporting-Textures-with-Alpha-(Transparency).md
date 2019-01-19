@@ -6,9 +6,11 @@ The alpha you would want to apply to this would be a light gray. So in the follo
 
 ![](https://cdn.discordapp.com/attachments/521438182311460879/536219975480901632/unknown.png)
 
-This is the alpha channel on its own. White = not transparent. Black = Fully transparent. Gray = kinda transparent. Experiment a bit and you'll find the right balance for your texture: 
+This is the alpha channel on its own: 
 
 ![](https://cdn.discordapp.com/attachments/521438182311460879/536220169538764842/unknown.png)
+
+White = not transparent. Black = Fully transparent. Gray = kinda transparent. Experiment a bit and you'll find the right balance for your texture
 
 Keep in mind not all mrl3 allow partial or even binary transparency and that this is only one way to get transparency, some models achieve this through different means.
 
