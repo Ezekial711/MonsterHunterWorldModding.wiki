@@ -1,17 +1,3 @@
-So in some places you want transparency, partial or full. One example is the bottle for potions, acc003. In the BM, there is an alpha layer which controls transparency. You notice on the bottle that there's a texture, this is because there is a partial alpha on those parts. For example this is the texture with the alpha layer turned off. But you can see the light gray bits you would want to be partially transparent, so you can see liquid inside: 
-
-![](https://cdn.discordapp.com/attachments/521438182311460879/536219532499484683/unknown.png)
-
-The alpha you would want to apply to this would be a light gray. So in the following image you can see, that the darker the alpha, the more transparent:
-
-![](https://cdn.discordapp.com/attachments/521438182311460879/536219975480901632/unknown.png)
-
-This is the alpha channel on its own: 
-
-![](https://cdn.discordapp.com/attachments/521438182311460879/536220169538764842/unknown.png)
-
-White = not transparent. Black = Fully transparent. Gray = kinda transparent. Experiment a bit and you'll find the right balance for your texture
-
 Keep in mind not all mrl3 allow partial or even binary transparency and that this is only one way to get transparency, some models achieve this through different means.
 
 **1.**Open your tex normally, if it has alpha remember to tick "import alpha as a layer".
