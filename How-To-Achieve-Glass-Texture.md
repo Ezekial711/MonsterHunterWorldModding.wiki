@@ -8,7 +8,9 @@ The eye for example has this material with an EM behind it to create a glow.
 
 **2.** Open your BML in photoshop or whatever you like using.
 
-**3.** Paint whatever part you want to be glass pure blue.
+**3.** Paint whatever part you want to be glass pure blue, and what you don't want impacted, black.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/536192602161283072/unknown.png)
 
 **4.** Open the mrl3 in 010, use the template and go to the first "floats" struct.
 
