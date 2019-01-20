@@ -16,6 +16,7 @@
   * [Understanding Alpha Channels](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Understanding-Alpha-Channels)
   * [Exporting Textures with Transparency](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Exporting-Textures-with-Alpha-(Transparency))
   * [How To Achieve Glass Texture](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Achieve-Glass-Texture)
+  * [Working around the mip map loading bug](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Working-around-the-mip-map-loading-bug)
 # Model Tutorials:
   * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
   * [How To Fix UVs Sharing a Seam](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams)
