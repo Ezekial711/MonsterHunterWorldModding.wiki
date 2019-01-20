@@ -6,6 +6,6 @@ This issue also extends to your custom textures. Here is a quick and easy workar
 
 **2.** Create and convert your texture(s) as per this Wiki
 
-**3.** Drag and drop your textures on the WorldMipNuke executable
+**3.** Drag and drop your texture (or a folder containing multiple) on the WorldMipNuke executable
 
 **Note:** The texture(s) will be overwritten during this.
