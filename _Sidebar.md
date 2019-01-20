@@ -6,7 +6,7 @@
 # File IDs:
   * [Accessory IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-IDs)
   * [Armor IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
-  * [Endemic Critter IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Endemic-Life-IDs)
+  * [Endemic Critter IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Endemic-Critter-IDs)
   * [Monster IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
   * [NPC IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NPC-IDs)
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
