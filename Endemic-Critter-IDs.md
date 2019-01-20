@@ -38,3 +38,5 @@ ec040 | Gunpowderfish
 ec041 | Calappa
 ec042 | Tsuchinoko
 ec043 | Cactuar
+
+_Credit to Asterisk_
