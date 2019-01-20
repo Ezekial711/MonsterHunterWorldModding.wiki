@@ -4,46 +4,46 @@ ID | Equipment Set
 |-------|---------|
 ot001 | Leather
 ot002 | Jagras
-ot003 | Kulu
-ot004 | Pukei
-ot005 | barroth
-ot006 | jyura
-ot007 | kadachi
-ot008 | anja
-ot009 | rathian
-ot010 | nerg
-ot011 | paolumu
-ot012 | legiana
-ot013 | baan
-ot014 | odogaron
-ot015 | vaal
-ot016 | rathalos
-ot017 | diablos
-ot018 | kirin
-ot019 | zorah
-ot020 | laviasioth
-ot021 | uragaan
-ot022 | teostra
-ot023 | daora
-ot024 | xeno
-ot025 | kulve
-ot026 | bazel
+ot003 | Kulu-Yaku
+ot004 | Pukei-Pukei
+ot005 | Barroth
+ot006 | Jyurantodus
+ot007 | Tobi-Kadachi
+ot008 | Anjanath
+ot009 | Rathian
+ot010 | Nergigante
+ot011 | Paolumu
+ot012 | Legiana
+ot013 | Radobaan
+ot014 | Odogaron
+ot015 | Vaal Hazak
+ot016 | Rathalos
+ot017 | Diablos
+ot018 | Kirin
+ot019 | Zorah
+ot020 | Laviasioth
+ot021 | Uragaan
+ot022 | Teostra
+ot023 | Daora
+ot024 | Xeno
+ot025 | Kulve Tarroth
+ot026 | Bazelgeuse
 ot027 | Death set
-ot028 | bone
-ot029 | alloy
-ot030 | ladybug
-ot031 | gajalaka
-ot032 | invalid
-ot033 | jho
-ot034 | luna
-ot035 | megaman
-ot036 | HZ:D
-ot037 | azure star
-ot038 | moogle
-ot039 | samurai
-ot040 | butterfly
-ot041 | aloha
-ot042 | ghost
-ot043 | snow
+ot028 | Bone
+ot029 | Alloy
+ot030 | Ladybug
+ot031 | Gajalaka
+ot032 | Invalid
+ot033 | Deviljho
+ot034 | Lunastra
+ot035 | Megaman
+ot036 | Horizon Zero: Dawn
+ot037 | Azure Star
+ot038 | Moogle
+ot039 | Samurai
+ot040 | Butterfly
+ot041 | Aloha
+ot042 | Ghost
+ot043 | Snow
 
 _Credit to Dallagen_
