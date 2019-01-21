@@ -36,3 +36,4 @@
   * [Monster Hunter World Save Editor Tutorial](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Hunter-World-Save-Editor)
   * [Making Copies of a Save Slot](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-Copies-of-a-Save-Slot-(Copying-1-to-2))
   * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
+  * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
