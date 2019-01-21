@@ -26,7 +26,7 @@ ec024 | Hopper
 ec026 | Flashfly
 ec030 | Mantagrell
 ec031 | Helmcrab
-ec032 | XBug
+ec032 | XBug (Godbug Thunderbug etc)
 ec033 | Whetfish
 ec034 | Tuna
 ec035 | Marlin
