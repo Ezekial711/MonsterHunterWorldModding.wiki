@@ -37,7 +37,7 @@ ot032 | Invalid
 ot033 | Deviljho
 ot034 | Lunastra
 ot035 | Megaman
-ot036 | Horizon Zero: Dawn
+ot036 | Horizon Zero: Dawn (PS4)
 ot037 | Azure Star
 ot038 | Moogle
 ot039 | Samurai
