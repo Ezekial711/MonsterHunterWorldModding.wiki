@@ -89,7 +89,7 @@
 | pl050_0010 | Deviljho ß  | Chunk3 |
 | pl051_0000 | Lunastra α  | Chunk5 |
 | pl051_0010 | Lunastra ß  | Chunk5 |
-| pl051_0020 | Lunastra ß  | Chunk7 |
+| pl051_0020 | Lunastra γ  | Chunk7 |
 | pl053_0000 | Commission α + ß  | Chunk0 |
 | pl054_0000 | Skull α  | Chunk0 |
 | pl055_0000 | Faux Felyne α  | Chunk0 |
@@ -114,8 +114,7 @@
 | pl075_0000 | Diver α  | Chunk0 |
 | pl076_0000 | Harvest α  | Chunk0 |
 | pl077_0000 | Orion α  | Chunk6 |
-| pl078_0000 | Anniversary Armor  | Chunk7 |
-| pl078_0000 | Anniversary Armor  | Chunk7 |
+| pl078_0000 | Gala  | Chunk7 |
 | pl116_0000 | Hornetaur gamma?  | Chunk7 |
 | pl117_0000 | Butterfly (Layered) | Chunk0 | 
 | pl500_0000 | Underwear α  | Chunk0 |
