@@ -190,6 +190,7 @@ ham005 | Pandemonium's Root | Vaal Hazak |   | Chunk0 |
 ham006 | Magda Floga + Ragefire Magda Floga | Zorah Magdaros |   | Chunk0 |
 ham007 | Frozen Core + Frozen Core+ + Cocytus | Workshop Weapon |  | Chunk0 | 
 ham008 | Devil's Due + Devil's Crush | Deviljho |   | Chunk3 |
+ham018 | Pin Cushion Hammer | Drowny Crake | | Chunk7 |
 
 **Parts**  
 
@@ -328,7 +329,8 @@ lan006 | Rookslayer Lance + Bazel Myniad Rookslayer | Bazelgeuse |   | Chunk0 |
 lan007 | Babel Spear + Elder Babel Spear | Workshop Weapon |   | Chunk0 |
 lan008 | Blue Tail + Blue Prominence | Azure Rathalos |   | Chunk0 |
 lan009 | Grief Lance + Fiendish Tower | Deviljho |   | Chunk3 |
-lan018 | Shooting Star Lance + Sapphire Star Lance | Workshop Weapon | | Chunk5 |  
+lan018 | Shooting Star Lance + Sapphire Star Lance | Workshop Weapon | | Chunk5 | 
+lan019 | flag lance? | | chunk7| 
 
 **Parts**  
 
