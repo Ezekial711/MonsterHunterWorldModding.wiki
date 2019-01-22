@@ -62,6 +62,7 @@
 | pl037_0000 | Pulverizing Feather α  | Chunk0 |
 | pl038_0000 | Zorah α  | Chunk0 |
 | pl038_0010 | Zorah ß  | Chunk0 |
+| pl038_0020 | Zorah γ  | Chunk7 |
 | pl039_0000 | Dodogama α + ß  | Chunk0 |
 | pl040_0000 | Lavasioth α  | Chunk0 |
 | pl040_0010 | Lavasioth ß  | Chunk0 |
@@ -79,14 +80,16 @@
 | pl046_0020 | Teostra γ  | Chunk6 |
 | pl047_0000 | Kushala α  | Chunk0 |
 | pl047_0010 | Kushala ß  | Chunk0 |
-| pl047_0020 | Kushala γ  | Chunk7? |
+| pl047_0020 | Kushala γ  | Chunk7 |
 | pl048_0000 | Guild Cross α + ß  | Chunk0 |
 | pl049_0000 | Kulve Taroth α  | Chunk4 |
 | pl049_0010 | Kulve Taroth ß  | Chunk4 |
+| pl049_0020 | Kulve Taroth γ  | Chunk8? |
 | pl050_0000 | Deviljho α  | Chunk3 |
 | pl050_0010 | Deviljho ß  | Chunk3 |
 | pl051_0000 | Lunastra α  | Chunk5 |
-| pl051_0000 | Lunastra ß  | Chunk5 |
+| pl051_0010 | Lunastra ß  | Chunk5 |
+| pl051_0020 | Lunastra ß  | Chunk7 |
 | pl053_0000 | Commission α + ß  | Chunk0 |
 | pl054_0000 | Skull α  | Chunk0 |
 | pl055_0000 | Faux Felyne α  | Chunk0 |
@@ -111,6 +114,9 @@
 | pl075_0000 | Diver α  | Chunk0 |
 | pl076_0000 | Harvest α  | Chunk0 |
 | pl077_0000 | Orion α  | Chunk6 |
+| pl078_0000 | Anniversary Armor  | Chunk7 |
+| pl078_0000 | Anniversary Armor  | Chunk7 |
+| pl116_0000 | Hornetaur gamma?  | Chunk7 |
 | pl117_0000 | Butterfly (Layered) | Chunk0 | 
 | pl500_0000 | Underwear α  | Chunk0 |
 | pl501_0010 | Underwear ß  | Chunk0 |
