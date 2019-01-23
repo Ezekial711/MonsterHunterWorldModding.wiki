@@ -1,4 +1,4 @@
-1. So, in most folders that contain a mod3 file there are a myriad of files. Tex files are the texture files, and there are a few with different functionality. I mainly work with weapons, but will try to explain what they each do. Most of my knowledge is from ZephyAlurus or through messing around. 
+1. So, in most folders that contain a mod3 file there are a myriad of files. Tex files are the texture files, and there are a few with different functionality: 
 
 **BML.TEX** – Bitmap texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
 
