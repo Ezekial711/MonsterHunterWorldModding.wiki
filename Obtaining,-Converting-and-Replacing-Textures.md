@@ -1,32 +1,20 @@
 1. So, in most folders that contain a mod3 file there are a myriad of files. Tex files are the texture files, and there are a few with different functionality. I mainly work with weapons, but will try to explain what they each do. Most of my knowledge is from ZephyAlurus or through messing around. 
 
-**BML.TEX** – This is a Bitmap texture, most models have this, and is what you’ll be editing most of the time.
+**BML.TEX** – Bitmap texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
 
-**BM.TEX** – Bitmap texture that uses semi-transparent materials. You see these a lot on monsters, for example it’s how they display damage like scars on a monster.
+**BM.TEX** – Bitmap texture that uses semi-transparent materials. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
 
-**CMM.TEX** – Textures that determine what areas can be color customizable on armor. On Charge blade it effects where the yellow/red phial colors appear. So if I put it on a blade, it'll flash yellow/red on the blade as I hit stuff in sword mode. 
+**CMM.TEX** – Color Map File. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CMM-Textures-(Color-Maps))
 
-**NM.TEX** – Normal Map texture, creates depth on textures without having to add vertices. 
+**NM.TEX** – Normal Map texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NM-Textures-(Normal-Maps))
 
-**EM.TEX** – Emission map textures, controls where light is emitted. 
+**EM.TEX** – Emission map texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EM-Textures-(Emission-Maps))
 
-**RMT.TEX** – RMT files stand for Roughness, Metallicness and Transparency (Subsurface Scattering or SSS) mapping.
+**RMT.TEX** – Roughness, Metallicness and Transparency texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metallics-and-Transparency-Maps))
 
-Each channel corresponds to one of the properties.
+**FM.TEX** – Fur texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FM-Textures-(Fur-Maps))
 
-Red correpsonds to SSS. The lower the value the more SSS will apply to the painted area. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
-
-Green corresponds to metallicness, this aplies a dark highly reflective tint to the area. The higher the value the more it's darkened and the more it will reflect.
-
-Blue corresponds to roughness. I haven't found any file making major use of it.
-
-On top of the mapping the way the mappings are applied (SSS radius and green darkness tinting) are also controlled by the mrl3. Different mrl3 have this values in different locations within the material's float array.
-
-An important note to keep in mind is that because SSS is maxed at 0 making a black RMT is not the same as no RMT. A pure red RMT is equivalent to null RMT.
-
-**FM.TEX** – Fur textures. Can give glass textures depending on what you do
-
-**XM.TEX** – Specular Map which controls reflections. 
+**XM.TEX** – Specular texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/XM-Textures-(Specular-Maps))
 
 2. These TEX files are all just dds files with part of the data moved to a weird location so people can’t just open them up as are. So you need a converter to convert the tex to a dds file: https://www.nexusmods.com/monsterhunterworld/mods/440
 
