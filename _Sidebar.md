@@ -25,6 +25,7 @@
   * [BML (BM) Textures (Bit Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
   * [CMM Textures (Color Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CMM-Textures-(Color-Maps))
   * [EM Textures (Emission Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EM-Textures-(Emission-Maps))
+  * [FM Textures (Fur Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FM-Textures-(Fur-Maps))
   * [NM Textures (Normal Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NM-Textures-(Normal-Maps))
   * [RMT Textures (Roughness, Metallics and Transparency Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metallics-and-Transparency-Maps))
   * [XM Textures (Specular Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/XM-Textures-(Specular-Maps))
