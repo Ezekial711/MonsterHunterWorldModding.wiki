@@ -36,7 +36,7 @@
 
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526831450914291712/unknown.png)
 
-6. To find textures, a good list is located here: https://github.com/ZephyAlurus/MHW-Texture-Editing-Documentation/wiki/Identifying-Textures 
+6. To find textures, a good list is located on this wiki under "File IDs"
 
 # Note:
 
