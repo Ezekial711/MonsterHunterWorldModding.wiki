@@ -1,1 +1,1 @@
-wip
+This is a Normal Map Texture. It creates depth on textures without having to add vertices. 
