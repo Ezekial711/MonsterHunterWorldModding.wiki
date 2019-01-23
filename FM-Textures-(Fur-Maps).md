@@ -1,0 +1,1 @@
+Applies fur to locations. Can give glass textures depending on what you do
