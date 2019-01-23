@@ -1,1 +1,1 @@
-WIP Placeholder
+This is a Bitmap texture, most models have this, and is what you’ll be editing most of the time.
