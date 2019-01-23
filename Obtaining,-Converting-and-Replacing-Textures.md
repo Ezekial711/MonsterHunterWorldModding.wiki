@@ -1,3 +1,7 @@
+To obtain files make sure you follow the extraction guide located [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
+
+If you are looking for specific textures, you can utilize the links in the sidebar under "File IDs"
+
 1. So, in most folders that contain a mod3 file there are a myriad of files. Tex files are the texture files, and there are a few with different functionality: 
 
 **BML.TEX** – Bitmap texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
@@ -36,7 +40,7 @@
 
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526831450914291712/unknown.png)
 
-6. To find textures, a good list is located on this wiki under "File IDs"
+
 
 # Note:
 
