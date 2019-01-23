@@ -1,1 +1,1 @@
-wip
+Textures that determine what areas can be color customizable on armor. On Charge blade it effects where the yellow/red phial colors appear. So if I put it on a blade, it'll flash yellow/red on the blade as I hit stuff in sword mode. 
