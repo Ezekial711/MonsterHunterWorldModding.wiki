@@ -15,6 +15,7 @@
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
   * [Specialized Tools IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Specialized-Tools-IDs)
   * [Melody Effect IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Melody-Effect-IDs)
+  * [Quest IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quest-IDs)
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
   * [How To Open DDS Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Open-DDS-Files)
