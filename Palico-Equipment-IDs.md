@@ -47,7 +47,7 @@ ot042 | Ghost
 ot043 | Snow
 ot044 | Gala
 
-## Detailed
+## Detailed Information
 | Part ID  | Part Name  | Equipment ID | Equipment Name                     | Model Path        |
 |----------|------------|--------------|------------------------------------|-------------------|
 | 0        | Helmet     | 1            | Felyne Leather Cap                 | otomo/equip/ot001 |
