@@ -14,7 +14,6 @@
   * [Dual Blades](#dual-blades)
   * [Long Sword](#long-sword)
   * [Great Sword](#great-sword)
-- [Detailed Information](#Detailed-Information)
 <!-- toc -->
 
 ## List of Weapons
