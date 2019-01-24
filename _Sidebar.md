@@ -14,6 +14,7 @@
   * [Stage IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
   * [Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skill-IDs)
+  * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
   * [Specialized Tools IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Specialized-Tools-IDs)
   * [Melody Effect IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Melody-Effect-IDs)
   * [Quest IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quest-IDs)
