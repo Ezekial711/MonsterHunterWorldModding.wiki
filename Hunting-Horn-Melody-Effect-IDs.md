@@ -1,4 +1,4 @@
-# Melody Effect IDs
+# Hunting Horn Melody Effect IDs
 
 | Melody Effect ID | Level | Skill                                                                      |
 |------------------|-------|----------------------------------------------------------------------------|
