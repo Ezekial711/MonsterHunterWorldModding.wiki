@@ -16,7 +16,7 @@
   * [Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skill-IDs)
   * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
   * [Specialized Tools IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Specialized-Tools-IDs)
-  * [Melody Effect IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hunting-Horn-Melody-Effect-IDs)
+  * [Hunting Horn Melody Effect IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hunting-Horn-Melody-Effect-IDs)
   * [Quest IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quest-IDs)
   * [Canteen Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Canteen-Skill-IDs)
   * [Deliveries IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Deliveries-IDs)
