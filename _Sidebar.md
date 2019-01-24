@@ -12,6 +12,7 @@
   * [Palico Equipment IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Palico-Equipment-IDs)
   * [Stage IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
+  * [Specialized Tools IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Specialized-Tools-ID)
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
   * [How To Open DDS Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Open-DDS-Files)
