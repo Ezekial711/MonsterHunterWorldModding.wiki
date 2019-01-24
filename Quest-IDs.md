@@ -1,6 +1,6 @@
 # Quest IDs
 
-| Quest ID | Name                                 | Order                         |
+| Quest ID | Name                                 | Target                        |
 |----------|--------------------------------------|-------------------------------|
 | 00000    | None                                 | None                          |
 | 00001    | None                                 | None                          |
