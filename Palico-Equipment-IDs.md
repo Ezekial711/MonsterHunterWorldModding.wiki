@@ -48,7 +48,7 @@ ot043 | Snow
 ot044 | Gala
 
 ## Detailed
-| Place ID | Place Name | Equipment ID | Equipment Name                     | Model Path        |
+| Part ID  | Part Name  | Equipment ID | Equipment Name                     | Model Path        |
 |----------|------------|--------------|------------------------------------|-------------------|
 | 0        | Helmet     | 1            | Felyne Leather Cap                 | otomo/equip/ot001 |
 | 0        | Helmet     | 28           | Felyne Bone Helm                   | otomo/equip/ot028 |
