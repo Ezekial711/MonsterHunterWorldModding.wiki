@@ -120,7 +120,18 @@
 | pl500_0000 | Underwear α  | Chunk0 |
 | pl501_0010 | Underwear ß  | Chunk0 |
 
+
 ## Detailed Information
+- Detailed Information
+  * [Helmet](#Helmet)
+  * [Body](#Body)
+  * [Arm](#Arm)
+  * [Waist](#Waist)
+  * [Leg](#Leg)
+  * [Charm](#Charm)
+<!-- toc -->
+
+### Helmet
 | Order | Part ID | Part Name | Armor ID | Armor Name                        | Transmog ID | Defense | Model Path(Male)      | Model Path(Female)    |
 |-------|---------|-----------|----------|-----------------------------------|-------------|---------|-----------------------|-----------------------|
 | 0     | 0       | Helmet    | 2        | Leather Headgear                  | 1           | 2       | pl/m_equip/pl001_0000 | pl/f_equip/pl001_0000 |
@@ -329,6 +340,11 @@
 | 203   | 0       | Helmet    | 234      | Shadow Shades<ICON ALPHA>         | 224         | 46      | pl/m_equip/pl062_0000 | pl/f_equip/pl062_0000 |
 | 204   | 0       | Helmet    | 235      | Invalid Message                   | 225         | 46      | pl/m_equip/pl065_0000 | pl/f_equip/pl065_0000 |
 | 205   | 0       | Helmet    | 236      | Wiggler Head<ICON ALPHA>          | 226         | 46      | pl/m_equip/pl064_0000 | pl/f_equip/pl064_0000 |
+
+### Body
+
+| Order | Part ID | Part Name | Armor ID | Armor Name                        | Transmog ID | Defense | Model Path(Male)      | Model Path(Female)    |
+|-------|---------|-----------|----------|-----------------------------------|-------------|---------|-----------------------|-----------------------|
 | 206   | 1       | Body      | 2        | Leather Mail                      | 1           | 2       | pl/m_equip/pl001_0000 | pl/f_equip/pl001_0000 |
 | 207   | 1       | Body      | 15       | Chainmail Vest                    | 15          | 2       | pl/m_equip/pl014_0000 | pl/f_equip/pl014_0000 |
 | 208   | 1       | Body      | 1        | Hunter's Mail                     | 2           | 6       | pl/m_equip/pl002_0000 | pl/f_equip/pl002_0000 |
@@ -513,6 +529,11 @@
 | 387   | 1       | Body      | 230      | Invalid Message                   | 220         | 64      | pl/m_equip/pl071_0000 | pl/f_equip/pl071_0000 |
 | 388   | 1       | Body      | 231      | Invalid Message                   | 221         | 70      | pl/m_equip/pl051_0000 | pl/f_equip/pl051_0000 |
 | 389   | 1       | Body      | 232      | Invalid Message                   | 222         | 70      | pl/m_equip/pl051_0010 | pl/f_equip/pl051_0010 |
+
+### Arm
+
+| Order | Part ID | Part Name | Armor ID | Armor Name                        | Transmog ID | Defense | Model Path(Male)      | Model Path(Female)    |
+|-------|---------|-----------|----------|-----------------------------------|-------------|---------|-----------------------|-----------------------|
 | 390   | 2       | Arm       | 2        | Leather Gloves                    | 1           | 2       | pl/m_equip/pl001_0000 | pl/f_equip/pl001_0000 |
 | 391   | 2       | Arm       | 15       | Chainmail Gloves                  | 15          | 2       | pl/m_equip/pl014_0000 | pl/f_equip/pl014_0000 |
 | 392   | 2       | Arm       | 1        | Hunter's Vambraces                | 2           | 6       | pl/m_equip/pl002_0000 | pl/f_equip/pl002_0000 |
@@ -698,6 +719,11 @@
 | 572   | 2       | Arm       | 230      | Invalid Message                   | 220         | 64      | pl/m_equip/pl071_0000 | pl/f_equip/pl071_0000 |
 | 573   | 2       | Arm       | 231      | Invalid Message                   | 221         | 70      | pl/m_equip/pl051_0000 | pl/f_equip/pl051_0000 |
 | 574   | 2       | Arm       | 232      | Invalid Message                   | 222         | 70      | pl/m_equip/pl051_0010 | pl/f_equip/pl051_0010 |
+
+### Waist
+
+| Order | Part ID | Part Name | Armor ID | Armor Name                        | Transmog ID | Defense | Model Path(Male)      | Model Path(Female)    |
+|-------|---------|-----------|----------|-----------------------------------|-------------|---------|-----------------------|-----------------------|
 | 575   | 3       | Waist     | 2        | Leather Belt                      | 1           | 2       | pl/m_equip/pl001_0000 | pl/f_equip/pl001_0000 |
 | 576   | 3       | Waist     | 15       | Chainmail Belt                    | 15          | 2       | pl/m_equip/pl014_0000 | pl/f_equip/pl014_0000 |
 | 577   | 3       | Waist     | 1        | Hunter's Coil                     | 2           | 6       | pl/m_equip/pl002_0000 | pl/f_equip/pl002_0000 |
@@ -880,6 +906,11 @@
 | 754   | 3       | Waist     | 232      | Invalid Message                   | 220         | 64      | pl/m_equip/pl071_0000 | pl/f_equip/pl071_0000 |
 | 755   | 3       | Waist     | 233      | Invalid Message                   | 221         | 70      | pl/m_equip/pl051_0000 | pl/f_equip/pl051_0000 |
 | 756   | 3       | Waist     | 234      | Invalid Message                   | 222         | 70      | pl/m_equip/pl051_0010 | pl/f_equip/pl051_0010 |
+
+### Leg
+
+| Order | Part ID | Part Name | Armor ID | Armor Name                        | Transmog ID | Defense | Model Path(Male)      | Model Path(Female)    |
+|-------|---------|-----------|----------|-----------------------------------|-------------|---------|-----------------------|-----------------------|
 | 757   | 4       | Leg       | 2        | Leather Trousers                  | 1           | 2       | pl/m_equip/pl001_0000 | pl/f_equip/pl001_0000 |
 | 758   | 4       | Leg       | 15       | Chainmail Trousers                | 15          | 2       | pl/m_equip/pl014_0000 | pl/f_equip/pl014_0000 |
 | 759   | 4       | Leg       | 1        | Hunter's Greaves                  | 2           | 6       | pl/m_equip/pl002_0000 | pl/f_equip/pl002_0000 |
@@ -1065,6 +1096,11 @@
 | 939   | 4       | Leg       | 230      | Invalid Message                   | 220         | 64      | pl/m_equip/pl071_0000 | pl/f_equip/pl071_0000 |
 | 940   | 4       | Leg       | 231      | Invalid Message                   | 221         | 70      | pl/m_equip/pl051_0000 | pl/f_equip/pl051_0000 |
 | 941   | 4       | Leg       | 232      | Invalid Message                   | 222         | 70      | pl/m_equip/pl051_0010 | pl/f_equip/pl051_0010 |
+
+### Charm
+
+| Order | Part ID | Part Name | Armor ID | Armor Name                        |
+|-------|---------|-----------|----------|-----------------------------------|
 | 942  | 5 | Charm | 203 | Fair Wind Charm          |
 | 943  | 5 | Charm | 204 | Blessing Charm           |
 | 944  | 5 | Charm | 205 | Frontrunner Charm        |
