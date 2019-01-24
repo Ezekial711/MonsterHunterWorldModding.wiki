@@ -14,6 +14,7 @@
 | 6                | 1     | Stamina Use Reduced (L)                                                    |
 | 6                | 2     | Stamina Use Reduction Extended                                             |
 | 7                | 1     | Wind Pressure Negated                                                      |
+| 7                | 2     | Wind Pressure Negation Extended                                            |
 | 8                | 1     | All Wind Pressure Negated                                                  |
 | 8                | 2     | All Wind Pressure Negation Extended                                        |
 | 9                | 1     | Defense Up (S)                                                             |
@@ -38,6 +39,7 @@
 | 22               | 1     | Envir. Damage Negated                                                      |
 | 22               | 2     | Envir. Damage Negation Extended                                            |
 | 23               | 1     | Earplugs (S)                                                               |
+| 23               | 2     | Earplugs (S) Extended                                                      |
 | 24               | 1     | Earplugs (L)                                                               |
 | 24               | 2     | Earplugs (L) Extended                                                      |
 | 25               | 1     | Stun Negated                                                               |
@@ -66,6 +68,7 @@
 | 39               | 1     | Sonic Waves                                                                |
 | 40               | 1     | All Melody Effects Extended                                                |
 | 41               | 1     | Knockbacks Negated                                                         |
+| 41               | 2     | Knockback Negation Extended                                                |
 | 42               | 1     | Attack and Defense Up (S)(Attack and Defense Up (S))                       |
 | 42               | 2     | Attack Up (L) / Defense Up (L)                                             |
 | 43               | 1     | Affinity Up and Health Rec. (S)(Affinity Up (S) / Health Rec. (S))         |
@@ -81,6 +84,3 @@
 | 48               | 1     | Earplugs (S) / Wind Pressure Negated(Earplugs (S) / Wind Pressure Negated) |
 | 48               | 2     | Earplugs (S) / Wind Pressure Negation Extended                             |
 | 49               | 1     | Health Recovery (M)                                                        |
-| 23               | 2     | Earplugs (S) Extended                                                      |
-| 7                | 2     | Wind Pressure Negation Extended                                            |
-| 41               | 2     | Knockback Negation Extended   
