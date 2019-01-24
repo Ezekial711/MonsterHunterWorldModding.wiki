@@ -20,6 +20,7 @@
   * [Quest IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quest-IDs)
   * [Canteen Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Canteen-Skill-IDs)
   * [Deliveries IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Deliveries-IDs)
+  * [Mission IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mission-IDs)
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
   * [How To Open DDS Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Open-DDS-Files)
