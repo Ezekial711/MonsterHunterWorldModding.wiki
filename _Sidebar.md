@@ -10,6 +10,7 @@
   * [Monster IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
   * [NPC IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NPC-IDs)
   * [Palico Equipment IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Palico-Equipment-IDs)
+  * [Palico Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Palico-Weapon-IDs)
   * [Stage IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
   * [Specialized Tools IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Specialized-Tools-ID)
