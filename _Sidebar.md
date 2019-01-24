@@ -13,7 +13,7 @@
   * [Palico Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Palico-Weapon-IDs)
   * [Stage IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
-  * [Specialized Tools IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Specialized-Tools-ID)
+  * [Specialized Tools IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Specialized-Tools-IDs)
   * [Melody Effect IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Melody-Effect-IDs)
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
