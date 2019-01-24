@@ -1,0 +1,172 @@
+# Skill IDs
+| Skill ID | Inner Code             | Skill Name             |
+|----------|------------------------|------------------------|
+| 0        | NONE_SKILL             | Invalid Message        |
+| 1        | POISON_RESIST_SKILL    | Poison Resistance      |
+| 2        | PARALYSIS_RESIST_SKILL | Paralysis Resistance   |
+| 3        | SLEEP_RESIST_SKILL     | Sleep Resistance       |
+| 4        | STUN_RESIST_SKILL      | Stun Resistance        |
+| 5        | DARUMA_RESIST_SKILL    | Muck Resistance        |
+| 6        | BOMB_RES_SKILL         | Blast Resistance       |
+| 7        | SCAR_RES_SKILL         | Bleeding Resistance    |
+| 8        | DEFDOWN_RESIST_SKILL   | Iron Skin              |
+| 9        | ATTDOWN_RESIST_SKILL   | Res Down Protection    |
+| 10       | ANTIVIRUS_SKILL        | Invalid Message        |
+| 11       | EARPLUG_SKILL          | Earplugs               |
+| 12       | HUUATU_SKILL           | Windproof              |
+| 13       | EATHQUAKE_RESIST_SKILL | Tremor Resistance      |
+| 14       | UNKO_SKILL             | Dungmaster             |
+| 15       | HEAT_RESIST_SKILL      | Invalid Message        |
+| 16       | MIASMA_ADASKILL        | Effluvial Expert       |
+| 17       | ADASKILL               | Heat Guard             |
+| 18       | COLD_RESIST_SKILL      | Invalid Message        |
+| 19       | ATK_SKILL              | Attack Boost           |
+| 20       | DEF_SKILL              | Defense Boost          |
+| 21       | VIT_SKILL              | Health Boost           |
+| 22       | HEEL_SKILL             | Recovery Up            |
+| 23       | HEEL_SPEED_SKILL       | Recovery Speed         |
+| 24       | FIRE_RESIST_SKILL      | Fire Resistance        |
+| 25       | WATER_RESIST_SKILL     | Water Resistance       |
+| 26       | ICE_RESIST_SKILL       | Ice Resistance         |
+| 27       | THUNDER_RESIST_SKILL   | Thunder Resistance     |
+| 28       | DRAGON_RESIST_SKILL    | Dragon Resistance      |
+| 29       | ATT_RESIST_SKILL       | Blight Resistance      |
+| 30       | FIRE_ATK_SKILL         | Fire Attack            |
+| 31       | WATER_ATK_SKILL        | Water Attack           |
+| 32       | ICE_ATK_SKILL          | Ice Attack             |
+| 33       | THUNDER_ATK_SKILL      | Thunder Attack         |
+| 34       | DRAGON_ATK_SKILL       | Dragon Attack          |
+| 35       | POISON_ATK_SKILL       | Poison Attack          |
+| 36       | PARALYSIS_ATK_SKILL    | Paralysis Attack       |
+| 37       | SLEEP_ATK_SKILL        | Sleep Attack           |
+| 38       | BLAST_ATK_SKILL        | Blast Attack           |
+| 39       | NORMAL_UP_SKILL        | Normal Shots           |
+| 40       | PIERCE_UP_SKILL        | Piercing Shots         |
+| 41       | SPREAD_UP_SKILL        | Spread/Power Shots     |
+| 42       | ADD_POISONBIN_SKILL    | Poison Functionality   |
+| 43       | ADD_PARALYSISBIN_SKILL | Para Functionality     |
+| 44       | ADD_SLEEPBIN_SKILL     | Sleep Functionality    |
+| 45       | ADD_STRONGBIN_SKILL    | Power Functionality    |
+| 46       | ADD_BOMBBIN_SKILL      | Blast Functionality    |
+| 47       | AWAKE_SKILL            | Free Elem/Ammo Up      |
+| 48       | CRI_SKILL              | Critical Eye           |
+| 49       | SUPER_CRI_SKILL        | Critical Boost         |
+| 50       | WEAK_ATK_SKILL         | Weakness Exploit       |
+| 51       | LINK_ATK_SKILL         | Repeat Offender        |
+| 52       | CONCENTRATION_SKILL    | Focus                  |
+| 53       | KEEP_SKILL             | Power Prolonger        |
+| 54       | TAKUMI_SKILL           | Handicraft             |
+| 55       | BATTO_WAZA_SKILL       | Critical Draw          |
+| 56       | CRUSH_SKILL            | Partbreaker            |
+| 57       | KO_SKILL               | Slugger                |
+| 58       | STAMINA_DMG_SKILL      | Stamina Thief          |
+| 59       | NORI_SKILL             | Master Mounter         |
+| 60       | HIEN_SKILL             | Airborne               |
+| 61       | POWER_AWAKE_SKILL      | Latent Power           |
+| 62       | CHALLENGER_SKILL       | Agitator               |
+| 63       | FULL_CHARGE_SKILL      | Peak Performance       |
+| 64       | KAZIBA_SKILL           | Heroics                |
+| 65       | HUKUTU_SKILL           | Fortify                |
+| 66       | SAKAURAMI_SKILL        | Resentment             |
+| 67       | KATSU_SKILL            | Resuscitate            |
+| 68       | HUE_SKILL              | Horn Maestro           |
+| 69       | LOAD_UP_SKILL          | Capacity Boost         |
+| 70       | EXBULLET_UP_SKILL      | Special Ammo Boost     |
+| 71       | CANNON_SKILL           | Artillery              |
+| 72       | GUNNER_SKILL           | Heavy Artillery        |
+| 73       | RUNNER_SKILL           | Marathon Runner        |
+| 74       | GYM_SKILL              | Constitution           |
+| 75       | JUMP_SKILL             | Leap of Faith          |
+| 76       | STAMINA_SPEED_SKILL    | Stamina Surge          |
+| 77       | HUNGER_SKILL           | Hunger Resistance      |
+| 78       | AVOID_UP_SKILL         | Evade Window           |
+| 79       | AVOID_DISTANCE_SKILL   | Evade Extender         |
+| 80       | GUARD_UP_SKILL         | Guard                  |
+| 81       | NOUTOU_SPEED_SKILL     | Quick Sheath           |
+| 82       | WIDE_SKILL             | Wide-Range             |
+| 83       | _ITEM_UP_SKILL         | Item Prolonger         |
+| 84       | MANZOK_SKILL           | Free Meal              |
+| 85       | HAYAGUI_SKILL          | Speed Eating           |
+| 86       | TOISI_SPEED_SKILL      | Speed Sharpening       |
+| 87       | WANA_SPEED_SKILL       | Invalid Message        |
+| 88       | BOMBER_SKILL           | Bombardier             |
+| 89       | MEAT_LOVER_SKILL       | Invalid Message        |
+| 90       | KINOKO_LOVER_SKILL     | Mushroomancer          |
+| 91       | FISHING_SKILL          | Master Fisher          |
+| 92       | STEAK_SKILL            | BBQ Master             |
+| 93       | TRANSPORTER_SKILL      | Pro Transporter        |
+| 94       | SAISYU_SKILL           | Master Gatherer        |
+| 95       | HONEY_HUNTER_SKILL     | Honey Hunter           |
+| 96       | HAGI_IRON_SKILL        | Carving Pro            |
+| 97       | BREATH_SKILL           | Divine Blessing        |
+| 98       | OTOMO_LEADER_SKILL     | Palico Rally           |
+| 99       | BOTANY_SKILL           | Botanist               |
+| 100      | GEOLOGY_SKILL          | Geologist              |
+| 101      | KONSHIN_SKILL          | Maximum Might          |
+| 102      | SLING_B_PLUS_SKILL     | Slinger Capacity       |
+| 103      | MIUSINAI_SKILL         | Stealth                |
+| 104      | NOKEZORI_SKILL         | Flinch Free            |
+| 105      | GUIDE_LONG_SKILL       | Scoutfly Range Up      |
+| 106      | SYAGAMI_SPEED_SKILL    | Speed Crawler          |
+| 107      | JUMP_DISTANCE_SKILL    | Jump Master            |
+| 108      | HEEL_SMOKE_SKILL       | Sporepuff Expert       |
+| 109      | NAGAGUTU_SKILL         | Aquatic Expert         |
+| 110      | FISH_LOVER_SKILL       | Afishionado            |
+| 111      | CLIMBER_SKILL          | Cliffhanger            |
+| 112      | FLASH_UP_SKILL         | Blindsider             |
+| 113      | TAILWIND_SKILL         | Invalid Message        |
+| 114      | LAB_SKILL              | Scholar                |
+| 115      | MUSIHAGI_SKILL         | Entomologist           |
+| 116      | MIST_RESIST_SKILL      | Effluvia Resistance    |
+| 117      | SMELL_SKILL            | Scenthound             |
+| 118      | RARE_POP_HIT_SKILL     | Forager's Luck         |
+| 119      | RARE_POP_LOCATE_SKILL  | Detector               |
+| 120      | MONOMOTI_SKILL         | Tool Specialist        |
+| 121      | TOSSHIN_UP_SKILL       | Invalid Message        |
+| 122      | SLIDING_UP_SKILL       | Affinity Sliding       |
+| 123      | DRASEAL_UP_SKILL       | Elderseal Boost        |
+| 124      | 4SOKU_SKILL            | Intimidator            |
+| 125      | NEWZYUURYU_1_SKILL     | Anjanath Power         |
+| 126      | NEWMAIN_SKILL          | Nergigante Hunger      |
+| 127      | DRAGONZOMBIE_SKILL     | Vaal Hazak Vitality    |
+| 128      | REUSU_SKILL            | Rathalos Power         |
+| 129      | DIABROS_SKILL          | Diablos Power          |
+| 130      | KIRIN_SKILL            | Kirin Blessing         |
+| 131      | REIA_ASHU_SKILL        | Pink Rathian Mastery   |
+| 132      | NEWZYUURYU_S_SKILL     | Anjanath Will          |
+| 133      | NEWMAIN_S_SKILL        | Invalid Message        |
+| 134      | DRAGONZOMBIE_S_SKILL   | Invalid Message        |
+| 135      | REUSU_S_SKILL          | Rathalos Mastery       |
+| 136      | DIABROS_S_SKILL        | Diablos Mastery        |
+| 137      | KIRIN_S_SKILL          | Kirin Favor            |
+| 138      | GANKIN_SKILL           | Uragaan Protection     |
+| 139      | VOLGANOS_SKILL         | Invalid Message        |
+| 140      | REUSU_ASHU_SKILL       | Invalid Message        |
+| 141      | DIABROS_ASHU_SKILL     | Invalid Message        |
+| 142      | NEWARASHI_SKILL        | Bazelgeuse Protection  |
+| 143      | TEO_SKILL              | Teostra Technique      |
+| 144      | KUSHA_SKILL            | Kushala Daora Flight   |
+| 145      | MUKURO_SKILL           | Xeno'jiiva Divinity    |
+| 146      | ZAIHO_SKILL            | Invalid Message        |
+| 147      | KAZANRYU_SKILL         | Zorah Magdaros Mastery |
+| 148      | PROTECT_SKILL          | Hero's Protection      |
+| 149      | GUILDX_SKILL           | Guild Guidance         |
+| 150      | SEEKER_SKILL           | Commission Guidance    |
+| 151      | FUFYO_SKILL            | Legiana Blessing       |
+| 152      | FUFYO_S_SKILL          | Legiana Favor          |
+| 153      | ZANSO_SKILL            | Odogaron Power         |
+| 154      | ZANSO_S_SKILL          | Odogaron Mastery       |
+| 155      | ARROW_CHARGE2_SKILL    | Bow Charge Plus        |
+| 156      | SHINGAN2_SKILL         | Mind's Eye/Ballistics  |
+| 157      | EXGUARD2_SKILL         | Guard Up               |
+| 158      | GOJIN2_SKILL           | Protective Polish      |
+| 159      | BLANK_UP2_SKILL        | Non-elemental Boost    |
+| 160      | NANA_01_SKILL          | Guts                   |
+| 161      | NANA_02_SKILL          | Hasten Recovery        |
+| 162      | NANA_03_SKILL          | Razor Sharp/Spare Shot |
+| 163      | NANA_S_SKILL           | Lunastra Favor         |
+| 164      | FF_S_SKILL             | Soul of the Dragoon    |
+| 165      | MAMM1_SKILL            | Critical Element       |
+| 166      | MAMM2_SKILL            | Critical Status        |
+| 167      | WITCHER_SKILL          | Unavailable            |
+| 168      | ANNIVERSARY_SKILL      | Astera Blessing        |
