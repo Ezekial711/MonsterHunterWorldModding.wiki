@@ -1,5 +1,7 @@
 ## List of Armors  
 
+- [Armor IDs and Model Path Sheet](https://docs.google.com/spreadsheets/d/1SHmcVcNOJ-W83thLySfOBgOWthNLdGfgHPzRIM3FVBg/edit?usp=sharing)
+
 **pl = player armor folder**
 
 | Armor ID | Armor Name | Chunk Number |
