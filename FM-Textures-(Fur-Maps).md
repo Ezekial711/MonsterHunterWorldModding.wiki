@@ -1,1 +1,3 @@
-Applies fur to locations. Can give glass textures depending on what you do
+Codes for fur maps. The blue channel determines intensity of the fur effect, red and green determine the directions and application of light on the section. Under extreme material parameters (mrl3) it becomes glass.
+
+It's important to note that the fur effect is not exactly equivalent to length, it's the intensity of the transformations the game applies to the diffuse when fur is applied. In most cases it can be conflated with length however.
