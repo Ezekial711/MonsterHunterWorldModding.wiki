@@ -49,3 +49,5 @@
 | 45               | Felyne Parting Gift  | Restores health to allies in the area upon fainting.                                       |
 | 46               | Felyne Researcher    | Unlock investigations more easily during expeditions.                                      |
 | 47               | Felyne Weathercat    | Foul weather occurs more often during a quest.                                             |
+
+*Credit to Jodo*
