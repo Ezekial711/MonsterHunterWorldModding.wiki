@@ -22,3 +22,5 @@
 | ASkill020 | 19           | Affinity Booster       |
 | ASkill021 | 20           | Bandit Mantle          |
 | ASkill022 | 21           | Assassin's Hood Mantle |
+
+*Credit to Jodo*
