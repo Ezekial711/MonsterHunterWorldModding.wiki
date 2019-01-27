@@ -51,3 +51,6 @@
 | 47       | Hunters United Forever          | Complete 100 quests via multiplayer.                                   |
 | 48       | Spreading the Word              | Collect over 50 Guild Cards.                                           |
 | 49       | Established Hunter              | Reach hunter rank 100.                                                 |
+
+
+*Credit to Jodo*
