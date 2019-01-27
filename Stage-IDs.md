@@ -1,3 +1,5 @@
+The ID used for Custom Quests etc. is just the hexadecimal representation of the st**NNN** part i.e. Wildspire Waste would equal 0x66.
+
 StageID | Stage Name / Area
 |------|-----------------------------------|
 st100 | Ancient Forest Incomplete
@@ -7,16 +9,16 @@ st103 | Rotten Vale
 st104 | Coral HIghlands
 st105 | Elder Recess
 st106 | Great Ravine
-st107 | Great Ravine (Story Map)
+st107 | Great Ravine (Story Map to Coral Highlands)
 st200 | _Infinity of Nothing_
 st201 | Special Arena
 st202 | Arena (Challenge)
 st301 | Astera
-st302 | GatheringHub
-st303 | Training Camp
-st400 | Ancient Forest (Crash???)
-st401 | Ancient Forest (UnderWater)
-st403 | Zorah Map
+st302 | Gathering Hub
+st303 | Research Base
+st400 | Crashes game
+st401 | Ancient Forest (Flooded / Intro)
+st403 | Everstream
 st405 | Confluence of Fates
 st406 | Ancient Forest (Tutorial)
 st407 | _Infinity of Nothing_
