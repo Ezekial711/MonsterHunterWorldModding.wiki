@@ -76,3 +76,5 @@
 | 70  | Felyne Jack-o'-Lantern<ICON ALPHA>   | otomo/wp/ot_we042 |
 | 71  | Felyne Snowcat Bell<ICON ALPHA>      | otomo/wp/ot_we043 |
 | 72  | Felyne Star Mic Stand<ICON ALPHA>    | otomo/wp/ot_we044 |
+
+*Credit to Jodo*
