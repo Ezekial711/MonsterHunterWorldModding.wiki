@@ -6,7 +6,7 @@ st100 | Ancient Forest Incomplete
 st101 | Ancient Forest
 st102 | Wildspire Waste
 st103 | Rotten Vale
-st104 | Coral HIghlands
+st104 | Coral Highlands
 st105 | Elder Recess
 st106 | Great Ravine
 st107 | Great Ravine (Story Map to Coral Highlands)
@@ -16,7 +16,7 @@ st202 | Arena (Challenge)
 st301 | Astera
 st302 | Gathering Hub
 st303 | Research Base
-st400 | Crashes game
+st400 | _Crashes game_
 st401 | Ancient Forest (Flooded / Intro)
 st403 | Everstream
 st405 | Confluence of Fates
