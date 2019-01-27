@@ -185,3 +185,5 @@
 | 50906    | He Taketh It with His Eyes           | Slay the Behemoth             |
 | 50991    | A Visitor from Eorzea                | Slay the Behemoth             |
 | 50992    | None                                 | Hunt                          |
+
+*Credit to Jodo*
