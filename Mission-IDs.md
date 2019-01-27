@@ -137,3 +137,6 @@
 | 132        | Research Help: Phantom Bird                | Capture endemic life known as the phantom bird.                                      |
 | 133        | Rebuild the Ancient Forest Camp            | Secure the campsite.                                                                 |
 | 134        | Invalid Message                            | Invalid Message                                                                      |
+
+
+*Credit to Jodo*
