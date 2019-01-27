@@ -29,7 +29,7 @@
   * [Understanding Alpha Channels](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Understanding-Alpha-Channels)
   * [Exporting Textures with Transparency](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Exporting-Textures-with-Alpha-(Transparency))
   * [How To Achieve Glass Texture](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Achieve-Glass-Texture)
-  * [Working around the mip map loading bug](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Working-around-the-mip-map-loading-bug)
+  * [Working Around the Mip Map Loading Bug](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Working-around-the-mip-map-loading-bug)
 
 ### Specific Texture Tutorials:
   * [BML (BM) Textures (Bit Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
