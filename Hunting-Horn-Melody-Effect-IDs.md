@@ -84,3 +84,5 @@
 | 48               | 1     | Earplugs (S) / Wind Pressure Negated(Earplugs (S) / Wind Pressure Negated) |
 | 48               | 2     | Earplugs (S) / Wind Pressure Negation Extended                             |
 | 49               | 1     | Health Recovery (M)                                                        |
+
+*Credit to Jodo*
