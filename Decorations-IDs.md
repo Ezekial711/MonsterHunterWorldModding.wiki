@@ -101,7 +101,7 @@
 | 89            | 838     | 5      | Crisis Jewel 1          |
 | 91            | 842     | 5      | Maintenance Jewel 1     |
 
-## Rarity possibilities
+## Popup rates
 ### Feystone
 | Feystone Type       | rare5 | rare6 | rare7 | rare8 |
 |---------------------|-------|-------|-------|-------|
