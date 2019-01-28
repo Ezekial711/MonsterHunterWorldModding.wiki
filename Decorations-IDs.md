@@ -102,7 +102,7 @@
 | 91            | 842     | 5      | Maintenance Jewel 1     |
 
 ## Popup rates
-### Feystone
+### Feystones
 | Feystone Type       | rare5 | rare6 | rare7 | rare8 |
 |---------------------|-------|-------|-------|-------|
 | Mysterious Feystone | 85%   | 15%   | 0%    | 0%    |
