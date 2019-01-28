@@ -4,7 +4,7 @@
   * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
   * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
 # File IDs:
-  * [Accessory IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-IDs)
+  * [Accessory and Specialized Tool IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-and-Specialized-Tool-IDs)
   * [Armor IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
   * [Endemic Critter IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Endemic-Critter-IDs)
   * [Monster IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
@@ -14,9 +14,7 @@
   * [Stage IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
   * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
-  * [Specialized Tools IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Specialized-Tools-IDs)
   * [Quest IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quest-IDs)
-  * [Canteen Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Canteen-Skill-IDs)
   * [Deliveries IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Deliveries-IDs)
   * [Mission IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mission-IDs)
   * [Medal IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Medal-IDs)
