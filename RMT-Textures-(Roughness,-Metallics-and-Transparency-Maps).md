@@ -1,12 +1,28 @@
 RMT files stand for Roughness, Metallicness and Transparency (Subsurface Scattering or SSS) mapping.
 
+This is an RMT file for MHW:
+
+![](https://media.discordapp.net/attachments/521438182311460879/539428669182181396/unknown.png?width=843&height=579)
+
 Each channel corresponds to one of the properties.
 
-Red correpsonds to SSS. The lower the value the more SSS will apply to the painted area. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
+**Red correpsonds to SSS.** This is an example of a MHW SSS texture:
 
-Green corresponds to metallicness, this aplies a dark highly reflective tint to the area. The higher the value the more it's darkened and the more it will reflect.
+![](https://media.discordapp.net/attachments/521438182311460879/539429007100477480/unknown.png?width=798&height=580)
 
-Blue corresponds to roughness. I haven't found any file making major use of it.
+ The lower the value the more SSS will apply to the painted area. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
+
+**Green corresponds to metallicness.** This is an example of a MHW metallicness texture:
+
+![](https://media.discordapp.net/attachments/521438182311460879/539429630474453003/unknown.png?width=818&height=580)
+
+This applies a dark highly reflective tint to the area. The higher the value the more it's darkened and the more it will reflect.
+
+**Blue corresponds to roughness.** This is an example of a MHW roughness texture:
+
+![](https://media.discordapp.net/attachments/521438182311460879/539430015515885578/unknown.png?width=825&height=580)
+
+This is rarely used by MHW much, which is what gives it some of its style. Adds roughness to the model, typically very subtle. 
 
 On top of the mapping the way the mappings are applied (SSS radius and green darkness tinting) are also controlled by the mrl3. Different mrl3 have this values in different locations within the material's float array.
 
