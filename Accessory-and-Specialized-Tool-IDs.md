@@ -2,7 +2,7 @@
 
 **Accessory = Accessory folder**
 
-Basic Accessories
+#Basic Accessories
 
 | ID        | Accessory     | Chunk number  |
 | ------------ |--------------------| -----------------|
@@ -33,7 +33,7 @@ acc024 | Dante Gun | Chunk4
 acc025 | Shuriken | Chunk0
 acc026 | Dante Gun | Chunk4
 
-Otomo/Palico Accessories
+#Otomo/Palico Accessories
 
 | ID        | Accessory     | Chunk number  |
 | ------------ |--------------------| -----------------|
@@ -58,7 +58,30 @@ ot_acc017 | Bone Boomerang??? | Chunk0
 ot_acc018 | Horn??? | Chunk0
 ot_acc019 |  | Chunk0
 
+# Specialized Tools IDs
 
-	
+| Code      | In Memory ID | Name                   |
+|-----------|--------------|------------------------|
+| ASkill001 | 0            | Ghillie Mantle         |
+| ASkill002 | 1            | Temporal Mantle        |
+| ASkill003 | 2            | Health Booster         |
+| ASkill004 | 3            | Rocksteady Mantle      |
+| ASkill005 | 4            | Challenger Mantle      |
+| ASkill006 | 5            | Vitality Mantle        |
+| ASkill007 | 6            | Fireproof Mantle       |
+| ASkill008 | 7            | Waterproof Mantle      |
+| ASkill009 | 8            | Iceproof Mantle        |
+| ASkill010 | 9            | Thunderproof Mantle    |
+| ASkill011 | 10           | Dragonproof Mantle     |
+| ASkill012 | 11           | Cleanser Booster       |
+| ASkill015 | 14           | Glider Mantle          |
+| ASkill016 | 15           | Evasion Mantle         |
+| ASkill017 | 16           | Impact Mantle          |
+| ASkill018 | 17           | Apothecary Mantle      |
+| ASkill019 | 18           | Immunity Mantle        |
+| ASkill020 | 19           | Affinity Booster       |
+| ASkill021 | 20           | Bandit Mantle          |
+| ASkill022 | 21           | Assassin's Hood Mantle |
 
-_Credit to Deported and Ezekial_
+
+_Credit to Deported, Jodo and Ezekial_
