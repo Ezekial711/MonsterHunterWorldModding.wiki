@@ -1,4 +1,4 @@
-Located in otomo/equip
+# General Names
 
 ID | Equipment Set
 |-------|---------|
@@ -47,7 +47,8 @@ ot042 | Ghost
 ot043 | Snow
 ot044 | Gala
 
-## Detailed Information
+# Detailed Information On Armors
+
 | Part ID  | Part Name  | Equipment ID | Equipment Name                     | Model Path        |
 |----------|------------|--------------|------------------------------------|-------------------|
 | 0        | Helmet     | 1            | Felyne Leather Cap                 | otomo/equip/ot001 |
