@@ -1,6 +1,6 @@
 This is a standard Bitmap texture, also denoted as BML:
 
-![Bow007_BML](https://media.discordapp.net/attachments/521438182311460879/537693012948680713/unknown.png?width=400&height=240)
+![Bow007_BML](https://media.discordapp.net/attachments/521438182311460879/537693012948680713/unknown.png)
 
 _Most_ models have this, and is what you’ll be editing most of the time.
 
