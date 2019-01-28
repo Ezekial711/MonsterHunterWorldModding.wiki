@@ -791,4 +791,4 @@ op_two012 | Magda Potestas I/II | Zorah Magdaros |   Chunk0 |
 | ot_we102  | Felyne Forest Arrow                  | chunk0 |
 
 
-_Credit to 6M6D6, ZephyAlurus and Ezekial_ 
+_Credit to 6M6D6, ZephyAlurus, Jodo and Ezekial_ 
