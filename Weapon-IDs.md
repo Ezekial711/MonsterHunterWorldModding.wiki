@@ -14,6 +14,7 @@
   * [Dual Blades](#dual-blades)
   * [Long Sword](#long-sword)
   * [Great Sword](#great-sword)
+  * [Palico Weapons](#palico-weapons)
 <!-- toc -->
 
 * [Weapon ID and Model Path Sheet](https://docs.google.com/spreadsheets/d/1deWVNE0_Lvm6uk7_xft--K3IAeZG1LKNXbZMBoITXVY/edit?usp=sharing)
@@ -709,8 +710,8 @@ op_two009 | Lava Blaze I/II | Lavasioth |   Chunk0 |
 op_two010 | Xeno Maliq | Xeno'jiiva |   Chunk0 |
 op_two012 | Magda Potestas I/II | Zorah Magdaros |   Chunk0 |
 
-
-### Palico Weapon IDs
+### Palico Weapons
+![](https://media.discordapp.net/attachments/521438182311460879/539468307674169374/cefe0820eba246927c6b3e18a4ff79c436b92d28_palico.jpg?width=960&height=459)
 **Palico Weapon Folder = otomo/wp/**
 
 | ID  | Name                                 | Chunk       |
