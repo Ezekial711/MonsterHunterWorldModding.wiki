@@ -22,6 +22,7 @@
   * [Deliveries IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Deliveries-IDs)
   * [Mission IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mission-IDs)
   * [Medal IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Medal-IDs)
+  * [Decorations IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Decorations-IDs)
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
   * [How To Open DDS Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Open-DDS-Files)
