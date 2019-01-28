@@ -2,7 +2,7 @@
 
 **Accessory = Accessory folder**
 
-#Basic Accessories
+# Basic Accessories
 
 | ID        | Accessory     | Chunk number  |
 | ------------ |--------------------| -----------------|
@@ -33,7 +33,7 @@ acc024 | Dante Gun | Chunk4
 acc025 | Shuriken | Chunk0
 acc026 | Dante Gun | Chunk4
 
-#Otomo/Palico Accessories
+# Otomo/Palico Accessories
 
 | ID        | Accessory     | Chunk number  |
 | ------------ |--------------------| -----------------|
