@@ -17,6 +17,8 @@ When you are done, you will need to reverse the process and put the .dds into th
 
 ## Editing with Photoshop
 
+Notice that if any alpha pixel has been shown in your layers, the dds editing tools may not save your extra alpha channel correctly. Remember to preview the alpha channel of your texture before saving if the texture needs alpha channel.
+
 ## Editing with GIMP
 
 ### DDS plugin with GIMP
