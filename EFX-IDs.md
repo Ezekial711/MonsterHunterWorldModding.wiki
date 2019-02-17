@@ -25,7 +25,7 @@ wp01/wp01_0XX.efx
 |99| general attack special effects|
 
 ### Dual Blades
-wp2/wp02_0XX.efx
+wp02/wp02_0XX.efx
 
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
@@ -36,7 +36,7 @@ wp2/wp02_0XX.efx
 |99| General effects file|
 
 ### Longsword
-wp3/wp03_0XX.efx
+wp03/wp03_0XX.efx
 
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
@@ -107,7 +107,7 @@ I tested it in the driving range, so there is no defense test.
 wp07/wp07_XXX.efx
 
 | Animation ID | Animation Name |
-| ------------- | ------------------- ||
+| ------------- | ------------------- |
 |000| Dragon Gun Charger Effect|
 |001| Dragon Attack Special Effects|
 |002| Accumulating gunpowder accumulator effect|
@@ -145,7 +145,6 @@ wp08/wp08_XXX.efx
 
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
-|The number of XXX and the corresponding effect are here|
 |000| The deformation of the axe and the sword and the general shape of the sword (the sniper axe of the bottle)|
 |001| Property liberation sniper special effects (sniper axe with strong bottle)|
 |002| Property liberation 斩 explosion special effects (sniper axe for strong bottle)|
