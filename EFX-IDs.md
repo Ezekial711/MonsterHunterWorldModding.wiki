@@ -1,6 +1,7 @@
 Translated by Aragaki from a chinese forum, original author unknown.
 
 Bow Effect  wp11/wp11_XXX.efx
+
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
 |000 | Charge Control Lv1 |
