@@ -15,6 +15,20 @@ wp00/wp00_XXX.efx.
 |008 | Really strive to cut the first special effect|
 |190 | Special effects of cutting down and lifting up|
 
+### Wyvern Ignition
+vfx -> efx ->wp_TU -> two -> two010.efx
+Thanks to Moonklu for the research.
+
+| Animation ID | Animation Name |
+| ------------- | ------------------- |
+|two010_000 | second and third charge effect|
+|two010_001 | first charge effect|
+|two010_002 | second charge effect|
+|two010_003 | final charge effect|
+|two010_004 | first charge attack effect|
+|two010_005 | second charge attack effect|
+|two010_006 | final charge attack effect (but not the True charge slash)|
+
 ### Sword and Shield
 wp01/wp01_0XX.efx
 
