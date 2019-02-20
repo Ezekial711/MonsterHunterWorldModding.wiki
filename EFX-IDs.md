@@ -17,6 +17,7 @@ wp00/wp00_XXX.efx.
 
 ### Wyvern Ignition
 vfx -> efx ->wp_TU -> two -> two010.efx 
+ 
 Thanks to Moonklu for the research.
 
 | Animation ID | Animation Name |
