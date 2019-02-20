@@ -16,7 +16,7 @@ wp00/wp00_XXX.efx.
 |190 | Special effects of cutting down and lifting up|
 
 ### Wyvern Ignition
-vfx -> efx ->wp_TU -> two -> two010.efx
+vfx -> efx ->wp_TU -> two -> two010.efx 
 Thanks to Moonklu for the research.
 
 | Animation ID | Animation Name |
