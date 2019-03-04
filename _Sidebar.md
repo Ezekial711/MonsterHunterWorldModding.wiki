@@ -40,7 +40,7 @@
   * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)
   * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)
 
-#NPC editing
+# NPC editing
   * [Notes on Editing npc_basic.nbsc, Gen Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-Editing-npc_basic.nbsc,-Gen-Files)
   * [How to Make an NPC Skin Material Support Skin Color Customization](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-an-NPC-Skin-Material-Support-Skin-Color-Customization)
   * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
