@@ -40,7 +40,7 @@
   * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)
   * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)
 
-# NPC editing
+# NPC Editing:
   * [Notes on Editing npc_basic.nbsc, Gen Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-Editing-npc_basic.nbsc,-Gen-Files)
   * [How to Make an NPC Skin Material Support Skin Color Customization](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-an-NPC-Skin-Material-Support-Skin-Color-Customization)
   * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
@@ -55,6 +55,7 @@
   * [Exporting Textures with Transparency](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Exporting-Textures-with-Alpha-(Transparency))
   * [How To Achieve Glass Texture](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Achieve-Glass-Texture)
   * [Working Around the Mip Map Loading Bug](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Working-around-the-mip-map-loading-bug)
+  * [[external link] Extracting a UV Layout](https://blender.stackexchange.com/questions/16384/extracting-a-uv-layout)
 
 ### Specific Texture Tutorials:
   * [BML (BM) Textures (Bit Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
