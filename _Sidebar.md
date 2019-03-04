@@ -1,8 +1,14 @@
 # [Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
+
 # General Tutorials:
   * [Quick Questions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Questions)
   * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
   * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
+
+# Audio Tutorials:
+  * [[external page] wwiseutil Audio Tool Download](https://github.com/hpxro7/wwiseutil/releases/tag/1.1)
+  * [[external page] wwiseutil Audio Tool Tutorial](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
+
 # File IDs:
   * [Accessory and Specialized Tool IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-and-Specialized-Tool-IDs)
   * [Armor IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
@@ -19,6 +25,26 @@
   * [Stage IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
 
+# Model Tutorials:
+  * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
+  * [How To Fix UVs Sharing a Seam](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams)
+  * [How To Separate Mesh Parts in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Separate-Mesh-Parts-in-Blender)
+  * [Rotating, Moving and Resizing in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Rotating,-Moving-and-Resizing-in-Blender)
+  * [Editing LOD in a Mod3 File Through Hex Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-LOD-In-a-Mod3-File-Through-Hex-Editing)
+  * [How to Split a Single Mesh Outfit into Player Equippable Parts](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Split-a-Single-Mesh-Outfit-into-Player-Equippable-Parts)
+  * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
+
+# MRL3 Tutorials:
+  * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
+  * [Transferring MRL3 Files Between Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Transferring-MRL3-Between-Models)
+  * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)
+  * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)
+
+#NPC editing
+  * [Notes on Editing npc_basic.nbsc, Gen Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-Editing-npc_basic.nbsc,-Gen-Files)
+  * [How to Make an NPC Skin Material Support Skin Color Customization](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-an-NPC-Skin-Material-Support-Skin-Color-Customization)
+  * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
+  * [How to Fix NPC Models Causing Crashes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-NPC-Models-Causing-Crashes)
 
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
@@ -38,26 +64,7 @@
   * [RMT Textures (Roughness, Metallics and Transparency Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metallics-and-Transparency-Maps))
   * [XM Textures (Specular Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/XM-Textures-(Specular-Maps))
 
-# Model Tutorials:
-  * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
-  * [How To Fix UVs Sharing a Seam](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams)
-  * [How To Separate Mesh Parts in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Separate-Mesh-Parts-in-Blender)
-  * [Rotating, Moving and Resizing in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Rotating,-Moving-and-Resizing-in-Blender)
-  * [Editing LOD in a Mod3 File Through Hex Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-LOD-In-a-Mod3-File-Through-Hex-Editing)
-  * [How to Split a Single Mesh Outfit into Player Equippable Parts](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Split-a-Single-Mesh-Outfit-into-Player-Equippable-Parts)
-  * [How to Fix NPC Models Causing Crashes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-NPC-Models-Causing-Crashes)
-  * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
-# MRL3 Tutorials:
-  * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
-  * [Transferring MRL3 Files Between Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Transferring-MRL3-Between-Models)
-  * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)
-  * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)
-  * [How to Make an NPC Skin Material Support Skin Color Customization](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-an-NPC-Skin-Material-Support-Skin-Color-Customization)
-# Audio Tutorials:
-  * [[external page] wwiseutil Audio Tool Download](https://github.com/hpxro7/wwiseutil/releases/tag/1.1)
-  * [[external page] wwiseutil Audio Tool Tutorial](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
 # Miscellaneous Tutorials:
   * [Monster Hunter World Save Editor Tutorial](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Hunter-World-Save-Editor)
   * [Making Copies of a Save Slot](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-Copies-of-a-Save-Slot-(Copying-1-to-2))
   * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
-  * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
