@@ -1,5 +1,5 @@
 ### This is a wiki maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK)
-
+If you wish to become a contributor contact Ezekial#9225
 
 
 
