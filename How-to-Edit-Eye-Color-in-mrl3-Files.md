@@ -1,4 +1,4 @@
-idlehands88 gave information on which floats control eye color. If you look below for the identified floats,you can use the [MHW Research templates](https://github.com/TheCrazyT/MHW-Research) to change them easily.
+If you look below for the identified floats,you can use the [MHW Research templates](https://github.com/TheCrazyT/MHW-Research) to change them easily.
 
  
 
@@ -26,3 +26,5 @@ ALPHA (white underline):
 The second byte seems to greatly affect the intensity. 3E seems to be the general default. 3F makes the colors much more intense.
 Higher values (eg. 4F) tend to affect the surrounding colors, ie. eyewhites start changing color as well.
 "
+
+_Idlehands88 and UberGrainy_
