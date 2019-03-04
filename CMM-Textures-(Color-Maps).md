@@ -1,5 +1,18 @@
 CMM stands for Color Map, I like to describe it as "Everything not traditional to game textures" so weight glows controlled by different statuses, custom coloring on armor, glowing during specific points, etc.
 
+About customizable skin color:
+I may be wrong, but this is my current theory/understanding.
+1. CMM defines what parts of a texture are customizable. Usually red or green. This is usually for equipment.
+2. Skin texture usually refers to a default skin texture. In the case of NPC clothing, sometimes the skin is drawn onto the clothes texture.
+3. But even in the case of NPC textures having both clothing and skin, the skin is assigned its own material.
+4. The game decides which color is customizable on a piece of equipment. I suspect this is defined in common/equip_scolor.esvc
+5. In the model mrl3, skin materials may have some kind of shader switch that tells the game they are a Player or NPC skin material.
+
+The game may be looking for both a specific material header name, and the shader switch.
+NPC skin shader has entries in the 100mb shader files. But player skin shader does not seem to.
+Until mrl3 structure is understood, I don't think I can resolve the skin issue.
+
+
 ## On armor
 
 This is a CMM Texture for armor:
