@@ -7,6 +7,7 @@
   * [Accessory and Specialized Tool IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-and-Specialized-Tool-IDs)
   * [Armor IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
   * [Decorations IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Decorations-IDs)
+  * [EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-IDs)
   * [Endemic Critter IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Endemic-Critter-IDs)
   * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
   * [Medal IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Medal-IDs)
@@ -17,7 +18,7 @@
   * [Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skill-IDs)
   * [Stage IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
-  * [EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-IDs)
+
 
 # Texture Tutorials:
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
