@@ -32,7 +32,15 @@
   * [Rotating, Moving and Resizing in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Rotating,-Moving-and-Resizing-in-Blender)
   * [Editing LOD in a Mod3 File Through Hex Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-LOD-In-a-Mod3-File-Through-Hex-Editing)
   * [How to Split a Single Mesh Outfit into Player Equippable Parts](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Split-a-Single-Mesh-Outfit-into-Player-Equippable-Parts)
-  * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
+  * [[external page] How to Make All Polygons Into Triangles (Required for MHW models)](https://blender.stackexchange.com/questions/19253/how-to-make-all-polygons-into-triangles)
+  * [[external page] How to Convert Triangles Back Into Quads](https://blender.stackexchange.com/questions/5538/how-do-i-convert-a-triangle-mesh-to-a-quads-one)
+  * [[external page] How to Change The View-port clipping Parameters For Large Models](https://blender.stackexchange.com/questions/4946/where-can-the-viewport-clipping-parameters-be-changed)
+  * [[external page] How to Set Origin to Vertex in Edit Mode](https://blender.stackexchange.com/questions/20918/set-origin-to-vertex-in-edit-mode)
+  * [[external page] Shortcut to repeat the last operation in Blender](https://blender.stackexchange.com/questions/21078/is-there-a-shortcut-to-repeat-the-last-operation-in-blender)
+  * [[external page] Transferring Rig Weights From One Mesh To Another](https://blender.stackexchange.com/questions/44759/transferring-rig-weights-from-one-mesh-to-another-in-blender-2-76)
+  * [[external page] How to Copy Paint Weights From One Object to Another](https://blender.stackexchange.com/questions/45823/how-to-exact-copy-paint-weights-from-one-object-to-another)
+  * [[external page] How to Remove All Zero-Weight Vertex Groups](https://blender.stackexchange.com/questions/16517/how-to-quickly-remove-all-zero-weight-vertex-groups)
+  * [[external page] How to Weight Paint Against Current Pose](https://blender.stackexchange.com/questions/121780/weight-paint-against-current-pose)
 
 # MRL3 Tutorials:
   * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
@@ -55,7 +63,7 @@
   * [Exporting Textures with Transparency](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Exporting-Textures-with-Alpha-(Transparency))
   * [How To Achieve Glass Texture](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Achieve-Glass-Texture)
   * [Working Around the Mip Map Loading Bug](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Working-around-the-mip-map-loading-bug)
-  * [[external link] Extracting a UV Layout](https://blender.stackexchange.com/questions/16384/extracting-a-uv-layout)
+  * [[external page] Extracting a UV Layout](https://blender.stackexchange.com/questions/16384/extracting-a-uv-layout)
 
 ### Specific Texture Tutorials:
   * [BML (BM) Textures (Bit Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
@@ -70,3 +78,5 @@
   * [Monster Hunter World Save Editor Tutorial](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Hunter-World-Save-Editor)
   * [Making Copies of a Save Slot](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-Copies-of-a-Save-Slot-(Copying-1-to-2))
   * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
+  * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
+  * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
