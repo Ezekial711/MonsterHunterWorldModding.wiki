@@ -13,3 +13,5 @@ If you did it correctly, you should now be able to load your character appearanc
 If you did it wrong, MHW will eternally load the character creation, or not update character appearance when selecting that preset.
 
 You can also replace NPC .CMP files with these. In other words, you can effectively customize NPC faces using this method.
+
+_UberGrainy_
