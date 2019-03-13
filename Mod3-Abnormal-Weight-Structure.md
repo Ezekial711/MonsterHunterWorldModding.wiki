@@ -2,6 +2,7 @@
 Within the mod3 each meshpart has a different blocktype which determines the binary structure of the vertices. In Monster Hunter World in particular there are 14 vertex buffer types. For the most part the Vertex Buffer Name is descriptive enough of the properties the type has on top of of the usual geometry header.
 
 **Vertex Types**
+
 | Blocktype Hash | Vertex Buffer Name | Weight Type |
 | ------------- | ----------------- | ------------------- |
 |a756f2f9|IANonSkin1UV|None|
@@ -20,6 +21,7 @@ Within the mod3 each meshpart has a different blocktype which determines the bin
 |b8e69244|IASkin8wt2UVColor|3x10bit Weights + 4x8bit Weights + ComplementWeight|
 
 **Component Types**
+
 | Property | C Type |
 | ------------- | ----------------- |
 |Geometry||
