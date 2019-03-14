@@ -48,4 +48,4 @@ For each weight there's a corresponding bone id. A vertex can have repeated bone
 
 The astute reader might notice that there's 2 "unused" bits on the 3x10bit Weights. Of the game's 5002 models, 2 models have non-null bits on this 2 bits: a Xeno'Jiiva model that's not the monster's model but a stage asset and Zorah Magadaros Carapace which corresponds to map geometry.
 
-This "split" structure of weights means that importing it to a 3d modelling program (and exporting) result in loss of data unless "non-traditional" structures are used for the import/export process.
+This "split" structure of weights means that importing it to a 3d modelling program (and exporting) results in loss of data unless "non-traditional" structures are used for the import/export process.
