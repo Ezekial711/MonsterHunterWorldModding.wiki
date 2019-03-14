@@ -39,9 +39,9 @@ When present components occur in the order listed here.
 |Extra||
 |Colour|ubyte[4]|
 
-##Weight Abnormalities
+## Weight Abnormalities
 
-###Weight Pseudo Structure
+### Weight Pseudo Structure
 While the weight is stored as a UInt32 according to the shader, the underlying structure is more complex. 3x10bit Weights are 3 10bit unsigned values that have to be normalized by dividing by 2^9-1. 4x8bit Weights are 4 8bit unsigned values that have to be normalized by dividing by 2^7-1. The "remaining" weight for n=4 and n=8 is 1-sum(weight[i] for i in [0,n-1)). This "weight" can be negative.  
   
 For each weight there's a corresponding bone id. A vertex can have repeated bone ids. In this cases it appears that the way animations operate is by adding them up but this is not confirmed through reverse engineering of code but simply model experimentation. Additionally negative weights animate as such and are used by some of the game models.
