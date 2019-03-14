@@ -1,3 +1,7 @@
+This section is the product of research by CrazyT, AsteriskAmpersand, Ubergrainy and Jodo. 
+* The 010 templates for the mod3 format can be found on [CrazyT Research Repo](https://github.com/TheCrazyT/MHW-Research). 
+* The python mod3 class can be found AsteriskAmpersand's Mod3 Importer Repo (WIP).
+
 ## Vertex Structure
 Within the mod3 each meshpart has a different blocktype which determines the binary structure of the vertices. In Monster Hunter World in particular there are 14 vertex buffer types. For the most part the Vertex Buffer Name is descriptive enough of the properties the type has on top of of the usual geometry header.
 
