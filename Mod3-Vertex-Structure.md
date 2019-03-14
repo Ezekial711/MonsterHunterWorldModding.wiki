@@ -21,6 +21,7 @@ Within the mod3 each meshpart has a different blocktype which determines the bin
 |b8e69244|IASkin8wt2UVColor|3x10bit Weights + 4x8bit Weights + ComplementWeight|
 
 **Component Types**
+When present components occur in the order listed here.
 
 | Property | C Type |
 | ------------- | ----------------- |
@@ -28,9 +29,23 @@ Within the mod3 each meshpart has a different blocktype which determines the bin
 |Position|float[3]|
 |Normal|byte[4]|
 |Tangent|byte[4]|
-|UVs|halffloat[2]|
+|UV|halffloat[2]|
 |Weights||
 |3x10bitWeights|UInt32|
 |4x8bitWeights|UInt32|
+|BoneIDs||
+|BoneIDs(4 Weight)|UByte[4]|
+|BoneIDs(8 Weight)|UByte[8]|
 |Extra||
 |Colour|ubyte[4]|
+
+##Weight Abnormalities
+
+###Weight Pseudo Structure
+While the weight is stored as a UInt32 according to the shader, the underlying structure is more complex. 3x10bit Weights are 3 10bit unsigned values that have to be normalized by dividing by 2^9-1. 4x8bit Weights are 4 8bit unsigned values that have to be normalized by dividing by 2^7-1. The "remaining" weight for n=4 and n=8 is 1-sum(weight[i] for i in [0,n-1)). This "weight" can be negative.  
+  
+For each weight there's a corresponding bone id. A vertex can have repeated bone ids. In this cases it appears that the way animations operate is by adding them up but this is not confirmed through reverse engineering of code but simply model experimentation. Additionally negative weights animate as such and are used by some of the game models.
+
+The astute reader might notice that there's 2 "unused" bits on the 3x10bit Weights. Of the game's 5002 models, 2 models have non-null bits on this 2 bits: a Xeno'Jiiva model that's not the monster's model but a stage asset and Zorah Magadaros Carapace which corresponds to map geometry.
+
+This "split" structure of weights means that importing it to a 3d modelling program (and exporting) result in loss of data unless "non-traditional" structures are used for the import/export process.
