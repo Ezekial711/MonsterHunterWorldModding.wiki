@@ -80,3 +80,6 @@
   * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
   * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
   * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
+
+# Mod3 Files Documentation:
+  * [Mod3 Vertex Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Abnormal-Weight-Structure/_edit)
