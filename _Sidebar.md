@@ -82,4 +82,4 @@
   * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
 
 # Mod3 Files Documentation:
-  * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Abnormal-Weight-Structure/_edit)
+  * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Structure-Notes)
