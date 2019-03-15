@@ -2,10 +2,10 @@
 
 ### Explanations
 
-**Clear scene before import**
+**Clear scene before import**  
 Removes all objects and scene properties from the scene. While it's recommended to use the blender's New command, this will also work. Specially useful if calling the importer from a script.
 
-**Only import high LOD parts**
+**Only import high LOD parts**  
 Filters the mesh list to only those with LOD equal to 1 or 65535. For meshes exported with CrazyT's plugin it's recommended to leave this setting on as the file exported has abnormalities in meshparts that are not explicitly exported. 
 
 <details><summary>A more complete technical explanation</summary>
@@ -17,7 +17,7 @@ This can be avoided by leaving "Import only Highest LOD parts" checked, as the i
 </p>
 </details>
 
-**Import File Header**
+**Import File Header**  
 Import's the files header's to the blender scene. This includes a fair amount of unknown properties but is not necessary for correct functioning. 
 
 <details><summary>A more complete technical explanation</summary>
