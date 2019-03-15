@@ -11,13 +11,39 @@
 
 # Import Settings
 
-## Recommended Settings  
+## Recommended Settings and Suggestions 
 The default settings are designed to be ideal for most situations. There are however specific workflows that might simplify work or produce better fidelity of results. In most cases you shouldn't need to change the defaults outside of providing a chunk path for texture loading.
 
 ### Editing a mesh to remove parts or perform minor destructive edits  
-| Clear scene | Only high LOD | Import Header | Import Skelleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+Preserving split weights is only recommended when no new vertices are added and only destructive, repositioning or rescaling edits are performed.
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
 | -- | -- | -- | -- | -- | -- | -- | -- |
 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+
+### Expanding an Skeleton with another model with different swag bones  
+Import the model whose skeleton you wish to extend.
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+
+Then import the model whose skeleton you wish to borrow parts from.
+
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| ✗ | ✗ | ✗| ✓ | ✗ | ✗ | ✗ | ✗ |
+
+Enter edit mode on the second skeleton. Use P to unparent the bones you want to borrow, select the target armature and press Control+J to merge the bones into the armature. Set the parenting as needed.
+
+###   Transfer meshpart custom properties
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| ✗ | ✗ | ✗| ✗ | ✓ | ✓ | ✗ | ✗ |
+
+
+Import 
+
+### Editing a mesh to remove parts or perform minor destructive edits  
+
 
 ## Detailed Description
 
@@ -55,7 +81,7 @@ While the unknown meshpart properties are also written to the scene's properties
 </p>
 </details>
 
-### Import Skelleton  
+### Import Skeleton  
 Imports the armature and embeds the respective L and A Matrices to each bone. Bone position comes from the armature section, unlike the CrazyT importer which uses the Matrices. Bone hierarchy is set based on bone parent, not on bone children field.
 
 Additionally it imports Bone's Mod3 properties to each bone, this includes it's Bone Map function. Bone Map function determines what animations are applied to a bone.
@@ -63,8 +89,8 @@ Additionally it imports Bone's Mod3 properties to each bone, this includes it's 
 <details><summary>A more complete technical explanation</summary>
 <p>
 
-  * AMatrix - Suspected to be related to the pose of the meshes (skelleton is in rest pose while meshes are not). Relevant for animations.
-  * LMatrix - It appears to be possible to generate it entirely from the AMatrix and the skelleton. Fourth column is just the bone's position.
+  * AMatrix - Suspected to be related to the pose of the meshes (skeleton is in rest pose while meshes are not). Relevant for animations.
+  * LMatrix - It appears to be possible to generate it entirely from the AMatrix and the skeleton. Fourth column is just the bone's position.
   * IK - Determines whether a bone is an IK bone. IK bones are 0 length bones. Because blender can't have 0 length bones they are set to size of float epsilon. This means that when exporting this bone will be set back to length 0 again.
   * boneFunction - Determines how the bone will animate.
   * Child - Contrary to it's name it's not quite the id of the bone's animation child or anything similar.
