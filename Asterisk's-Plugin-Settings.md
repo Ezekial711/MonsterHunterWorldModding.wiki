@@ -2,12 +2,11 @@
   * [Detailed Description](#detailed-description)
     * [Clear scene before import](#clear-scene-before-import)
     * [Import File Header](#Import-File-Header)
-    * [Import Skelleton](#clear-scene-before-import)
-    * [Import Meshparts](#clear-scene-before-import)
-    * [Import Unknown Mesh Properties](#clear-scene-before-import)
-    * [Import Textures](#clear-scene-before-import)
-    * [Preserve Split Weights](#clear-scene-before-import)
-
+    * [Import Skelleton](#Import-Skelleton)
+    * [Import Meshparts](#Import-Meshparts)
+    * [Import Unknown Mesh Properties](#Import-Unknown-Mesh-Properties)
+    * [Import Textures](#Import-Textures)
+    * [Preserve Split Weights](#Preserve-Split-Weights)
 <!-- toc -->
 
 # Import Settings
