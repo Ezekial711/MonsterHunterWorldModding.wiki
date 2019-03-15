@@ -23,7 +23,6 @@ Import's the files header's to the blender scene. This includes a fair amount of
 <details><summary>A more complete technical explanation</summary>
 <p>
 The properties imported are:  
-
   * vertexIds - Unknown what it is. It's above and below vertex, edge and face counts constantly. It's not related to tristrips or anything that would make sense.
   * groupCount - The group count. As the group properties can be nulled with no consequence, only the count is kept to generate the section of the correct size but with no data.
   * boneMapCount - Not actually the boneMapCount. Might be an identifier for the BoneMapFunctions.
