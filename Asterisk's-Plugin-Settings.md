@@ -1,4 +1,5 @@
 - [Import Settings](#import-settings)
+  * [Recommended Settings and Suggestions](#Recommended-Settings-and-Suggestions)
   * [Detailed Description](#detailed-description)
     * [Clear scene before import](#clear-scene-before-import)
     * [Import File Header](#Import-File-Header)
@@ -42,11 +43,6 @@ Enter edit mode on the second skeleton. Use P to unparent the bones you want to 
 | ✗ | ✗ | ✗| ✗ | ✓ | ✓ | ✗ | ✗ |
 
 Delete all of the vertices in the meshpart whose properties you wish to transfer. Select the target mesh in object mode and shift select the meshpart with properties and merge with Control+J.
-
-Import 
-
-### Editing a mesh to remove parts or perform minor destructive edits  
-
 
 ## Detailed Description
 
