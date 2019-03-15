@@ -1,3 +1,8 @@
+- [Import Settings](#import-settings)
+  * [Detailed Description](#detailed-description)
+  ** [Clear scene before import](#clear-scene-before-import)
+<!-- toc -->
+
 # Import Settings
 
 ## Detailed Description
