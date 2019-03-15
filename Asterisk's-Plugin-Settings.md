@@ -15,7 +15,7 @@
 The default settings are designed to be ideal for most situations. There are however specific workflows that might simplify work or produce better fidelity of results. In most cases you shouldn't need to change the defaults outside of providing a chunk path for texture loading.
 
 ### Editing a mesh to remove parts or perform minor destructive edits  
-| Clear scene before import | Only import high LOD parts | Import File Header | Import Skelleton | Import Meshparts  | Import Unknown Mesh Properties | Import Textures |  Preserve Split Weights  
+| Clear scene | Only high LOD | Import Header | Import Skelleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
 | -- | -- | -- | -- | -- | -- | -- | -- |
 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
