@@ -1,11 +1,11 @@
-## Import Settings
+# Import Settings
 
-### Detailed Description
+## Detailed Description
 
-**Clear scene before import**  
+### Clear scene before import
 Removes all objects and scene properties from the scene. While it's recommended to use the blender's New command, this will also work. Specially useful if calling the importer from a script.
 
-**Only import high LOD parts**  
+### Only import high LOD parts
 Filters the mesh list to only those with LOD equal to 1 or 65535. For meshes exported with CrazyT's plugin it's recommended to leave this setting on as the file exported has abnormalities in meshparts that are not explicitly exported. 
 
 <details><summary>A more complete technical explanation</summary>
@@ -17,7 +17,7 @@ This can be avoided by leaving "Import only Highest LOD parts" checked, as the i
 </p>
 </details>
 
-**Import File Header**  
+### Import File Header  
 Import's the files header's to the blender scene. This includes a fair amount of unknown properties but is not necessary for correct functioning. 
 
 <details><summary>A more complete technical explanation</summary>
@@ -36,7 +36,7 @@ While the unknown meshpart properties are also written to the scene's properties
 </p>
 </details>
 
-**Import Skelleton**  
+### Import Skelleton  
 Imports the armature and embeds the respective L and A Matrices to each bone. Bone position comes from the armature section, unlike the CrazyT importer which uses the Matrices. Bone hierarchy is set based on bone parent, not on bone children field.
 
 Additionally it imports Bone's Mod3 properties to each bone, this includes it's Bone Map function. Bone Map function determines what animations are applied to a bone.
@@ -53,7 +53,7 @@ Additionally it imports Bone's Mod3 properties to each bone, this includes it's 
 </p>
 </details>
 
-**Import Meshparts**  
+### Import Meshparts  
 Imports meshparts and embeds their headers as properties.
 <details><summary>A more complete technical explanation</summary>
 <p>
@@ -70,10 +70,10 @@ Imports meshparts and embeds their headers as properties.
 </p>
 </details>
 
-**Import Unknown Mesh Properties**
+### Import Unknown Mesh Properties
 Imports a section of values of yet unknown purpose that are linked to the meshparts.
 
-**Import Textures**
+### Import Textures
 Imports textures for meshparts if an mrl3 file is in the same directory as the mod3 and also named just like the imported mod3. It assigns each mesh the albedo entry corresponding to the meshpart's material within the mrl3. The importer will first search through the folder path hierarchy on the texture path option and then look for the files on the current directory.
 
 <details><summary>A more complete technical explanation</summary>
@@ -84,6 +84,6 @@ If the file is already in PNG format it loads that. Otherwise it looks for a DDS
 </p>
 </details>
 
-**Preserve Split Weights**  
+### Preserve Split Weights  
 When a vertex has repeated weights it creates a new vertex group for the repetitions. Additionally negative weights are kept as their own vertex groups.
 </details>
