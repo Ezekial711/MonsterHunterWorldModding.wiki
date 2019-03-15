@@ -1,6 +1,6 @@
 ## Import Settings
 
-### Explanations
+### Detailed Description
 
 **Clear scene before import**  
 Removes all objects and scene properties from the scene. While it's recommended to use the blender's New command, this will also work. Specially useful if calling the importer from a script.
@@ -35,3 +35,52 @@ While the unknown meshpart properties are also written to the scene's properties
 </p>
 </details>
 
+**Import Skelleton**  
+Imports the armature and embeds the respective L and A Matrices to each bone. Bone position comes from the armature section, unlike the CrazyT importer which uses the Matrices. Bone hierarchy is set based on bone parent, not on bone children field.
+
+Additionally it imports Bone's Mod3 properties to each bone, this includes it's Bone Map function. Bone Map function determines what animations are applied to a bone.
+
+<details><summary>A more complete technical explanation</summary>
+<p>
+* AMatrix - Suspected to be related to the pose of the meshes (skelleton is in rest pose while meshes are not). Relevant for animations.
+* LMatrix - It appears to be possible to generate it entirely from the AMatrix and the skelleton. Fourth column is just the bone's position.
+* IK - Determines whether a bone is an IK bone. IK bones are 0 length bones. Because blender can't have 0 length bones they are set to size of float epsilon. This means that when exporting this bone will be set back to length 0 again.
+* boneFunction - Determines how the bone will animate.
+* Child - Contrary to it's name it's not quite the id of the bone's animation child or anything similar.
+* unkn2 - Unknown value
+</p>
+</details>
+
+**Import Meshparts**  
+Imports meshparts and embeds their headers as properties.
+<details><summary>A more complete technical explanation</summary>
+<p>
+* blockLabel - The explicit blocktype the mesh uses. It can be changed to any other blocktype or deleted. The exporter has settings for recalculating the blockLabel if necessary and is recommended for most user exports.
+* boneremapid - Unknown what it does.
+* lod - Level of detail. Determines at what distances the mesh is visible.
+* material - The material's name. If a material is not on the header the exporter will add it automatically.
+* unkn - Unknown value.
+* unkn2 - Unknown value.
+* unkn3 - Unknown value.
+* unkn9 - Unknown list of values.
+* visibleCondition - Determines if a meshpart is visible depending on the object's condition. For example for weapons 1 corresponds to visible only when drawn and 2 to visible only when sheathed. 0 universally means always visible.
+</p>
+</details>
+
+**Import Unknown Mesh Properties**
+Imports a section of values of yet unknown purpose that are linked to the meshparts.
+
+**Import Textures**
+Imports textures for meshparts if an mrl3 file is in the same directory as the mod3 and also named just like the imported mod3. It assigns each mesh the albedo entry corresponding to the meshpart's material within the mrl3. The importer will first search through the folder path hierarchy on the texture path option and then look for the files on the current directory.
+
+<details><summary>A more complete technical explanation</summary>
+<p>
+The mrl3 will return a relative path to the root of the chunk. The texture path should be the root of the chunk such that when concatenated with the mrl3 path it leads to the .tex files.
+
+If the file is already in PNG format it loads that. Otherwise it looks for a DDS and converts it to PNG. Otherwise the importer will convert the TEX to DDS and the DDS to PNG to be able to load them into blender.
+</p>
+</details>
+
+**Preserve Split Weights**  
+When a vertex has repeated weights it creates a new vertex group for the repetitions. Additionally negative weights are kept as their own vertex groups.
+</details>
