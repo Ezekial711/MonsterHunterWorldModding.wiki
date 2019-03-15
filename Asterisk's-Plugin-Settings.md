@@ -23,13 +23,13 @@ Import's the files header's to the blender scene. This includes a fair amount of
 <details><summary>A more complete technical explanation</summary>
 <p>
 The properties imported are:  
-* vertexIds - Unknown what it is. It's above and below vertex, edge and face counts constantly. It's not related to tristrips or anything that would make sense.
-* groupCount - The group count. As the group properties can be nulled with no consequence, only the count is kept to generate the section of the correct size but with no data.
-* boneMapCount - Not actually the boneMapCount. Might be an identifier for the BoneMapFunctions.
-* unkn1 - A float property block. Suspected to be related to LOD transition thresholds.
-* unkn2 - A byte property block.
-* materialNames - The list of material names. While each mesh stores their material name (instead of index), meshes without a material will default to the first material of the list. If there are none they will use the first material in any of the meshparts present. If no meshpart has a material and there is no materialNames the importer will refuse to export.
-* trailingData - Data at the end of the mod3. Unknown what it does.
+  * vertexIds - Unknown what it is. It's above and below vertex, edge and face counts constantly. It's not related to tristrips or anything that would make sense.
+  * groupCount - The group count. As the group properties can be nulled with no consequence, only the count is kept to generate the section of the correct size but with no data.
+  * boneMapCount - Not actually the boneMapCount. Might be an identifier for the BoneMapFunctions.
+  * unkn1 - A float property block. Suspected to be related to LOD transition thresholds.
+  * unkn2 - A byte property block.
+  * materialNames - The list of material names. While each mesh stores their material name (instead of index), meshes without a material will default to the first material of the list. If there are none they will use the first material in any of the meshparts present. If no meshpart has a material and there is no materialNames the importer will refuse to export.
+  * trailingData - Data at the end of the mod3. Unknown what it does.
 
 While the unknown meshpart properties are also written to the scene's properties this are not part of this option but handled by it's own checkbox.
 </p>
@@ -42,12 +42,12 @@ Additionally it imports Bone's Mod3 properties to each bone, this includes it's 
 
 <details><summary>A more complete technical explanation</summary>
 <p>
-* AMatrix - Suspected to be related to the pose of the meshes (skelleton is in rest pose while meshes are not). Relevant for animations.
-* LMatrix - It appears to be possible to generate it entirely from the AMatrix and the skelleton. Fourth column is just the bone's position.
-* IK - Determines whether a bone is an IK bone. IK bones are 0 length bones. Because blender can't have 0 length bones they are set to size of float epsilon. This means that when exporting this bone will be set back to length 0 again.
-* boneFunction - Determines how the bone will animate.
-* Child - Contrary to it's name it's not quite the id of the bone's animation child or anything similar.
-* unkn2 - Unknown value
+  * AMatrix - Suspected to be related to the pose of the meshes (skelleton is in rest pose while meshes are not). Relevant for animations.
+  * LMatrix - It appears to be possible to generate it entirely from the AMatrix and the skelleton. Fourth column is just the bone's position.
+  * IK - Determines whether a bone is an IK bone. IK bones are 0 length bones. Because blender can't have 0 length bones they are set to size of float epsilon. This means that when exporting this bone will be set back to length 0 again.
+  * boneFunction - Determines how the bone will animate.
+  * Child - Contrary to it's name it's not quite the id of the bone's animation child or anything similar.
+  * unkn2 - Unknown value
 </p>
 </details>
 
@@ -55,15 +55,15 @@ Additionally it imports Bone's Mod3 properties to each bone, this includes it's 
 Imports meshparts and embeds their headers as properties.
 <details><summary>A more complete technical explanation</summary>
 <p>
-* blockLabel - The explicit blocktype the mesh uses. It can be changed to any other blocktype or deleted. The exporter has settings for recalculating the blockLabel if necessary and is recommended for most user exports.
-* boneremapid - Unknown what it does.
-* lod - Level of detail. Determines at what distances the mesh is visible.
-* material - The material's name. If a material is not on the header the exporter will add it automatically.
-* unkn - Unknown value.
-* unkn2 - Unknown value.
-* unkn3 - Unknown value.
-* unkn9 - Unknown list of values.
-* visibleCondition - Determines if a meshpart is visible depending on the object's condition. For example for weapons 1 corresponds to visible only when drawn and 2 to visible only when sheathed. 0 universally means always visible.
+  * blockLabel - The explicit blocktype the mesh uses. It can be changed to any other blocktype or deleted. The exporter has settings for recalculating the blockLabel if necessary and is recommended for most user exports.
+  * boneremapid - Unknown what it does.
+  * lod - Level of detail. Determines at what distances the mesh is visible.
+  * material - The material's name. If a material is not on the header the exporter will add it automatically.
+  * unkn - Unknown value.
+  * unkn2 - Unknown value.
+  * unkn3 - Unknown value.
+  * unkn9 - Unknown list of values.
+  * visibleCondition - Determines if a meshpart is visible depending on the object's condition. For example for weapons 1 corresponds to visible only when drawn and 2 to visible only when sheathed. 0 universally means always visible.
 </p>
 </details>
 
