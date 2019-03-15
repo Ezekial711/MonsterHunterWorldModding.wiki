@@ -1,5 +1,5 @@
 - [Import Settings](#import-settings)
-  * [Recommended Settings and Suggestions](#Recommended-Settings-and-Suggestions)
+  * [Recommended Settings and Suggestions](#Recommended-Settings-and-Suggestions)  
     *[Editing a mesh to remove parts or perform minor destructive edits](#Editing-a-mesh-to-remove-parts-or-perform-minor-destructive-edits)   
     *[Expanding an Skeleton with another model with different swag bones ](#Expanding-an-Skeleton-with-another-model-with-different-swag-bones)   
     *[Transfer meshpart custom properties](#Transfer-meshpart-custom-properties)  
