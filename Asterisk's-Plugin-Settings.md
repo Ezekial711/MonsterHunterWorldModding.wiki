@@ -16,12 +16,14 @@ The default settings are designed to be ideal for most situations. There are how
 
 ### Editing a mesh to remove parts or perform minor destructive edits  
 Preserving split weights is only recommended when no new vertices are added and only destructive, repositioning or rescaling edits are performed.
+
 | Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
 | -- | -- | -- | -- | -- | -- | -- | -- |
 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 ### Expanding an Skeleton with another model with different swag bones  
 Import the model whose skeleton you wish to extend.
+
 | Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
 | -- | -- | -- | -- | -- | -- | -- | -- |
 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
@@ -39,6 +41,7 @@ Enter edit mode on the second skeleton. Use P to unparent the bones you want to 
 | -- | -- | -- | -- | -- | -- | -- | -- |
 | ✗ | ✗ | ✗| ✗ | ✓ | ✓ | ✗ | ✗ |
 
+Delete all of the vertices in the meshpart whose properties you wish to transfer. Select the target mesh in object mode and shift select the meshpart with properties and merge with Control+J.
 
 Import 
 
