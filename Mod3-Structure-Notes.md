@@ -1,4 +1,4 @@
-This section is the product of research by CrazyT, AsteriskAmpersand, Ubergrainy and Jodo. 
+This section is the product of research by CrazyT, AsteriskAmpersand, PredatorCZ, Ubergrainy and Jodo. 
 * The 010 templates for the mod3 format can be found on [CrazyT Research Repo](https://github.com/TheCrazyT/MHW-Research). 
 * The python mod3 class can be found AsteriskAmpersand's Mod3 Importer Repo (WIP).  
 
