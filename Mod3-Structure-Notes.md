@@ -80,6 +80,28 @@ boneTableId corresponds to a 1 to 1 mapping with the remap table entries. So if 
 
 childId is not consistent with parent. A bone can call another child but the child can have a different parent. It's not clear what childId does. Building the armature based on parents appears to yield accurate results of a rest pose. LMatrix and AMatrix probably are related to the Meshes themselves not being in rest pose.
 
+## Bones, LMatrices and AMatrices
+
+After the section composed of bones follows the LMatrices and AMatrices. For every bone there's an LMatrix and an AMatrix (LMatrix from Local Matrix and AMatrix from Absolute Matrix). LMatrix are sequentially stored and then followed by AMatrices (after both of them comes the BoneMap).  
+  
+In MTFramework bones are really "Nodes" which is roughly equivalent to tail oriented bones (instead of head oriented bones like those used by engineering software and blender). The LMatrix it the Matrix corresponding to the transformation relative to the parent. The AMatrix is the inverse of the Absolute Matrix of the bone.
+
+In modelling software the correct structure results in a natural importing operation. Dummies in 3dsmax and Empties in blender have a transform and matrix_local property respectively which can be directly assigned the respective LMatrix.
+
+To calculate the AMatrices 
+`Imagine a chain of bones that starts with b0 and ends in bn (b[j-1] is the parent of b[j])
+amatrix[p{j}] =  lmatrix[p{j}].inverted() * amatrix[p{j-1}]`
+Yields the correct value (within floating point error).
+
+To show this is the inverse of the absolute coordinates it suffices to know unparented bones have an AMatrix of Identity and derive as follows.
+`amatrix[p{j}] =  lmatrix[p{j}].inverted() * lmatrix[p{j-1}].inverted() * amatrix[p{j-2}]
+amatrix[p{j}] =  lmatrix[p{j}].inverted() *...* lmatrix[p{j{0}].inverted() * amatrix[p{0}]
+amatrix[p{0}] is always the identity
+amatrix[p{j}] =  lmatrix[p{j}].inverted() *...* lmatrix[p{j{0}].inverted() 
+amatrix[p{j}].inverted() = lmatrix[p{j{0}] *...* lmatrix[p{j}]
+which means that the inverse of the absolute matrix is the product of all local matrices.
+In other words the inverse of the world matrix gives you the absolute position of the node`
+
 ## UnknGroupStuff
 
 Not used by the game. Tested by replacing it with 0s for all models in the game and there being no visible change.
