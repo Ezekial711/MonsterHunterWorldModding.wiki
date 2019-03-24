@@ -45,7 +45,7 @@ Then import the model whose skeleton you wish to borrow parts from.
 | -- | -- | -- | -- | -- | -- | -- | -- |
 | ✗ | ✗ | ✗| ✓ | ✗ | ✗ | ✗ | ✗ |
 
-Enter edit mode on the second skeleton. Use P to unparent the bones you want to borrow, select the target armature and press Control+J to merge the bones into the armature. Set the parenting as needed.
+Enter edit mode on the second skeleton. Use P to unparent the bones you want to borrow, select the target armature and press Control+J to merge the bones into the armature. Set the parenting as needed. Try to unparent one bone above the one you want to burrow. Bone ends frequently don't have rotations while when they have something following them they do so if you are extending an armature it's ideally done by removing the entry point on the parent and grafting the entry point of the replacement.
 
 ###   Transfer meshpart custom properties
 | Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
