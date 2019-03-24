@@ -89,18 +89,21 @@ In MTFramework bones are really "Nodes" which is roughly equivalent to tail orie
 In modelling software the correct structure results in a natural importing operation. Dummies in 3dsmax and Empties in blender have a transform and matrix_local property respectively which can be directly assigned the respective LMatrix.
 
 To calculate the AMatrices 
-```Imagine a chain of bones that starts with b0 and ends in bn (b[j-1] is the parent of b[j])
+```
+Imagine a chain of bones that starts with b0 and ends in bn (b[j-1] is the parent of b[j])
 amatrix[p{j}] =  lmatrix[p{j}].inverted() * amatrix[p{j-1}]```
 Yields the correct value (within floating point error).
 
 To show this is the inverse of the absolute coordinates it suffices to know unparented bones have an AMatrix of Identity and derive as follows.
-```amatrix[p{j}] =  lmatrix[p{j}].inverted() * lmatrix[p{j-1}].inverted() * amatrix[p{j-2}]
+```
+amatrix[p{j}] =  lmatrix[p{j}].inverted() * lmatrix[p{j-1}].inverted() * amatrix[p{j-2}]
 amatrix[p{j}] =  lmatrix[p{j}].inverted() *...* lmatrix[p{j{0}].inverted() * amatrix[p{0}]
 amatrix[p{0}] is always the identity
 amatrix[p{j}] =  lmatrix[p{j}].inverted() *...* lmatrix[p{j{0}].inverted() 
 amatrix[p{j}].inverted() = lmatrix[p{j{0}] *...* lmatrix[p{j}]
 which means that the inverse of the absolute matrix is the product of all local matrices.
-In other words the inverse of the world matrix gives you the absolute position of the node```
+In other words the inverse of the world matrix gives you the absolute position of the node
+```
 
 ## UnknGroupStuff
 
