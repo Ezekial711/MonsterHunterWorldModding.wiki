@@ -98,9 +98,6 @@ Additionally it imports Bone's Mod3 properties to each bone, this includes it's 
 <details><summary>A more complete technical explanation</summary>
 <p>
 
-  * AMatrix - Suspected to be related to the pose of the meshes (skeleton is in rest pose while meshes are not). Relevant for animations.
-  * LMatrix - It appears to be possible to generate it entirely from the AMatrix and the skeleton. Fourth column is just the bone's position.
-  * IK - Determines whether a bone is an IK bone. IK bones are 0 length bones. Because blender can't have 0 length bones they are set to size of float epsilon. This means that when exporting this bone will be set back to length 0 again.
   * boneFunction - Determines how the bone will animate.
   * Child - Contrary to it's name it's not quite the id of the bone's animation child or anything similar.
   * unkn2 - Unknown value
