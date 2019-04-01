@@ -1,13 +1,13 @@
 The aim of this section is to provide a thorough comparison between the [CrazyT's Plugin](https://github.com/TheCrazyT/BlenderMhwModelImporter) and [Asterisk's Plugin](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer).
 
-#Overview
-## TheCrazyT's Plugin
+# Overview
+## [TheCrazyT's Plugin](https://github.com/TheCrazyT/BlenderMhwModelImporter)
 
 TheCrazyT's plugin was the first importer-exporter plugin available, it's a mostly direct port of PredatorCZ's 3dsMAX plugin. This has been the only plugin for mod3 editing mod3 models for MHW for a long time and was what sparked almost the entirety of modelling research and documentation. However, as it was written before the format was fully understood and there were numerous significant voids in the knowledge base it wasn't possible to create a true importer-exporter.  
 
 The plugin operates by keeping a link to the original file being imported, and at export time performing careful surgery over the data of the original file. Structures that haven't changed are left untouched and counts and offsets are recalculated on a need-to-work basis. The main advantage is that unknown structures are preserved untouched so the chances of functional results were on paper much higher than defaulting unknowns to 0.
 
-## Asterisk's Plugin
+## [Asterisk's Plugin](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer)
 
 AsteriskAmpersand's plugin was developed after more research had been performed on the peculiarities of MHW's model format. Most explicit design decisions were made from the experiences with the CrazyT's plugin and informal modder survey's regarding wanted features. Special care was put on error reporting functionalities for understandable actionable errors. It was written after a significant corpus of documentation had been amassed and as a result it has a number of improvements in terms of editing capabilities compared to CrazyT's plugin.
 
