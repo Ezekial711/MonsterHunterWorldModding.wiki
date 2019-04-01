@@ -117,7 +117,7 @@ Happens when a vertex group has a name that doesn't correspond to any bone (Memb
 
 The fall through behaviour is to simply ignore this weight.
 
-### Weight Count Error Level - Weight Count Errors
+## Weight Count Error Level - Weight Count Errors
 Default Level: Warning
 Suggested Level: Error (when Coerce Fourth Negative Weight is disabled)
 
