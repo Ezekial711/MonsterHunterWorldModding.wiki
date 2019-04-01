@@ -14,7 +14,7 @@ AsteriskAmpersand's plugin was developed after more research had been performed 
 The plugin is a true importer-exporter, it keeps no links to the original files, it's entirely self contained. The import process deserializes a mod3 file into a full object structure which it then maps entirely to blender classes and properties. The export process performs this in reverse, it serializes blender data and creates an entirely new file. Unknown fields are tied to blender custom properties (in particular ID properties which blender saves to intermediate formats such as fbx and blend) and can be edited from blender itself, or copied between objects without having to resort to a hex editor.
 
 # Feature Comparison
-|Feature|CrazyT Plugin|Asterisk's Plugin|
+|Feature|TheCrazyT's Plugin|Asterisk's Plugin|
 |--|--|--|
 | Mesh Editing | Limited to Number of Meshes of the Original | Unlimited meshes, does not need originals. Requires setting properties |
 | Skeleton Editing | Not possible | Fully supported as a tree of empties, including [extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested)) and major editing |
