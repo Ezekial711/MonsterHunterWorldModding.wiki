@@ -54,6 +54,13 @@ Use P to unparent the bones you want to borrow, select the target node and set t
 
 Delete all of the vertices in the meshpart whose properties you wish to transfer. Select the target mesh in object mode and shift select the meshpart with properties and merge with Control+J.
 
+###   Most faithful import-export cycle
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| ✓ | ✗ | ✓| ✓ | ✓ | ✓ | ✓ | ✓ |
+
+This keeps the most amount of the original data (close to 100%). And the differences between file and editor will be normals which blender is unable to properly preserve fully sometimes forking them and tangents which blender doesn't allow overwriting manually.
+
 ## Detailed Description
 
 ### Clear scene before import
