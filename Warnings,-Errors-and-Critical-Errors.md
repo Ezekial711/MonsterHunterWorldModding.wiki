@@ -127,7 +127,7 @@ Split weight notation is explained in detail in (TODO - Advanced Features). It s
 
 The exporter will, unless forced by the option Coerce Fourth Negative Weight, simply set the blocktype as 8 weights when this happens for a 4 weight vertex (because this behaviour would result in changes to the mod3 file when importing and exporting a base game file it's not part of the default options).
 
-The fix for 8 weights is to use less weights as there is no workaround (or use explicit negative weight notation). For 4 weights removing the mesh's blockLabel or disabling Fourth Weight Coercion solve the issue.
+The fix for 8 weights is to use less weights as there is no workaround (or use explicit negative weight notation). For 4 weights removing the mesh's blockLabel or disabling Fourth Weight Coercion solves the issue.
 
 When 8 weights are exceeded the exporter simply takes the first 8 weights sorted from highest to lowest weight value.
 
