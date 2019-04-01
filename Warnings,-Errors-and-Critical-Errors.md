@@ -65,9 +65,9 @@ This error mostly occurs because of blender's inadequate handling of normals. If
 In some cases it will also occur due to orphaned vertices, vertices without a face. The fix for this cases is outlined in the section regarding UV Errors.
 
 As blender utterly incompetent normal handling causes irregularities to happen on in-game models it's recommended to keep this on ignore or disable the use of split normals (even when disabled this error might happen because blender can fail to meet expectations even when one has none).
-
-!()[https://cdn.discordapp.com/attachments/521438182311460879/562152114881691649/unknown.png]
-
+  
+![](https://cdn.discordapp.com/attachments/521438182311460879/562152114881691649/unknown.png)
+  
 The fall through behaviour is to set the vertex normal to the first per-face-normal found. The reason more complex operations are not performed is because each normal has a corresponding tangent and bitangent. Because arithmetic operations on normals do not hold invariants such as orthogonality when mirrored on their tangents and bitangents this have to be recalculated. Because of blender inexistant competency in this regard this have to be calculated at mesh level and as a result cannot be handled on vertex per vertex and since the difference will be indistinguishable, and would require considerable amounts of coding effort and exponentially increase export time it's not done. 
 
 ### UV Error - UV Map Incompatibilities
@@ -121,3 +121,7 @@ Occurs when non triangular faces are found. The fix is to apply blender's triang
 
 The fall through is to convert the multi sided face into tris by fixing a vertex and doing a triangle with each pair of remaining vertices. This solution however is inferior to simply using blender's triangulate operator. In particular the case of nonconvex faces has degenerate results.
 ![](https://cdn.discordapp.com/attachments/521438182311460879/562147203502571560/unknown.png)
+
+## Plugin Errors
+
+This are errors from code execution that are not directly caused by the mesh or models but by the programming behind the addon. Nobody is perfect and this are bound to happen. If you happen to catch an error that's not logged as one of the above or abnormal behaviour log them in the issues tracker section of the plugin's !(github page)[https://github.com/AsteriskAmpersand/Mod3-MHW-Importer/issues].
