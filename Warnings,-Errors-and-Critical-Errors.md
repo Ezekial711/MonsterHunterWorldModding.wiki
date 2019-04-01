@@ -35,7 +35,7 @@ A section corresponds to an entire coherent structure on the mod3 format. The se
 The default settings for error reporting are generally suitable for most purposes and should be left alone barring specific use cases. The settings are structured to preserve original game model's data. However in certain cases, particularly whole model importing, it might be better to change specific settings; this are noted under each error level.
 
 ### Property Error Level - Missing and Duplicated Header Properties.  
-Default Level: Warning
+Default Level: Warning  
 
 Indicates that a metadata property is missing or repeated from the scene or mesh header. If the property is missing it's set to a default value. The default value is in most cases incorrect and may have impact on the result. This properties are set by the Header Import for the scene and by the meshparts themselves for meshparts. If a meshpart was not imported it's recommended to transfer the properties already in a mod3 file the mimics the desired end result. (TODO - Link Tutorial Here)
 
@@ -48,7 +48,7 @@ While the results might be major, the fix is simple and can be applied retroacti
 The fall through behaviour is to set the property to it's default value. 
 
 ### Blocktype Error Level - Conflicting Blocktype Declarations.
-Default Level: Error
+Default Level: Error  
 Suggested Level: Warning
 
 Indicates that the mesh's custom property "blockLabel" is in conflict with the data in the actual mesh. The importer will prioritize the explicit mesh property over the blockLabel it calculates as the minimum. To fix it simply set the block label to that of the recommended label, remove blockLabel as a custom property for that mesh (if none is given it will be calculated and autoset) or deal with the extraneous properties that are forcing a higher classification.
@@ -92,13 +92,24 @@ The fall through behaviour is to only take the first colour layer, take the firs
 
 ### Weighting Error Level -Vertex Weight Groups Irregularities
 Default Level: Error
+
 ### Weight Count Error Level - Weight Count Errors
 Default Level: Warning
+Suggested Level: Error (when Coerce Fourth Negative Weight is disabled)
 
+Occurs when a vertex is weighted to more than 8 vertices, exactly to 8 vertices but Split Weight Notation is not used or to 4 vertices with Coerce Fourth Negative Weight enabled. It indicates that a weight will not be faithfully stored on the mod3.
 
+Split weight notation is explained in detail in (TODO - Advanced Features). It specifies a special weight group that will be set to occupy the weight complement id (the weight that is calculated from the other weights). Without it vertex group 0 is given priority and barring that a group with weight 0, failing both it's the lowest weighted vertex group. This vertex group's weight value is ignored and is instead calculated from the other 3 or 7 weights depending on the case.
+
+The exporter will, unless forced by the option Coerce Fourth Negative Weight, simply set the blocktype as 8 weights when this happens for a 4 weight vertex (because this behaviour would result in changes to the mod3 file when importing and exporting a base game file it's not part of the default options).
+
+The fix for 8 weights is to use less weights as there is no workaround (or use explicit negative weight notation). For 4 weights removing the mesh's blockLabel or disabling Fourth Weight Coercion solve the issue.
+
+When 8 weights are exceeded the exporter simply takes the first 8 weights sorted from highest to lowest weight value.
 
 ### Faces Error Level - Non Triangular Faces
-Default Level: Warning
+Default Level: Warning  
+Suggested Level: Error
 
 Occurs when non triangular faces are found. The fix is to apply blender's triangulation operator to the mesh.
 
