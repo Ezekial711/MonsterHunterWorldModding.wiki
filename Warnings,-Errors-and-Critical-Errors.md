@@ -43,7 +43,7 @@ For the header it's recommended to import the header of a close enough mod3 (onl
 
 While the results might be major, the fix is simple and can be applied retroactively by reloading the mod3 and adding the needed properties, as a result while significant it's fixable even after export.
 
-![](https://cdn.discordapp.com/attachments/159640446358781953/562122376448311297/unknown.png)
+![](https://cdn.discordapp.com/attachments/521438182311460879/562124033164967948/unknown.png)
 
 The fall through behaviour is to set the property to it's default value. 
 
@@ -92,6 +92,10 @@ The fall through behaviour is to only take the first colour layer, take the firs
 
 ### Weighting Error Level -Vertex Weight Groups Irregularities
 Default Level: Error
+
+Happens when a vertex group has a name that doesn't correspond to any bone (Member of the Empty Tree). The fix is to remove weight groups that aren't tied to an existing bone.
+
+The fall through behaviour is to simply ignore this weight.
 
 ### Weight Count Error Level - Weight Count Errors
 Default Level: Warning
