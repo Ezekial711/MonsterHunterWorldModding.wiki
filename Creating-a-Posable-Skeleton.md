@@ -1,6 +1,9 @@
 The following code will produce a pseudo skeleton that allows posing the mesh. This skeleton will not be exported back, so changes on it are not reflected back to the Empty Tree. This means that it's HIGHLY RECOMMENDED to reset the skeleton to rest pose after changes so that meshes do not improperly deform.  
 
-`  
+This code is ran on the python console and can be copy-pasted directly: 
+!()[https://cdn.discordapp.com/attachments/521438182311460879/562351747977314315/unknown.png]
+
+```  
 MACHINE_EPSILON = 2**-12
 	
 def emptyToSkeleton(empty, armature):
@@ -57,4 +60,4 @@ trueArmature = list(sorted(list(next((object for object in bpy.context.scene.obj
 for mesh in [object for object in bpy.context.scene.objects if object.type == "MESH"]:
 	m = mesh.modifiers.new(name = "Fake Armature", type="ARMATURE")
 	m.object = arm_ob
-`  
+```
