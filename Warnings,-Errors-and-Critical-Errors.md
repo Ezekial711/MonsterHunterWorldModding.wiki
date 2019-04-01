@@ -141,4 +141,4 @@ The fall through is to convert the multi sided face into tris by fixing a vertex
 
 # Plugin Errors
 
-This are errors from code execution that are not directly caused by the mesh or models but by the programming behind the addon. Nobody is perfect and this are bound to happen. If you happen to catch an error that's not logged as one of the above or abnormal behaviour log them in the issues tracker section of the plugin's !(github page)[https://github.com/AsteriskAmpersand/Mod3-MHW-Importer/issues].
+This are errors from code execution that are not directly caused by the mesh or models but by the programming behind the addon. Nobody is perfect and this are bound to happen. If you happen to catch an error that's not logged as one of the above or abnormal behaviour log them in the issues tracker section of the plugin's ![github page](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer/issues).
