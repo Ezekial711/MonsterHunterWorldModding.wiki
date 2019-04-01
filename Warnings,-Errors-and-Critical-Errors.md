@@ -111,7 +111,7 @@ The default level is set to ignore as colour editing is not something usually do
 The fall through behaviour is to only take the first colour layer, take the first colour in the vertex when multiple are present for a given one and to set the colour to (0,0,0,255) which corresponds to no coloring and full alpha.
 
 ## Weighting Error Level -Vertex Weight Groups Irregularities
-Default Level: Error
+Default Level: Warning
 
 Happens when a vertex group has a name that doesn't correspond to any bone (Member of the Empty Tree). The fix is to remove weight groups that aren't tied to an existing bone.
 
@@ -132,8 +132,7 @@ The fix for 8 weights is to use less weights as there is no workaround (or use e
 When 8 weights are exceeded the exporter simply takes the first 8 weights sorted from highest to lowest weight value.
 
 ## Faces Error Level - Non Triangular Faces
-Default Level: Warning  
-Suggested Level: Error
+Default Level: Error
 
 Occurs when non triangular faces are found. The fix is to apply blender's triangulation operator to the mesh.
 
