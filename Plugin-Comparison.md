@@ -23,5 +23,7 @@ The plugin is a true importer-exporter, it keeps no links to the original files,
 | Custom Property Editing | Supported for LOD and Blocktype | Supported for all properties including Materials |
 | Normal Editing | Supported on Write through Export Normals | Supported on Read and Write through Export Split Normals  |
 | Tangent Editing | Impossible due to Blender Lacking the capabilities | Impossible due to Blender Lacking the capabilities |
+| Blend Compatibility | .blend files are local only and must keep a live link to the original | .blend files can be freely exchanged as they are self contained |
+| Misc | Bone and Mesh names have to match originals | Bone and Mesh names are arbitrary and can be freely changed |
 
 # Technical Comparison
