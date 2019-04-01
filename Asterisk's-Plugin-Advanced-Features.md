@@ -6,7 +6,7 @@ The following section is extremely theoretical and has virtually no testing. Fee
 
 Pick the skeleton you want to extend with "borrowed bones". For demonstration purposes Azure Starlord is shown.  
 
-!()[https://cdn.discordapp.com/attachments/521438182311460879/562179786412392468/unknown.png]
+![](https://cdn.discordapp.com/attachments/521438182311460879/562179786412392468/unknown.png)
 
 Pick the doner skeleton. In this case the Xeno'Jiiva Male Armour.  
 
