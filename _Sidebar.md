@@ -83,4 +83,4 @@
 
 # Mod3 Structure and Importer Notes:
   * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Structure-Notes)
-  * [Asterisk's Plugin Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Settings)
+  * [Asterisk's Plugin Importer Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Importer-Settings)
