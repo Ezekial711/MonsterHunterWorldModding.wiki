@@ -17,13 +17,13 @@ The plugin is a true importer-exporter, it keeps no links to the original files,
 |Feature|CrazyT Plugin|Asterisk's Plugin|
 |--|--|--|
 | Mesh Editing | Limited to Number of Meshes of the Original | Unlimited meshes, does not need originals. Requires setting properties |
-| Skeleton Editing | Not possible | Fully supported as a tree of empties, including extension and major editing |
+| Skeleton Editing | Not possible | Fully supported as a tree of empties, including [extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested)) and major editing |
 | Pose Editing | Only saves mesh changes and not skeleton positions | [Possible through an intermediate unsupported script](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-Posable-Skeleton) |
-| Weight Editing | Loads weights as they are, silently drops 4th and 8th weights | Full weight editing and custom notation for explicit negatives |
+| Weight Editing | Loads weights as they are, silently drops 4th and 8th weights | Full weight editing and [custom notation](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Advanced-Features#explicit-negatives) for explicit negatives |
 | Custom Property Editing | Supported for LOD and Blocktype | Supported for all properties including Materials |
 | Normal Editing | Supported on Write through Export Normals | Supported on Read and Write through Export Split Normals  |
 | Tangent Editing | Impossible due to Blender Lacking the capabilities | Impossible due to Blender Lacking the capabilities |
-| Blend Compatibility | .blend files are local only and must keep a live link to the original | .blend files can be freely exchanged as they are self contained |
+| Blend Compatibility | .blend files are local only and must keep a live link to the original | .blend files can be freely exchanged as they are self contained and do not rely on the original mod3 at all |
 | Misc | Bone and Mesh names have to match originals | Bone and Mesh names are arbitrary and can be freely changed |
 
 # Technical Comparison
