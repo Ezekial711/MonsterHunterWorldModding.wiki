@@ -25,5 +25,13 @@ The plugin is a true importer-exporter, it keeps no links to the original files,
 | Tangent Editing | Impossible due to Blender Lacking the capabilities | Impossible due to Blender Lacking the capabilities |
 | Blend Compatibility | .blend files are local only and must keep a live link to the original | .blend files can be freely exchanged as they are self contained and do not rely on the original mod3 at all |
 | Misc | Bone and Mesh names have to match originals | Bone and Mesh names are arbitrary and can be freely changed |
-
-# Technical Comparison
+##  Mesh Editing 
+##  Skeleton Editing 
+##  Pose Editing 
+##  Weight Editing 
+##  Custom Property Editing 
+##  Normal Editing 
+##  Tangent Editing 
+##  Blend Compatibility 
+##  Misc
+# Mixing Plugins
