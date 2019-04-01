@@ -1,6 +1,7 @@
 Asterisk's Importer-Exporter plugin comes with extended error handling and reporting capabilities. Most notably errors don't immediately halt execution of the process but are instead logged and only raised until the end of section.
 
-To access the warnings and errors log open the Windows' Console through Window > Toggle_System_Console.
+To access the warnings and errors log open the Windows' Console through Window > Toggle_System_Console.  
+
 ![](https://cdn.discordapp.com/attachments/521438182311460879/562083934192795662/unknown.png)
 
 The plugin makes a difference between 3 types of errors. Catastrophic Errors, Recoverable Errors and Plugin Errors.
