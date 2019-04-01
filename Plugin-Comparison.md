@@ -1,0 +1,1 @@
+The aim of this section is to provide a thorough overview of the similarities and differences between the [CrazyT's Plugin](https://github.com/TheCrazyT/BlenderMhwModelImporter) and [Asterisk's Plugin](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer).
