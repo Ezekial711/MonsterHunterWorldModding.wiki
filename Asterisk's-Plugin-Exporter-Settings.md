@@ -1,14 +1,21 @@
+- [Export Settings](#export-settings)
+  * [Recommended Settings and Suggestions](#recommended-settings-and-suggestions)
+  * [Detailed Description](#detailed-description)
+    + [Use Custom Normals](#use-custom-normals)
+    + [Set Meshparts to Highest LOD](#set-meshparts-to-highest-lod)
+    + [Coerce 4th Negative Weight](#coerce-4th-negative-weight)
+
 # Export Settings
 
 ## Recommended Settings and Suggestions 
 The default settings are designed to most faithfully reproduce Capcom's export process. This are not optimized for most simple custom model usage but they will work in most cases and for advanced users will be the optimal settings. The recommended settings are the settings for most casual users.
 
-This are the default settings of the importer.
+This are the default settings of the importer.  
 | Use Custom Normals | Set Meshparts to Highest LOD | Coerce 4th Negative Weight |
 | -- | -- | -- |
 | ✓ | ✓ | ✓ |
 
-This are the settings recommended for casual users
+This are the settings recommended for casual users.  
 | Use Custom Normals | Set Meshparts to Highest LOD | Coerce 4th Negative Weight |
 | -- | -- | -- |
 | ✗ | ✓ | ✗ |
