@@ -89,3 +89,4 @@
   * [Plugin Comparison](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Plugin-Comparison)
   * [Warnings, Errors, Critical Errors and how to deal with them.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Warnings,-Errors-and-Critical-Errors)
   * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
+  * [Creating a Posable Skeleton](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-Posable-Skeleton)
