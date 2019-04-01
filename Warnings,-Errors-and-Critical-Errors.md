@@ -118,7 +118,7 @@ Happens when a vertex group has a name that doesn't correspond to any bone (Memb
 The fall through behaviour is to simply ignore this weight.
 
 ## Weight Count Error Level - Weight Count Errors
-Default Level: Warning
+Default Level: Warning  
 Suggested Level: Error (when Coerce Fourth Negative Weight is disabled)
 
 Occurs when a vertex is weighted to more than 8 vertices, exactly to 8 vertices but Split Weight Notation is not used or to 4 vertices with Coerce Fourth Negative Weight enabled. It indicates that a weight will not be faithfully stored on the mod3.
