@@ -43,7 +43,7 @@ Use normals-per-vertex-per-face instead of per-vertex normals. This allows using
 
 ### Set Meshparts to Highest LOD  
 
-Sets all meshparts to the highest LOD.
+Self descriptive.
 
 ### Coerce 4th Negative Weight 
 
