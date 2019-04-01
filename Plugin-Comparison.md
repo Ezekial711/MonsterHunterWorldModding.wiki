@@ -16,11 +16,11 @@ The plugin is a true importer-exporter, it keeps no links to the original files,
 # Feature Comparison
 |Feature|CrazyT Plugin|Asterisk's Plugin|
 |--|--|--|
-| Mesh Editing | Limited to Number of Meshes of the Original | Requires setting properties |
-| Skeleton Editing | Not possible | Supported as a tree of empties |
+| Mesh Editing | Limited to Number of Meshes of the Original | Unlimited meshes, does not need originals. Requires setting properties |
+| Skeleton Editing | Not possible | Fully supported as a tree of empties, including extension and major editing |
 | Pose Editing | Only saves mesh changes and not skeleton positions | Possible through an intermediate unsupported script |
 | Weight Editing | Loads weights as they are, silently drops 4th and 8th weights | Full weight editing and custom notation for explicit negatives |
-| Custom Property Editing | Supported for specific properties | Supported for all properties |
+| Custom Property Editing | Supported for LOD and Blocktype | Supported for all properties including Materials |
 | Normal Editing | Supported on Write through Export Normals | Supported on Read and Write through Export Split Normals  |
 | Tangent Editing | Impossible due to Blender Lacking the capabilities | Impossible due to Blender Lacking the capabilities |
 
