@@ -60,11 +60,13 @@ The fall through behaviour is to set it to the suggested minimum blocktype level
 ### Loops Error Level - Redundant, Mismatched and Missing Normals
 Default Level: Ignore
 
-This error mostly occurs because of blender's inadequate handling of normals. If set to warning it will give a count of the number of split normals, meaning normals of a vertex that are different depending on what face a vertex lies on. Blender allows a vertex one normal for each face it's part of, the mod3 format only has a normal per vertex. As a result in cases where the normals for a vertex for each face are different the exporter must calculate a single value to save to the file. Because of blender's inadequacy with normal manipulations and preservation this will generate warnings even for untouched models and is only significant in niche cases involving the creation of seams on solid meshes in which case the fix is to use normal editing plugins like ![Y.A.V.N.E.](https://blenderartists.org/t/addon-yet-another-vertex-normal-editor-y-a-v-n-e/662705).
+This error mostly occurs because of blender's inadequate handling of normals. If set to warning it will give a count of the number of split normals, meaning normals of a vertex that are different depending on what face a vertex lies on. Blender allows a vertex one normal for each face it's part of, the mod3 format only has a normal per vertex. As a result in cases where the normals for a vertex for each face are different the exporter must calculate a single value to save to the file. Because of blender's inadequacy with normal manipulations and preservation this will generate warnings even for untouched models and is only significant in niche cases involving the creation of seams on solid meshes in which case the fix is to use normal editing plugins like [Y.A.V.N.E.](https://blenderartists.org/t/addon-yet-another-vertex-normal-editor-y-a-v-n-e/662705).
 
 In some cases it will also occur due to orphaned vertices, vertices without a face. The fix for this cases is outlined in the section regarding UV Errors.
 
 As blender utterly incompetent normal handling causes irregularities to happen on in-game models it's recommended to keep this on ignore or disable the use of split normals (even when disabled this error might happen because blender can fail to meet expectations even when one has none).
+
+!()[https://cdn.discordapp.com/attachments/521438182311460879/562152114881691649/unknown.png]
 
 The fall through behaviour is to set the vertex normal to the first per-face-normal found. The reason more complex operations are not performed is because each normal has a corresponding tangent and bitangent. Because arithmetic operations on normals do not hold invariants such as orthogonality when mirrored on their tangents and bitangents this have to be recalculated. Because of blender inexistant competency in this regard this have to be calculated at mesh level and as a result cannot be handled on vertex per vertex and since the difference will be indistinguishable, and would require considerable amounts of coding effort and exponentially increase export time it's not done. 
 
@@ -73,7 +75,7 @@ Default Level: Error
 
 Includes the common error of a vertex missing a UV coordinate. Often the result of it not being part of any face. This is fixed by selecting all faces of a mesh (setting the select mode to faces and pressing A), hiding them (pressing H), selecting all unhidden vertices of a mesh (setting the select mode to vertices and pressing A), deleting them (pressing del) and restoring visibility to the faces (Alt+H).
 
-Also corresponds to a vertex having multiple UV points assigned to it, which frequently leads to UV distortions. This are fixed by following the ![tutorial on seams](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams).
+Also corresponds to a vertex having multiple UV points assigned to it, which frequently leads to UV distortions. This are fixed by following the [tutorial on seams](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams).
 
 It also includes the error of a mesh having over 4 UV Maps which is solved by removing UV Layers over the fourth as the MTFramework doesn't have any blocktype capable of handling this many.
 
