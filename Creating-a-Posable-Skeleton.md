@@ -2,8 +2,7 @@ The following code will produce a pseudo skeleton that allows posing the mesh. T
 
 This code is ran on the python console and can be copy-pasted directly:  
 
-!()[https://cdn.discordapp.com/attachments/521438182311460879/562351747977314315/unknown.png]
-
+![](https://cdn.discordapp.com/attachments/521438182311460879/562351747977314315/unknown.png)
 
 ```  
 MACHINE_EPSILON = 2**-12
