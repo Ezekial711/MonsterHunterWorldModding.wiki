@@ -42,7 +42,7 @@ Indicates a mesh is completely lacking a UV Map. Fixed by UV Mapping the mesh, e
 
 ## Skeleton Root Error:
 
-Indicates there is no skeleton hint empty. This does not mean that models without a skeleton are not possible. However because of the exporter design there has to be at least one empty to represent an empty skeleton tree. Skeletons are read from the children of an unparented empty. There can only be one empty unparented Empty object on the scene as a result. Fixed by adding a parentless empty if 0 candidates are found, and grouping all unparented empties under a single dummy one if multiple are found.
+Indicates there is no skeleton-hint-Empty. This does not mean that models without a skeleton are not possible. However because of the exporter design there has to be at least one Empty to represent an Empty-skeleton-tree. Skeletons are read from the children of an unparented Empty. There can only be one unparented Empty object on the scene as a result. This error is fixed by adding a parentless empty if 0 candidates are found, and grouping all unparented empties under a single dummy one if multiple are found.
 
 # Recoverable Errors:
 
