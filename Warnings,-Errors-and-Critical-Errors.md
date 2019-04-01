@@ -1,4 +1,4 @@
-#Table of Contents
+# Table of Contents
 - [Catastrophic Errors](#catastrophic-errors)
   * [Blocktype Impossible](#blocktype-impossible)
   * [Vertex/Face Count Overflow](#vertex-face-count-overflow)
@@ -15,7 +15,7 @@
   * [Faces Error Level - Non Triangular Faces](#faces-error-level---non-triangular-faces)
 - [Plugin Errors](#plugin-errors)
 
-#Introduction
+# Introduction
 Asterisk's Importer-Exporter plugin comes with extended error handling and reporting capabilities. Most notably errors don't immediately halt execution of the process but are instead logged and only raised until the end of section.
 
 To access the warnings and errors log open the Windows' Console through Window > Toggle_System_Console.  
