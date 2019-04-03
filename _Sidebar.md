@@ -85,7 +85,7 @@
   * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Structure-Notes)
   * [Asterisk's Plugin Importer Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Importer-Settings)
   * [Asterisk's Plugin Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Exporter-Settings)
-  * [Asterisk's Plugin's Advanced Features](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Advanced-Features)
+  * [Asterisk's Plugin's Features](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Features)
   * [Plugin Comparison](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Plugin-Comparison)
   * [Warnings, Errors, Critical Errors and how to deal with them.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Warnings,-Errors-and-Critical-Errors)
   * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
