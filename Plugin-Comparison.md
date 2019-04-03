@@ -24,7 +24,7 @@ The plugin is a true importer-exporter, it keeps no links to the original files,
 | Normal Editing | Supported on Write through Export Normals | Supported on Read and Write through Export Split Normals  |
 | Tangent Editing | Impossible due to Blender Lacking the capabilities | Impossible due to Blender Lacking the capabilities |
 | Blend Compatibility | .blend files are local only and must keep a live link to the original | .blend files can be freely exchanged as they are self contained and do not rely on the original mod3 at all |
-| Error Handling | Errors reported by Python. Solved through community folklore. | |
+| Error Handling | Errors reported by Python. Solved through community folklore. | Errors and Warnings log on the console describes all of the suspicious cases and user errors and suggests fixes when concise. All of them are documented on the wiki as well. |
 | Misc | Bone and Mesh names have to match originals | Bone and Mesh names are arbitrary and can be freely changed |
 ##  Mesh Editing 
 ### CrazyT Plugin
