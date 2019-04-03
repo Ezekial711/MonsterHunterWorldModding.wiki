@@ -11,7 +11,7 @@ Mod3 allows a vertex to have the same bone multiple times on it's weight array, 
 
 ### Explicit Negatives 
 
-Additionally the mod3 format doesn't store the last vertex (of 4 it only stores 3, of 8 it stores 7), the last weight is calculated as 1-sum(weights). This means the last weight is "special". Split weight notation allows assigning a bone specifically to this position by using the WEIGHT_REPETITION value -1. As there can only be 1 negative weight per vertex, only 1 of a vertex's weights can be from a group with explicit negative. LArm002(,-1) for example would be the vertex weight group that if found on a vertex assigns it to it's last weight.
+Additionally the mod3 format doesn't store the last vertex (of 4 it only stores 3, of 8 it stores 7), the last weight is calculated as 1-sum(weights). This means the last weight is "special". Split weight notation allows assigning a bone specifically to this position by using a WEIGHT_REPETITION value of -1. As there can only be 1 negative weight per vertex, only 1 of a vertex's weights can be from a group with explicit negative. LArm002(,-1) for example would be the vertex weight group that if found on a vertex assigns it to it's last weight.
 
 ## Split Normal Editing  
 
