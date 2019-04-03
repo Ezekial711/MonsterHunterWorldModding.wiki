@@ -71,14 +71,14 @@ Each bone on the armature has a fixed struct.
 | ------------- | ----------------- |
 |boneTableId|short|
 |parentId|ubyte|
-|childId|ubyte|
+|symmetricPairID|ubyte|
 |unkn2|float|
 |length|float|
 |position|float[3]|
 
 boneTableId corresponds to a 1 to 1 mapping with the remap table entries. So if remap entry 22 is bone 15, bone 15 will have boneTableId 22. The remap table is the one that determines animations and the boneTableId appears to help with reference optimization but not be actually necessary for changes on the bone table to take effect.
 
-childId is not consistent with parent. A bone can call another child but the child can have a different parent. It's not clear what childId does. Building the armature based on parents appears to yield accurate results of a rest pose. LMatrix and AMatrix probably are related to the Meshes themselves not being in rest pose.
+The symmetric pair links one bone as the opposite to another through a symmetry plane (Right and Left hands for example).
 
 ## Bones, LMatrices and AMatrices
 
