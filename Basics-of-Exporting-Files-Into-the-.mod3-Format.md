@@ -38,7 +38,7 @@
  
 ![](https://media.discordapp.net/attachments/521438182311460879/562416992200687626/unknown.png)
 
-14. Repeat this for other mesh parts if needed.
+14. Repeat this for other mesh parts if needed. If you want multiple separate mesh parts you can simply copy the base one and paste into it. The exporter doesn't have a meshpart count limit.
 
 15. Select your part in object or edit mode, and go to the object data tab.  
 ![](https://media.discordapp.net/attachments/521438182311460879/562418955751522323/unknown.png)
@@ -65,12 +65,7 @@
 
 22. Export mod3 file by going to file -> export -> mod3.
 
-23. Select force LOD 1 if you wish what you brought in to be the only thing that shows in game (Usually the case)
-
-Select export normal if you want normal textures (Usually the case)
-
-Select export bones (usually want this)
-
+23. The default settings should suffice.
 These are the traditional export settings I use on weapons:
 
 ![](https://media.discordapp.net/attachments/521438182311460879/562420344959270915/unknown.png)
