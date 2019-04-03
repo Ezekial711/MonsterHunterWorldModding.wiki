@@ -42,7 +42,7 @@
   * [[external page] How to Remove All Zero-Weight Vertex Groups](https://blender.stackexchange.com/questions/16517/how-to-quickly-remove-all-zero-weight-vertex-groups)
   * [[external page] How to Weight Paint Against Current Pose](https://blender.stackexchange.com/questions/121780/weight-paint-against-current-pose)
 
-# Asterisk's Mod3 Structure and Importer Notes:
+# Asterisk's Plugin Notes:
   * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Structure-Notes)
   * [Asterisk's Plugin Importer Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Importer-Settings)
   * [Asterisk's Plugin Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Exporter-Settings)
