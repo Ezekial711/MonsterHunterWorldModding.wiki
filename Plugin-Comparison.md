@@ -62,19 +62,32 @@ The plugin is a true importer-exporter, it keeps no links to the original files,
 * Weight groups must be named after the bones. Since bones can't be renamed weight groups also can't be renamed. Weight groups without a bone crash the exporter.
 
 ### Asterisk's Plugin
+* Plugin will warn when a vertex has 4 weights if the user doesn't explicitly set a weight of the 4 to be a negative group when the blocktype is fixed to 4 weights. Ditto for 8 weight blocktypes.
+* Plugin can deduce blocktype based on mesh properties including weights (inference is enabled when blocktype is removed from mesh custom properties or sets blocktype to only being a warning).
+* Weight groups must be named after the empty tree nodes. Weight groups without a node will follow the error level set for this abnormality (can be ignored, can raise a warning, can be made to stop the process).
 
 ##  Custom Property Editing 
 ### CrazyT's Plugin
+* Only possible for Blocktype and LOD.
 ### Asterisk's Plugin
-
-##  Normal Editing 
-### CrazyT's Plugin
-### Asterisk's Plugin
+* Possible for every custom property, either directly or when possible as part of blender tools.
+* Material list is automatically expanded if a mesh has materials not on the mesh header.
+* Blocktype can be calculated by the exporter if not present in the mesh (removing the blocklabel property tells the exporter to recalculate it).
 
 ##  Blend Compatibility 
 ### CrazyT's Plugin
+* Because the plugin requires the original file when exporting it only works on the computer that created it, and as long as the original file isn't moved.
 ### Asterisk's Plugin
+* All information is stored on blender, blend files can be freely shared.
 
-##  Misc
-
-# Mixing Plugins
+##  Error Handling
+### CrazyT's Plugin
+* There are specific cases where the exporter might print a possible reason.
+* Most errors are handled by reading the stack trace and community folklore.
+* Some errors occur because of the original file and not anything within the blender objects.
+### Asterisk's Plugin
+* Error level is customizable depending on the user objects abnormalities present.
+* Error and warning fixes are suggested on the warning or error itself.
+* Error's identify in what part of the scene they ocurred and how many times they are present in an object.
+* The wiki contains a complete listing of user caused errors and suggested fixes.
+* It also includes explanations of the error level customization and the rationale behind the defaults.
