@@ -24,14 +24,57 @@ The plugin is a true importer-exporter, it keeps no links to the original files,
 | Normal Editing | Supported on Write through Export Normals | Supported on Read and Write through Export Split Normals  |
 | Tangent Editing | Impossible due to Blender Lacking the capabilities | Impossible due to Blender Lacking the capabilities |
 | Blend Compatibility | .blend files are local only and must keep a live link to the original | .blend files can be freely exchanged as they are self contained and do not rely on the original mod3 at all |
+| Error Handling | Errors reported by Python. Solved through community folklore. | |
 | Misc | Bone and Mesh names have to match originals | Bone and Mesh names are arbitrary and can be freely changed |
 ##  Mesh Editing 
-##  Skeleton Editing 
-##  Pose Editing 
+### CrazyT Plugin
+* Meshes are tied by name to the original meshes. The exporter writes back by identifying scene meshes with file meshes.
+* Properties are copied from the file mesh (more properly they are never modified in the process).
+* Name encodes blocktype.
+* It's possible to create new meshes through a "cloning syntax" based on blocktype and name.
+* Meshes not in the scene are not overwritten (even if they are the highest blocktype).
+* Base model meshes can't ever really be deleted (only left bereft of vertices) and their properties aren't updated.
+* Files can become corrupt because of the above. This forces them to only be loaded at highest LOD or the importer will crash.
+### Asterisk's Plugin
+* Meshes are serialized on write as a result all of the mesh data is already on blender.
+* Mesh names can be freely chosen and meshes can be reordered.
+* Mesh Properties can be edited at Data Properties > Custom Properties.
+* No limit on number of meshes.
+* Blocktype can be removed so the exporter automatically determines the correct one.
+* The exporter serializes the structure. Anything not on blender no longer exists. Meaning no parasitic lower LOD meshes.
+
+##  Skeleton and Pose Editing 
+### CrazyT's Plugin
+* Skeleton editing only modifies LMatrices not Skeleton or AMatrices. This means it's never recommended as AMatrices are the ones used by the game for determining positions.
+* Produces an armature which allows animating which is useful when not exporting back.
+* Armature bone names must not be edited as they are used when writing back.
+
+### Asterisk's Plugin
+* Skeleton editing calculates the LMatrices, AMatrices and saves changes to bones.
+* Bone properties are decomposed into Custom Properties (Function and Unkn2), Position (x,y,z, length) and Modifier (SymmetricPair called Child).
+* Bones can be fully edited. They can be transplanted between models, moved around or deleted.
+* Produces a tree of empties which sadly does not allow posing. There's a script that overcomes this limitation but it's intended only for temporal posing. It's necessary to revert to rest pose before exporting as the skeleton written to file is the tree of empties.
+* Bones can be freely renamed.
+
 ##  Weight Editing 
+### CrazyT's Plugin
+* Allows weighting freely. However if more than the blocktype's capacity are present it will silently drop the weights.
+* Weight groups must be named after the bones. Since bones can't be renamed weight groups also can't be renamed. Weight groups without a bone crash the exporter.
+
+### Asterisk's Plugin
+
 ##  Custom Property Editing 
+### CrazyT's Plugin
+### Asterisk's Plugin
+
 ##  Normal Editing 
-##  Tangent Editing 
+### CrazyT's Plugin
+### Asterisk's Plugin
+
 ##  Blend Compatibility 
+### CrazyT's Plugin
+### Asterisk's Plugin
+
 ##  Misc
+
 # Mixing Plugins
