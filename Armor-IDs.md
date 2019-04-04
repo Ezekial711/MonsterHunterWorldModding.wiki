@@ -120,7 +120,7 @@
 | pl078_0000 | Gala  | Chunk7 |
 | pl116_0000 | Hornetaur gamma?  | Chunk7 |
 | pl117_0000 | Butterfly (Layered) | Chunk0 | 
-| pl120_0000 | Assassin's Creed Baruuk | Chunk9 |
+| pl120_0000 | Assassin's Creed Bayek | Chunk9 |
 | pl500_0000 | Underwear α  | Chunk0 |
 | pl501_0010 | Underwear ß  | Chunk0 |
 
