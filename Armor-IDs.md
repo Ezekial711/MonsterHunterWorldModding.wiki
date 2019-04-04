@@ -77,6 +77,7 @@
 | pl044_0000 | Dober α + ß  | Chunk0 |
 | pl045_0000 | Xeno'jiiva α  | Chunk0 |
 | pl045_0010 | Xeno'jiiva ß  | Chunk0 |
+| pl045_0020 | Xeno'jiiva γ  | Chunk9 |
 | pl046_0000 | Teostra α  | Chunk0 |
 | pl046_0010 | Teostra ß  | Chunk0 |
 | pl046_0020 | Teostra γ  | Chunk6 |
@@ -86,7 +87,7 @@
 | pl048_0000 | Guild Cross α + ß  | Chunk0 |
 | pl049_0000 | Kulve Taroth α  | Chunk4 |
 | pl049_0010 | Kulve Taroth ß  | Chunk4 |
-| pl049_0020 | Kulve Taroth γ  | Chunk8? |
+| pl049_0020 | Kulve Taroth γ  | Chunk9 |
 | pl050_0000 | Deviljho α  | Chunk3 |
 | pl050_0010 | Deviljho ß  | Chunk3 |
 | pl051_0000 | Lunastra α  | Chunk5 |
@@ -119,6 +120,7 @@
 | pl078_0000 | Gala  | Chunk7 |
 | pl116_0000 | Hornetaur gamma?  | Chunk7 |
 | pl117_0000 | Butterfly (Layered) | Chunk0 | 
+| pl120_0000 | Assassin's Creed Baruuk | Chunk9 |
 | pl500_0000 | Underwear α  | Chunk0 |
 | pl501_0010 | Underwear ß  | Chunk0 |
 
