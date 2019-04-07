@@ -1,4 +1,4 @@
-RMT files stand for Roughness, Metallicness and Transparency (Subsurface Scattering or SSS) mapping.
+RMT files stand for Roughness, Metallicness and Transparency mapping.
 
 This is an RMT file for MHW:
 
