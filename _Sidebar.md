@@ -51,6 +51,7 @@
   * [Warnings, Errors, Critical Errors and how to deal with them.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Warnings,-Errors-and-Critical-Errors)
   * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
   * [Creating a Posable Skeleton](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-Posable-Skeleton)
+  * [Batch Rendering Directories](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Batch-Rendering-All-Models-from-Multiple-Angles)
 
 # MRL3 Tutorials:
   * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
