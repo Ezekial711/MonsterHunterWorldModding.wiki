@@ -10,13 +10,15 @@ Each channel corresponds to one of the properties.
 
 ![](https://media.discordapp.net/attachments/521438182311460879/539429007100477480/unknown.png?width=798&height=580)
 
- The lower the value the more Roughness will apply to the painted area. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
+Lower values will indicate that the surface is glossy, while higher values make the area more matte. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
 
-**Green corresponds to metallicness.** This is an example of a MHW metallicness texture:
+**Green corresponds to metalness.** This is an example of a MHW metalness texture:
 
 ![](https://media.discordapp.net/attachments/521438182311460879/539429630474453003/unknown.png?width=818&height=580)
 
 This applies a dark highly reflective tint to the area. The higher the value the more it's darkened and the more it will reflect.
+
+While it's true, it makes the area darker, it has a reason. It literally is the metalness of the object. White = the area is metallic, black = the area is dielectric. Since it's PBR (physical base rendering) this will make an impact on how the light is reflected, thus making it "darker". Usually areas that are metallic are painted with very light, desaturated colors in the albedo.
 
 **Blue corresponds to Transparency.** This is an example of a MHW transparency texture:
 
