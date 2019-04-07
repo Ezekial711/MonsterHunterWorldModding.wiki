@@ -10,7 +10,7 @@ Each channel corresponds to one of the properties.
 
 ![](https://media.discordapp.net/attachments/521438182311460879/539429007100477480/unknown.png?width=798&height=580)
 
-Lower values will indicate that the surface is glossy, while higher values make the area more matte. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
+Lower values will indicate that the surface is glossy, while higher values make the area more matte. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different compared to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
 
 **Green corresponds to Metalness.** This is an example of a MHW metalness texture:
 
