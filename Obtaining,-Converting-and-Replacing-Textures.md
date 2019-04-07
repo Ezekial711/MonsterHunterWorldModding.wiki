@@ -14,7 +14,7 @@ If you are looking for specific textures, you can utilize the links in the sideb
 
 **EM.TEX** – Emission map texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EM-Textures-(Emission-Maps))
 
-**RMT.TEX** – Roughness, Metallicness and Transparency texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metallics-and-Transparency-Maps))
+**RMT.TEX** – Roughness, Metalness and Transparency texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metalness-and-Transparency-Maps))
 
 **FM.TEX** – Fur texture. More detailed rundown [Here.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FM-Textures-(Fur-Maps))
 
