@@ -1,4 +1,4 @@
-The following blender python API script will render all of the models in the provided chunk directory for the specified angles.
+The following blender python API script will render all of the models in the provided chunk directory for the specified angles.  
 
 `
 import bpy,bmeshfrom bpy_extras import view3d_utils
