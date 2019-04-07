@@ -1,0 +1,31 @@
+The following blender python API script will render all of the models in the provided chunk directory for the specified angles.
+
+`import bpy,bmeshfrom bpy_extras import view3d_utils
+from mathutils import Vector, Matrix
+from pathlib import Path
+
+def setViewport(space, ctx, position):
+	rv3d = space.region_3d
+	rv3d.view_matrix = position 
+	bpy.ops.object.select_all(action='DESELECT')
+	bpy.ops.object.select_all(action='SELECT')
+	bpy.ops.view3d.view_selected(ctx)
+	bpy.ops.object.select_all(action='DESELECT')
+	
+Chunk = r""
+for filepath in list(Path(Chunk).rglob("*.mod3")):
+    filepath = filepath.resolve().as_posix()
+    bpy.ops.custom_import.import_mhw_mod3(filepath=str(file))
+    space, area = next(((space, area) for area in bpy.context.screen.areas if area.type == 'VIEW_3D' for space in area.spaces if space.type == 'VIEW_3D'))
+    ctx = bpy.context.copy()
+    ctx['area'] = area
+    ctx['region'] = area.regions[-1]
+    space.viewport_shade = 'TEXTURED'
+    minco, maxco = getBoundingBox()
+    for ix,position in enumerate([Matrix.Rotation(i,4,'Y')*Matrix.Rotation(j,4,'X') for i in range(0,361,45) for j in range(-45,46,45)]):		
+        setViewport(space, ctx, position)
+        bpy.context.scene.render.image_settings.file_format='JPEG'
+        bpy.context.scene.render.resolution_percentage = 100
+        bpy.context.scene.render.filepath = filepath[:-4]+"-Angle %d"%ix+".JPEG"
+        bpy.ops.render.opengl(write_still=True)
+`
