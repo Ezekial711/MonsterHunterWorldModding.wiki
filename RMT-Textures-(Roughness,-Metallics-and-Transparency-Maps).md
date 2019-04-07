@@ -29,3 +29,5 @@ On top of the mapping the way the mappings are applied (roughness radius and gre
 An important note to keep in mind is that because roughness is maxed at 0 making a black RMT is not the same as no RMT. A pure red RMT is equivalent to null RMT.
 
 Specially, as for RMT textures, check the original DXT1 typed RMT texture file by using an hex editor and find the first 0x16 or 0x17. If it is 0x16, edit the new .tex file converted by texture convert tool at the same offset from 0x17 to 0x16, or you will get wrong looking of your item model(may look oily). No way to avoid this situation so far.
+
+_Credit to Ezekial and Starflare_
