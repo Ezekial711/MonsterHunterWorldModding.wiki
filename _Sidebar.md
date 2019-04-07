@@ -82,7 +82,7 @@
   * [EM Textures (Emission Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EM-Textures-(Emission-Maps))
   * [FM Textures (Fur Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FM-Textures-(Fur-Maps))
   * [NM Textures (Normal Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NM-Textures-(Normal-Maps))
-  * [RMT Textures (Roughness, Metallics and Transparency Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metallics-and-Transparency-Maps))
+  * [RMT Textures (Roughness, Metalness and Transparency Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metalness-and-Transparency-Maps))
   * [XM Textures (Specular Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/XM-Textures-(Specular-Maps))
 
 # Miscellaneous Tutorials:
