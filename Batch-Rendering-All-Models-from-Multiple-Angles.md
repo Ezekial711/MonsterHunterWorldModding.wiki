@@ -1,7 +1,8 @@
 The following blender python API script will render all of the models in the provided chunk directory for the specified angles.  
 
 ```
-import bpy,bmesh
+import bpy
+import bmesh
 from mathutils import Vector, Matrix
 from pathlib import Path
 
