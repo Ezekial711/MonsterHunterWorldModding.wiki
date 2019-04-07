@@ -1,7 +1,8 @@
 The following blender python API script will render all of the models in the provided chunk directory for the specified angles.  
 
 ```
-import bpy,bmeshfrom bpy_extras import view3d_utils
+import bpy,bmeshfrom bpy_extras 
+import view3d_utils
 from mathutils import Vector, Matrix
 from pathlib import Path
 
@@ -22,8 +23,7 @@ for filepath in list(Path(Chunk).rglob("*.mod3")):
     ctx['area'] = area
     ctx['region'] = area.regions[-1]
     space.viewport_shade = 'TEXTURED'
-    minco, maxco = getBoundingBox()
-    for ix,position in enumerate([Matrix.Rotation(i,4,'Y')*Matrix.Rotation(j,4,'X') for i in range(0,361,45) for j in range(-45,46,45)]):		
+    for ix,position in enumerate([Matrix.Rotation(i,4,'Z')*Matrix.Rotation(j,4,'Y')*Matrix.Rotation(k,4,'X') for i in range(-45,46,45) for j in range(-45,46,45) for k in range(-45,46,45)]):		
         setViewport(space, ctx, position)
         bpy.context.scene.render.image_settings.file_format='JPEG'
         bpy.context.scene.render.resolution_percentage = 100
