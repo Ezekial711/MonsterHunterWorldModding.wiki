@@ -1,4 +1,4 @@
-RMT files stand for Roughness, Metallicness and Transparency mapping.
+RMT files stand for Roughness, Metalness and Transparency mapping.
 
 This is an RMT file for MHW:
 
@@ -12,7 +12,7 @@ Each channel corresponds to one of the properties.
 
 Lower values will indicate that the surface is glossy, while higher values make the area more matte. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
 
-**Green corresponds to metalness.** This is an example of a MHW metalness texture:
+**Green corresponds to Metalness.** This is an example of a MHW metalness texture:
 
 ![](https://media.discordapp.net/attachments/521438182311460879/539429630474453003/unknown.png?width=818&height=580)
 
