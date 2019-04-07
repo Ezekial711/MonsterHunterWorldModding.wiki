@@ -2,7 +2,6 @@ The following blender python API script will render all of the models in the pro
 
 ```
 import bpy,bmeshfrom bpy_extras 
-import view3d_utils
 from mathutils import Vector, Matrix
 from pathlib import Path
 
