@@ -6,11 +6,11 @@ This is an RMT file for MHW:
 
 Each channel corresponds to one of the properties.
 
-**Red correpsonds to SSS.** This is an example of a MHW SSS texture:
+**Red correpsonds to Roughness.** This is an example of a MHW Roughness texture:
 
 ![](https://media.discordapp.net/attachments/521438182311460879/539429007100477480/unknown.png?width=798&height=580)
 
- The lower the value the more SSS will apply to the painted area. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
+ The lower the value the more Roughness will apply to the painted area. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different comapred to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
 
 **Green corresponds to metallicness.** This is an example of a MHW metallicness texture:
 
@@ -18,13 +18,13 @@ Each channel corresponds to one of the properties.
 
 This applies a dark highly reflective tint to the area. The higher the value the more it's darkened and the more it will reflect.
 
-**Blue corresponds to roughness.** This is an example of a MHW roughness texture:
+**Blue corresponds to Transparency.** This is an example of a MHW transparency texture:
 
 ![](https://media.discordapp.net/attachments/521438182311460879/539430015515885578/unknown.png?width=825&height=580)
 
-This is rarely used by MHW much, which is what gives it some of its style. Adds roughness to the model, typically very subtle. 
+This is rarely used by MHW much, which is what gives it some of its style. Adds transparency to the model, typically used for lighting through a mesh. 
 
-On top of the mapping the way the mappings are applied (SSS radius and green darkness tinting) are also controlled by the mrl3. Different mrl3 have this values in different locations within the material's float array.
+On top of the mapping the way the mappings are applied (roughness radius and green darkness tinting) are also controlled by the mrl3. Different mrl3 have this values in different locations within the material's float array.
 
 An important note to keep in mind is that because SSS is maxed at 0 making a black RMT is not the same as no RMT. A pure red RMT is equivalent to null RMT.
 
