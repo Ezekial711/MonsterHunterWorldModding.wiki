@@ -55,7 +55,7 @@ The default settings for error reporting are generally suitable for most purpose
 ## Property Error Level - Missing and Duplicated Header Properties.  
 Default Level: Warning  
 
-Indicates that a metadata property is missing or repeated from the scene or mesh header. If the property is missing it's set to a default value. The default value is in most cases incorrect and may have impact on the result. This properties are set by the Header Import for the scene and by the meshparts themselves for meshparts. If a meshpart was not imported it's recommended to transfer the properties already in a mod3 file the mimics the desired end result. (TODO - Link Tutorial Here)
+Indicates that a metadata property is missing or repeated from the scene or mesh header. If the property is missing it's set to a default value. The default value is in most cases incorrect and may have impact on the result. This properties are set by the Header Import for the scene and by the meshparts themselves for meshparts. If a meshpart was not imported it's recommended to transfer the properties already in a mod3 file the mimics the desired end result. A guide on how to can be found [here](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Features#property-transference).
 
 For the header it's recommended to import the header of a close enough mod3 (only the header is strictly necessary).
 
