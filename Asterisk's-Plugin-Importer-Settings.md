@@ -5,6 +5,7 @@
     * [Transfer meshpart custom properties](#Transfer-meshpart-custom-properties)  
   * [Detailed Description](#detailed-description)
     * [Clear scene before import](#clear-scene-before-import)
+    * [Maximize clipping distance](#Maximize-clipping-distance)
     * [Import File Header](#Import-File-Header)
     * [Import Skelleton](#Import-Skelleton)
     * [Import Meshparts](#Import-Meshparts)
@@ -65,6 +66,9 @@ This keeps the most amount of the original data (close to 100%). And the differe
 
 ### Clear scene before import
 Removes all objects and scene properties from the scene. While it's recommended to use the blender's New command, this will also work. Specially useful if calling the importer from a script.
+
+### Maximize clipping distance
+Maximizes blender's clipping distance as MHW models tend to be on the big side. May cause issues in orthographic projection and other non-perspective views.
 
 ### Only import high LOD parts
 Filters the mesh list to only those with LOD equal to 1 or 65535. For meshes exported with CrazyT's plugin it's recommended to leave this setting on as the file exported has abnormalities in meshparts that are not explicitly exported. 
