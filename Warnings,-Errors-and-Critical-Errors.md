@@ -123,7 +123,7 @@ Suggested Level: Error (when Coerce Fourth Negative Weight is disabled)
 
 Occurs when a vertex is weighted to more than 8 vertices, exactly to 8 vertices but Split Weight Notation is not used or to 4 vertices with Coerce Fourth Negative Weight enabled. It indicates that a weight will not be faithfully stored on the mod3.
 
-Split weight notation is explained in detail in (TODO - Advanced Features). It specifies a special weight group that will be set to occupy the weight complement id (the weight that is calculated from the other weights). Without it vertex group 0 is given priority and barring that a group with weight 0, failing both it's the lowest weighted vertex group. This vertex group's weight value is ignored and is instead calculated from the other 3 or 7 weights depending on the case.
+Split weight notation is explained in detail in [here](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Features#split-weight-notation). It specifies a special weight group that will be set to occupy the weight complement id (the weight that is calculated from the other weights). Without it vertex group 0 is given priority and barring that a group with weight 0, failing both it's the lowest weighted vertex group. This vertex group's weight value is ignored and is instead calculated from the other 3 or 7 weights depending on the case.
 
 The exporter will, unless forced by the option Coerce Fourth Negative Weight, simply set the blocktype as 8 weights when this happens for a 4 weight vertex (because this behaviour would result in changes to the mod3 file when importing and exporting a base game file it's not part of the default options).
 
