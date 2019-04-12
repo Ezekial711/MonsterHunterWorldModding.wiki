@@ -7,7 +7,7 @@
 - [Recoverable Errors:](#recoverable-errors-)
   * [Property Error Level - Missing and Duplicated Header Properties.](#property-error-level---missing-and-duplicated-header-properties)
   * [Blocktype Error Level - Conflicting Blocktype Declarations.](#blocktype-error-level---conflicting-blocktype-declarations)
-  * [Loops Error Level - Redundant, Mismatched and Missing Normals](#loops-error-level---redundant--mismatched-and-missing-normals)
+  * [Loops Error Level - Redundant, Mismatched and Missing Normals](#loops-error-level---redundant-mismatched-and-missing-normals)
   * [UV Error - UV Map Incompatibilities](#uv-error---uv-map-incompatibilities)
   * [Colour Error Level - Colour Map Incompatibilities](#colour-error-level---colour-map-incompatibilities)
   * [Weighting Error Level -Vertex Weight Groups Irregularities](#weighting-error-level--vertex-weight-groups-irregularities)
