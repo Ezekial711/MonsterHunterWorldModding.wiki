@@ -11,6 +11,7 @@
     * [Import Meshparts](#Import-Meshparts)
     * [Import Unknown Mesh Properties](#Import-Unknown-Mesh-Properties)
     * [Import Textures](#Import-Textures)
+    * [Override Default Mesh Properties](#Override-Default-Mesh Properties)
     * [Preserve Split Weights](#Preserve-Split-Weights)
 <!-- toc -->
 
@@ -145,6 +146,9 @@ The mrl3 will return a relative path to the root of the chunk. The texture path 
 If the file is already in PNG format it loads that. Otherwise it looks for a DDS and converts it to PNG. Otherwise the importer will convert the TEX to DDS and the DDS to PNG to be able to load them into blender.
 </p>
 </details>
+
+### Override Default Mesh Properties
+Allows overriding the addons' default fallthrough values with those of the first mesh in the file. This is considered bad praxis as custom mesh properties should be explicit, however, if you know what this implies in terms of results the option simplifies manual work. It's however NOT RECOMMENDED to use this unless you fully understand what mesh properties control and why it's handling is preferred to be explicit.
 
 ### Preserve Split Weights  
 When a vertex has repeated weights it creates a new vertex group for the repetitions. Additionally negative weights are kept as their own vertex groups.
