@@ -11,7 +11,7 @@
     * [Import Meshparts](#Import-Meshparts)
     * [Import Unknown Mesh Properties](#Import-Unknown-Mesh-Properties)
     * [Import Textures](#Import-Textures)
-    * [Override Default Mesh Properties](#Override-Default-Mesh Properties)
+    * [Override Default Mesh Properties](#override-default-mesh-properties)
     * [Preserve Split Weights](#Preserve-Split-Weights)
 <!-- toc -->
 
