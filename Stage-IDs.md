@@ -5,8 +5,8 @@ StageID | Stage Name / Area
 st100 | Ancient Forest Incomplete
 st101 | Ancient Forest
 st102 | Wildspire Waste
-st103 | Rotten Vale
-st104 | Coral Highlands
+st103 | Coral Highlands
+st104 | Rotten Vale
 st105 | Elder Recess
 st106 | Great Ravine
 st107 | Great Ravine (Story Map to Coral Highlands)
