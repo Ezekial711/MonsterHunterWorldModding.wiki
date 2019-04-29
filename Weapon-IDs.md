@@ -648,7 +648,7 @@ bs_swo006 | Bone Reaper | Bone III |   | Chunk0 |
 bs_swo007 | Gold Katana | Kulve Taroth R6 |   | Chunk4 |
 bs_swo008 | Taroth Sword | Kulve Taroth R7+ |   | Chunk4 |
 bs_swo009 | Empress Sword | Lunastra |  | Chunk5 |
-bs_swo019 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_swo010 | Kjarr all elements besides below | Kulve |  | Chunk9 |
 bs_swo011 | Kjarr Water + Fire + Paralysis | Kulve |  | Chunk9 |
 
 **Final Tier Models** 
