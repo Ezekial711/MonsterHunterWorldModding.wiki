@@ -86,8 +86,8 @@ bs_caxe004 | Jagras Strongarm + Girros Strongarm | Bone II |     | Chunk0 |
 bs_caxe005 | Gold Cutter | Kulve Taroth R6 |     | Chunk4 |
 bs_caxe006 | Taroth Strongarm | Kulve Taroth R7+ |     | Chunk4 |
 bs_caxe007 | Empress Alma | Lunastra |   | Chunk5 |
-bs_caxe008 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_caxe009 | Kjarr Ice + Water | Kulve |  | Chunk9 |
+bs_caxe011 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_caxe012 | Kjarr Ice + Water | Kulve |  | Chunk9 |
 
 **Final Tier Models**  
 
