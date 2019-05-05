@@ -37,8 +37,8 @@
 | bs_bow005 | Gold Piercer | Kulve Taroth R6  |  | Chunk4 |
 | bs_bow006 | Taroth Arrow | Kulve Taroth R7+  |  | Chunk4 |
 | bs_bow007 | Empress Arrow | Lunastra |  | Chunk5 |
-| bs_bow008 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-| bs_bow009 | Kjarr Blast + Water | Kulve |  | Chunk9 |
+| bs_bow011 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+| bs_bow012 | Kjarr Blast + Water | Kulve |  | Chunk9 |
 
 
 **Final Tier Models**  
@@ -136,8 +136,8 @@ bs_gun006 | Deathfang Gunlance | Bone III |      |  | Chunk0 |
 bs_gun007 | Gold Exploder | Kulve Taroth R6 |      |  | Chunk4 |
 bs_gun008 | Taroth Buster | Kulve Taroth R7+ |      |  | Chunk4 |
 bs_gun009 | Empress Howl | Lunastra |    |  | Chunk5 |
-bs_gun010 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_gun011 | Kjarr Paralysis + Water | Kulve |  | Chunk9 |
+bs_gun013 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_gun014 | Kjarr Paralysis + Water | Kulve |  | Chunk9 |
 
 **Final Tier Models**  
 
@@ -185,8 +185,8 @@ bs_ham004 | Bone Spike | Bone II |   | Chunk0 |
 bs_ham005 | Gold Bludgeon | Kulve Taroth R6 |   | Chunk4 |
 bs_ham006 | Taroth Hammer | Kulve Taroth R7+ |   | Chunk4 |
 bs_ham007 | Empress Mace | Lunastra | | Chunk5 |
-bs_ham008 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_ham009 | Kjarr Water + Ice + Thunder + Blast | Kulve |  | Chunk9 |
+bs_ham011 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_ham012 | Kjarr Water + Ice + Thunder + Blast | Kulve |  | Chunk9 |
 
 **Final Tier Models** 
 
@@ -231,8 +231,8 @@ bs_hbg002 | Bone Shooter | Bone |   | Chunk0 |
 bs_hbg003 | Gold Cannon | Kulve Taroth R6 |   | Chunk4 |
 bs_hbg004 | Taroth Assault | Kulve Taroth R7+ |  | Chunk4 |
 bs_hbg005 | Empress Cannon | Lunastra |  | Chunk5 |
-bs_hbg006 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_hbg007 | Kjarr Water + Ice | Kulve |  | Chunk9 |
+bs_hbg009 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_hbg010 | Kjarr Water + Ice | Kulve |  | Chunk9 |
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
@@ -278,8 +278,8 @@ bs_hue004 | Anja Barone | Bone II |   | Chunk0 |
 bs_hue005 | Gold Flute | Kulve Taroth R6 |   | Chunk4 |
 bs_hue006 | Taroth Pipe | Kulve Taroth R7+ |  | Chunk4 |
 bs_hue007 | Empress Roar | Lunastra |  | Chunk5 |
-bs_hue008 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_hue009 | Kjarr Paralysis + Water + Dragon | Kulve |  | Chunk9 |
+bs_hue011 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_hue012 | Kjarr Paralysis + Water + Dragon | Kulve |  | Chunk9 |
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
@@ -327,8 +327,8 @@ bs_lan006 | Dark Stinger | Bone III |   | Chunk0 |
 bs_lan007 | Gold Defender | Kulve Taroth R6 |   | Chunk4 |
 bs_lan008 | Taroth Crest | Kulve Taroth R7+ |  | Chunk4 |
 bs_lan009 | Empress Lance | Lunastra |  | Chunk5 |
-bs_lan010 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_lan011 | Kjarr Water + Thunder | Kulve |  | Chunk9 |
+bs_lan013 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_lan014 | Kjarr Water + Thunder | Kulve |  | Chunk9 |
 
 
 **Final Tier Models**  
@@ -376,8 +376,8 @@ bs_lbg002 | Hunter's RIfle | Bone |   | Chunk0 |
 bs_lbg003 | Gold Razer | Kulve Taroth R6 |   | Chunk4 |
 bs_lbg004 | Taroth Blitz | Kulve Taroth R7+ |   | Chunk4 |
 bs_lbg005 | Empress Shell | Lunastra | | Chunk5 |
-bs_lbg006 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_lbg007 | Kjarr Thunder + Ice | Kulve |  | Chunk9 |
+bs_lbg009 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_lbg010 | Kjarr Thunder + Ice | Kulve |  | Chunk9 |
 
 **Final Tier Models**  
 
@@ -424,8 +424,8 @@ bs_rod004 | Water Glaive | Bone II |   | Chunk0 |
 bs_rod005 | Gold Naginata | Kulve Taroth R6 |   | Chunk4 |
 bs_rod006 | Taroth Glaive | Kulve Taroth R7+ |   | Chunk4 |
 bs_rod007 | Empress Cane | Lunastra | | Chunk5 |
-bs_rod008 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_rod009 | Kjarr Water + Ice + Paralysis | Kulve |  | Chunk9 |
+bs_rod011 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_rod012 | Kjarr Water + Ice + Paralysis | Kulve |  | Chunk9 |
 
 **Final Tier Models**  
 
@@ -500,8 +500,8 @@ bs_one006 | Baan Claw | Bone III |   | Chunk0 |
 bs_one006 | Gold Scimitar | Kulve Taroth R6 |  | Chunk4 | 
 bs_one006 | Taroth Slicer | Kulve Taroth R7+ | | Chunk4 |
 bs_one007 | Empress Edge | Lunastra |   | Chunk5 |
-bs_one008 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_one009 | Kjarr Water + Dragon + Blast | Kulve |  | Chunk9 |
+bs_one013 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_one014 | Kjarr Water + Dragon + Blast | Kulve |  | Chunk9 |
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
@@ -548,8 +548,8 @@ bs_saxe004 | Jyura Drought | Bone II |   | Chunk0 |
 bs_saxe005 | Gold Chopper | Kulve Taroth R6 |   | Chunk4 |
 bs_saxe006 | Taroth Axe | Kulve Taroth R7+ |   | Chunk4 |
 bs_saxe007 | Empress Axe | Lunastra | | Chunk5 |
-bs_saxe008 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_saxe009 | Kjarr Thunder + Water + Paralysis | Kulve |  | Chunk9 |
+bs_saxe011 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_saxe012 | Kjarr Thunder + Water + Paralysis | Kulve |  | Chunk9 |
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
@@ -597,8 +597,8 @@ bs_sou006 | Diablos Clubs | Bone III |   | Chunk0 |
 bs_sou007 | Gold Twinblades | Kulve Taroth R6 | | Chunk4 |
 bs_sou008 | Taroth Daggers | Kulve Taroth R7+ | | Chunk4 |
 bs_sou009 | Empress Daggers | Lunastra | | Chunk5 |
-bs_sou010 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_sou011 | Kjarr Water + Ice + Dragon | Kulve |  | Chunk9 |
+bs_sou013 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_sou014 | Kjarr Water + Ice + Dragon | Kulve |  | Chunk9 |
 
 **Final Tier Models**  
 
@@ -648,8 +648,8 @@ bs_swo006 | Bone Reaper | Bone III |   | Chunk0 |
 bs_swo007 | Gold Katana | Kulve Taroth R6 |   | Chunk4 |
 bs_swo008 | Taroth Sword | Kulve Taroth R7+ |   | Chunk4 |
 bs_swo009 | Empress Sword | Lunastra |  | Chunk5 |
-bs_swo010 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_swo011 | Kjarr Water + Fire + Paralysis | Kulve |  | Chunk9 |
+bs_swo013 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_swo014 | Kjarr Water + Fire + Paralysis | Kulve |  | Chunk9 |
 
 **Final Tier Models** 
 
@@ -700,8 +700,8 @@ bs_two006 | Giant Jawblade | Bone III |   | Chunk0 |
 bs_two007 | Gold Fellsword | Kulve Taroth R6 |   | Chunk4 |
 bs_two008 | Taroth Blaze | Kulve Taroth R7+ |   | Chunk4 |
 bs_two009 | Empress Galea | Lunastra | | Chunk5 |
-bs_two010 | Kjarr all elements besides below | Kulve |  | Chunk9 |
-bs_two011 | Kjarr Water + Ice + Thunder | Kulve |  | Chunk9 |
+bs_two013 | Kjarr all elements besides below | Kulve |  | Chunk9 |
+bs_two014 | Kjarr Water + Ice + Thunder | Kulve |  | Chunk9 |
 
 **Final Tier Models**
 
