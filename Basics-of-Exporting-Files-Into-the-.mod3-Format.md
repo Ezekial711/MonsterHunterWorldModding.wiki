@@ -34,7 +34,7 @@
 
 12. You can see my object I brought in, “untitlesdsdd”, the original MHW sword mesh, "swo001 000 LOD1" and the armature for the sword, "swo001 Armature".
 
-13. Paste in the mesh of the custom model into the meshpart that you are editing, (my custom model is sss, and I pasted into the original swo001 000 LOD 1, deleting the old mesh bits in the process. This holds the custom properties of the meshpart)
+13. Paste in the mesh of the custom model into the meshpart that you are editing, (my custom model is sss, and I pasted into the original swo001 000 LOD 1, deleting the old mesh bits in the process. This holds the custom properties of the meshpart). If your mesh is already a separate object you can select your mesh and shift+click the object holding the properties and Ctrl+J to Join the new mesh into the one holding the properties.
  
 ![](https://media.discordapp.net/attachments/521438182311460879/562416992200687626/unknown.png)
 
