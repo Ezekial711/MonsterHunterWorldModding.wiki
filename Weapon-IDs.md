@@ -515,6 +515,8 @@ one006 | Flammensucher + Gnashing Flammensucher | Anjanath | | Chunk0 |
 one007 | Heavy Bang + Heavy Bang+ + Master Bang | Workshop Weapon |  | Chunk0 | 
 one008 | Queen Rose + Royal Rose | Pink Rathian |   | Chunk0 |
 one009 | Fatal Jho + Fatal Bite | Deviljho |   | Chunk3 |
+one030 | Witcher SnS | Witcher Collab |   | Chunk10 |
+one999 | looks like test wep. Rectangles no texture | Test? |   | Chunk10 |
 
 **Parts**  
 
@@ -613,6 +615,7 @@ sou006 | Rookslayer Handaxes + Bazelhawk Rookslayer | Bazelgeuse |   | Chunk0 |
 sou007 | Enduring Schism | Dragonbone |   | Chunk0 |
 sou008 | Wrath & Rancor + Wrathful Predation | Deviljho |   | Chunk3 |
 sou017 | Downy Crake Brooms + Downy Crake Love | Workshop Weapon |   | Chunk4 |
+sou029 | Witcher dual blades | Witcher Collab |   | Chunk10 |
 
 **Parts**  
 
