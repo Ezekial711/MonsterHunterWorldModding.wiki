@@ -1002,4 +1002,4 @@
 | 998     | Unavailable                    | Normal Item    | rare1  |
 | 999     |                                | Normal Item    | rare1  |
 
-*Credit to Jodo*
+*Credit to Jodo and Dallagen*
