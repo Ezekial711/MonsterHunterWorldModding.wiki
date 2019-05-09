@@ -40,6 +40,7 @@
 | EM118 | Bazelgeuse  | Chunk0 |
 | EM120 | Tzitzi-Ya-Ku  | Chunk0 |
 | EM121 | Behemoth  | Chunk6 |
+| EM127 | Leshen  | Chunk10 |
 | EMS001 | Aptonoth  | Chunk0 |
 | EMS002 | Apceros  | Chunk0 |
 | EMS003 | Kelbi  | Chunk0 |
