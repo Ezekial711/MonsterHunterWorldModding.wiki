@@ -980,15 +980,15 @@
 | 976     |                                | Material       | rare8  |
 | 977     | Unavailable                    | Normal Item    | rare1  |
 | 978     | Unavailable                    | Normal Item    | rare1  |
-| 979     | Unavailable                    | Normal Item    | rare1  |
-| 980     | Unavailable                    | Normal Item    | rare1  |
-| 981     | Unavailable                    | Normal Item    | rare1  |
-| 982     | Unavailable                    | Normal Item    | rare1  |
-| 983     | Unavailable                    | Normal Item    | rare1  |
-| 984     | Unavailable                    | Normal Item    | rare1  |
-| 985     | Unavailable                    | Normal Item    | rare1  |
-| 986     | Unavailable                    | Normal Item    | rare1  |
-| 987     | Unavailable                    | Normal Item    | rare1  |
+| 979     | Leshen Claw                    | Material       | rare8  |
+| 980     | Ancient Leshen Claw            | Material       | rare8  |
+| 981     | Leshen Skull                   | Material       | rare8  |
+| 982     | Ancient Leshen Skull           | Material       | rare8  |
+| 983     | Cursed Bone                    | Material       | rare8  |
+| 984     | Ancient Cursed Bone            | Material       | rare8  |
+| 985     | Leshen Antlers                 | Material       | rare8  |
+| 986     | Leshen Resin                   | Material       | rare8  |
+| 987     | Mutagen                        | Material       | rare8  |
 | 988     | Unavailable                    | Normal Item    | rare1  |
 | 989     | Unavailable                    | Normal Item    | rare1  |
 | 990     | Unavailable                    | Normal Item    | rare1  |
