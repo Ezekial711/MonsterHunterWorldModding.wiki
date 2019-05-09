@@ -45,6 +45,7 @@
 | pl029_0010 | Odogaron ß  | Chunk0 |
 | pl030_0000 | Nergigante α  | Chunk0 |
 | pl030_0010 | Nergigante ß  | Chunk0 |
+| pl030_0030 | Nergigante γ  | Chunk10 |
 | pl031_0000 | Ingot α + ß  | Chunk0 |
 | pl032_0000 | Vaal Hazak α  | Chunk0 |
 | pl032_0010 | Vaal Hazak ß  | Chunk0 |
