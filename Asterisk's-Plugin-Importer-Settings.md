@@ -22,44 +22,51 @@ The default settings are designed to be ideal for most situations. There are how
 
 This are the default settings of the importer.
 
-| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Weight Format  
 | -- | -- | -- | -- | -- | -- | -- | -- |
-| ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Standard |
 
 
 ### Editing a mesh to remove parts or perform minor destructive edits  
 Preserving split weights is only recommended when no new vertices are added and only destructive, repositioning or rescaling edits are performed.
 
-| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Weight Format   
 | -- | -- | -- | -- | -- | -- | -- | -- |
-| ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Split Weight Notation |
+
+### Editing Geralt's Mesh or if the above fails  
+Split-Slash notation is the result of the weight scheme being even worse than originally believed. As a result weight order is also relevant. For meshes where loading and saving with split weight notation breaks in-game results (at the time only Geralt's model, m/pl118 is known to suffer from this) split-slash notation is instead recommended as a fallback.
+
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Weight Format   
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Split Slash Notation |
 
 ### Expanding an Skeleton with another model with different swag bones  
 Import the model whose skeleton you wish to extend.
 
-| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Weight Format  
 | -- | -- | -- | -- | -- | -- | -- | -- |
-| ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✗ |
+| ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | Standard |
 
 Then import the model whose skeleton you wish to borrow parts from.
 
-| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Weight Format   
 | -- | -- | -- | -- | -- | -- | -- | -- |
-| ✗ | ✗ | ✗| ✓ | ✗ | ✗ | ✗ | ✗ |
+| ✗ | ✗ | ✗| ✓ | ✗ | ✗ | ✗ | Standard |
 
 Use P to unparent the bones you want to borrow, select the target node and set the parenting as needed. Try to unparent one bone above the one you want to burrow. Bone ends frequently don't have rotations, when they have something following them they do, so if you are extending an armature it's ideally done by removing the entry point on the parent and grafting the entry point of the replacement.
 
 ###   Transfer meshpart custom properties
-| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Weight Format  
 | -- | -- | -- | -- | -- | -- | -- | -- |
-| ✗ | ✗ | ✗| ✗ | ✓ | ✓ | ✗ | ✗ |
+| ✗ | ✗ | ✗| ✗ | ✓ | ✓ | ✗ | Standard |
 
 Delete all of the vertices in the meshpart whose properties you wish to transfer. Select the target mesh in object mode and shift select the meshpart with properties and merge with Control+J.
 
 ###   Most faithful import-export cycle
-| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Preserve Split Weights  
+| Clear scene | Only high LOD | Import Header | Import Skeleton | Import Meshparts  | Import UnknMeshProp | Import Textures |  Weight Format   
 | -- | -- | -- | -- | -- | -- | -- | -- |
-| ✓ | ✗ | ✓| ✓ | ✓ | ✓ | ✓ | ✓ |
+| ✓ | ✗ | ✓| ✓ | ✓ | ✓ | ✓ | Split Slash Notation |
 
 This keeps the most amount of the original data (close to 100%). And the differences between file and editor will be normals which blender is unable to properly preserve fully sometimes forking them and tangents which blender doesn't allow overwriting manually.
 
@@ -150,6 +157,11 @@ If the file is already in PNG format it loads that. Otherwise it looks for a DDS
 ### Override Default Mesh Properties
 Allows overriding the addons' default fallthrough values with those of the first mesh in the file. This is considered bad praxis as custom mesh properties should be explicit, however, if you know what this implies in terms of results the option simplifies manual work. It's however NOT RECOMMENDED to use this unless you fully understand what mesh properties control and why it's handling is preferred to be explicit.
 
-### Preserve Split Weights  
+### Weight Format
+#### Standard
+Sums all of the weights tied to a single bone for each vertex. This is the expected way 3d model formats should work.
+#### Split-Weight Notation
 When a vertex has repeated weights it creates a new vertex group for the repetitions. Additionally negative weights are kept as their own vertex groups.
+#### Split-Slash Notation
+As Split-Weight Notation but additionally keeps track of what position the weight was in within the bone id arrays. For specific model the order of the weights is relevant.
 </details>
