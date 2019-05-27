@@ -51,12 +51,12 @@ Allows removing a resource. All materials resource bindings that depend on it wi
 
  #### Repoint
 Allows redirecting all bindings that use this resource into another resource. This is useful when adding a material from another mrl3 which is bound to resources in its original mrl3 and you wish it to instead use resources in yours. This is a very aggressive operation that will affect all materials which use the material being repointed from.
-![](https://cdn.discordapp.com/attachments/521438182311460879/582466263889215491/unknown.png)
+![](https://cdn.discordapp.com/attachments/521438182311460879/582468419404955678/unknown.png)
 
  #### Global Replace
-Allows mass renaming paths, with the option of utilizing python regular expressions (if you do not know about python regular expressions, do not worry, they aren't necessary for basic usage of replacement). The find dialog also has the option of previewing what paths will be replaced (and in the case of python regexps it will also give expression compilation errors). This is a handy tool when packaging mrl3 for release by repointing textures to a file that's not the same as the model, which simplifies transmogging a mod to another armour or weapon set.
+Allows mass renaming paths, with the option of utilizing python regular expressions (if you do not know about python regular expressions, do not worry, they aren't necessary for basic usage of replacement). The find dialog also has the option of previewing what paths will be replaced (and in the case of python regexps it will also give expression compilation errors). This is a handy tool when packaging mrl3 for release by repointing textures to files on a folder that are the same as the model's, this simplifies user experience when transmogging a mod to another armour or weapon set.
 
-![](https://cdn.discordapp.com/attachments/521438182311460879/582467792708698113/unknown.png)
+![](https://cdn.discordapp.com/attachments/521438182311460879/582468615937458178/unknown.png)
 
  ### 3.2 Material List
 This is the list of materials in the mrl3 file. Each material has **Resource Bindings** (3.3, 3.4), a **Header** (3.5), and a **Parameter Array** (3.6).  
@@ -75,3 +75,19 @@ Lists the resource types that the material can use. The resource that is actuall
 ![](https://cdn.discordapp.com/attachments/521438182311460879/582456923472003073/unknown.png)
 
 In this case it indicates that the _FurVelocityMap_ should load _Resource 7_ which corresponds to the path _wp\bow\bow006\mod\bow006_FM_
+
+ ### 3.5 Material Header
+This is what fundamentally defines what the material IS. The material name is what allows the mod3 file to know what material in the mrl3 to use for a given mesh.
+
+Each mesh on the mod3 has a material. The game will look for this material's name in the mrl3 (in practice it looks for the crc-jam hash of the name, but the editor converts known hashes for you and you can simply write the material name outright. If for some reason you need to write the hash instead, the editor will take a material name starting with "0x" directly as the hash).
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/582458006977904640/unknown.png)
+
+In this example the first mesh in the mod3 will use the material by the name Ch_Wp_Mt__3 which is the first material in the mrl3.
+
+The Shader Id is the two part identifier of what shader this material will use. The shader is basically what actually makes the material look like it does and act like it does. Unless you **REALLY** know what you are doing, you should **NEVER** touch this values. If you want to use a different shader, pull a new material, don't edit an old one, as shaderid influences the rest of the structure and this isn't updated when changed manually through the fields. Editing this two fields won't simply make the model fail to load they WILL crash your game.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/582458698866360331/unknown.png)
+
+Surface Direction indicates if the material should be visible from both sides. 1100 means only visible from one side, -1f00 means visible from both sides.
+
