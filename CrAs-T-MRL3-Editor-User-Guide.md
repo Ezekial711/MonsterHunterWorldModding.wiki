@@ -93,3 +93,5 @@ Surface Direction indicates if the material should be visible from both sides. 1
 
  ### 3.6 Parameter Array
 Controls the fine tuning of how the material will use each resource. This allows a wide bevy of tricks and hacks to get special effects going without having to do more complicated material setups. Parameters preceded by a b indicate boolean meaning they are either Zero or Non-Zero (any number that's not 0). f indicates float meaning a number with decimals. The remaining type, i correspond to integers. Individual, well understood parameter fields can be found on its respective article.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/582472753437999127/unknown.png)
