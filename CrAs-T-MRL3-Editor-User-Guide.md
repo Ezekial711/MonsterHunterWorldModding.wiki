@@ -26,3 +26,35 @@ A library is populated either by manually adding files through the add button or
 It's possible to save, rename, load and create libraries through the drop down menu. Adding and removing mrl3 from the lirbary is done through the buttons in the library section.
 
  ## 3. The Editor
+The main editor window is were Mrl3 files are edited. From the menu bar you can create an mrl3 from scratch (not recommended), open an existing mrl3, save the currently selected mrl3, save all of the currently opened mrl3, create a restore point for the currently selected mrl3 or load a restore point for the currently selected mrl3.
+
+Restore points are per file and are present because the editor has no undo functionality. It's recommended to perform manual backups if you require versioning and rely on the restore points for quick testing. Restore points are not saved through multiple sessions, when the editor is closed they are cleared.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/582463614892376075/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/582456342766288896/unknown.png)
+ ### 3.0 File Tabs
+Shows the list of currently opened mrl3 files.
+
+ ### 3.1 Resource List
+This is the list of texture files the mrl3 can load from. All materials in the file can only load images that are in this list. You can expand the list by right clicking, selecting new and typing in the new resources' paths.
+![](https://cdn.discordapp.com/attachments/521438182311460879/582460189035462656/unknown.png)
+![](https://cdn.discordapp.com/attachments/521438182311460879/582460605915463711/unknown.png)
+
+ ### 3.2 Material List
+This is the list of materials in the mrl3 file. Each material has **Resource Bindings** (3.3, 3.4), a **Header** (3.5), and a **Parameter Array** (3.6).  
+  
+Resource Bindings tell the material where to pull different maps, linking a **resource** (3.1) to a **texture property** (3.3).  The Header controls how the mod3 and the mrl3 will link, how to render (and fundamentally WHICH MATERIAL this is) and also unknown properties yet to be mapped. The Parameter Array fine tunes how the material uses it's resources (applies filters, ignore specific maps, read some maps differently, etc).  
+  
+All of the subsequent sections are relative to the selection in the Material List. Changing materials will update 3.3 to 3.6 to correspond to the highlighted/selected material in 3.2.
+
+The context menu allows deleting materials (be careful as there's no undo buttons). To add materials you must drag them from the library, either as an entire mrl3 or as individual materials within the file.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/582463282972196866/unknown.png)
+
+ ### 3.3 - 3.4 Resource Binding
+Lists the resource types that the material can use. The resource that is actually loaded is linked to the "slot" for the material through the resource index. The resource index indicates the index of the resource in the file's resource list that will be loaded.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/582456923472003073/unknown.png)
+
+In this case it indicates that the _FurVelocityMap_ should load _Resource 7_ which corresponds to the path _wp\bow\bow006\mod\bow006_FM_
