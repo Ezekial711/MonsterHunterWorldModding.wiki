@@ -37,9 +37,26 @@ Restore points are per file and are present because the editor has no undo funct
 Shows the list of currently opened mrl3 files.
 
  ### 3.1 Resource List
-This is the list of texture files the mrl3 can load from. All materials in the file can only load images that are in this list. You can expand the list by right clicking, selecting new and typing in the new resources' paths.
+This is the list of texture files the mrl3 can load from. All materials in the file can only load images that are in this list. The context menu lists possible operations.  
+
 ![](https://cdn.discordapp.com/attachments/521438182311460879/582460189035462656/unknown.png)
+
+ #### New
+You can expand the list of resources by right clicking, selecting new and typing in the new resources' paths.  
+
 ![](https://cdn.discordapp.com/attachments/521438182311460879/582460605915463711/unknown.png)
+
+ #### Delete
+Allows removing a resource. All materials resource bindings that depend on it will instead be set to the null resource.
+
+ #### Repoint
+Allows redirecting all bindings that use this resource into another resource. This is useful when adding a material from another mrl3 which is bound to resources in its original mrl3 and you wish it to instead use resources in yours. This is a very aggressive operation that will affect all materials which use the material being repointed from.
+![](https://cdn.discordapp.com/attachments/521438182311460879/582466263889215491/unknown.png)
+
+ #### Global Replace
+Allows mass renaming paths, with the option of utilizing python regular expressions (if you do not know about python regular expressions, do not worry, they aren't necessary for basic usage of replacement). The find dialog also has the option of previewing what paths will be replaced (and in the case of python regexps it will also give expression compilation errors). This is a handy tool when packaging mrl3 for release by repointing textures to a file that's not the same as the model, which simplifies transmogging a mod to another armour or weapon set.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/582467792708698113/unknown.png)
 
  ### 3.2 Material List
 This is the list of materials in the mrl3 file. Each material has **Resource Bindings** (3.3, 3.4), a **Header** (3.5), and a **Parameter Array** (3.6).  
