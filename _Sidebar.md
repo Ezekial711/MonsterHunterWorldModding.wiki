@@ -73,6 +73,13 @@
   * [Batch Rendering Directories](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Batch-Rendering-All-Models-from-Multiple-Angles)
 </details>
 
+# CrAs-T Mrl3 GUI Editor Notes:
+<details>
+  <summary>MRL3 Tutorials</summary>
+
+  * [User Guide](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)
+</details>
+
 # MRL3 Tutorials:
 <details>
   <summary>MRL3 Tutorials</summary>
