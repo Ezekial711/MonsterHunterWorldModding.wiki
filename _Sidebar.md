@@ -1,15 +1,26 @@
 # [Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
 
-# General Tutorials:
+# General Tutorials
+<details>
+  <summary>General Tutorials</summary>
+
   * [Quick Questions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Questions)
   * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
   * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
+</details>
 
 # Audio Tutorials:
+<details>
+  <summary>Audio Tutorials</summary>
+
   * [[external page] wwiseutil Audio Tool Download](https://github.com/hpxro7/wwiseutil/releases/tag/1.1)
   * [[external page] wwiseutil Audio Tool Tutorial](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
+</details>
 
 # File IDs:
+<details>
+  <summary>File IDs</summary>
+
   * [Accessory and Specialized Tool IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-and-Specialized-Tool-IDs)
   * [Armor IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
   * [Decorations IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Decorations-IDs)
@@ -24,8 +35,12 @@
   * [Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skill-IDs)
   * [Stage IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
+</details>
 
 # Model Tutorials:
+<details>
+  <summary>Model Tutorials</summary>
+
   * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
   * [How To Fix UVs Sharing a Seam](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams)
   * [How To Separate Mesh Parts in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Separate-Mesh-Parts-in-Blender)
@@ -41,8 +56,12 @@
   * [[external page] How to Copy Paint Weights From One Object to Another](https://blender.stackexchange.com/questions/45823/how-to-exact-copy-paint-weights-from-one-object-to-another)
   * [[external page] How to Remove All Zero-Weight Vertex Groups](https://blender.stackexchange.com/questions/16517/how-to-quickly-remove-all-zero-weight-vertex-groups)
   * [[external page] How to Weight Paint Against Current Pose](https://blender.stackexchange.com/questions/121780/weight-paint-against-current-pose)
+</details>
 
 # Asterisk's Plugin Notes:
+<details>
+  <summary>Asterisk's Plugin Notes</summary>
+
   * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Structure-Notes)
   * [Asterisk's Plugin Importer Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Importer-Settings)
   * [Asterisk's Plugin Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Exporter-Settings)
@@ -52,21 +71,33 @@
   * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
   * [Creating a Posable Skeleton](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-Posable-Skeleton)
   * [Batch Rendering Directories](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Batch-Rendering-All-Models-from-Multiple-Angles)
+</details>
 
 # MRL3 Tutorials:
+<details>
+  <summary>MRL3 Tutorials</summary>
+
   * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
   * [Transferring MRL3 Files Between Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Transferring-MRL3-Between-Models)
   * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)
   * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)
+</details>
 
 # NPC Editing:
+<details>
+  <summary>NPC Editing</summary>
+
   * [Notes on Editing npc_basic.nbsc, Gen Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-Editing-npc_basic.nbsc,-Gen-Files)
   * [How to Make an NPC Skin Material Support Skin Color Customization](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-an-NPC-Skin-Material-Support-Skin-Color-Customization)
   * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
   * [How to Fix NPC Models Causing Crashes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-NPC-Models-Causing-Crashes)
   * [How to Make Character Presets Customize NPC Appearance](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-Character-Presets-Customize-NPC-Appearance)
+</details>
 
 # Texture Tutorials:
+<details>
+  <summary>General Texture Tutorials</summary>
+
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
   * [How To Open DDS Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Open-DDS-Files)
   * [Editing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-Armor-Textures-(PS---Gimp))
@@ -75,8 +106,11 @@
   * [How To Achieve Glass Texture](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Achieve-Glass-Texture)
   * [Working Around the Mip Map Loading Bug](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Working-around-the-mip-map-loading-bug)
   * [[external page] Extracting a UV Layout](https://blender.stackexchange.com/questions/16384/extracting-a-uv-layout)
+</details>
 
-### Specific Texture Tutorials:
+<details>
+  <summary>Specific Texture Tutorials</summary>
+
   * [BML (BM) Textures (Bit Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/BML-(BM)-Textures-(Bit-Maps))
   * [CMM Textures (Color Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CMM-Textures-(Color-Maps))
   * [EM Textures (Emission Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EM-Textures-(Emission-Maps))
@@ -84,10 +118,15 @@
   * [NM Textures (Normal Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NM-Textures-(Normal-Maps))
   * [RMT Textures (Roughness, Metalness and Transparency Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metalness-and-Transparency-Maps))
   * [XM Textures (Specular Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/XM-Textures-(Specular-Maps))
+</details>
 
 # Miscellaneous Tutorials:
+<details>
+  <summary>Miscellaneous Tutorials</summary>
+
   * [Monster Hunter World Save Editor Tutorial](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Hunter-World-Save-Editor)
   * [Making Copies of a Save Slot](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-Copies-of-a-Save-Slot-(Copying-1-to-2))
   * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
   * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
   * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
+</details>
