@@ -1,3 +1,20 @@
+ # Table of Contents
+- [Introduction](#introduction)
+- [Sections](#sections)
+  * [1. The Compendium:](#1-the-compendium-)
+  * [2. The Library](#2-the-library)
+  * [3. The Editor](#3-the-editor)
+    + [3.0 File Tabs](#30-file-tabs)
+    + [3.1 Resource List](#31-resource-list)
+      - [New](#new)
+      - [Delete](#delete)
+      - [Repoint](#repoint)
+      - [Global Replace](#global-replace)
+    + [3.2 Material List](#32-material-list)
+    + [3.3 - 3.4 Resource Binding](#33---34-resource-binding)
+    + [3.5 Material Header](#35-material-header)
+    + [3.6 Parameter Array](#36-parameter-array)
+
  # Introduction
 The CrAs-T MRL3 editor (written by AsteriskAmpersand based on the documentation for the mrl3 files authored by TheCrazyT, and after whom the editor is named) is a GUI editor for MRL3 files that is intended to replace the usage of 010 Templates for a fully open sourced application with no software requirements outside itself. The latest version can always be found here: [Asterisk Ampersand's Material-Editing Repo Releases](https://github.com/AsteriskAmpersand/Material-Editing/releases).
 
