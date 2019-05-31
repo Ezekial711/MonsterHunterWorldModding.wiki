@@ -1,7 +1,7 @@
 This is an attempt at producing an exhaustive list of useful Mrl3 Materials and how to control their properties. This is not a formal repository or compendium of them but a "useful Mrl3 and Materials to know about".
 
  # SCR_water_fall_Mt
-(thanks to Asterisk)
+(thanks to Asterisk)  
 974599c3:e1b22780
  
  ## Resource Bindings
@@ -40,7 +40,7 @@ UVOffsetSpeedFactorDetail. No clue what this does. Tested somewhat extensively m
 Nuke all materials except this one from Master List and drag your other materials into this. The order of textures apparently matters for this type of render.
 
  # Ch_Skin_Mt
-(Thanks to Karbon)
+(Thanks to Karbon)  
 5b4b74e7:71bd05ca
 
  ## Resource Bindings
