@@ -88,6 +88,7 @@
   * [Transferring MRL3 Files Between Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Transferring-MRL3-Between-Models)
   * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)
   * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)
+  * [Interesting and Important Mrl3](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Interesting-and-Important-Mrl3)
 </details>
 
 # NPC Editing:
