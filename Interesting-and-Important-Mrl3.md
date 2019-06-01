@@ -1,5 +1,16 @@
 This is an attempt at producing an exhaustive list of useful Mrl3 Materials and how to control their properties. This is not a formal repository or compendium of them but a "useful Mrl3 and Materials to know about".
 
+ # General Property Controls
+ ## Transparency (controlled by Albedo's alpha but enmabled in the MRL3)
+(thanks to Aragaki)
+Unknown 2 and 5 control the transparency values. Unknown 2 closer to 0 for more tolerance for transparency (higher values will have alpha 0 be more solid until alpha becomes nonexistant), unknown 5 on values 4 to 7 control for it to be gradual and not binary transparency.
+<details>
+  <summary>Reference Image on the Editor</summary>
+![](https://cdn.discordapp.com/attachments/526651450919485441/584407936491716608/Desktop_Screenshot_2019.06.01_-_22.43.19.34.png)
+0 = 100% transparent
+![](https://cdn.discordapp.com/attachments/526651450919485441/584408474046300186/prev.jpg)
+</details>
+
  # SCR_water_fall_Mt
 (thanks to Asterisk)  
 974599c3:e1b22780
