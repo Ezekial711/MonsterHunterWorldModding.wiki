@@ -65,5 +65,5 @@ Reads player skin colour from a palette in tSkinMap and applies it over the diff
 
  # Ch_EC021_Mt__2
 _The Jellyfish Material_
-(Discovered by Jodo, documentation by Jodo and Asterisk)
+(Discovered by Jodo, documentation by Jodo and Asterisk)  
 6c101d94:b9970a36
