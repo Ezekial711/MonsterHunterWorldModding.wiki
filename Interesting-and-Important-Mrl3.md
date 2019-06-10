@@ -14,7 +14,7 @@ This is an attempt at producing an exhaustive list of useful Mrl3 Materials and 
 </details>
 
  # SCR_water_fall_Mt
-_The Waterfall Trick_
+_The Waterfall Trick_  
 (First discovered by Jodo, used by Fabaji, documentation thanks to Asterisk)  
 974599c3:e1b22780
  
@@ -64,7 +64,7 @@ Pull from the Master List SCR_distortion_Mt
 Reads player skin colour from a palette in tSkinMap and applies it over the diffuse.
 
  # Ch_EC021_Mt__2
-_The Jellyfish Material_
+_The Jellyfish Material_  
 (Discovered by Jodo, documentation by Jodo and Asterisk)  
 6c101d94:b9970a36
 Animated lights. The normal map controls animated lights. Blue channel is the temporal axis (from blue to black over time), alpha channel for what zones are affected by the sequential lights. The EM produces permanent light.
