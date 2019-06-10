@@ -31,14 +31,14 @@ _The Waterfall Trick_
 
  ## Properties
  ### Flow Controls:   
-(tFlowMap)
-FlowStr: How much the Flow Map deforms the base texture
-FlowSpeed: How fast this deformation animates (Deformation animates from white to black)
+(tFlowMap)  
+ * FlowStr: How much the Flow Map deforms the base texture  
+ * FlowSpeed: How fast this deformation animates (Deformation animates from white to black)  
 The deformation is the aplication of light and shadow simulating "waves". This are taken from the SS texture maps. Both green and red channels each correspond to a wave generator. Black is strong source and white is almost no movement/waves.
 
  ### Colour Transforms:  
-UVTransformA: How much the colour of the Albedo of the texture mapped to UV1 is visible as applied to the texture.
-UVTransformA: How much the colour of the SS? of the texture mapped to UV2 is visible as applied to the texture.
+ * UVTransformA: How much the colour of the Albedo of the texture mapped to UV1 is visible as applied to the texture.  
+ * UVTransformA: How much the colour of the SS? of the texture mapped to UV2 is visible as applied to the texture.  
 Raise the values so your albedo is more or less visible (on its specific channels) otherwise it will be washed out with the colour of water.
 
 EmissiveMap only tints, water naturally glows.  
@@ -46,9 +46,9 @@ Base Factor filters the colours, but the UVTransform determines how they blend w
 
 Note that even if the colours aren't visible they ARE visible when the light shines through (noticeable with rainbow tinting for example).
 
- ### Scrolling:  
-UVOffsetSpeedFactor. First value is horizontal scroll of the uv map for the albedo, goes from left to right. Second value is vertical scroll, from bottom to top.
-UVOffsetSpeedFactorDetail. No clue what this does. Tested somewhat extensively mixing it with other parameters but might have been lost because most of the mrl3 was deactivated for testing.
+ ### Scrolling:   
+ * UVOffsetSpeedFactor. First value is horizontal scroll of the uv map for the albedo, goes from left to right. Second value is vertical scroll, from bottom to top.  
+ * UVOffsetSpeedFactorDetail. No clue what this does. Tested somewhat extensively mixing it with other parameters but might have been lost because most of the mrl3 was deactivated for testing.  
 
  ## Easiest way of getting it running:
 Pull from the Master List SCR_distortion_Mt
