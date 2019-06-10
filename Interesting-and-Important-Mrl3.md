@@ -26,7 +26,7 @@ _The Waterfall Trick_
  * tRMTMap: The RMT map (Metallic, Glossy, etc) [Untested].
  * tDetailNormalMap: The normal of the finer details (sand/rock like looking things).
  * tCubeMap: Lookup CubeMap in wikipedia.
- * tAlphaMap: No clue (Testing fails to show what it does, might be tied to parameters in non intuitive ways, requires more testing).
+ * tAlphaMap: Partially controls alpha but also relates to the secondary parameters.
  * SS: Do Not Touch This, This are samplers they aren't actually taking a texture.
 
  ## Properties
@@ -51,7 +51,7 @@ UVOffsetSpeedFactor. First value is horizontal scroll of the uv map for the albe
 UVOffsetSpeedFactorDetail. No clue what this does. Tested somewhat extensively mixing it with other parameters but might have been lost because most of the mrl3 was deactivated for testing.
 
  ## Easiest way of getting it running:
-Nuke all materials except this one from Master List and drag your other materials into this. The order of textures apparently matters for this type of render.
+Pull from the Master List SCR_distortion_Mt
 
  # Ch_Skin_Mt
 (Thanks to Karbon)  
