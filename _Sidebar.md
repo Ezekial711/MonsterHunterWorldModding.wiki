@@ -71,6 +71,7 @@
   * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
   * [Creating a Posable Skeleton](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-Posable-Skeleton)
   * [Batch Rendering Directories](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Batch-Rendering-All-Models-from-Multiple-Angles)
+  * [Auto Rig Mesh to Armature](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hook-Mesh-to-Empty-Tree)
 </details>
 
 # CrAs-T Mrl3 GUI Editor Notes:
