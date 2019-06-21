@@ -11,7 +11,7 @@ def emptyToSkeleton(empty, armature):
 	children = []
 	for child in empty.children:
 		ix = int(child.name.replace("Bone.",""))
-		blenderBone = armature.edit_bones.new("TBone.%03d"%ix)
+		blenderBone = armature.edit_bones.new("Bone.%03d"%ix)
 		blenderBone.head = Vector([empty.matrix_world[i][3] for i in range(3)])
 		blenderBone.tail = Vector([child.matrix_world[i][3] for i in range(3)])
 		if (blenderBone.tail - blenderBone.head).magnitude<MACHINE_EPSILON:
@@ -24,7 +24,7 @@ def emptyToSkeleton(empty, armature):
 	return children
 	
 def posedSkeletonToEmpty(bone, root):
-	ix = int(bone.name.replace("TBone.",""))
+	ix = int(bone.name.replace("Bone.",""))
 	empty = bpy.data.objects.new("Bone.%03d"%ix, None )
 	bpy.context.scene.objects.link( empty )
 	empty.parent = root
