@@ -25,7 +25,7 @@ def emptyToSkeleton(empty, armature):
 	
 def posedSkeletonToEmpty(bone, root):
 	ix = int(bone.name.replace("TBone.",""))
-	empty = bpy.data.objects.new("EBone.%03d"%ix, None )
+	empty = bpy.data.objects.new("Bone.%03d"%ix, None )
 	bpy.context.scene.objects.link( empty )
 	empty.parent = root
 	#empty.matrix_local = bone.matrix
