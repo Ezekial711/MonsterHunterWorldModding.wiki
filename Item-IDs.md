@@ -1,6 +1,7 @@
 # Item IDs
+
 | Item ID | Name                           | Type           | Rarity |
-|---------|--------------------------------|----------------|--------|
+| ------- | ------------------------------ | -------------- | ------ |
 | 0       | --------                       | Material       | rare1  |
 | 1       | Potion                         | Normal Item    | rare1  |
 | 2       | Mega Potion                    | Normal Item    | rare2  |
@@ -173,15 +174,15 @@
 | 169     | Tranq Ammo                     | Bowgun Ammo    | rare3  |
 | 170     | Demon Ammo                     | Bowgun Ammo    | rare4  |
 | 171     | Armor Ammo                     | Bowgun Ammo    | rare4  |
-| 172     | (None)                         | Bow Coating    | rare1  |
-| 173     | Close-range Coating            | Bow Coating    | rare4  |
+| 172     | (None)                         | Bowgun Ammo    | rare1  |
+| 173     | Close-range Coating            | Bowgun Ammo    | rare4  |
 | 174     | Empty Phial                    | Normal Item    | rare1  |
-| 175     | Power Coating                  | Bow Coating    | rare2  |
-| 176     | Poison Coating                 | Bow Coating    | rare3  |
-| 177     | Paralysis Coating              | Bow Coating    | rare3  |
-| 178     | Sleep Coating                  | Bow Coating    | rare3  |
-| 179     | Exhaust Coating                | Bow Coating    | rare3  |
-| 180     | Blast Coating                  | Bow Coating    | rare3  |
+| 175     | Power Coating                  | Bowgun Ammo    | rare2  |
+| 176     | Poison Coating                 | Bowgun Ammo    | rare3  |
+| 177     | Paralysis Coating              | Bowgun Ammo    | rare3  |
+| 178     | Sleep Coating                  | Bowgun Ammo    | rare3  |
+| 179     | Exhaust Coating                | Bowgun Ammo    | rare3  |
+| 180     | Blast Coating                  | Bowgun Ammo    | rare3  |
 | 181     | First-aid Med                  | Normal Item    | rare1  |
 | 182     | First-aid Med+                 | Normal Item    | rare2  |
 | 183     | EZ Ration                      | Normal Item    | rare1  |
@@ -913,14 +914,14 @@
 | 909     | Summer Twilight Ticket         | Material       | rare4  |
 | 910     | Autumn Harvest Ticket          | Material       | rare4  |
 | 911     | Winter Star Ticket             | Material       | rare4  |
-| 912     | Appreciation Ticket            | Normal Item    | rare1  |
+| 912     | Appreciation Ticket            | Material       | rare4  |
 | 913     | Spring Insect Field Guide      | Material       | rare4  |
 | 914     | Summer Insect Field Guide      | Material       | rare4  |
 | 915     | Vaal Hazak Ticket              | Material       | rare8  |
 | 916     | Kirin Ticket                   | Material       | rare8  |
 | 917     | Teostra Ticket                 | Material       | rare8  |
 | 918     | Kushala Daora Ticket           | Material       | rare8  |
-| 919     | Unavailable                    | Normal Item    | rare1  |
+| 919     | Nergigante Ticket              | Material       | rare8  |
 | 920     | Zorah Magdaros Ticket          | Material       | rare8  |
 | 921     | Xeno'jiiva Ticket              | Material       | rare8  |
 | 922     | Black Bandage                  | Material       | rare6  |
@@ -945,7 +946,7 @@
 | 941     | Twilight Fireworks             | Normal Item    | rare3  |
 | 942     | Harvest Fireworks              | Normal Item    | rare3  |
 | 943     | Star Fireworks                 | Normal Item    | rare3  |
-| 944     | Appreciation Fireworks         | Normal Item    | rare1  |
+| 944     | Appreciation Fireworks         | Normal Item    | rare3  |
 | 945     | Gold Scalebat                  | Account Item   | rare2  |
 | 946     | Gold Helmcrab                  | Account Item   | rare3  |
 | 947     | Shiny Gold Helmcrab            | Account Item   | rare4  |
@@ -955,51 +956,51 @@
 | 951     | Cactuar Cutting                | Account Item   | rare4  |
 | 952     | Gold Chip Fragment             | Material       | rare4  |
 | 953     | Gold Nugget Fragment           | Material       | rare4  |
-| 954     | Unavailable                    | Normal Item    | rare1  |
-| 955     |                                | Normal Item    | rare1  |
-| 956     | Unavailable                    | Normal Item    | rare1  |
-| 957     | Unavailable                    | Normal Item    | rare1  |
-| 958     | Unavailable                    | Normal Item    | rare1  |
-| 959     | Unavailable                    | Normal Item    | rare1  |
-| 960     | Unavailable                    | Normal Item    | rare1  |
+| 954     | Blossom Ticket                 | Material       | rare4  |
+| 955     | Senu's Feather                 | Material       | rare4  |
+| 956     | Igni Sign                      | Normal Item    | rare4  |
+| 957     | Hunter Runestone               | Normal Item    | rare4  |
+| 958     | Nekker                         | Account Item   | rare4  |
+| 959     | Brigade Ticket                 | Material       | rare4  |
+| 960     | Guild Cross Ticket             | Material       | rare4  |
 | 961     | Downy Crake Ticket             | Material       | rare4  |
 | 962     | Bristly Crake Ticket           | Material       | rare4  |
 | 963     | First Fleet Ticket             | Material       | rare4  |
-| 964     | Fifth Fleet Ticket             | Normal Item    | rare1  |
+| 964     | Fifth Fleet Ticket             | Material       | rare4  |
 | 965     | Lunastra Ticket                | Material       | rare8  |
 | 966     | Transparent Stone              | Account Item   | rare5  |
 | 967     | Flowering Cactuar Cutting      | Account Item   | rare4  |
 | 968     | Cactuar                        | Account Item   | rare4  |
 | 969     | Faux Ticket                    | Material       | rare4  |
 | 970     | Faux Ticket II                 | Material       | rare4  |
-| 971     | Faux Ticket III                | Normal Item    | rare1  |
-| 972     | Beetle Ticket                  | Normal Item    | rare1  |
-| 973     | Invalid Message                | Normal Item    | rare1  |
-| 974     | Unavailable                    | Normal Item    | rare1  |
+| 971     | Faux Ticket III                | Material       | rare4  |
+| 972     | Beetle Ticket                  | Material       | rare4  |
+| 973     | Invalid Message                | Material       | rare4  |
+| 974     | Invalid Message                | Material       | rare4  |
 | 975     | Glamour Prism                  | Material       | rare8  |
 | 976     |                                | Material       | rare8  |
-| 977     | Unavailable                    | Normal Item    | rare1  |
-| 978     | Unavailable                    | Normal Item    | rare1  |
-| 979     | Leshen Claw                    | Material       | rare8  |
-| 980     | Ancient Leshen Claw            | Material       | rare8  |
-| 981     | Leshen Skull                   | Material       | rare8  |
+| 977     | Incandescent Weapon            | Material       | rare7  |
+| 978     | Kulve Taroth Emperor Nugget    | Material       | rare8  |
+| 979     | Leshen Claw                    | Material       | rare6  |
+| 980     | Ancient Leshen Claw            | Material       | rare7  |
+| 981     | Leshen Skull                   | Material       | rare7  |
 | 982     | Ancient Leshen Skull           | Material       | rare8  |
-| 983     | Cursed Bone                    | Material       | rare8  |
-| 984     | Ancient Cursed Bone            | Material       | rare8  |
-| 985     | Leshen Antlers                 | Material       | rare8  |
-| 986     | Leshen Resin                   | Material       | rare8  |
-| 987     | Mutagen                        | Material       | rare8  |
-| 988     | Unavailable                    | Normal Item    | rare1  |
-| 989     | Unavailable                    | Normal Item    | rare1  |
-| 990     | Unavailable                    | Normal Item    | rare1  |
-| 991     | Unavailable                    | Normal Item    | rare1  |
-| 992     | Unavailable                    | Normal Item    | rare1  |
-| 993     | Unavailable                    | Normal Item    | rare1  |
-| 994     | Unavailable                    | Normal Item    | rare1  |
-| 995     | Unavailable                    | Normal Item    | rare1  |
-| 996     | Unavailable                    | Normal Item    | rare1  |
-| 997     | Unavailable                    | Normal Item    | rare1  |
-| 998     | Unavailable                    | Normal Item    | rare1  |
-| 999     |                                | Normal Item    | rare1  |
+| 983     | Cursed Bone                    | Material       | rare6  |
+| 984     | Ancient Cursed Bone            | Material       | rare7  |
+| 985     | Leshen Antlers                 | Material       | rare6  |
+| 986     | Ancient Leshen Antlers         | Material       | rare7  |
+| 987     | Leshen Resin                   | Material       | rare6  |
+| 988     | Mutagen                        | Material       | rare8  |
+| 989     | Nekker Card (Weapon)           | Material       | rare8  |
+| 990     | Nekker Card (Armor)            | Material       | rare8  |
+| 991     | Invalid Message                | Material       | rare4  |
+| 992     | Invalid Message                | Material       | rare4  |
+| 993     | Invalid Message                | Material       | rare4  |
+| 994     | Invalid Message                | Material       | rare4  |
+| 995     | Invalid Message                | Material       | rare4  |
+| 996     | Invalid Message                | Material       | rare4  |
+| 997     | Invalid Message                | Material       | rare4  |
+| 998     | Invalid Message                | Material       | rare4  |
+| 999     | Assassin's Hood                | Normal Item    | rare4  |
 
-*Credit to Jodo and Dallagen*
+_Credit to Jodo, Dallagen and lsp_
