@@ -7,21 +7,20 @@ This code is ran on the python console and can be copy-pasted directly:
 ```  
 MACHINE_EPSILON = 2**-12
 	
-def emptyToSkeleton(empty, armature):
-	children = []
-	for child in empty.children:
-		ix = int(child.name.replace("Bone.",""))
-		blenderBone = armature.edit_bones.new("Bone.%03d"%ix)
-		blenderBone.head = Vector([empty.matrix_world[i][3] for i in range(3)])
-		blenderBone.tail = Vector([child.matrix_world[i][3] for i in range(3)])
-		if (blenderBone.tail - blenderBone.head).magnitude<MACHINE_EPSILON:
-			blenderBone.head = blenderBone.head - Vector((0,0,MACHINE_EPSILON))
-		for sonBone in emptyToSkeleton(child, armature):
-			sonBone.parent = blenderBone
-		children.append(blenderBone)
-		for property in empty.keys():
-			blenderBone[property]=empty[property]
-	return children
+def emptyToSkeleton(armature, obj, parent_bone = None):
+    bone = armature.edit_bones.new(obj.name)
+    bone.head = [0, 0, 0]
+    bone.tail = [0, 1, 0]
+    if parent_bone:
+        bone.matrix = parent_bone.matrix * obj.matrix_local
+    if (bone.head - bone.tail).magnitude < MACHINE_EPSILON:
+        bone.head -= [0, 0, MACHINE_EPSILON]
+    for child in obj.children:
+        nbone = objects_to_skeleton(armature, child, bone)
+        nbone.parent = bone
+    for custom_property in obj.keys():
+        bone[custom_property] = obj[custom_property]
+    return bone
 	
 def posedSkeletonToEmpty(bone, root):
 	ix = int(bone.name.replace("Bone.",""))
