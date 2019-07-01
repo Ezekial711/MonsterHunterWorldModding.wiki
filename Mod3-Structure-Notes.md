@@ -110,4 +110,4 @@ In other words the inverse of the world matrix gives you the absolute position o
 
 ## UnknGroupStuff
 
-Not used by the game. Tested by replacing it with 0s for all models in the game and there being no visible change.
+Used by the game for controlling miscellaneous details. Nekotaga Yuhatora found out Nergigante projectile spikes are based on his model's UnknGroupStuff values, similar parameters might be contained on this section for different monsters.
