@@ -61,7 +61,7 @@ Looks like it will cycle every 32
 The RGB Code for the Aura's colour is found on the section bracketed [2].
 
 For special colour cycling auras they are located elsewhere. 
-Such a rainbow effect can be found on: \vfx\efx\otomo_TU\ot044\ot044_001
+Such a rainbow effect can be found on: \vfx\efx\otomo_TU\ot044\ot044_001  
 ![](https://cdn.discordapp.com/attachments/582956979337560065/595452968451440640/pic4v1.png)
 
 The last byte can change the area of the glow [4a]
@@ -92,6 +92,5 @@ Changes the intensity of the aura
 | 7C | Pastel | 
 | FF | Pigment | 
   
+Some of this are illustrated here:  
 ![](https://cdn.discordapp.com/attachments/582956979337560065/595483697566842917/pic6.png)  
-  
-  
