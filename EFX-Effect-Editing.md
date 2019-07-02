@@ -59,7 +59,7 @@ Looks like it will cycle every 32
  ### Colour [2]  
 The RGB Code for the Aura's colour is found on the section bracketed [2].
 
-For special color cycling auras they are located elsewhere. 
+For special colour cycling auras they are located elsewhere. 
 ![](https://cdn.discordapp.com/attachments/582956979337560065/595452968451440640/pic4v1.png)
 
 The last byte can change the area of the glow [4a]
