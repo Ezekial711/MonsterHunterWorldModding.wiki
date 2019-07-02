@@ -86,8 +86,7 @@ Changes the intensity of the aura
 | 41 | Bright | 
 | 42 | Really Bright | 
 | 43 | VERY BRIGHT | 
-| 44 |  | 
-| 45+ | blind | 
+| 44+ | Blindingly Bright | 
 | 7C | Pastel | 
 | FF | Pigment | 
 ![](https://cdn.discordapp.com/attachments/582956979337560065/595483697566842917/pic6.png)
