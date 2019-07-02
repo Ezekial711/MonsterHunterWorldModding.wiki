@@ -63,17 +63,20 @@ For special color cycling auras they are located elsewhere.
 ![](https://cdn.discordapp.com/attachments/582956979337560065/595452968451440640/pic4v1.png)
 
 The last byte can change the area of the glow [4a]
-Known combinations that are unique:
-3F		Full area cover
-3E		Medium area cover
-3D		Light area cover
-4C 3F	Smallest lines cover [4b]
+Known combinations that are unique:  
+
+| Byte | Area |
+|----|-------------------|
+| 3F | Full area cover|
+| 3E | Medium area cover|
+| 3D | Light area cover|
+| 4C 3F | Smallest lines cover [4b]|
 
  ### Brightness [3]  
  
-Brightness at 46 with CC FF on Nier A2 outlines
-
-| Byte | Special cases |
+Changes the intensity of the aura
+  
+| Byte | Result |
 |------| --------------|
 | 00-3C	| None | 
 | 3D | VERY DIM | 
@@ -87,3 +90,4 @@ Brightness at 46 with CC FF on Nier A2 outlines
 | 45+ | blind | 
 | 7C | Pastel | 
 | FF | Pigment | 
+![](https://cdn.discordapp.com/attachments/582956979337560065/595483697566842917/pic6.png)
