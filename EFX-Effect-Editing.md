@@ -92,4 +92,4 @@ Changes the intensity of the aura
 | FF | Pigment | 
   
 Some of this are illustrated here:  
-!(https://cdn.discordapp.com/attachments/582956979337560065/595483697566842917/pic6.png)[https://cdn.discordapp.com/attachments/582956979337560065/595483697566842917/pic6.png]
+!(Comparison)[https://cdn.discordapp.com/attachments/582956979337560065/595483697566842917/pic6.png]
