@@ -1,5 +1,5 @@
  # A Quick Primer on EFX
-As Documented by Crimson
+As Documented by Crimson  
 Editing by Asterisk
  # Auras
 
