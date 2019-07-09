@@ -202,6 +202,7 @@ wp09/wp09_XXX.efx.
 |010| Attribute Liberation Chop Hit Special Effect|
 |020| Weak Slash (Impact Phial)|
 |030| Sword| Condesed Element Slash (Impact Phial)|
+|034| Ice Elemental Discharge|
 |040| Red Shield (Continous Effect)|
 |050| Yellow or Red Phial Limit (Continuous Effect)|
 |060| Red Sword (Impact Phial)|
