@@ -1,11 +1,11 @@
 
 **1.** Monster Hunter: World packs its files into bin files, and the game pulls data from this. Fortunately, they added a method to overwrite the base game files with custom files, via using the same folder structure as the chunk.bin files inside of a “nativePC” folder in the root directory. To extract these chunk files we are going to need one of two tools. They are separated by functionality, one blindly extracting every file in the chunk folder, and another one allowing you to pick and choose what to extract. The one that lets you pick and choose can also dump everything, so it is often recommended to use it.
 
-     **a.** This is a program made by MHVuze, which dumps the entire chunk file:
-[https://www.nexusmods.com/monsterhunterworld/mods/6 ](https://www.nexusmods.com/monsterhunterworld/mods/6 )
-
-     **b.** This is a program made by JodoZT, which allows you to pick and choose files:
+     **1.** This is a program made by JodoZT, which allows you to pick and choose files, but also can do whole chunk extraction and merge all chunks before extracting. This is the recommended choice:
 [https://www.nexusmods.com/monsterhunterworld/mods/411](https://www.nexusmods.com/monsterhunterworld/mods/411) 
+
+     **2.** This is a program made by MHVuze, which dumps the entire chunk file:
+[https://www.nexusmods.com/monsterhunterworld/mods/6 ](https://www.nexusmods.com/monsterhunterworld/mods/6 )
 
 **2.** For both of these programs you will need to copy a file for it to function. 
 
