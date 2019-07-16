@@ -80,3 +80,53 @@ Flowing magma material.
  ## Easiest way of getting it running:  
 Pull from \stage\st105\st105_K\mod\st105_K.mrl3
 Shader Hash: 36701f3d:b15e316b
+
+# A quick list of materials:
+* st104_A_01 geyser smoke animation
+* st104_air_00 some kind of air that gous upwards
+* st104_B_00 ???
+* st104_B_01 waterfall
+* st104_C_00 some kind of ashes falling from the sky
+* st104_drop_00 ???
+* st104_drop_01 ???
+* st104_E_01 ???
+* st104_F_00 ???
+* st104_G_00 small white gas clouds
+* st104_G_01 waterfall with rocks falling + waves
+* st104_G_02 yellow gas cloud ?
+* st104_G_03 waterfall plus hard waves big efx
+* st104_H_00 yellow geyser gas?
+* st104_H_01 water drops falling from the sky
+* st104_I_00 white gas clouds big effects?
+* st104_J_00 white gas clouds big effects?
+* st104_K_00 little gas clouds with some kind of dust in the sky
+* st104_K_01 2 waterfalls plus some rain drops?
+* st104_K_02 little effluvial smoke coming from the floor at random spots
+* st104_K_03 some bright lights coming up from the floor
+* st104_L_00 some kind of dust in the sky
+* st104_L_01 2 waterfalls and some water drops falling from the sky
+* st104_L_02 some kind of effluvial smoke coming from the floor
+* st104_L_03 some kind of white dust coming from the floor
+* st104_M_00 some kind of water splash?
+* st104_M_01 another waterfall with rain drops falling from the sky
+* st104_M_02 white dust floating in the sky
+* st104_N_01 ???
+* st104_O_00 some kind of white dust floating in the sky
+* st104_P_00 waves clashing
+* st104_P_01 big red watrerfall very FPS consuming
+* st104_Q_00 white dust coming from the floor then transform into white clouds
+* st104_Q_01 3 waterfalls
+* st104_rain_00 rain?
+* st104_rain_01
+* st104_rain_02
+* st104_T_01 2 waterfalls
+* st104_taki_01 some kind of effluvial cloud or water splash?
+* st104_Z_01 strings of mud/water? falling from the sky
+* st104_U_00 little gas cloud
+* /em_st
+* st104_dra_00 white dust floating around
+* st104_dra_H_00 bigger white dust floating around
+* st104_dra_I_00 little white dust floating around
+* st104_dra_K_00 white dust floating around
+* st104_dra_L_00 bigger white dust floating around
+* st104_dra_M_00 little white dust floating around
