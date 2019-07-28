@@ -64,6 +64,6 @@
 | EMS060_00 | Magmacore | Chunk0 |
 | EMS060_01 | Magmacore | Chunk0 |
 | EMS061 | Gajalaka  | Chunk0 |
-| EMS061_02 | Golden Tribe  | Chunk4 |
+| EMS061_00_g | Golden Tribe  | Chunk0 |
 
 _Credit to MHVuze, hexhexhex and Ezekial_
