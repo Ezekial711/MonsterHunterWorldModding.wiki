@@ -497,9 +497,9 @@ bs_one003 | Lumu Tabar | Ore III |   | Chunk0 |
 bs_one004 | Bone Kukri | Bone |   | Chunk0 |
 bs_one005 | Grand Barong | Bone II |   | Chunk0 |
 bs_one006 | Baan Claw | Bone III |   | Chunk0 |
-bs_one006 | Gold Scimitar | Kulve Taroth R6 |  | Chunk4 | 
-bs_one006 | Taroth Slicer | Kulve Taroth R7+ | | Chunk4 |
-bs_one007 | Empress Edge | Lunastra |   | Chunk5 |
+bs_one007 | Gold Scimitar | Kulve Taroth R6 |  | Chunk4 | 
+bs_one008 | Taroth Slicer | Kulve Taroth R7+ | | Chunk4 |
+bs_one009 | Empress Edge | Lunastra |   | Chunk5 |
 bs_one013 | Kjarr all elements besides below | Kulve |  | Chunk9 |
 bs_one014 | Kjarr Water + Dragon + Blast | Kulve |  | Chunk9 |
 **Final Tier Models**  
