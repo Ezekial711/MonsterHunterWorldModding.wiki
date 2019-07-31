@@ -81,6 +81,58 @@ Flowing magma material.
 Pull from \stage\st105\st105_K\mod\st105_K.mrl3
 Shader Hash: 36701f3d:b15e316b
 
+ # VFX_Tornado_Mt__3
+ _Tornado_
+ (Discovery and documentation by asdasdasdasdasd)
+ Animated texture of whisp like material.
+ <details>
+  <summary>Tornado Base</summary>  
+  ![](https://cdn.discordapp.com/attachments/482209747165118464/590460508445081622/unknown.png)
+ </details>
+ <details>
+  <summary>Tornado -1f00 Surface Direction</summary>  
+  ![](https://cdn.discordapp.com/attachments/482209747165118464/590460987367227404/unknown.png)
+ </details>
+ <details>
+  <summary>Tornado Emissiveness Edited (femissivepow)</summary>  
+  ![](https://cdn.discordapp.com/attachments/482209747165118464/590461649509679107/unknown.png)
+ </details> 
+ 
+ 
+ ## Easiest way of getting it running:  
+ vfx\mod\em\em121\md_em121_001\md_em121_001  
+ Shader Hash: 820d83a0:b132fee6  
+
+ # asdasdasdasdasd Abridged List of Materials
+ 
+ ## Landscape_Flow_Mt__1
+  _Slow Lava_  
+ Slower lava, you can see the rocks below more
+ stage\st105\st105_O\mod\st105_O
+ Shader Id: 35e47898:d4301924
+ 
+ ## SCR_waterNoLit_Land_Under_Mt__134  
+ Some kind of translucent thing
+ stage\st105\st105_O\mod\st105_O_waterunder
+  <details>  
+	![](https://cdn.discordapp.com/attachments/482209747165118464/588271962611122206/1.png)
+ </details>
+ 
+ ## SCR_waterNoLit_Land_Under_Mt__138
+ Odd Transluscency Properties
+ <details>
+ <summary>
+ Original surface direction: 110c
+ </summary>  
+ ![](https://cdn.discordapp.com/attachments/482209747165118464/588271992143347712/3.png)
+ </details>
+ <details>
+ <summary>
+ After changing it to -1f00
+ </summary>  
+ ![](https://cdn.discordapp.com/attachments/482209747165118464/588272016495476736/22.png)
+ </details>
+
 # A quick list of materials:
 * st104_A_01 geyser smoke animation
 * st104_air_00 some kind of air that gous upwards
