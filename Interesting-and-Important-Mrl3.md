@@ -70,7 +70,7 @@ Reads player skin colour from a palette in tSkinMap and applies it over the diff
  # Ch_EC021_Mt__2
 _The Jellyfish Material_  
 (Discovered by Jodo, documentation by Jodo and Asterisk)  
-6c101d94:b9970a36
+6c101d94:b9970a36  
 Animated lights. The normal map controls animated lights. Blue channel is the temporal axis (from blue to black over time), alpha channel for what zones are affected by the sequential lights. The EM produces permanent light.
 
  # Landscape_Flow_Mt__4  
@@ -82,8 +82,8 @@ Pull from \stage\st105\st105_K\mod\st105_K.mrl3
 Shader Hash: 36701f3d:b15e316b
 
  # VFX_Tornado_Mt__3
- _Tornado_
- (Discovery and documentation by asdasdasdasdasd)
+ _Tornado_  
+ (Discovery and documentation by asdasdasdasdasd)  
  Animated texture of whisp like material.
  <details>
   <summary>Tornado Base</summary>  
