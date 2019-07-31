@@ -87,15 +87,21 @@ Shader Hash: 36701f3d:b15e316b
  Animated texture of whisp like material.
  <details>
   <summary>Tornado Base</summary>  
-  ![](https://cdn.discordapp.com/attachments/482209747165118464/590460508445081622/unknown.png)
+
+  ![](https://cdn.discordapp.com/attachments/482209747165118464/590460508445081622/unknown.png)  
+
  </details>
  <details>
   <summary>Tornado -1f00 Surface Direction</summary>  
-  ![](https://cdn.discordapp.com/attachments/482209747165118464/590460987367227404/unknown.png)
+
+  ![](https://cdn.discordapp.com/attachments/482209747165118464/590460987367227404/unknown.png)  
+
  </details>
  <details>
   <summary>Tornado Emissiveness Edited (femissivepow)</summary>  
-  ![](https://cdn.discordapp.com/attachments/482209747165118464/590461649509679107/unknown.png)
+  
+  ![](https://cdn.discordapp.com/attachments/482209747165118464/590461649509679107/unknown.png)  
+  
  </details> 
  
  
@@ -112,25 +118,181 @@ Shader Hash: 36701f3d:b15e316b
  Shader Id: 35e47898:d4301924
  
  ## SCR_waterNoLit_Land_Under_Mt__134  
- Some kind of translucent thing
+ Some kind of translucent thing  
  stage\st105\st105_O\mod\st105_O_waterunder
   <details>  
-	![](https://cdn.discordapp.com/attachments/482209747165118464/588271962611122206/1.png)
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588271962611122206/1.png)  
+
  </details>
  
  ## SCR_waterNoLit_Land_Under_Mt__138
- Odd Transluscency Properties
+ Odd Transluscency Properties  
  <details>
  <summary>
  Original surface direction: 110c
  </summary>  
- ![](https://cdn.discordapp.com/attachments/482209747165118464/588271992143347712/3.png)
+
+ ![](https://cdn.discordapp.com/attachments/482209747165118464/588271992143347712/3.png)  
+
  </details>
  <details>
  <summary>
  After changing it to -1f00
  </summary>  
- ![](https://cdn.discordapp.com/attachments/482209747165118464/588272016495476736/22.png)
+
+   ![](https://cdn.discordapp.com/attachments/482209747165118464/588272016495476736/22.png)  
+
+ </details>
+
+
+ ## SCR_water_fall_Mt__144
+ A variation of the waterfall material.  
+ stage\st105\st105_O\mod\st105_O_waterunder
+
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588272521418375168/unknown.png)  
+
+ </details>
+ 
+  ## SCR_water_Land_Mt__138
+ Strongly distorting waterfall.  
+ stage\st105\st105_O\mod\st105_O_water1
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588272985916571658/unknown.png)  
+
+ </details>
+ 
+  ## VFX_EmissiveFog_Mt__3
+ Strongly distorting fog.  
+ vfx\mod\stage\box\box120\box120_042_00\md_ef_box120_042_00_00
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588280894348066816/unknown.png)  
+
+ </details>
+ 
+ ## VFX_EmissiveFog_Mt__3
+ Strongly distorting fog.  
+ vfx\mod\stage\md_stage_an\md_stage_an001
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588282012943646722/unknown.png)  
+
+ </details>
+ 
+ 
+ ## VFX_Flood_Mt__2
+ Strongly distorting animated liquid. Epileptic cape, changes between black and skin color.  
+ vfx\mod\stage\st101\st101_L\md_st101_L_00
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588282874772455426/unknown.png)  
+
+ </details>
+ 
+  ## VFX_Water_Mt__2
+ A more transparent water cape.  
+ vfx\mod\gm\gm000\gm000_113\md_gm000_113_00
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588284818010144809/unknown.png)  
+
+ </details>
+ 
+  ## VFX_SandFall_Mt__2
+ Animated sand falling, distortion like fur.  
+ vfx\mod\em\em007\md_em007_000\md_em007_000
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588289567338135552/unknown.png)  
+
+ </details>
+ 
+  ## SCR_Flow_Dir_Mt__2
+ Animated mud.  
+ vfx\mod\em\em044\md_em044_000\md_em044_000
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588290105299566593/unknown.png)  
+
+ </details>
+ 
+  ## VFX_DispWave_Mt__2
+ Displacement wave.  
+ vfx\mod\em\em102\md_em102_001\md_cm_wave001
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588290900560445440/unknown.png)  
+
+ </details>
+ 
+   ## VFX_DistDisp_Mt__3
+ Displacement wave with colour cycling.  
+ vfx\mod\cm\md_etc\md_cm_awa000\md_cm_awa000
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588291724900564992/unknown.png)  
+
+ </details>
+ 
+   ## VFX_DistDispW_Mt__2
+ Recolours things when seen through it.  
+ vfx\mod\cm\md_liquid\md_cm_mud000\md_cm_mud001
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588292858621198337/unknown.png)  
+
+ </details>
+ 
+   ## SCR_FlagWave_Mt__1
+ Animated foam effect.  
+ Assets\stage\stm750\stm750_000_00\stm750_000_00
+ <details>  
+ <summary>
+ Sample
+ </summary>  
+
+![](https://cdn.discordapp.com/attachments/482209747165118464/588295932697772042/unknown.png)  
+
  </details>
 
 # A quick list of materials:
