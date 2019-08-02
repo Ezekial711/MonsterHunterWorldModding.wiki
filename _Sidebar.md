@@ -75,11 +75,12 @@
   * [Auto Rig Mesh to Armature](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hook-Mesh-to-Empty-Tree)
 </details>
 
-# CrAs-T Mrl3 GUI Editor Notes:
+# Effects Tutorials:
 <details>
-  <summary>MRL3 Tutorials</summary>
-
-  * [User Guide](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)
+  <summary>EFX Tutorials</summary>
+  * [EFX Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Effect-Editing)
+  * [Weapon EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-IDs)
+  * [Misc EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Listing)
 </details>
 
 # MRL3 Tutorials:
@@ -91,6 +92,7 @@
   * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)
   * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)
   * [Interesting and Important Mrl3](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Interesting-and-Important-Mrl3)
+
 </details>
 
 # NPC Editing:
@@ -103,7 +105,7 @@
   * [How to Fix NPC Models Causing Crashes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-NPC-Models-Causing-Crashes)
   * [How to Make Character Presets Customize NPC Appearance](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-Character-Presets-Customize-NPC-Appearance)
 </details>
-
+  * [User Guide](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)
 # Texture Tutorials:
 <details>
   <summary>General Texture Tutorials</summary>
