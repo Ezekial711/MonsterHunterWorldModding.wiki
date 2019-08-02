@@ -93,6 +93,7 @@
   * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)  
   * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)  
   * [Interesting and Important Mrl3](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Interesting-and-Important-Mrl3)  
+  * [User Guide](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
 
 </details>
 
@@ -105,8 +106,8 @@
   * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
   * [How to Fix NPC Models Causing Crashes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-NPC-Models-Causing-Crashes)
   * [How to Make Character Presets Customize NPC Appearance](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-Character-Presets-Customize-NPC-Appearance)
-</details>
-  * [User Guide](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)
+</details>  
+
 # Texture Tutorials:
 <details>
   <summary>General Texture Tutorials</summary>
