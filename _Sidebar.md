@@ -78,6 +78,7 @@
 # Effects Tutorials:
 <details>
   <summary>EFX Tutorials</summary>  
+  
   * [EFX Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Effect-Editing)  
   * [Weapon EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-IDs)  
   * [Misc EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Listing)  
