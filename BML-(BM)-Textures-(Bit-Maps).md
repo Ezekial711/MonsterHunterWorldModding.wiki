@@ -23,3 +23,5 @@ White = Solid
 Black = So translucent that it is invisible. 
 
 You see these a lot on monsters, for example it’s how they display damage like scars on a monster.
+
+Additionaly the player skins textures use the alpha layer for roughness (they do not have full RMT). (Thanks to Statyk for the information)
