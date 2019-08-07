@@ -13,3 +13,5 @@ The way the game renders the FM is roughly thus:
 
 The inverse process is how one paints their own furmaps. For simplicity sake only a red-blue fur map is shown but the process is analogous on the green channel.
 ![](https://cdn.discordapp.com/attachments/485784545870741541/608500062452056084/unknown.png)
+
+Credit to Asterisk for the documentation, and Miralis for the confirmation testing.
