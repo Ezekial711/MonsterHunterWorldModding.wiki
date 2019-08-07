@@ -57,6 +57,8 @@
   * [[external page] How to Copy Paint Weights From One Object to Another](https://blender.stackexchange.com/questions/45823/how-to-exact-copy-paint-weights-from-one-object-to-another)
   * [[external page] How to Remove All Zero-Weight Vertex Groups](https://blender.stackexchange.com/questions/16517/how-to-quickly-remove-all-zero-weight-vertex-groups)
   * [[external page] How to Weight Paint Against Current Pose](https://blender.stackexchange.com/questions/121780/weight-paint-against-current-pose)
+  * [[external page] Making a Hair Rig](https://www.youtube.com/watch?v=SxqHzEn3M8Q)
+  * [[external page] Physics Transfer](https://www.youtube.com/watch?time_continue=5&v=fSTgTwnNaSY)
 </details>
 
 # Asterisk's Plugin Notes:
