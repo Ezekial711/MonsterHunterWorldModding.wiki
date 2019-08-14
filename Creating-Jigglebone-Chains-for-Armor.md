@@ -37,7 +37,7 @@ Now that you have your jigglebone chains in place, you need to parent them to a 
 
 ![](https://cdn.discordapp.com/attachments/611262616114823180/611273083809955870/ss_blender_4.jpg)
 
-Here comes the fun part, weight painting! Thankfully jigglebone weighting can mostly be done by using the gradient tool rather than normal painting. However, the gradient tool is based on screen position and will weight everything in the selected model. If possible, separate mesh parts that you don't want affected into another model by selecting the mesh in Edit Mode (Tab) and separating it with the P key. For Lucina's torso, I've separated the belt dangle and cape into their own model. Some things to keep in mind:
+Here comes the fun part, weight painting! Thankfully jigglebone weighting can mostly be done by using the gradient tool rather than normal painting. However, the gradient tool is based on screen position and will weight everything in the selected model. If possible, separate mesh parts that you don't want affected into another model by selecting the mesh in Edit Mode (Tab) and separating it with the P key. Alternatively, you can use the ["Paint Selected Faces"](https://blender.stackexchange.com/questions/31160/is-it-possible-to-paint-only-on-selected-vertices-in-vertex-paint) feature to restrict the painting area. For Lucina's torso, I've separated the belt dangle and cape into their own model. Some things to keep in mind:
 
 * Weight Paint Mode can be swapped with Object Mode by using Ctrl+Tab.
 
