@@ -9,7 +9,7 @@ Let's get into it!
 ## Understanding the .ctc Filetype
 The .ctc filetype is what contains information on how certain bones in the .mod3 react to physics. Some groundwork to keep in mind when working with jigglebones:
 * These files ONLY contain the bones for physics and do not read the base skeleton in any way. Adding in rig boneFunction IDs may cause issues.
-* Even if a .mod3 you are working from doesn't have a .ctc file somehow, the .mod3 will still read your modded file so long as the name matches.
+* Even if the armour doesn't have a ctc file next to the mod3, you can simply create one and the game will read it properly.
 * Physic bones usually have IDs in the ranges of 150-200 (50 bones). It's theoretically possible to have 255 bones in one ctc but the IDs will have to be unique. Try sticking to the 150-200 range for your own sanity.
 * Not having enough bones in the .ctc, having more bones in the .ctc, or having the wrong chain length value will not cause the game to crash, so feel free to add one bone chain at a time as you make your own.
 * The .ctc file only reads the ID in the custom properties. The actual object name of the bone in Blender is only used for weight painting purposes.
