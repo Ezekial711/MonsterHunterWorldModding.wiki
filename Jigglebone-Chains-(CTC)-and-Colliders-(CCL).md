@@ -94,4 +94,8 @@ By having this extended gradient, each bone gets a piece of another bone's nearb
 Repeat as needed for all the things you want rigged and don't forget to **Clean + Normalize All** along the way! Now that the chains are in place and weighted to the mesh and the model exports successfully, it's time to start adding physics!
 
 ***
-# Editing the .ctc 
+# Editing the Jiggle Physics (.ctc) 
+
+
+***
+# Editing the Jiggle Collision (.ccl)
