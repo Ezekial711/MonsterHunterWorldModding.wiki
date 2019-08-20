@@ -1,12 +1,21 @@
-_Before I get into this, I would like to thank Karbon for their extensive work in making the CTC template for the 010 Editor. Without them, I would have never been able to get the jiggly rigs I make for my mods. This page will also only be going over jigglebones for armor, NOT weapons. Though it is possible to do so, I have not made jiggly weapons and have been told they read a tad differently compared to armor. I also do not claim to be an expert on these matters so some things may be incomplete or untested._
+_Before I get into this, I would like to thank Karbon for their extensive work in making the CTC and CCL templates for the 010 Editor. Without them, I would have never been able to get the jiggly rigs I make for my mods or even this wiki page. This page will also only be going over jigglebones for armor, NOT weapons. Though it is possible to do so, I have not made jiggly weapons and have been told they read a tad differently compared to armor. I also do not claim to be an expert on these matters so some things may be incomplete or untested._
 
 This page assumes you already have [Blender 2.79](https://download.blender.org/release/Blender2.79/) and [Asterisk's .mod3 plugin](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer). Things you will need:
 * 010 Editor: https://www.sweetscape.com/010editor/
-* CTC Template: _**-----A D D-----**_
+* Jigglebone CTC Template: _**-----A D D-----**_
+* Collision CCL Template: _**-----A D D-----**_ 
+
+### TABLE OF CONTENTS
+1. Understanding the .ctc Filetype
+2. Understanding the .ccl Filetype
+3. Determining jigglebones in Blender
+4. Creating and Weighting Jigglebones in Blender
+5. Editing the jiggle physics (.ctc)
+6. Editing the jiggle collision (.ccl)
 
 Let's get into it!
 ***
-## Understanding the .ctc Filetype
+# Understanding the .ctc Filetype
 The .ctc filetype is what contains information on how certain bones in the .mod3 react to physics. Some groundwork to keep in mind when working with jigglebones:
 * These files ONLY contain the bones for physics and do not read the base skeleton in any way. Adding in rig boneFunction IDs may cause issues.
 * Even if the armour doesn't have a ctc file next to the mod3, you can simply create one and the game will read it properly.
@@ -15,7 +24,7 @@ The .ctc filetype is what contains information on how certain bones in the .mod3
 * The .ctc file only reads the ID in the custom properties. The actual object name of the bone in Blender is only used for weight painting purposes.
 * Collision files (.ccl) affect jigglebones and won't be covered here. A small page for them will be created soon.
 ***
-## Determining jigglebones in Blender
+# Determining Jigglebones in Blender
 
 Jigglebones in Blender are referenced by chains of empty objects, their child positions for orientation, and their boneFunction ID. In this screenshot, I've highlighted all the jigglebones on the female Hunter torso. It is entirely possible to make jigglebone chains from scratch but if you're doing so, I recommend adding a chain from an existing model. Some existing .ctcs have float limits that prevent them from going too far (like hair and capes) and that may be preferred compared to making them loose. That will be covered later in this page.
 
@@ -28,8 +37,8 @@ It is also recommended to only move empty bone objects but if you need to re-ori
 For the rest of the page, I will be using screenshots and examples from mods I've created since I understand them the most.
 
 ***
-## Creating and Weighting Jigglebones in Blender
-In this example image, I've added jigglebones to Lucina's cape, dangling belt strap, sleeve cuffs, and collar. That makes for 6 bone chains and a total of 15 bones. You MUST include the bone-end object even though it doesn't get weighted to the model. Jigglebones work on IK chains and if that chain length isn't specified later, it will break and react undesirably.
+# Creating and Weighting Jigglebones in Blender
+In this example image, I've added jigglebones to Lucina's cape, dangling belt strap, sleeve cuffs, and collar by copy+pasting and repositioning chains from other models. That makes for 6 bone chains and a total of 15 bones. You MUST include the bone-end object even though it doesn't get weighted to the model. Jigglebones work on IK chains and if that chain length isn't specified later, it will break and react undesirably.
 
 ![](https://cdn.discordapp.com/attachments/611262616114823180/611270325870657576/ss_blender_3.jpg)
 
@@ -85,4 +94,4 @@ By having this extended gradient, each bone gets a piece of another bone's nearb
 Repeat as needed for all the things you want rigged and don't forget to **Clean + Normalize All** along the way! Now that the chains are in place and weighted to the mesh and the model exports successfully, it's time to start adding physics!
 
 ***
-## Editing the .ctc with Karbon's 010 Template
+# Editing the .ctc 
