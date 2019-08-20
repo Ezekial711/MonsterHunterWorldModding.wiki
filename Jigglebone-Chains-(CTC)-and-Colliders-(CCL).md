@@ -6,12 +6,12 @@ This page assumes you already have [Blender 2.79](https://download.blender.org/r
 * Collision CCL Template: _**-----A D D-----**_ 
 
 ### TABLE OF CONTENTS
-1. Understanding the .ctc Filetype
-2. Understanding the .ccl Filetype
-3. Determining jigglebones in Blender
-4. Creating and Weighting Jigglebones in Blender
-5. Editing the jiggle physics (.ctc)
-6. Editing the jiggle collision (.ccl)
+1. [Understanding the .ctc Filetype](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#understanding-the-ctc-filetype)
+2. [Understanding the .ccl Filetype](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#understanding-the-ccl-filetype)
+3. [Determining jigglebones in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#determining-jigglebones-in-blender)
+4. [Creating and Weighting Jigglebones in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#creating-and-weighting-jigglebones-in-blender)
+5. [Editing the jiggle physics (.ctc)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#editing-the-jiggle-physics-ctc)
+6. [Editing the jiggle collision (.ccl)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#editing-the-jiggle-collision-ccl)
 
 Let's get into it!
 ***
@@ -23,6 +23,9 @@ The .ctc filetype is what contains information on how certain bones in the .mod3
 * Not having enough bones in the .ctc, having more bones in the .ctc, or having the wrong chain length value will not cause the game to crash, so feel free to add one bone chain at a time as you make your own.
 * The .ctc file only reads the ID in the custom properties. The actual object name of the bone in Blender is only used for weight painting purposes.
 * Collision files (.ccl) affect jigglebones and won't be covered here. A small page for them will be created soon.
+***
+# Understanding the .ccl Filetype
+
 ***
 # Determining Jigglebones in Blender
 
