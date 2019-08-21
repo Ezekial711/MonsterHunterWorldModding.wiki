@@ -183,7 +183,7 @@ Here is a visual representation of how the ccl _should_ show up in-game since th
 
 ![](https://cdn.discordapp.com/attachments/611262616114823180/613846668240093208/ccl_representation_1.jpg)
 
-If I were to simply change the Z offset of the End Bone sphere, I can move it into the shoe flap and cause it to move forward:
+If I were to simply change the Z offset of the End Bone sphere, I can move it into the shoe flap bone and cause it to move forward:
 
 ![](https://cdn.discordapp.com/attachments/611262616114823180/613846695914110996/ccl_representation_2.jpg)
 
@@ -192,4 +192,4 @@ If I were to simply change the Z offset of the End Bone sphere, I can move it in
 # Video Aid
 If none of that was enough to help you understand, these youtube videos could help clear things up!
 * [Making a hair rig from scratch](https://www.youtube.com/watch?v=SxqHzEn3M8Q)
-* [Adding breast physics to a model using the Deviljho chestpiece](https://www.youtube.com/watch?v=fSTgTwnNaSY)
+* [Adding breast physics to a model using the Deviljho chest jigglebones](https://www.youtube.com/watch?v=fSTgTwnNaSY)
