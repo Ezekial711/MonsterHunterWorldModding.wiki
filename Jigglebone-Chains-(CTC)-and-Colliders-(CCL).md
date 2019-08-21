@@ -20,11 +20,12 @@ This page assumes you already have [Blender 2.79](https://download.blender.org/r
 
 6. [Editing the jiggle collision (.ccl)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#editing-the-jiggle-collision-ccl)
 
--------- [The Header]
+-------- [The Header](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-header-1)
 
--------- [The Collision Capsule Definitions]
+-------- [The Collision Capsule Definitions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-collision-capsule-definitions)
 
-Let's get into it!
+6. [Video Aid](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#video-aid)
+
 ***
 # Understanding the .ctc Filetype
 The .ctc filetype is what contains information on how certain bones in the .mod3 react to physics. Some groundwork to keep in mind when working with jigglebones:
@@ -153,11 +154,42 @@ These are the blocks of hex for the actual bones. Like I said in the Chain Defin
 
 * **Limit Floats:** These values are used to stop a bone from rotating too far and are based on radians. A value of 0.8 (~45°) prevents the bone from moving any further than that angle and has authority over the "cone of motion" given in the Chain Definition. A value of 0 will disable limitation and let the chain move wherever it pleases. These parameters can be helpful for preventing clipping or overall ridiculous motions. However, it is still a bit misunderstood and needs more testing. One recommendation would be to copy the limits from an existing .ctc with a similar angle and range of motion. Another recommendation, and like I did in the example of Lucina's belt dangle, is to disable all limits and use the .ccl to restrict clipping.
 * **Is Parent of a chain:** An integer of 1 tells the .ctc this is the start of a new chain definition. This bone and the ones following with 0 are a chain and are accounted for in the Chain Length parameter. In the above screenshot, I am showing the three bones in Lucina's belt dangle, aka Chain Definition[1].
-* **Bone Function ID:** This is the value given to a bone in the .mod3 custom properties. Double and triple-check these when your results aren't turning out as you expected!
+* **Bone Function ID:** This is the value given to a bone in the .mod3 custom properties. Double and triple-check these when your results aren't working!
 
 ***
 # Editing the Jiggle Collision (.ccl)
+This file is still pretty unexplored and should be able to contain different shapes. In general, these appear to house capsules. Yet despite that, only the End Sphere Definition generates collision. In testing, the Start Bone Definition did not appear to affect jigglebone chains. 
 
 ### The Header
+This one is really small. As of writing this, only one thing in the header is known to be worth changing.
+
+![](https://cdn.discordapp.com/attachments/611262616114823180/613848249119277086/ccl_header.jpg)
+
+* **Number of Collision Volumes:** As it's titled, this tells the .ccl how many colliders are in the file. Adjust this accordingly!
 
 ### The Collision Capsule Definitions
+These are the actual colliders. There are potentially ways to get shapes other than capsule spheres but _how_ is unknown to me.
+
+![](https://cdn.discordapp.com/attachments/611262616114823180/613849310039375921/ccl_collider.jpg)
+
+* **Start Position Bone ID:** This refers to the boneFunction ID of a bone object in the base skeleton. _Do not assign these to jigglebone IDs. In this image's case, 14 is the left thigh bone._
+* **End Position Bone ID:** This refers to the boneFunction ID of a bone object in the base skeleton. _Do not assign these to jigglebone IDs. In this image's case, 15 is the left calf (knee) bone._
+* **X offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is left, negative is right.
+* **Y offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is up, negative is down.
+* **Z offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is forward, negative is backward.
+* **Radius:** This determines the size of the sphere. I still haven't been able to get a proper relevance to Blender scale. May require trial-and-error.
+
+Here is a visual representation of how the ccl _should_ show up in-game since they are always invisible:
+
+![](https://cdn.discordapp.com/attachments/611262616114823180/613846668240093208/ccl_representation_1.jpg)
+
+If I were to simply change the Z offset of the End Bone sphere, I can move it into the shoe flap and cause it to move forward:
+
+![](https://cdn.discordapp.com/attachments/611262616114823180/613846695914110996/ccl_representation_2.jpg)
+
+***
+
+# Video Aid
+If none of that was enough to help you understand, these youtube videos could help clear things up!
+* [Making a hair rig from scratch](https://www.youtube.com/watch?v=SxqHzEn3M8Q)
+* [Adding breast physics to a model using the Deviljho chestpiece](https://www.youtube.com/watch?v=fSTgTwnNaSY)
