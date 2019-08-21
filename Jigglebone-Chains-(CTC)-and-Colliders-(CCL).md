@@ -11,7 +11,18 @@ This page assumes you already have [Blender 2.79](https://download.blender.org/r
 3. [Determining jigglebones in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#determining-jigglebones-in-blender)
 4. [Creating and Weighting Jigglebones in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#creating-and-weighting-jigglebones-in-blender)
 5. [Editing the jiggle physics (.ctc)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#editing-the-jiggle-physics-ctc)
+
+-------- [The Header](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-header)
+
+-------- [The Chain Definitions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-chain-definitions)
+
+-------- [The Bones](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-bones)
+
 6. [Editing the jiggle collision (.ccl)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#editing-the-jiggle-collision-ccl)
+
+-------- [The Header]
+
+-------- [The Collision Capsule Definitions]
 
 Let's get into it!
 ***
@@ -147,3 +158,6 @@ These are the blocks of hex for the actual bones. Like I said in the Chain Defin
 ***
 # Editing the Jiggle Collision (.ccl)
 
+### The Header
+
+### The Collision Capsule Definitions
