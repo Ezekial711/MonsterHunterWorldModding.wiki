@@ -2,8 +2,8 @@ _Before I get into this, I would like to thank Karbon for their extensive work i
 
 This page assumes you already have [Blender 2.79](https://download.blender.org/release/Blender2.79/) and [Asterisk's .mod3 plugin](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer). Things you will need:
 * 010 Editor: https://www.sweetscape.com/010editor/
-* Jigglebone CTC Template: _**-----A D D-----**_
-* Collision CCL Template: _**-----A D D-----**_ 
+* Jigglebone CTC Template: https://github.com/zStatykz/MHW_CTC_Template
+* Collision CCL Template: https://github.com/zStatykz/MHW_CCL_Template
 
 ### TABLE OF CONTENTS
 1. [Understanding the .ctc Filetype](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#understanding-the-ctc-filetype)
@@ -18,13 +18,17 @@ Let's get into it!
 # Understanding the .ctc Filetype
 The .ctc filetype is what contains information on how certain bones in the .mod3 react to physics. Some groundwork to keep in mind when working with jigglebones:
 * These files ONLY contain the bones for physics and do not read the base skeleton in any way. Adding in rig boneFunction IDs may cause issues.
-* Even if the armour doesn't have a ctc file next to the mod3, you can simply create one and the game will read it properly.
-* Physic bones usually have IDs in the ranges of 150-200 (50 bones). It's theoretically possible to have 255 bones in one ctc but the IDs will have to be unique. Try sticking to the 150-200 range for your own sanity.
+* Even if the armour doesn't have a .ctc file next to the mod3, you can simply create one and the game will read it properly.
+* Physics bones usually have IDs in the ranges of 150-200 (50 bones). It's theoretically possible to have 255 bones in one ctc but the IDs will have to be unique. Try sticking to the 150-200 range for your own sanity.
 * Not having enough bones in the .ctc, having more bones in the .ctc, or having the wrong chain length value will not cause the game to crash, so feel free to add one bone chain at a time as you make your own.
 * The .ctc file only reads the ID in the custom properties. The actual object name of the bone in Blender is only used for weight painting purposes.
-* Collision files (.ccl) affect jigglebones and won't be covered here. A small page for them will be created soon.
+* .Ctc files read the .ccl for collision. They ONLY read .ccls from their part folder. For example, if you have a body model and want the physics to react to the legs, you need to add the leg collision to the body.ccl, NOT the leg.ccl.
+
 ***
 # Understanding the .ccl Filetype
+The .ccl filetype is what contains information on how jigglebone chains interact with parts of the character's body. This file's _true_ understanding is still "under construction" but there is enough known right now to get by. Here's some info:
+* MHW uses the Havok engine for physics. While it would be normal to have colliders be capsules (and the structure _appears to be_), it seems as though .ctc files only interact with the spheres on the End Bone ID. You'll see these listed below. If you would like to experiment with this, please let us know of your discoveries in the MHW Modding Discord!
+* .Ccls do not interact with .ccls from other armor parts. Overlapping in different files should not cause issues.
 
 ***
 # Determining Jigglebones in Blender
@@ -98,7 +102,48 @@ Repeat as needed for all the things you want rigged and don't forget to **Clean 
 
 ***
 # Editing the Jiggle Physics (.ctc) 
+Now that the model is exported with the jigglebone chains in place, each with their own unique IDs, and weighted, it's time to give them actual physics! Let's start by giving an overview of each section. 
+### The Header
+The header is what sets up the Chain Definitions and Bones in the rest of the file and how they behave. In the template, the most important parts have a unique color over the hex.
 
+![](https://cdn.discordapp.com/attachments/611262616114823180/613813561658966046/ctc_header.jpg)
+
+* **Update Ticks:** This is always set to 0.16666 (1/60)! This means the physics update 60 times per second. If you were to change this to something like 1.0, the physics would update once every second and look pretty silly.
+* **Number of Bone Chains:** This parameter tells the .ctc how many jigglebone chains exist in the .mod3. Remember when I said Lucina's body model had 6 chains? That's what goes here.
+* **Number of Bones:** How many bones in total exist in the chains, INCLUDING the unweighted end bones. Lucina's body model had 15, which you can also see in the above screenshot.
+* **Pose Snapping:** Retention of the initial pose. Unless you're doing something unnatural, keep this at 1.0.
+* **Spring/Damping:** This affects all chains in the .ctc, so be mindful. A value of 0.0 will make the chains behave like gelatin. A value of 1.0 will make the chain move gently and never bounce. Hair usually sits around 0.6 so you can imagine how slowly it'll fall at 1.0. [Here's an example of hair with this set to 0.0.](https://cdn.discordapp.com/attachments/611262616114823180/613819491335536650/ctc_spring.gif)
+* **Reaction Speed:** Sensitivity to movement. This does NOT include wind. [Here's an example of hair with this set to 20.0](https://cdn.discordapp.com/attachments/611262616114823180/613819810752626688/ctc_speed.gif)
+* **Gravity Multiplier:** This is NOT the gravity parameter for jigglebone chains. It's merely a global "power" for the gravity value found in the Chain Definitions. By default this is 1.0, but can be negative to make things go up/reverse. [By setting it to 0.0 along with the Chain Definition gravity and Wind Multipliers, we can get zero-g effects!](https://cdn.discordapp.com/attachments/611262616114823180/613820066659565728/ctc_nograv_nowind.gif)
+* **Wind Multiplier (Mid):** Power of medium-level winds. A value of 0.0 will disable this tier of wind, only allowing the other two multipliers to move the chain. Negative values will push the chain in the opposite direction.
+* **Wind Multiplier (Low):** Power of weak winds. A value of 0.0 will disable this tier of wind, only allowing the other two multipliers to move the chain. Negative values will push the chain in the opposite direction.
+* **Wind Multiplier (High):** Power of strong winds. A value of 0.0 will disable this tier of wind, only allowing the other two multipliers to move the chain. Negative values will push the chain in the opposite direction.
+
+### The Chain Definitions
+The Chain Definitions are the blocks of hex that tell the bones below how to behave. Most of the tweaking is done in here. _The order of Chain Definitions and Bones determines which chain will affect which bones. In the screenshot below, Chain Definition[1] here is the second batch of bones, the belt dangle._
+
+![](https://cdn.discordapp.com/attachments/611262616114823180/613823193324716095/ctc_chaindef.jpg)
+
+* **Chain Length:** The number of bones that are in the chain. If this is not the correct number, it will break the IK and your chain will either not move or react undesirably.
+* **Collision:** Determines if the chain can collide with shapes in the .ccl. _0 = disabled, 4 = Enabled._
+* **Weightiness:** Hard to tell what this actually does. Keep it at 7.0
+* **X Axis Gravity:** 10 = 1m/s^2. Left and right gravity. Typically 0.0.
+* **Y Axis Gravity:** 10 = 1m/s^2. Up and down gravity. -981 for normal gravity.
+* **Z Axis Gravity:** 10 = 1m/s^2. Forward and backward gravity. Typically 0.0.
+* **X Inertia:** _(Potentially unrelated to inertia according to a Havok Engine PDF. [Needs more info/testing.](https://cgl.ethz.ch/teaching/former/seminar02/papers/Havok_Overview.pdf))_ Usually a very low number.
+* **Y Inertia:** _(Potentially unrelated to inertia according to a Havok Engine PDF. [I believe this value is a cone of motion for the chain](https://cdn.discordapp.com/attachments/505920784716398622/609917732452040716/unknown.png))_ This value determines the level of movement the chain has overall. Capes and hair tend to sit around 0.8.
+* **Z Inertia:** _(Potentially unrelated to inertia according to a Havok Engine PDF. [Needs more info/testing.](https://cgl.ethz.ch/teaching/former/seminar02/papers/Havok_Overview.pdf))_ Usually the lowest number. I believe this value also determines the "spring" but in reverse to the header value. A higher number snaps the chain back in place faster.
+* **Wind Multiplier:** The level of strength that wind has over this specific jigglebone chain.
+
+### The Bones
+These are the blocks of hex for the actual bones. Like I said in the Chain Definitions section, these need to be in the proper order alongside them. Bones with a value of 1 on the "Parent" parameter tell the .ctc when a new chain definition starts. I haven't tested it but it may be possible to have jiggle chains attached to jiggle chains with proper parenting.
+
+![](https://cdn.discordapp.com/attachments/611262616114823180/613837320424259636/ctc_bones.jpg)
+
+* **Limit Floats:** These values are used to stop a bone from rotating too far and are based on radians. A value of 0.8 (~45°) prevents the bone from moving any further than that angle and has authority over the "cone of motion" given in the Chain Definition. A value of 0 will disable limitation and let the chain move wherever it pleases. These parameters can be helpful for preventing clipping or overall ridiculous motions. However, it is still a bit misunderstood and needs more testing. One recommendation would be to copy the limits from an existing .ctc with a similar angle and range of motion. Another recommendation, and like I did in the example of Lucina's belt dangle, is to disable all limits and use the .ccl to restrict clipping.
+* **Is Parent of a chain:** An integer of 1 tells the .ctc this is the start of a new chain definition. This bone and the ones following with 0 are a chain and are accounted for in the Chain Length parameter. In the above screenshot, I am showing the three bones in Lucina's belt dangle, aka Chain Definition[1].
+* **Bone Function ID:** This is the value given to a bone in the .mod3 custom properties. Double and triple-check these when your results aren't turning out as you expected!
 
 ***
 # Editing the Jiggle Collision (.ccl)
+
