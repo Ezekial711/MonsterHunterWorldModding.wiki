@@ -24,7 +24,7 @@ This page assumes you already have [Blender 2.79](https://download.blender.org/r
 
 -------- [The Collision Capsule Definitions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-collision-capsule-definitions)
 
-6. [Video Aid](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#video-aid)
+7. [Video Aid](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#video-aid)
 
 ***
 # Understanding the .ctc Filetype
@@ -172,8 +172,8 @@ These are the actual colliders. There are potentially ways to get shapes other t
 
 ![](https://cdn.discordapp.com/attachments/611262616114823180/613849310039375921/ccl_collider.jpg)
 
-* **Start Position Bone ID:** This refers to the boneFunction ID of a bone object in the base skeleton. _Do not assign these to jigglebone IDs. In this image's case, 14 is the left thigh bone._
-* **End Position Bone ID:** This refers to the boneFunction ID of a bone object in the base skeleton. _Do not assign these to jigglebone IDs. In this image's case, 15 is the left calf (knee) bone._
+* **Start Position Bone ID:** This refers to the boneFunction ID of a bone object in the base skeleton. In this image's case, 14 is the left thigh bone. _Do not assign these to jigglebone IDs._
+* **End Position Bone ID:** This refers to the boneFunction ID of a bone object in the base skeleton. In this image's case, 15 is the left calf (knee) bone. _Do not assign these to jigglebone IDs_
 * **X offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is left, negative is right.
 * **Y offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is up, negative is down.
 * **Z offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is forward, negative is backward.
