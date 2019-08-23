@@ -29,12 +29,12 @@ This page assumes you already have [Blender 2.79](https://download.blender.org/r
 ***
 # Understanding the .ctc Filetype
 The .ctc filetype is what contains information on how certain bones in the .mod3 react to physics. Some groundwork to keep in mind when working with jigglebones:
-* These files ONLY contain the bones for physics and do not read the base skeleton in any way. Adding in rig boneFunction IDs may cause issues.
+* These files ONLY contain the bones for physics and do not read the base skeleton in any way. Using bonefunctionIDs on the ctc that map to bones used by hardcoded animations may cause bizarre issues.
 * Even if the armour doesn't have a .ctc file next to the mod3, you can simply create one and the game will read it properly.
 * Physics bones usually have IDs in the ranges of 150-200 (50 bones). It's theoretically possible to have 255 bones in one ctc but the IDs will have to be unique. Try sticking to the 150-200 range for your own sanity.
 * Not having enough bones in the .ctc, having more bones in the .ctc, or having the wrong chain length value will not cause the game to crash, so feel free to add one bone chain at a time as you make your own.
-* The .ctc file only reads the ID in the custom properties. The actual object name of the bone in Blender is only used for weight painting purposes.
-* .Ctc files read the .ccl for collision. They ONLY read .ccls from their part folder. For example, if you have a body model and want the physics to react to the legs, you need to add the leg collision to the body.ccl, NOT the leg.ccl.
+* The .ctc file only reads the bonefunctionID in the custom properties. The actual object name of the bone in Blender is only used for weight painting purposes.
+* .Ctc files read the .ccl for collision. They ONLY read .ccl's from their part folder. For example, if you have a body model and want the physics to react to the legs, you need to add the leg collision to the body.ccl, NOT the leg.ccl.
 
 ***
 # Understanding the .ccl Filetype
