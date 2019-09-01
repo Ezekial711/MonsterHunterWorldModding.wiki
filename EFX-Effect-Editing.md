@@ -113,8 +113,10 @@ The weapon parts cycle every 4\
 |body arms waist legs|1E|
 |head body arms waist legs|1F|
 
-This what a completely mapped efx file should look like\
-vfx\efx\wp\wp09\wp09_000.efx (Charge Blade conversion of the sword and shield into axe mode before super amped elemental discharge, element discharge axe attacks)\
+## This what a completely mapped efx file should look like
+vfx\efx\wp\wp09\wp09_000.efx (Charge Blade conversion of the sword and shield into axe mode before super amped elemental discharge, element discharge axe attacks)
+
+
  1E0 Impact timl Aura\
  4D0 Fire timl Aura\
  7C0 Thunder timl Aura\
