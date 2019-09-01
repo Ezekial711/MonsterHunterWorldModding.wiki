@@ -18,21 +18,21 @@ For auras you will want to change the parts to 00 to see if the glow goes away
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567949078659123/new_efx_editing1.png)
 
-Using the signature of "-­öœ" you can find the controls for position (pink), rotation (orange) (both in the pattern of X, Y, Z), and size (green).\
+Using the signature of "AD F6 9C" you can find the controls for position (pink), rotation (orange) (both in the pattern of X, Y, Z), and size (green).\
 You should be able to see the default that the files usually use for size as floats of 1. This makes it easier to work up to the right values you want to edit.
 
-Using the signature of "ÊGò" you can find the controls for efx being tied to a bone.\
+Using the signature of "CA 47 F2 15" you can find the controls for efx being tied to a bone.\
 "FF FF FF FF AC CF 8B 72" will tie it to the part the epv tells it to attach to unless you change it.\
 You need to know the Bone Function and not the bone number and you need to change it from "FF FF FF FF" to "XX 00 00 00" where XX is the Bone Function number as a signed byte/signed short.
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567950874083353/new_efx_editing2.png)
 
-The signature of "ÞÈÃC" isn't as consistant as searching for "vfx" and scrolling up a little bit until you see a cluster of "FF" that look like "ÿÿÿÿ" as you see in the second set of cyan colors.\
+The signature of "DE C8 C3 43" isn't as consistant as searching for "vfx" and scrolling up a little bit until you see a cluster of "FF" that look like "ÿÿÿÿ" as you see in the first set of cyan colors.\
 This is the where the first set of color/brightness is located. You need to find the last "FF" and work back 8 bytes and that is the beginning of the color.\
 The first 3 bytes can be changed to the color but if you have a second set of colors it is best to change it to "FF FF FF"\
 If there is no second set of colors this is the values you need to change for your color (sometimes you need to change it because the second set of colors don't work either).
 
-The signature of "Zøéu" is able to get you to a visibality condition I found where if you want to turn off the attribute then you just need to change the byte right under the "u" in "Zøéu" (the red byte) to "FF" and it will turn off.\
+The signature of "5A F8 E9 75" is able to get you to a visibality condition I found where if you want to turn off the attribute then you just need to change the byte right under the "u" in "Zøéu" (the red byte) to "FF" and it will turn off.\
 An alternative way to turn off an attribute is to set the sizes to 0 or if you are working on a "light" attribute then change the colors to "00 00 00".
 
 You can find the second set of colors/brightness after the signature of the call of the attribute (vfx\...).\
@@ -61,16 +61,16 @@ Right after that is the green which is the brightness of the aura. I don't recom
 This is not a comprehensive guide to every efx file this is just a starting point to learn.\
 There are a lot of differences between files and more so in DLC efx (Dante, Final Fantasy, Witcher, Wyvern Ignition, ect).
 
+![](https://cdn.discordapp.com/attachments/607009853566746624/617567952920903691/RainbowTimes.png)
+
 Color cycling auras will have colors located in a special place (seen in red) along with a timer (seen in blue) for the color cycles.\
 You should match the first highlighted to the last like the example.\
 Such a rainbow effect can be found on: vfx\efx\otomo_TU\ot044\ot044_001.efx
 
-![](https://cdn.discordapp.com/attachments/607009853566746624/617567952920903691/RainbowTimes.png)
+![](https://cdn.discordapp.com/attachments/607009853566746624/617567946604019728/FFefx.png)
 
 For Final Fantasy efx the attributes that use models have a second color along with a second brightness that is unique to them as seen below.\
 One thing that is always helpful is to look for "FF". This is a good tell that it could be the right place if you see the 3 previous hex bytes that are close to the color you are looking to edit
-
-![](https://cdn.discordapp.com/attachments/607009853566746624/617567946604019728/FFefx.png)
 
 ## Aura Parts
 The body parts cycle every 32\
