@@ -44,7 +44,7 @@ Orange is brightness and the red float is a special case where you can make it -
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567944163196929/auraefx.png)\
 
   * Note: the reference picture is on the first of the auras that GS charge 3 has: vfx\efx\wp\wp00\wp00_003.efx
-Auras are normally found inside of sections declared as "timl" after the signature of "ÊGò" and can found fast if you look for a sudo signature of "ÍÌÌ=ÍÌÌ=".
+Auras are normally found inside of sections declared as "timl" after the signature of "ÊGò" and can found fast if you look for a pseudo signature of "ÍÌÌ=ÍÌÌ=".
 
 The RGB hex for the aura's color is found by looking for "FF" and seeing if the 3 bytes before it match the hex for your color.\
 After you found the right color you can further edit the properties of the aura.
