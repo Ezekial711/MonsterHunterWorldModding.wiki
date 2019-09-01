@@ -1,15 +1,15 @@
 ## A Quick Primer on EFX
 Editing by Asterisk and Crimson
-  * Note 1: In all picture examples of hex code I will be using purple for signatures or showing "FF".\
+  * Note 1: In all picture examples of hex code use purple for signatures or showing "FF".\
  "FF" is a good tell of if you found color for auras or attributes of efx files.
-  * Note 2: I will be saying float(s) and that is just 4 bytes and if are using a hex editor it should be readable in the inspection window.
+  * Note 2: Float(s) are just 4 bytes groupings reads as a float32, if are using a hex editor it should be readable in the inspection window.
 ## EFX Testing Guide 
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567962634911746/testing.png)
 
-When you find a file you want to edit it is best to move it to a player efx like the Gala Suit (vfx\efx\pl_TU\pl078_0000)\
+When you find a file you want to edit it is best to replace a player armour efx like the Gala Suit (vfx\efx\pl_TU\pl078_0000)\
 This way when you want to check updates all you have to do is unequip layered armor then equip the layered armor that has efx tied to it.\
-Next you will want to find the attribute of the efx file you want to edit (fire, electricity, water, light, ect) and find the call for what you think might be calling it and change a letter in the name of the path (something like "vfx\uvs\cm\cm_light_000", a path with "flowmap" won't work).\
+Next you will want to find the attribute of the efx file you want to edit (fire, electricity, water, light, ect) and find the flie path for the attribute and change a letter in the name of the path (something like "vfx\uvs\cm\cm_light_000", a path with "flowmap" won't work).\
 If you did this correct you will see some effect become blocky like in the left (you probably should map it out, there is an example at the bottom)\
 A second thing you can do after you changed the color and you don't see it is to change the float for brightness next to the color and you should see it like in the right\
 For auras you will want to change the parts to 00 to see if the glow goes away
@@ -18,35 +18,34 @@ For auras you will want to change the parts to 00 to see if the glow goes away
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567949078659123/new_efx_editing1.png)
 
-Using the signature of "AD F6 9C" you can find the controls for position (pink), rotation (orange) (both in the pattern of X, Y, Z), and size (green).\
+The signature "AD F6 9C" is tied to the controls for position (pink), rotation (orange) (both in the pattern of X, Y, Z), and size (green).\
 You should be able to see the default that the files usually use for size as floats of 1. This makes it easier to work up to the right values you want to edit.
 
-Using the signature of "CA 47 F2 15" you can find the controls for efx being tied to a bone.\
-"FF FF FF FF AC CF 8B 72" will tie it to the part the epv tells it to attach to unless you change it.\
-You need to know the Bone Function and not the bone number and you need to change it from "FF FF FF FF" to "XX 00 00 00" where XX is the Bone Function number as a signed byte/signed short.
+The signature of "AC CF 8B 72" can be used to quickly find the bone id the efx is mapped to.\
+Attaching the efx to a bone function ID is done by replacing "FF FF FF FF" with "XX 00 00 00" where XX is the Bone Function ID of the desired bone.
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567950874083353/new_efx_editing2.png)
 
 The signature of "DE C8 C3 43" isn't as consistant as searching for "vfx" and scrolling up a little bit until you see a cluster of "FF" that look like "ÿÿÿÿ" as you see in the first set of cyan colors.\
-This is the where the first set of color/brightness is located. You need to find the last "FF" and work back 8 bytes and that is the beginning of the color.\
-The first 3 bytes can be changed to the color but if you have a second set of colors it is best to change it to "FF FF FF"\
-If there is no second set of colors this is the values you need to change for your color (sometimes you need to change it because the second set of colors don't work either).
+This is where the first set of color/brightness is located. You need to find the last "FF" and work back 8 bytes and that is the beginning of the color section.\
+The first 3 bytes can be used to change the color but if you have a second set of colors it is best to change it to "FF FF FF"\
+If there is no second set of colors this is the values you use to edit color (sometimes you need to change it because the second set of colors doesn't work either).
 
-The signature of "5A F8 E9 75" is able to get you to a visibality condition I found where if you want to turn off the attribute then you just need to change the byte right under the "u" in "Zøéu" (the red byte) to "FF" and it will turn off.\
+The signature of "5A F8 E9 75" is tied to a  visibality condition. If you want to turn off the attribute then you just need to change the byte right under the "75" in "5A C3 B8 C3 A9 75" (the red byte) to "FF" and it will turn off.\
 An alternative way to turn off an attribute is to set the sizes to 0 or if you are working on a "light" attribute then change the colors to "00 00 00".
 
-You can find the second set of colors/brightness after the signature of the call of the attribute (vfx\...).\
-Orange is brightness and the red float is a special case where you can make it -1 (00 00 80 BF) and you will have a negative version of the efx. That's how you can get black efx
+You can find the second set of colors/brightness after the path to the attribute (vfx\...).\
+The section highlighted orange is brightness and the red float is a special case where making it -1 (00 00 80 BF) will make a negative color version of the efx. That's how you can get black efx
 
 
 ## Auras
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567944163196929/auraefx.png)\
 
-  * Note: the reference picture is on the first of the auras that GS charge 3 has: vfx\efx\wp\wp00\wp00_003.efx
-Auras are normally found inside of sections declared as "timl" after the signature of "ÊGò" and can found fast if you look for a pseudo signature of "ÍÌÌ=ÍÌÌ=".
+  * Note: The reference above is taken from the GS Lvl3 Charge's first aura: vfx\efx\wp\wp00\wp00_003.efx
+Auras are normally found inside of sections declared as "timl" after the signature "CA 47 F2 " and can found quickly by looking for the signature "CD CC CC 3D CD CC CC 3D".
 
-The RGB hex for the aura's color is found by looking for "FF" and seeing if the 3 bytes before it match the hex for your color.\
+The RGB hex for the aura's color is found by searching for "FF" and seeing if the 3 bytes before it match the hex for your color.\
 After you found the right color you can further edit the properties of the aura.
 
 To change the body parts and weapon (on each hand) that gets an aura you will need to edit the light blue values. The first one is for the player's aura and second is the weapon.\
@@ -58,7 +57,7 @@ You can go from 0 to 1 where 0 is no coverage and 1 is full coverage of the armo
 Right after that is the green which is the brightness of the aura. I don't recommend going over the float of 64 as the colors start getting blindingly bright.
 
 ## Special Cases
-This is not a comprehensive guide to every efx file this is just a starting point to learn.\
+This is not a comprehensive guide to every efx file this is just a starting point.\
 There are a lot of differences between files and more so in DLC efx (Dante, Final Fantasy, Witcher, Wyvern Ignition, ect).
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567952920903691/RainbowTimes.png)
