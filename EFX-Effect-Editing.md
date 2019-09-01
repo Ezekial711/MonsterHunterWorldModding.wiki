@@ -1,15 +1,15 @@
 ## A Quick Primer on EFX
 Editing by Asterisk and Crimson
-## EFX Testing Guide 
   * Note 1: In all picture examples of hex code I will be using purple for signatures or showing "FF".\
  "FF" is a good tell of if you found color for auras or attributes of efx files.
   * Note 2: I will be saying float(s) and that is just 4 bytes and if are using a hex editor it should be readable in the inspection window.
+## EFX Testing Guide 
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567962634911746/testing.png)
 
 When you find a file you want to edit it is best to move it to a player efx like the Gala Suit (vfx\efx\pl_TU\pl078_0000)\
 This way when you want to check updates all you have to do is unequip layered armor then equip the layered armor that has efx tied to it.\
-Next you will want to find the attribute of the efx file you want to edit (fire, electricity, water, light, ect) and find the call for what you think might be calling it and change a letter in the name of the path (something like "vfx\uvs\cm\cm_light_000" a path with "flowmap" won't work).\
+Next you will want to find the attribute of the efx file you want to edit (fire, electricity, water, light, ect) and find the call for what you think might be calling it and change a letter in the name of the path (something like "vfx\uvs\cm\cm_light_000", a path with "flowmap" won't work).\
 If you did this correct you will see some effect become blocky like in the left (you probably should map it out, there is an example at the bottom)\
 A second thing you can do after you changed the color and you don't see it is to change the float for brightness next to the color and you should see it like in the right\
 For auras you will want to change the parts to 00 to see if the glow goes away
@@ -36,13 +36,14 @@ The signature of "Zøéu" is able to get you to a visibality condition I found w
 An alternative way to turn off an attribute is to set the sizes to 0 or if you are working on a "light" attribute then change the colors to "00 00 00".
 
 You can find the second set of colors/brightness after the signature of the call of the attribute (vfx\...).\
-Orange is brightness and the red is a special case where you can make it -1 (00 00 80 BF) and you will have a negative version of the efx. That's how you can get black efx
+Orange is brightness and the red float is a special case where you can make it -1 (00 00 80 BF) and you will have a negative version of the efx. That's how you can get black efx
 
 
 ## Auras
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567944163196929/auraefx.png)\
 
+  * Note: the reference picture is on the first of the auras that GS charge 3 has: vfx\efx\wp\wp00\wp00_003.efx
 Auras are normally found inside of sections declared as "timl" after the signature of "ÊGò" and can found fast if you look for a sudo signature of "ÍÌÌ=ÍÌÌ=".
 
 The RGB hex for the aura's color is found by looking for "FF" and seeing if the 3 bytes before it match the hex for your color.\
@@ -51,7 +52,6 @@ After you found the right color you can further edit the properties of the aura.
 To change the body parts and weapon (on each hand) that gets an aura you will need to edit the light blue values. The first one is for the player's aura and second is the weapon.\
 Refer to the tables near the bottom for the options.\
 If you are editing an aura you should know what body parts/weapons glow for it and you should double check to see if it matches the light blue in this example.
-  * Note: the reference picture is on the first of the auras that GS charge 3 has: vfx\efx\wp\wp00\wp00_003.efx
 
 Both floats of the purple change the total area of the aura but you should only need to edit the 2nd float.\
 You can go from 0 to 1 where 0 is no coverage and 1 is full coverage of the armor/weapon.\
@@ -72,11 +72,17 @@ One thing that is always helpful is to look for "FF". This is a good tell that i
 
 ![](https://cdn.discordapp.com/attachments/607009853566746624/617567946604019728/FFefx.png)
 
+## Aura Parts
+The body parts cycle every 32\
+The weapon parts cycle every 4\
+*This includes two handed weapons\
+**This includes the LS's sheath
+
 |Part | ID | Weapon Hand | ID |
 |---------------------------|---|---------------|---|
 |none|00|none|00|
-|head|01|left hand|01
-|body|02|right hand|02
+|head|01|left hand*|01
+|body|02|right hand**|02
 |head body|03|both|03|
 |arms|04|
 |head arms|05|
