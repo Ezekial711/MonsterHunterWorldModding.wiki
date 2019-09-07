@@ -1,5 +1,6 @@
 |ID | Endemic Critter|
 |------------|----------------|
+ec001 | Shepherd / Pilot Hare
 ec002 | Pteryx
 ec003 | Flutterfly
 ec004 | Joyperch
