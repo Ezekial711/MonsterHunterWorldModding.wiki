@@ -115,7 +115,7 @@
 | pl072_0000 | Azure Starlord α  | Chunk5 |
 | pl073_0000 | Drachen α  | Chunk6 |
 | pl074_0000 | Blossom α  | Chunk0 |
-| pl075_0000 | Diver α  | Chunk0 |
+| pl075_0000 | Diver α  | Chunk3 |
 | pl076_0000 | Harvest α  | Chunk0 |
 | pl077_0000 | Orion α  | Chunk6 |
 | pl078_0000 | Gala  | Chunk7 |
