@@ -32,7 +32,7 @@
 | pl021_0010 | Rathian ß  | Chunk0 |
 | pl021_0100 | Rath Heart α  | Chunk0 |
 | pl021_0110 | Rath Heart ß  | Chunk0 |
-| pl022_0000 | Jirros α + ß  | Chunk0 |
+| pl022_0000 | Girros α + ß  | Chunk0 |
 | pl023_0000 | Tzitzi α + ß  | Chunk0 |
 | pl024_0000 | Lumu α + ß  | Chunk0 |
 | pl025_0000 | High Metal α + ß  | Chunk0 |
