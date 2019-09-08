@@ -7,30 +7,30 @@ import bpy
 
 def weightMod(object, mhwGroup, sourceGroup):
      name = "%s - %s"%(mhwGroup,sourceGroup)
-	 #"Bone."+str(int(mod.name.split(".")[1])+7)+".000"
+     #"Bone."+str(int(mod.name.split(".")[1])+7)+".000"
      m = object.modifiers.new(name = name, type = "VERTEX_WEIGHT_MIX")
-	 if mhwGroup not in object.vertex_groups:
-		object.vertex_groups.new(mhwGroup)
+     if mhwGroup not in object.vertex_groups:
+        object.vertex_groups.new(mhwGroup)
      m.vertex_group_a = mhwGroup
      m.vertex_group_b = sourceGroup
      m.mix_mode = "ADD"
      m.mix_set = "OR"
-	 
+     
 name_list = {
-"Bip01_Head":4,
-"Bip01_Neck":3
+"Head Head":4,
+"Body Extra Spine2":4
 }
 
 emptyNames = {}
 for obj in [sel for sel in C.scene.objects if sel.type == "EMPTY"]:
-	if "boneFunction" in obj:
-		emptyNames[obj["boneFunction"]] = obj.name
+    if "boneFunction" in obj:
+        emptyNames[obj["boneFunction"]] = obj.name
 
 for obj in [sel for sel in C.scene.objects if sel.type == "MESH"]:
-	v_groups = obj.vertex_groups
-	for n in name_list:
-		if n in v_groups and name_list[n] in emptyNames:
-			weightMod(obj, emptyNames[name_list[n]], v_groups[n].name)
+    v_groups = obj.vertex_groups
+    for n in name_list:
+        if n in v_groups and name_list[n] in emptyNames:
+            weightMod(obj, emptyNames[name_list[n]], v_groups[n].name)
 ```
 # Bone Function ID Listing for Ciri
 
