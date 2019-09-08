@@ -76,6 +76,7 @@
   * [Batch Rendering Directories](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Batch-Rendering-All-Models-from-Multiple-Angles)
   * [Auto Rig Mesh to Armature](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hook-Mesh-to-Empty-Tree)
 </details>
+  * [Semiautomatic Weight Transfer](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Semiautomatic-Weight-Transfer)
 
 # Effects Tutorials:
 <details>
