@@ -6,7 +6,7 @@ Modify the namelist variable to include the weight group names from your model a
 import bpy
 
 def weightMod(object, mhwGroup, sourceGroup):
-     name = "%s - %s"%()
+     name = "%s - %s"%(mhwGroup,sourceGroup)
 	 #"Bone."+str(int(mod.name.split(".")[1])+7)+".000"
      m = object.modifiers.new(name = name, type = "VERTEX_WEIGHT_MIX")
 	 if mhwGroup not in object.vertex_groups:
