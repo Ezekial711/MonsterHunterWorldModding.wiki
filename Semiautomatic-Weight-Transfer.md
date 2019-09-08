@@ -127,4 +127,20 @@ for obj in [sel for sel in C.scene.objects if sel.type == "MESH"]:
 |251 | Hip Attachment 9|
 |252 | Hip Attachment 10|
 |253 | Hip Attachment 11|
-|254 | Back Attachment 1
+|254 | Back Attachment 1|
+
+For example, let's say I want to convert "Head Head" and "Body Extra Spine2" to a single group, and I want it to be the one used by the Head (bone function 04)
+
+![](https://cdn.discordapp.com/attachments/505920784716398622/620112951931699210/unknown.png)
+
+```python
+name_list = {
+"Head Head":4,
+"Body Extra Spine2":4
+}
+```
+
+You need to have a world skeleton already present. The script will look on the skeleton what bone has the boneFunctionID of 4 and will rename the two groups above to the bone that has that function ID (in this case it was Bone.002). It does that by creating the WeightMixModifiers.
+
+![](https://cdn.discordapp.com/attachments/505920784716398622/620112969568878603/unknown.png)
+![](https://cdn.discordapp.com/attachments/505920784716398622/620113038997061633/unknown.png)
