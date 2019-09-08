@@ -30,7 +30,7 @@ for obj in [sel for sel in C.scene.objects if sel.type == "MESH"]:
 	v_groups = obj.vertex_groups
 	for n in name_list:
 		if n in v_groups and name_list[n] in emptyNames:
-			v_groups[n].name = emptyNames[name_list[n]]
+			weightMod(obj, emptyNames[name_list[n]], v_groups[n].name)
 ```
 # Bone Function ID Listing for Ciri
 
