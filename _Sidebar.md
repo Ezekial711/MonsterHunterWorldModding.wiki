@@ -41,7 +41,7 @@
 <details>
   <summary>Model Tutorials</summary>
 
-  * [Quick Guide to Importing Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Guide-to-Importing-Custom-Models)
+  * [Quick Guide to Importing Models (Blender2.79)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Guide-to-Importing-Custom-Models-(Blender2.79))
   * [Basics of Exporting Into the .mod3 Format](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Exporting-Files-Into-the-.mod3-Format)
   * [How To Fix UVs Sharing a Seam](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-UVs-for-Objects-Sharing-Seams)
   * [How To Separate Mesh Parts in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Separate-Mesh-Parts-in-Blender)
