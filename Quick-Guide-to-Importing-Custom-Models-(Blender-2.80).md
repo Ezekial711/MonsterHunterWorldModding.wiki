@@ -11,7 +11,6 @@ The first thing you need to do is resize your model and make sure it lines up wi
 Go over here to check which bone the MHW model is using
 
 ![](https://media.discordapp.net/attachments/521438182311460879/624429655591616512/unknown.png)
-![](https://media.discordapp.net/attachments/521438182311460879/624429693042688001/unknown.png)
 
 Then add and/or rename an existing bone to match on your model. (double click to edit the name)
 
@@ -36,7 +35,7 @@ Click x, then click delete all vertices. After that is done go back into object 
 ![](https://media.discordapp.net/attachments/521438182311460879/624430875060207616/unknown.png)
 
 ![](https://media.discordapp.net/attachments/521438182311460879/624430973622419471/unknown.png)
-![](https://media.discordapp.net/attachments/521438182311460879/624430995583664139/unknown.png)
+
 
 The final step is to click on your model, shift+click the MHW, and then press cntrl+j
 If done properly you should only see the MHW models name in the top right menu, but your model will be the one visible
