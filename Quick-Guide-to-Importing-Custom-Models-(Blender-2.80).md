@@ -49,4 +49,4 @@ If you followed all the steps properly, you’ll end up with something like this
 
 ![](https://media.discordapp.net/attachments/521438182311460879/624431467019239474/unknown.png?width=619&height=676)
 
-__Tutorial By Miralis__
+__Tutorial By Miralis#1786__
