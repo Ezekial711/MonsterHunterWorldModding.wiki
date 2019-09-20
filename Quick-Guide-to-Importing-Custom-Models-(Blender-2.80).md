@@ -48,3 +48,5 @@ Your now free to export the model, if you want it to appear ingame just follow t
 If you followed all the steps properly, you’ll end up with something like this. Congrats, you managed to bring your model into MHW. Next step is working on the textures.
 
 ![](https://media.discordapp.net/attachments/521438182311460879/624431467019239474/unknown.png?width=619&height=676)
+
+__Tutorial By Miralis__
