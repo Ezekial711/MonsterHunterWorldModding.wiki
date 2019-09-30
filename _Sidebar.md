@@ -49,6 +49,7 @@
   * [Rotating, Moving and Resizing in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Rotating,-Moving-and-Resizing-in-Blender)
   * [Editing LOD in a Mod3 File Through Hex Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-LOD-In-a-Mod3-File-Through-Hex-Editing)
   * [How to Split a Single Mesh Outfit into Player Equippable Parts](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Split-a-Single-Mesh-Outfit-into-Player-Equippable-Parts)
+  * [Jigglebone Chains (.ctc) and Colliders (.ccl)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL))
   * [[external page] How to Make All Polygons Into Triangles (Required for MHW models)](https://blender.stackexchange.com/questions/19253/how-to-make-all-polygons-into-triangles)
   * [[external page] How to Convert Triangles Back Into Quads](https://blender.stackexchange.com/questions/5538/how-do-i-convert-a-triangle-mesh-to-a-quads-one)
   * [[external page] How to Change The View-port clipping Parameters For Large Models](https://blender.stackexchange.com/questions/4946/where-can-the-viewport-clipping-parameters-be-changed)
@@ -145,7 +146,6 @@
   * [Monster Hunter World Save Editor Tutorial](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Hunter-World-Save-Editor)
   * [Making Copies of a Save Slot](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-Copies-of-a-Save-Slot-(Copying-1-to-2))
   * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
-  * [Jigglebone Chains (.ctc) and Colliders (.ccl)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL))
   * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
   * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
 </details>
