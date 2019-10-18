@@ -28,7 +28,7 @@ acc019 | Mug | Chunk0
 acc020 | Smoke Bomb | Chunk0
 acc021 | Rope | Chunk0
 acc022 | Necklace? | Chunk0
-acc023 | ??? | Chunk0
+acc023 | Big Charm model | Chunk0
 acc024 | Dante Gun | Chunk4
 acc025 | Shuriken | Chunk0
 acc026 | Dante Gun | Chunk4
