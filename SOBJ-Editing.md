@@ -85,4 +85,4 @@ There are many more spawn types, hence only those explored will be listed below.
 ## Example
 Depending on the extent of your modification, it is advised to create a new `.sobj` and reference it in the correct `.sobjl`. *Please be considerate of other peoples mods that may conflict with existing sobjls.
 
-_Credit to Vuze, Dave uRrr, Material, DeathCream, Fandirus
+_Credit to Vuze, Dave uRrr, Material, DeathCream, Fandirus_
