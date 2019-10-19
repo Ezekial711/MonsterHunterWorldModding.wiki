@@ -31,7 +31,7 @@ typedef struct {
         long    SOHCnt;
         char    SOH[SOHCnt];    //Only for Otomos
     }
-    uint32  ObjCnt<bgcolor=0x0000ff,name="Object Count">;
+    uint32  ObjectCount;
 } Header;
 
 typedef struct {
