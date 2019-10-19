@@ -35,19 +35,19 @@ typedef struct {
 } Header;
 
 typedef struct {
-    byte    SOH0<hidden=true>;
-    string  cType<bgcolor=0xFF0000,name="Command Type">;
-    long    EOT0<hidden=true>;
-    Spawn   spawn<read=ReadSpawn,name="Spawn">;  //XYZ Struct
-    string  oName<bgcolor=0xff0000,name="[Object] Name">;
-    oStruct ostruct<name="Odd Struct">;          //Unknown Struct
-    string  pointA<bgcolor=0x800080,name="[Object] Pointer A / [Name] Folder">;
-    string  pointB<bgcolor=0x800080,name="[Object] Pointer B / [Name] Unknown">;
+    byte    StartOfHeader;
+    string  CommandType;
+    long    EndOfTrail;
+    Spawn   spawn;             //XYZ Struct
+    string  ObjectName;
+    oStruct ostruct;           //Unknown Struct
+    string  pointA;
+    string  pointB;
     short   NULL;
-    uint32  pCount<bgcolor=0x0000ff,name="[Object] Parameter Count">;
-    if (pCount != 0) {Parameters parameters[pCount]<read=ReadParam,name="Parameters",optimize=false>;} 
-    byte    CD[64]<name="CD NULL">;
-    byte    gm<name="[Object] GM Extra">;
+    uint32  ParameterCount;
+    Parameters parameters[ParameterCount]; 
+    byte    CD[64];
+    byte    gm;
     if(gm != 0){GM  gm<name="GM Unknown">;}
     ...
     ...
