@@ -116,7 +116,7 @@
 <details>
   <summary>Map Editing</summary>
 
-  * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
+  * [SOBJ Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
 </details>
 
 # Texture Tutorials:
