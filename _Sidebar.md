@@ -118,6 +118,7 @@
 
   * [Spawning Objects and NPCs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Spawning-Objects-and-NPCs)
 </details>
+
 # Texture Tutorials:
 <details>
   <summary>General Texture Tutorials</summary>
