@@ -1,8 +1,8 @@
 ## ID From Game
 |ECName|Name|Desc|
 |----|----|----|
-|EC_001|Invalid Message|Invalid Message|
-|EC_001_01|Invalid Message|Invalid Message|
+|EC_001|Sheperd Hare|Invalid Message|
+|EC_001_01|Pilot Hare|Invalid Message|
 |EC_002|Archaeopteryx|Archaeopteryx|
 |EC_002_01|Invalid Message|Invalid Message|
 |EC_003|Butterfly|Butterfly|
