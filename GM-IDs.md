@@ -1,6 +1,7 @@
 **gm is the gm folder in Assets\GM**
 
 |GMName|Name|Desc|
+|------------|----------------|----------------|
 |gm000_000_00|Stone|Slinger ammo that can be used to hit faraway plant life and bombs.|
 |gm000_000_01|???|???|
 |gm000_001_00|Redpit|Slinger ammo that can be used to hit faraway plant life and bombs.|
