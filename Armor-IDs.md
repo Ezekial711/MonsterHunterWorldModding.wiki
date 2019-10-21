@@ -45,7 +45,7 @@
 | pl029_0010 | Odogaron ß  | Chunk0 |
 | pl030_0000 | Nergigante α  | Chunk0 |
 | pl030_0010 | Nergigante ß  | Chunk0 |
-| pl030_0030 | Nergigante γ  | Chunk10 |
+| pl030_0020 | Nergigante γ  | Chunk10 |
 | pl031_0000 | Ingot α + ß  | Chunk0 |
 | pl032_0000 | Vaal Hazak α  | Chunk0 |
 | pl032_0010 | Vaal Hazak ß  | Chunk0 |
@@ -89,8 +89,8 @@
 | pl049_0000 | Kulve Taroth α  | Chunk4 |
 | pl049_0010 | Kulve Taroth ß  | Chunk4 |
 | pl049_0020 | Kulve Taroth γ  | Chunk9 |
-| pl050_0000 | Deviljho α  | Chunk3 |
-| pl050_0010 | Deviljho ß  | Chunk3 |
+| pl050_0000 | Deviljho α  | Chunk2 |
+| pl050_0010 | Deviljho ß  | Chunk2 |
 | pl051_0000 | Lunastra α  | Chunk5 |
 | pl051_0010 | Lunastra ß  | Chunk5 |
 | pl051_0020 | Lunastra γ  | Chunk7 |
