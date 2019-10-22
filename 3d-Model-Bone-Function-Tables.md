@@ -96,9 +96,7 @@ File with reference weightings can be found [here](https://cdn.discordapp.com/at
 |253|Bone_AttID_253|
 |254|Bone_Neck_Tw|
 
-#Karbon Table for Ciri Player Model
-
-# Bone Function ID Listing for Ciri
+# Karbon Table for Ciri Player Model
 
 |ID | MAP |
 |---|-------------------------|
