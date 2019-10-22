@@ -1,4 +1,4 @@
-
+Semi automated ways to work with this can be found [here](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Semiautomatic-Weight-Transfer).
 
 # Statyk Table for Player Female Model Bone Functions
 File with reference weightings can be found [here](https://cdn.discordapp.com/attachments/505920784716398622/636286839006822410/Female_Base.blend ):  
