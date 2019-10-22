@@ -29,6 +29,7 @@
   * [Gimmick IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Gimmick-IDs)
   * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
   * [Medal IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Medal-IDs)
+  * [Model Bone Function IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/3d-Model-Bone-Function-Tables)
   * [Monster IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
   * [NPC IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NPC-IDs)
   * [Palico Equipment IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Palico-Equipment-IDs)
