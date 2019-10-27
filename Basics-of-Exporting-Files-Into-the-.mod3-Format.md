@@ -6,7 +6,7 @@
 ![](https://media.discordapp.net/attachments/521438182311460879/562409274848837652/unknown.png)
 ![](https://media.discordapp.net/attachments/521438182311460879/562409402389233674/unknown.png)
 
-4. It should then appear under file -> open once you activate it in the user prefs. From here look for a resource for the model you wish to work on, you can find resources on this wiki.
+4. It should then appear under file -> import/export once you activate it in the user prefs. From here look for a resource for the model you wish to work on, you can find resources on this wiki.
 
 5. Next navigate to the file you wish to edit. For this tutorial I am going to use the Divine Slasher, which is swo001, located in chunk0/wp/swo/swo001/mod/
 
