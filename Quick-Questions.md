@@ -42,7 +42,7 @@ Probably. No, we won’t help you do so, even in direct messages. 3 dollars isn�
 
 **10. CAN WE ADD NEW MONSTERS TO THE GAME?**
 
-We can add new monster models technically (albeit ugly as sin), but animations are pretty unknown, and there’s only one person I know of that has touched monster AI. 
+Yes, we can add new monsters. It's gargantuan amounts of work.
 
 **11. CAN WE GET BANNED FOR USING MODS?**
 
