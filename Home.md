@@ -1,7 +1,10 @@
 [![](https://cdn.discordapp.com/attachments/521438182311460879/646437032205484042/Modding_Discord.fw.png)](https://discord.gg/gJwMdhK)
 
-This is a wiki written and maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK). We have several help channels to aid with modding endeavors so if you feel lost feel free to hop in and ask away.
-Here is a list of starting points for the different topics. It's recommended you follow the Starting Up guide first to be able to access the games files for editing.
+This is a wiki written and maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK). We have several help channels to aid with modding endeavors so if you feel lost feel free to hop in and ask away.  
+
+Here is a list of starting points for the different topics. 
+
+It's recommended you follow the Starting Up guide first to be able to access the games files for editing.
 
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437035158011904/Start_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437033623027713/Modelling_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Guide-to-Importing-Custom-Models-(Blender-2.80))
