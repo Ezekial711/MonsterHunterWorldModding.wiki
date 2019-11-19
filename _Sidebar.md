@@ -65,6 +65,13 @@
   * [[external page] Physics Transfer](https://www.youtube.com/watch?time_continue=5&v=fSTgTwnNaSY)
 </details>
 
+# Map Editing
+<details>
+  <summary>Map EditingTutorials</summary>
+
+  * [[external page] Dave uRrr Tutorial Playlist](https://www.youtube.com/watch?v=DOUioBcSuYg&list=PL29sYR9xAOPnOp_7YMyf1_OmadHC1RyhP)
+</details>
+
 # Asterisk's Plugin Notes:
 <details>
   <summary>Asterisk's Plugin Notes</summary>
