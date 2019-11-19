@@ -6,6 +6,8 @@ Here is a list of starting points for the different topics.
 
 It's recommended you follow the Starting Up guide first to be able to access the games files for editing.
 
+You can find more in-depth topics by looking through the side bar.
+
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437035158011904/Start_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437033623027713/Modelling_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Guide-to-Importing-Custom-Models-(Blender-2.80))
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437037175603249/Texture_Editing.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
@@ -13,7 +15,6 @@ It's recommended you follow the Starting Up guide first to be able to access the
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437040753213481/Effects_Editing.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Effect-Editing)
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437043311738926/Map_Editing.fw.png" width="233"/>](https://www.youtube.com/watch?v=DOUioBcSuYg&list=PL29sYR9xAOPnOp_7YMyf1_OmadHC1RyhP)
 
-You can find more in-depth topics by looking through the side bar.
 <img src="https://cdn.discordapp.com/attachments/521438182311460879/646438406628442114/Admin_Header.fw.png"/>
 
 If you wish to become a contributor contact Ezekial#9225.  
