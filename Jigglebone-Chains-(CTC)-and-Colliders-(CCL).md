@@ -3,9 +3,7 @@ _Before I get into this, I would like to thank Karbon for their extensive work i
 _Infinity of thanks to Statyk for writing all of this as well. Not only did he help massively with the experimental research but he also was the one to compile it into this guide/docs._
 
 This page assumes you already have [Blender 2.79](https://download.blender.org/release/Blender2.79/) and [Asterisk's .mod3 plugin](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer). Things you will need:
-* 010 Editor: https://www.sweetscape.com/010editor/
-* Jigglebone CTC Template: https://github.com/zStatykz/MHW_CTC_Template
-* Collision CCL Template: https://github.com/zStatykz/MHW_CCL_Template
+* GrainyStatyk KarbonAra (Blender Plugin for ctc and ccl Editing): https://github.com/AsteriskAmpersand/CTC-MHW-Research
 
 ### TABLE OF CONTENTS
 1. [Understanding the .ctc Filetype](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#understanding-the-ctc-filetype)
