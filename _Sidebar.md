@@ -65,23 +65,6 @@
   * [[external page] Physics Transfer](https://www.youtube.com/watch?time_continue=5&v=fSTgTwnNaSY)
 </details>
 
-# Asterisk's Plugin Notes:
-<details>
-  <summary>Asterisk's Plugin Notes</summary>
-
-  * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Structure-Notes)
-  * [Asterisk's Plugin Importer Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Importer-Settings)
-  * [Asterisk's Plugin Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Exporter-Settings)
-  * [Asterisk's Plugin's Features](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Features)
-  * [Plugin Comparison](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Plugin-Comparison)
-  * [Warnings, Errors, Critical Errors and how to deal with them.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Warnings,-Errors-and-Critical-Errors)
-  * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
-  * [Creating a Posable Skeleton](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-Posable-Skeleton)
-  * [Batch Rendering Directories](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Batch-Rendering-All-Models-from-Multiple-Angles)
-  * [Auto Rig Mesh to Armature](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hook-Mesh-to-Empty-Tree)
-  * [Semiautomatic Weight Transfer](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Semiautomatic-Weight-Transfer)
-</details>
-
 # Effects Tutorials:
 <details>
   <summary>EFX Tutorials</summary>  
@@ -146,6 +129,23 @@
   * [NM Textures (Normal Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NM-Textures-(Normal-Maps))
   * [RMT Textures (Roughness, Metalness and Transparency Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/RMT-Textures-(Roughness,-Metalness-and-Transparency-Maps))
   * [XM Textures (Specular Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/XM-Textures-(Specular-Maps))
+</details>
+
+# Asterisk's Plugin Notes:
+<details>
+  <summary>Asterisk's Plugin Notes</summary>
+
+  * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Structure-Notes)
+  * [Asterisk's Plugin Importer Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Importer-Settings)
+  * [Asterisk's Plugin Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Exporter-Settings)
+  * [Asterisk's Plugin's Features](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Features)
+  * [Plugin Comparison](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Plugin-Comparison)
+  * [Warnings, Errors, Critical Errors and how to deal with them.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Warnings,-Errors-and-Critical-Errors)
+  * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
+  * [Creating a Posable Skeleton](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-Posable-Skeleton)
+  * [Batch Rendering Directories](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Batch-Rendering-All-Models-from-Multiple-Angles)
+  * [Auto Rig Mesh to Armature](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hook-Mesh-to-Empty-Tree)
+  * [Semiautomatic Weight Transfer](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Semiautomatic-Weight-Transfer)
 </details>
 
 # Miscellaneous Tutorials:
