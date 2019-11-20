@@ -18,7 +18,7 @@ This page assumes you already have [Blender 2.79](https://download.blender.org/r
 
    * [The Chain Definitions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-chain-definitions)
 
-   * [The Bones](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-bones)
+   * [The Nodes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-nodes)
 
 6. [Editing the jiggle collision (.ccl)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#editing-the-jiggle-collision-ccl)
 
@@ -118,9 +118,9 @@ Repeat as needed for all the things you want rigged and don't forget to **Clean 
 # Editing the Jiggle Physics (.ctc) 
 Now that the model is exported with the jigglebone chains in place, each with their own unique IDs, and weighted, it's time to give them actual physics! Let's start by giving an overview of each section. 
 ### The Header
-The header is what sets up the Chain Definitions and Bones in the rest of the file and how they behave. In the template, the most important parts have a unique color over the hex.
+The header is what sets up the Chain Definitions and Bones in the rest of the file and how they behave. 
 
-![](https://cdn.discordapp.com/attachments/611262616114823180/613813561658966046/ctc_header.jpg)
+![](https://cdn.discordapp.com/attachments/521438182311460879/646552509124575243/unknown.png)
 
 * **Update Ticks:** This is always set to 0.16666 (1/60)! This means the physics update 60 times per second. If you were to change this to something like 1.0, the physics would update once every second and look pretty silly.
 * **Number of Bone Chains:** This parameter tells the .ctc how many jigglebone chains exist in the .mod3. Remember when I said Lucina's body model had 6 chains? That's what goes here.
@@ -134,11 +134,10 @@ The header is what sets up the Chain Definitions and Bones in the rest of the fi
 * **Wind Multiplier (High):** Power of strong winds. A value of 0.0 will disable this tier of wind, only allowing the other two multipliers to move the chain. Negative values will push the chain in the opposite direction.
 
 ### The Chain Definitions
-The Chain Definitions are the blocks of hex that tell the bones below how to behave. Most of the tweaking is done in here. _The order of Chain Definitions and Bones determines which chain will affect which bones. In the screenshot below, Chain Definition[1] here is the second batch of bones, the belt dangle._
+Most of the tweaking is done in here. _The order of Chain Definitions and Bones determines which chain will affect which bones. 
 
-![](https://cdn.discordapp.com/attachments/611262616114823180/613823193324716095/ctc_chaindef.jpg)
+![](https://cdn.discordapp.com/attachments/521438182311460879/646552548131733524/unknown.png)
 
-* **Chain Length:** The number of bones that are in the chain. If this is not the correct number, it will break the IK and your chain will either not move or react undesirably.
 * **Collision:** Determines if the chain can collide with shapes in the .ccl. _0 = disabled, 4 = Enabled._
 * **Weightiness:** Hard to tell what this actually does. Keep it at 7.0
 * **X Axis Gravity:** 10 = 1m/s^2. Left and right gravity. Typically 0.0.
@@ -149,37 +148,26 @@ The Chain Definitions are the blocks of hex that tell the bones below how to beh
 * **Z Inertia:** _(Potentially unrelated to inertia according to a Havok Engine PDF. [Needs more info/testing.](https://cgl.ethz.ch/teaching/former/seminar02/papers/Havok_Overview.pdf))_ Usually the lowest number. I believe this value also determines the "spring" but in reverse to the header value. A higher number snaps the chain back in place faster.
 * **Wind Multiplier:** The level of strength that wind has over this specific jigglebone chain.
 
-### The Bones
-These are the blocks of hex for the actual bones. Like I said in the Chain Definitions section, these need to be in the proper order alongside them. Bones with a value of 1 on the "Parent" parameter tell the .ctc when a new chain definition starts. I haven't tested it but it may be possible to have jiggle chains attached to jiggle chains with proper parenting.
+### The Nodes
+I haven't tested it but it may be possible to have jiggle chains attached to jiggle chains with proper parenting.
 
-![](https://cdn.discordapp.com/attachments/611262616114823180/613837320424259636/ctc_bones.jpg)
+![](https://cdn.discordapp.com/attachments/521438182311460879/646552561981063170/unknown.png)
 
-* **Limit Floats:** These values are used to stop a bone from rotating too far and are based on radians. A value of 0.8 (~45°) prevents the bone from moving any further than that angle and has authority over the "cone of motion" given in the Chain Definition. A value of 0 will disable limitation and let the chain move wherever it pleases. These parameters can be helpful for preventing clipping or overall ridiculous motions. However, it is still a bit misunderstood and needs more testing. One recommendation would be to copy the limits from an existing .ctc with a similar angle and range of motion. Another recommendation, and like I did in the example of Lucina's belt dangle, is to disable all limits and use the .ccl to restrict clipping.
-* **Is Parent of a chain:** An integer of 1 tells the .ctc this is the start of a new chain definition. This bone and the ones following with 0 are a chain and are accounted for in the Chain Length parameter. In the above screenshot, I am showing the three bones in Lucina's belt dangle, aka Chain Definition[1].
-* **Bone Function ID:** This is the value given to a bone in the .mod3 custom properties. Double and triple-check these when your results aren't working!
+* **Rotation and Translation Matrix:** These values are used to stop a bone from rotating too far and are based on radians. A value of 0.8 (~45°) prevents the bone from moving any further than that angle and has authority over the "cone of motion" given in the Chain Definition. A value of 0 will disable limitation and let the chain move wherever it pleases. These parameters can be helpful for preventing clipping or overall ridiculous motions. However, it is still a bit misunderstood and needs more testing. One recommendation would be to copy the limits from an existing .ctc with a similar angle and range of motion. Another recommendation, and like I did in the example of Lucina's belt dangle, is to disable all limits and use the .ccl to restrict clipping. We do not fully understand what the translation matrix does.
 
 ***
 # Editing the Jiggle Collision (.ccl)
 This file is still pretty unexplored and should be able to contain different shapes. In general, these appear to house capsules. Yet despite that, only the End Sphere Definition generates collision. In testing, the Start Bone Definition did not appear to affect jigglebone chains. 
 
-### The Header
-This one is really small. As of writing this, only one thing in the header is known to be worth changing.
-
-![](https://cdn.discordapp.com/attachments/611262616114823180/613848249119277086/ccl_header.jpg)
-
-* **Number of Collision Volumes:** As it's titled, this tells the .ccl how many colliders are in the file. Adjust this accordingly!
-
 ### The Collision Capsule Definitions
 These are the actual colliders. There are potentially ways to get shapes other than capsule spheres but _how_ is unknown to me.
 
-![](https://cdn.discordapp.com/attachments/611262616114823180/613849310039375921/ccl_collider.jpg)
+![](https://cdn.discordapp.com/attachments/521438182311460879/646559719145603092/unknown.png)
 
-* **Start Position Bone ID:** This refers to the boneFunction ID of a bone object in the base skeleton. In this image's case, 14 is the left thigh bone. _Do not assign these to jigglebone IDs._
-* **End Position Bone ID:** This refers to the boneFunction ID of a bone object in the base skeleton. In this image's case, 15 is the left calf (knee) bone. _Do not assign these to jigglebone IDs_
-* **X offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is left, negative is right.
-* **Y offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is up, negative is down.
-* **Z offset:** A position offset from the Bone ID relevant to Blender units. In this, positive is forward, negative is backward.
-* **Radius:** This determines the size of the sphere. I still haven't been able to get a proper relevance to Blender scale. May require trial-and-error.
+* **1. The Start Sphere:** The sphere where the collision capsule begins. You can move it around or resize it. Moving it around produces a fixed offset from the bone it tracks (see number 4).
+* **2. The End Sphere:** The sphere where the collision capsule ends. You can move it around or resize it. Moving it around produces a fixed offset from the bone it tracks (see number 4).
+* **3. The Collision Capsule:** The actual collider is the convex hull of both start and end sphere. The CCL plugin allows visualizing this on request (if you make changes delete older capsules) by selecting the capsule itself and using *Mesh from Capsule*.
+* **4. Sphere Bone:** This refers to the bone object in the base skeleton which the sphere will track. In the image as the End Sphere is selected this is the bone the End Sphere will track. _Do not assign these to jigglebones._
 
 Here is a visual representation of how the ccl _should_ show up in-game since they are always invisible:
 
