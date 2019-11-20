@@ -155,6 +155,46 @@ I haven't tested it but it may be possible to have jiggle chains attached to jig
 
 * **Rotation and Translation Matrix:** These values are used to stop a bone from rotating too far and are based on radians. A value of 0.8 (~45°) prevents the bone from moving any further than that angle and has authority over the "cone of motion" given in the Chain Definition. A value of 0 will disable limitation and let the chain move wherever it pleases. These parameters can be helpful for preventing clipping or overall ridiculous motions. However, it is still a bit misunderstood and needs more testing. One recommendation would be to copy the limits from an existing .ctc with a similar angle and range of motion. Another recommendation, and like I did in the example of Lucina's belt dangle, is to disable all limits and use the .ccl to restrict clipping. We do not fully understand what the translation matrix does.
 
+### Creating a CTC
+
+Start by creating a CTC File object by pressing the **Create CTC File** button.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646576418305867796/unknown.png)
+
+Select the bones you want the chain to be made of. It might be helpful to disable selecting meshes by accident, you can do this by clicking on the cursor icon next to the mesh entry on the hierarchy panel (right side). 
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646576096351092747/unknown.png)
+
+Press the **Chain from Selection** button when you are satisfied with your selection. You'll now be able to set the different values for chain-wide properties.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646576223413207042/unknown.png)
+
+You'll then want to add the chain to the file we created before. This is done by selecting the newly created CTC Chain object and then selecting the CTC Header we created before and Parenting (Ctrl+P).
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646576868547362837/unknown.png)
+
+The chain might not be aligning with it's relevant bones. This tends to happen after every edit, so mashing this button regularly will probably become a habit. **Realign Chain Visuals with Bones** is for the time being a necessary evil.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646577126157320232/unknown.png)
+
+In case you missed a bone, or loaded a pre-made CTC Chain and want to extend it you do this by first selecting the Bone you want to add and then selecting the node on the chain you want the bone to continue from, then press **Extend Chain**. If the node is in the middle of the chain, it will insert your bone in the middle, if it's the last node on the chain it extends it.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646579268209344522/unknown.png)
+
+Sometimes you want a CTC Chain to apply to a different line of bones. While you can manually Change Targets one by one, it's much faster to instead selected the node which starts the skeleton section you want to "Paste the chain on" and then the first node of the chain and use **Restart Chain**. It's possible to use this command in special ways, one doesn't HAVE to pick the first node of the chain, the operation only affects the node and it's children, so it's possible to use it to redirect chains from splits or do more complex operations creatively. If the bone selected has multiple children it will attempt to follow the line with closest Function IDs to the previous entry, additionally if it runs out of bones it will set the remaining parts of the chain to no bone (depending on your export settings and goals this will probably be an issue and you should shorten the chain before doing this operation).
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646580488642756634/unknown.png)
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646583524794564610/unknown.png)
+
+An analogue operation but going the other way is Re-ending the chain. Select the bone where the chain should end, select the last node of the chain and press the **Re-end Chain** operator.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646580943548710922/unknown.png)
+
+Finally you will probably want to copy properties from pre-existing chains since unknowns abound. The way to do this is using the Chain Wide Data tools for CTC Chains and Node Linear Structures for individual nodes. Import the ctc with desirable properties, Set the **Chain Wide Data** from the desired chain and Set it on your chain. Then do the same for each node. (Alternatively you can re-start the imported chain on your model which might save you some work if the chains have equal length to the jiggle section of your model).
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646585507123560468/unknown.png)
+
 ***
 # Editing the Jiggle Collision (.ccl)
 This file is still pretty unexplored and should be able to contain different shapes. In general, these appear to house capsules. Yet despite that, only the End Sphere Definition generates collision. In testing, the Start Bone Definition did not appear to affect jigglebone chains. 
