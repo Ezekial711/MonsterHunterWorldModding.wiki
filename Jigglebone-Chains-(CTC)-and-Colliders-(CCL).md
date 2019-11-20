@@ -134,7 +134,7 @@ The header is what sets up the Chain Definitions and Bones in the rest of the fi
 * **Wind Multiplier (High):** Power of strong winds. A value of 0.0 will disable this tier of wind, only allowing the other two multipliers to move the chain. Negative values will push the chain in the opposite direction.
 
 ### The Chain Definitions
-Most of the tweaking is done in here. _The order of Chain Definitions and Bones determines which chain will affect which bones. 
+Most of the tweaking is done in here.
 
 ![](https://cdn.discordapp.com/attachments/521438182311460879/646552548131733524/unknown.png)
 
