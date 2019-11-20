@@ -26,6 +26,8 @@ This page assumes you already have [Blender 2.79](https://download.blender.org/r
 
    * [The Collision Capsule Definitions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#the-collision-capsule-definitions)
 
+   * [Creating Collision Capsules](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#creating-collision-capsules)
+
 7. [Video Aid](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL)#video-aid)
 
 ***
@@ -182,17 +184,7 @@ If you want to see how the capsule will (probably) behave in-game **Mesh from Ca
 
 If you have issues in-game it might be due to the ctc, it might be because of the import and export multiplier (a theory posited by Statyk that the radii of the spheres) or it can be because of the sphere unknowns. You can test this by taking the data from another CCL and pasting it. To do this, import another CCL and copy the unknown data from the borrowed capsule and paste on your capsule.
 
-### In-game example
-
 ![](https://cdn.discordapp.com/attachments/521438182311460879/646562237196009484/unknown.png)
-
-Here is a visual representation of how the ccl _should_ show up in-game since they are always invisible:
-
-![](https://cdn.discordapp.com/attachments/611262616114823180/613846668240093208/ccl_representation_1.jpg)
-
-If I were to simply change the Z offset of the End Bone sphere, I can move it into the shoe flap bone and cause it to move forward:
-
-![](https://cdn.discordapp.com/attachments/611262616114823180/613846695914110996/ccl_representation_2.jpg)
 
 ***
 
