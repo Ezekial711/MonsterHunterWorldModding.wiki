@@ -182,6 +182,8 @@ If you want to see how the capsule will (probably) behave in-game **Mesh from Ca
 
 If you have issues in-game it might be due to the ctc, it might be because of the import and export multiplier (a theory posited by Statyk that the radii of the spheres) or it can be because of the sphere unknowns. You can test this by taking the data from another CCL and pasting it. To do this, import another CCL and copy the unknown data from the borrowed capsule and paste on your capsule.
 
+### In-game example
+
 ![](https://cdn.discordapp.com/attachments/521438182311460879/646562237196009484/unknown.png)
 
 Here is a visual representation of how the ccl _should_ show up in-game since they are always invisible:
