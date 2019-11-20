@@ -123,8 +123,6 @@ The header is what sets up the Chain Definitions and Bones in the rest of the fi
 ![](https://cdn.discordapp.com/attachments/521438182311460879/646552509124575243/unknown.png)
 
 * **Update Ticks:** This is always set to 0.16666 (1/60)! This means the physics update 60 times per second. If you were to change this to something like 1.0, the physics would update once every second and look pretty silly.
-* **Number of Bone Chains:** This parameter tells the .ctc how many jigglebone chains exist in the .mod3. Remember when I said Lucina's body model had 6 chains? That's what goes here.
-* **Number of Bones:** How many bones in total exist in the chains, INCLUDING the unweighted end bones. Lucina's body model had 15, which you can also see in the above screenshot.
 * **Pose Snapping:** Retention of the initial pose. Unless you're doing something unnatural, keep this at 1.0.
 * **Spring/Damping:** This affects all chains in the .ctc, so be mindful. A value of 0.0 will make the chains behave like gelatin. A value of 1.0 will make the chain move gently and never bounce. Hair usually sits around 0.6 so you can imagine how slowly it'll fall at 1.0. [Here's an example of hair with this set to 0.0.](https://cdn.discordapp.com/attachments/611262616114823180/613819491335536650/ctc_spring.gif)
 * **Reaction Speed:** Sensitivity to movement. This does NOT include wind. [Here's an example of hair with this set to 20.0](https://cdn.discordapp.com/attachments/611262616114823180/613819810752626688/ctc_speed.gif)
@@ -168,6 +166,23 @@ These are the actual colliders. There are potentially ways to get shapes other t
 * **2. The End Sphere:** The sphere where the collision capsule ends. You can move it around or resize it. Moving it around produces a fixed offset from the bone it tracks (see number 4).
 * **3. The Collision Capsule:** The actual collider is the convex hull of both start and end sphere. The CCL plugin allows visualizing this on request (if you make changes delete older capsules) by selecting the capsule itself and using *Mesh from Capsule*.
 * **4. Sphere Bone:** This refers to the bone object in the base skeleton which the sphere will track. In the image as the End Sphere is selected this is the bone the End Sphere will track. _Do not assign these to jigglebones._
+
+### Creating Collision Capsules
+To create a collision capsule start by selecting the two bones which will be the start and end of it. If you want both spheres tracking the same bone simply select a single bone.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646562271350358027/unknown.png)
+
+Click **Capsule from Selection** and set the Radius of each sphere on the operator options on the bottom right.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646562283987927041/unknown.png)
+
+If you want to see how the capsule will (probably) behave in-game **Mesh from Capsule** will render the capsule with the values at that point in time.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646562294377086977/unknown.png)
+
+If you have issues in-game it might be due to the ctc, it might be because of the import and export multiplier (a theory posited by Statyk that the radii of the spheres) or it can be because of the sphere unknowns. You can test this by taking the data from another CCL and pasting it. To do this, import another CCL and copy the unknown data from the borrowed capsule and paste on your capsule.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/646562237196009484/unknown.png)
 
 Here is a visual representation of how the ccl _should_ show up in-game since they are always invisible:
 
