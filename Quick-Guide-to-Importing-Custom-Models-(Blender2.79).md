@@ -1,6 +1,6 @@
 Install Blender to the default location. [Download Blender](https://www.blender.org/download/)
 
-Download Asterisk's Plugin. [Asterisk's Plugin is Located Here](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer)
+Download Asterisk's Plugin. [Asterisk's Plugin is Located Here](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer/releases)
 
 For this example, I will be replacing the Kjarr para Insect glaive with a custom model
 ![](https://media.discordapp.net/attachments/521438182311460879/599986208877051917/unknown.png)
