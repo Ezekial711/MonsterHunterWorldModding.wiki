@@ -14,6 +14,7 @@
   * [Dual Blades](#dual-blades)
   * [Long Sword](#long-sword)
   * [Great Sword](#great-sword)
+  * [Slinger](#slinger)
 <!-- toc -->
 
 * [Weapon ID and Model Path Sheet](https://docs.google.com/spreadsheets/d/1deWVNE0_Lvm6uk7_xft--K3IAeZG1LKNXbZMBoITXVY/edit?usp=sharing)
@@ -737,5 +738,15 @@ op_two009 | Lava Blaze I/II | Lavasioth |   Chunk0 |
 op_two010 | Xeno Maliq | Xeno'jiiva |   Chunk0 |
 op_two012 | Magda Potestas I/II | Zorah Magdaros |   Chunk0 |
 
+
+### Slinger
+![](https://cdn.discordapp.com/attachments/500939877551177730/507383773852205066/unknown.png)
+**slg = Slinger folder**
+
+**Base Models** 
+
+| Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
+| ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
+slg001 | Slinger |  |   | Chunk14 |
 
 _Credit to 6M6D6, ZephyAlurus, Dallagen and Ezekial_ 
