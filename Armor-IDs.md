@@ -124,6 +124,7 @@
 | pl118_0000 | Witcher armor (Male) | Chunk10 |
 | pl119_0000 | Witcher armor (Female) | Chunk10 |
 | pl120_0000 | Assassin's Creed Bayek | Chunk9 |
+| pl121_0000 | Guardian | Chunk9 |
 | pl500_0000 | Underwear α  | Chunk0 |
 | pl501_0010 | Underwear ß  | Chunk0 |
 
