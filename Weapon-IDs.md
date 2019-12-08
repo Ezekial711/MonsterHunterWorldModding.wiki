@@ -740,7 +740,6 @@ op_two012 | Magda Potestas I/II | Zorah Magdaros |   Chunk0 |
 
 
 ### Slinger
-![](https://cdn.discordapp.com/attachments/500939877551177730/507383773852205066/unknown.png)
 **slg = Slinger folder**
 
 **Base Models** 
