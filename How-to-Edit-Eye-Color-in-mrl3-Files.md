@@ -1,3 +1,13 @@
+# Outdated Article
+
+This article is outdated and kept for archival purposes.   
+Use the 
+[CrAs-T (Mrl3) Material Editor](https://github.com/AsteriskAmpersand/Material-Editing/releases) instead.
+
+[Documentation for the editor can be found here as well.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
+
+# How to Edit Eye Color in mrl3 Files
+
 If you look below for the identified floats,you can use the [MHW Research templates](https://github.com/TheCrazyT/MHW-Research) to change them easily.
 
  
