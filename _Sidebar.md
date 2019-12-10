@@ -77,11 +77,6 @@
 # MRL3 Tutorials:
 <details>
   <summary>MRL3 Tutorials</summary>
-
-  * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
-  * [Transferring MRL3 Files Between Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Transferring-MRL3-Between-Models)
-  * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)  
-  * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)  
   * [Interesting and Important Mrl3](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Interesting-and-Important-Mrl3)  
   * [User Guide](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
 
@@ -157,4 +152,12 @@
   * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
   * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
   * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
+</details>
+
+# Outdated Tutorials:
+<details>
+  * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
+  * [Transferring MRL3 Files Between Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Transferring-MRL3-Between-Models)
+  * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)  
+  * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)  
 </details>
