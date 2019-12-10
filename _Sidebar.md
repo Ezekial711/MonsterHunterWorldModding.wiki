@@ -76,9 +76,10 @@
 
 # MRL3 Tutorials:
 <details>
-  <summary>MRL3 Tutorials</summary>
+  <summary>MRL3 Tutorials</summary>  
+
   * [Interesting and Important Mrl3](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Interesting-and-Important-Mrl3)  
-  * [User Guide](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
+  * [Mrl3 Material Editor](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
 
 </details>
 
@@ -156,6 +157,8 @@
 
 # Outdated Tutorials:
 <details>
+  <summary>Outdated Tutorials</summary>  
+
   * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
   * [Transferring MRL3 Files Between Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Transferring-MRL3-Between-Models)
   * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)  
