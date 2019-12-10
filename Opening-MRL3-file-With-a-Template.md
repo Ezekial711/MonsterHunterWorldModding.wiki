@@ -1,3 +1,13 @@
+# Outdated Article
+
+This article is outdated and kept for archival purposes.   
+Use the 
+[CrAs-T (Mrl3) Material Editor](https://github.com/AsteriskAmpersand/Material-Editing/releases) instead.
+
+[Documentation for the editor can be found here as well.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
+
+# Opening MRL3 file With a Template
+
 The MRL3 file is essentially the control panel for models. It controls which textures are brought in and also changes the values of how much those textures impact the display in the model. For example an EM texture which is an emission map, the brightness is controlled in the mrl3, and if you are willing you can make every EM white and control RGB values from the MRL3 file (albeit easier to not do it that way). 
 
 So to open an MRL3 file we use hex editors. The most common is [HxD](https://mh-nexus.de/en/hxd/)
