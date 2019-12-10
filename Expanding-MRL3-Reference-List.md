@@ -1,4 +1,5 @@
-This article is outdated and kept for archival purposes. Just use the mrl3 editor:
+This article is outdated and kept for archival purposes.   
+Just use the 
 [CrAs-T (Mrl3) Material Editor](https://github.com/AsteriskAmpersand/Material-Editing/releases)  
 
 [Documentation for it can be found here as well.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
