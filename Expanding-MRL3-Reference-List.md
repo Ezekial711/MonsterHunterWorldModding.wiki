@@ -1,8 +1,12 @@
-This article is outdated and kept for archival purposes.   
-Just use the 
-[CrAs-T (Mrl3) Material Editor](https://github.com/AsteriskAmpersand/Material-Editing/releases)  
+# Outdated Article
 
-[Documentation for it can be found here as well.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
+This article is outdated and kept for archival purposes.   
+Use the 
+[CrAs-T (Mrl3) Material Editor](https://github.com/AsteriskAmpersand/Material-Editing/releases) instead.
+
+[Documentation for the editor can be found here as well.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/CrAs-T-MRL3-Editor-User-Guide)  
+
+# Expanding MRL3 Reference List
 
 Thanks to RyuNStage and Jodo from the DMQW Modding group and TheCrazyT for their research and documentation without which this wouldn't be possible.
 
