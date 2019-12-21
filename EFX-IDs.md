@@ -22,13 +22,13 @@ Thanks to Moonklu for the research.
 
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
-|two010_000 | second and third charge effect|
-|two010_001 | first charge flash effect|
-|two010_002 | second charge flash effect|
-|two010_003 | final charge flash  effect|
-|two010_004 | first charge attack effect|
-|two010_005 | second charge attack effect (also the first charge of True charge slash after tackle)|
-|two010_006 | final charge attack effect (also the final charge attack of True charge slash)|
+|two010_000 | second and third charge small spark effect|
+|two010_001 | first charge rocket effect |
+|two010_002 | second charge rocket effect |
+|two010_003 | third charge rocket effect |
+|two010_004 | first charge cutting effect (white glow and rocket) |
+|two010_005 | second charge cutting effect (white glow and rocket) |
+|two010_006 | third charge cutting effect (white glow and rocket) |
 
 ### Sword and Shield
 wp01/wp01_0XX.efx
