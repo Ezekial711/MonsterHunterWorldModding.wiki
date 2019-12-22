@@ -2,7 +2,7 @@ The ID used for Custom Quests etc. is just the hexadecimal representation of the
 
 StageID | Stage Name / Area
 |------|-----------------------------------|
-st100 | Ancient Forest Incomplete
+st100 | _Infinity of Nothing_ (With the Handler)
 st101 | Ancient Forest
 st102 | Wildspire Waste
 st103 | Coral Highlands
