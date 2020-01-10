@@ -49,11 +49,11 @@
 | EM118 | Bazelgeuse  | Chunk0 |
 | EM120 | Tzitzi-Ya-Ku  | Chunk0 |
 | EM121 | Behemoth  | Chunk6 |
-| EM122 | Beotodus?  | Chunkg0 |
-| EM123 | Banbaro?  | Chunkg0 |
-| EM124 | Velkhana?  | Chunkg0 |
-| EM125 | Namielle?  | Chunkg0 |
-| EM126 | Shara Ishvalda?  | Chunkg0 |
+| EM122 | Beotodus  | Chunkg0 |
+| EM123 | Banbaro  | Chunkg0 |
+| EM124 | Velkhana  | Chunkg0 |
+| EM125 | Namielle  | Chunkg0 |
+| EM126 | Shara Ishvalda  | Chunkg0 |
 | EM127 | Leshen  | Chunk10 |
 | EMS001 | Aptonoth  | Chunk0 |
 | EMS002 | Apceros  | Chunk0 |
