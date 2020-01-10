@@ -3,6 +3,7 @@
 - [Armor IDs and Model Path Sheet](https://docs.google.com/spreadsheets/d/1SHmcVcNOJ-W83thLySfOBgOWthNLdGfgHPzRIM3FVBg/edit?usp=sharing)
 
 **pl = player armor folder**
+**Armor ID is what is used for transmog**
 
 | Armor ID | Armor Name | Model Path | Chunk Number |
 | ------------- | ------------------- | ----------------- | ----------------- |
