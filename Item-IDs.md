@@ -1002,330 +1002,330 @@
 | 997 | Lightning Sac | Material    | rare4 |
 | 998 | Fey Wyvern Gem | Material    | rare4 |
 | 999 | Large Wyvern Gem | Normal Item | rare4 |
-| 1000 | Pure Dragon Blood | | rare1 |
-| 1001 | Large Elder Dragon Gem | | rare4 |
-| 1002 | Prized Pelt | | rare4 |
-| 1003 | Anteka Antler | | rare5 |
-| 1004 | Vespoid Razorwing | | rare4 |
-| 1005 | Hornetaur Razorwing | | rare4 |
-| 1006 | Gajau Thickhide | | rare1 |
-| 1007 | Steel Gajau Whisker | | rare4 |
-| 1008 | Wingdrake Finehide | | rare6 |
-| 1009 | Barnos Hardclaw | | rare9 |
-| 1010 | Cortos Hardclaw | | rare10 |
-| 1011 | Kestodon Husk | | rare11 |
-| 1012 | Gastodon Husk | | rare4 |
-| 1013 | Jagras Shard | | rare4 |
-| 1014 | Shamos Shard | | rare4 |
-| 1015 | Girros Shard | | rare4 |
-| 1016 | Wulg Thickfur | | rare4 |
-| 1017 | Great Jagras Shard | | rare4 |
-| 1018 | Great Jagras Thickhide | | rare4 |
-| 1019 | Great Jagras Hardclaw | | rare4 |
-| 1020 | Great Jagras Mane+ | | rare4 |
-| 1021 | Kulu-Ya-Ku Shard | | rare1 |
-| 1022 | Kulu-Ya-Ku Thickhide | | rare4 |
-| 1023 | Large Kulu-Ya-Ku Plume | | rare4 |
-| 1024 | Large Kulu-Ya-Ku Beak | | rare4 |
-| 1025 | Pukei-Pukei Shard | | rare4 |
-| 1026 | Pukei-Pukei Cortex | | rare4 |
-| 1027 | Pukei-Pukei Fellwing | | rare4 |
-| 1028 | Large Pukei-Pukei Sac | | rare1 |
-| 1029 | Pukei-Pukei Lash | | rare1 |
-| 1030 | Coral Pukei-Pukei Shard | | rare9 |
-| 1031 | Coral Pukei-Pukei Cortex | | rare9 |
-| 1032 | Coral Pukei-Pukei Fellwing | | rare9 |
-| 1033 | Large Coral Pukei-Pukei Sac | | rare4 |
-| 1034 | Coral Pukei-Pukei Lash | | rare10 |
-| 1035 | Barroth Cortex | | rare4 |
-| 1036 | Barroth Chine | | rare9 |
-| 1037 | Barroth Hardclaw | | rare9 |
-| 1038 | Barroth Crown | | rare10 |
-| 1039 | Barroth Lash | | rare11 |
-| 1040 | Rich Mud | | rare9 |
-| 1041 | Jyuratodus Shard | | rare10 |
-| 1042 | Jyuratodus Cortex | | rare9 |
-| 1043 | Jyuratodus Hardfang | | rare9 |
-| 1044 | Jyuratodus Grandfin | | rare10 |
-| 1045 | Beotodus Shard | | rare4 |
-| 1046 | Beotodus Cortex | | rare4 |
-| 1047 | Beotodus Hardhorn | | rare4 |
-| 1048 | Beotodus Grandfin | | rare9 |
-| 1049 | Tobi-Kadachi Shard | | rare9 |
-| 1050 | Tobi-Kadachi Thickfur | | rare10 |
-| 1051 | Tobi-Kadachi Membrane+ | | rare10 |
-| 1052 | Tobi-Kadachi Hardclaw | | rare4 |
-| 1053 | Tobi-Kadachi Cathode | | rare12 |
-| 1054 | Viper Tobi-Kadachi Shard | | rare9 |
-| 1055 | Viper Tobi-Kadachi Thickfur | | rare9 |
-| 1056 | Viper Tobi-Kadachi Membrane+ | | rare9 |
-| 1057 | Viper Tobi-Kadachi Hardclaw | | rare9 |
-| 1058 | Viper Tobi-Kadachi Thorn | | rare9 |
-| 1059 | Banbaro Cortex | | rare9 |
-| 1060 | Banbaro Chine | | rare9 |
-| 1061 | Banbaro Great Horn | | rare9 |
-| 1062 | Banbaro Lash | | rare9 |
-| 1063 | Anjanath Shard | | rare9 |
-| 1064 | Anjanath Fur | | rare9 |
-| 1065 | Anjanath Hardfang | | rare11 |
-| 1066 | Heavy Anjanath Nosebone | | rare12 |
-| 1067 | Anjanath Lash | | rare4 |
-| 1068 | Anjanath Mantle | | rare9 |
-| 1069 | Fulgur Anjanath Shard | | rare9 |
-| 1070 | Fulgur Anjanath Thickfur | | rare4 |
-| 1071 | Fulgur Anjanath Hardfang | | rare9 |
-| 1072 | Heavy Fulgur Anjanath Nosebone | | rare4 |
-| 1073 | Fulgur Anjanath Lash | | rare9 |
-| 1074 | Fulgur Anjanath Mantle | | rare4 |
-| 1075 | Rathian Shard | | rare9 |
-| 1076 | Rathian Cortex | | rare9 |
-| 1077 | Rathian Weave | | rare9 |
-| 1078 | Rathian Surspike | | rare9 |
-| 1079 | Rathian Mantle | | rare4 |
-| 1080 | Pink Rathian Shard | | rare9 |
-| 1081 | Pink Rathian Cortex | | rare9 |
-| 1082 | Gold Rathian Shard | | rare4 |
-| 1083 | Gold Rathian Cortex | | rare9 |
-| 1084 | Gold Rathian Surspike | | rare4 |
-| 1085 | Tzitzi-Ya-Ku Shard | | rare9 |
-| 1086 | Tzitzi-Ya-Ku Thickhide | | rare4 |
-| 1087 | Tzitzi-Ya-Ku Hardclaw | | rare9 |
-| 1088 | Tzitzi-Ya-Ku Photomembrane | | rare4 |
-| 1089 | Paolumu Thickfur | | rare9 |
-| 1090 | Paolumu Shard | | rare4 |
-| 1091 | Paolumu Cortex | | rare9 |
-| 1092 | Paolumu Fellwing | | rare4 |
-| 1093 | Nightshade Paolumu Thickfur | | rare9 |
-| 1094 | Nightshade Paolumu Shard | | rare9 |
-| 1095 | Nightshade Paolumu Fellwing | | rare9 |
-| 1096 | Great Girros Shard | | rare9 |
-| 1097 | Great Girros Thickhide | | rare9 |
-| 1098 | Great Girros Hardhood | | rare9 |
-| 1099 | Great Girros Hardfang | | rare9 |
-| 1100 | Great Girros Lash | | rare9 |
-| 1101 | Radobaan Shard | | rare9 |
-| 1102 | Radobaan Cortex | | rare9 |
-| 1103 | Radobaan Oilshell+ | | rare9 |
-| 1104 | Large Wyvern Bonemass | | rare9 |
-| 1105 | Legiana Shard | | rare9 |
-| 1106 | Legiana Thickhide | | rare9 |
-| 1107 | Legiana Hardclaw | | rare9 |
-| 1108 | Legiana Fellwing | | rare9 |
-| 1109 | Legiana Tail Webbing+ | | rare9 |
-| 1110 | Legiana Mantle | | rare9 |
-| 1111 | Rimed Hide | | rare9 |
-| 1112 | Obsidian Icetalon | | rare9 |
-| 1113 | Stark Wing | | rare9 |
-| 1114 | Odogaron Shard | | rare9 |
-| 1115 | Hard Odogaron Sinew | | rare9 |
-| 1116 | Odogaron Hardclaw | | rare9 |
-| 1117 | Odogaron Hardfang | | rare9 |
-| 1118 | Odogaron Lash | | rare9 |
-| 1119 | Odogaron Mantle | | rare9 |
-| 1120 | Ebony Odogaron Shard | | rare9 |
-| 1121 | Hard Ebony Odogaron Sinew | | rare9 |
-| 1122 | Ebony Odogaron Hardclaw | | rare9 |
-| 1123 | Ebony Odogaron Hardfang | | rare9 |
-| 1124 | Ebony Odogaron Lash | | rare9 |
-| 1125 | Ebony Odogaron Mantle | | rare9 |
-| 1126 | Rathalos Shard | | rare9 |
-| 1127 | Rathalos Cortex | | rare9 |
-| 1128 | Rathalos Fellwing | | rare9 |
-| 1129 | Rathalos Lash | | rare9 |
-| 1130 | Rath Wingtalon+ | | rare9 |
-| 1131 | Rathalos Mantle | | rare9 |
-| 1132 | Azure Rathalos Shard | | rare9 |
-| 1133 | Azure Rathalos Cortex | | rare9 |
-| 1134 | Azure Rathalos Lash | | rare9 |
-| 1135 | Azure Rathalos Fellwing | | rare9 |
-| 1136 | Silver Rathalos Shard | | rare9 |
-| 1137 | Silver Rathalos Cortex | | rare9 |
-| 1138 | Silver Rathalos Fellwing | | rare9 |
-| 1139 | Silver Rathalos Lash | | rare9 |
-| 1140 | Rath Gleam | | rare9 |
-| 1141 | Diablos Cortex | | rare9 |
-| 1142 | Diablos Chine | | rare9 |
-| 1143 | Diablos Tailcase+ | | rare9 |
-| 1144 | Twisted Stouthorn | | rare11 |
-| 1145 | Diablos Hardhorn | | rare10 |
-| 1146 | Black Diablos Cortex | | rare10 |
-| 1147 | Black Diablos Chine | | rare10 |
-| 1148 | Blackcurl Stouthorn | | rare10 |
-| 1149 | Dodogama Shard | | rare10 |
-| 1150 | Dodogama Thickhide | | rare11 |
-| 1151 | Dodogama Mandible | | rare9 |
-| 1152 | Dodogama Hardclaw | | rare9 |
-| 1153 | Dodogama Lash | | rare9 |
-| 1154 | Lavasioth Shard | | rare9 |
-| 1155 | Lavasioth Cortex | | rare11 |
-| 1156 | Lavasioth Hardfang | | rare9 |
-| 1157 | Lavasioth Grandfin | | rare9 |
-| 1158 | Uragaan Shard | | rare11 |
-| 1159 | Uragaan Cortex | | rare11 |
-| 1160 | Uragaan Jaw+ | | rare11 |
-| 1161 | Uragaan Scute+ | | rare9 |
-| 1162 | Uragaan Pallium | | rare9 |
-| 1163 | Barioth Cortex | | rare9 |
-| 1164 | Barioth Thickfur | | rare9 |
-| 1165 | Barioth Hardclaw | | rare9 |
-| 1166 | Barioth Greatspike | | rare9 |
-| 1167 | Barioth Lash | | rare9 |
-| 1168 | Amber Hardfang | | rare9 |
-| 1169 | Nargacuga Shard | | rare9 |
-| 1170 | Nargacuga Blackfur+ | | rare9 |
-| 1171 | Nargacuga Lash | | rare9 |
-| 1172 | Nargacuga Tailspear | | rare9 |
-| 1173 | Nargacuga Cutwing+ | | rare9 |
-| 1174 | Nargacuga Hardfang | | rare9 |
-| 1175 | Nargacuga Mantle | | rare9 |
-| 1176 | Tigrex Shard | | rare9 |
-| 1177 | Tigrex Cortex | | rare9 |
-| 1178 | Tigrex Lash | | rare9 |
-| 1179 | Tigrex Hardclaw | | rare9 |
-| 1180 | Tigrex Hardfang | | rare9 |
-| 1181 | Tigrex Mantle | | rare10 |
-| 1182 | Brute Tigrex Shard | | rare10 |
-| 1183 | Brute Tigrex Cortex | | rare10 |
-| 1184 | Brute Tigrex Hardclaw | | rare10 |
-| 1185 | Brute Tigrex Hardfang | | rare10 |
-| 1186 | Glavenus Shard | | rare11 |
-| 1187 | Glavenus Cortex | | rare4 |
-| 1188 | Glavenus Hardfang | | rare10 |
-| 1189 | Glavenus Hellshell | | rare10 |
-| 1190 | Glavenus Tailedge | | rare10 |
-| 1191 | Molten Bursa | | rare4 |
-| 1192 | Glavenus Mantle | | rare4 |
-| 1193 | Acidic Glavenus Shard | | rare10 |
-| 1194 | Acidic Glavenus Cortex | | rare10 |
-| 1195 | Acidic Glavenus Hardfang | | rare10 |
-| 1196 | Acidic Glavenus Spineshell | | rare10 |
-| 1197 | Acidic Glavenus Tailedge | | rare10 |
-| 1198 | Honed Acidcryst | | rare11 |
-| 1199 | Brachydios Cortex | | rare10 |
-| 1200 | Fine Brachydios Ebonshell | | rare10 |
-| 1201 | Brachydios Crown | | rare10 |
-| 1202 | Glowing Slime | | rare10 |
-| 1203 | Brachydios Pounder+ | | rare10 |
-| 1204 | Brachydios Lash | | rare11 |
-| 1205 | Brachydios Pallium | | rare10 |
-| 1206 | Garuga Shard | | rare10 |
-| 1207 | Garuga Cortex | | rare10 |
-| 1208 | Garuga Auricle | | rare10 |
-| 1209 | Fancy Beak | | rare10 |
-| 1210 | Garuga Fellwing | | rare11 |
-| 1211 | Garuga Lash | | rare10 |
-| 1212 | Garuga Silverpelt | | rare10 |
-| 1213 | Zinogre Cortex | | rare10 |
-| 1214 | Zinogre Electrofur+ | | rare10 |
-| 1215 | Zinogre Hardhorn | | rare11 |
-| 1216 | Zinogre Hardclaw | | rare11 |
-| 1217 | Zinogre Lash | | rare11 |
-| 1218 | Zinogre Deathly Shocker | | rare11 |
-| 1219 | Fulgurbug | | rare11 |
-| 1220 | Zinogre Skymerald | | rare10 |
-| 1221 | Bazelgeuse Shard | | rare10 |
-| 1222 | Flickering Silvershell | | rare10 |
-| 1223 | Bazelgeuse Flail | | rare10 |
-| 1224 | Distilled Blast Fluid | | rare11 |
-| 1225 | Bazelgeuse Hardclaw | | rare10 |
-| 1226 | Scorching Silverwing | | rare10 |
-| 1227 | Bazelgeuse Mantle | | rare10 |
-| 1228 | Deviljho Shard | | rare9 |
-| 1229 | Deviljho Blackpiel | | rare9 |
-| 1230 | Vile Fang | | rare9 |
-| 1231 | Deviljho Ripper | | rare9 |
-| 1232 | Deviljho Flail | | rare9 |
-| 1233 | Black Blood | | rare10 |
-| 1234 | Deviljho Crook | | rare10 |
-| 1235 | Kirin Finehide | | rare10 |
-| 1236 | Kirin Thundertail+ | | rare10 |
-| 1237 | Kirin Silvermane | | rare10 |
-| 1238 | Kirin Azure Horn+ | | rare10 |
-| 1239 | Immortal Shard | | rare10 |
-| 1240 | Nergigante Cortex | | rare10 |
-| 1241 | Nergigante Flail | | rare11 |
-| 1242 | Annihilating Greathorn | | rare10 |
-| 1243 | Nergigante Hardclaw | | rare10 |
-| 1244 | Eternal Regrowth Plate | | rare10 |
-| 1245 | Crystal Shard | | rare10 |
-| 1246 | Velkhana Cortex | | rare10 |
-| 1247 | Velkhana Fellwing | | rare10 |
-| 1248 | Velkhana Crownhorn | | rare10 |
-| 1249 | Velkhana Lash | | rare10 |
-| 1250 | Velkhana Hardclaw | | rare10 |
-| 1251 | Velkhana Crystal | | rare10 |
-| 1252 | Teostra Cortex | | rare10 |
-| 1253 | Teostra Mane+ | | rare10 |
-| 1254 | Teostra Lash | | rare11 |
-| 1255 | Teostra Hardhorn | | rare10 |
-| 1256 | Hellfire Shard | | rare10 |
-| 1257 | Fire Dragon Hardclaw | | rare10 |
-| 1258 | Teostra Fellwing | | rare10 |
-| 1259 | Lunastra Cortex | | rare10 |
-| 1260 | Lunastra Mane+ | | rare11 |
-| 1261 | Lunastra Lash | | rare10 |
-| 1262 | Lunastra Hardhorn | | rare10 |
-| 1263 | Lunastra Shard | | rare10 |
-| 1264 | Lunastra Fellwing | | rare10 |
-| 1265 | Daora Cortex | | rare10 |
-| 1266 | Daora Shard | | rare10 |
-| 1267 | Daora Fellwing | | rare10 |
-| 1268 | Daora Hardhorn | | rare10 |
-| 1269 | Daora Lash | | rare10 |
-| 1270 | Daora Hardclaw | | rare10 |
-| 1271 | Deceased Shard | | rare11 |
-| 1272 | Vaal Hazak Cortex | | rare10 |
-| 1273 | Deathweaver Membrane | | rare10 |
-| 1274 | Vaal Hazak Flail | | rare10 |
-| 1275 | Shadowpierce Fang | | rare10 |
-| 1276 | Vaal Hazak Hardclaw | | rare10 |
-| 1277 | Vaal Hazak Fellwing | | rare10 |
-| 1278 | Namielle Finehide | | rare4 |
-| 1279 | Namielle Fellwing | | rare10 |
-| 1280 | Namielle Whisker | | rare10 |
-| 1281 | Namielle Lash | | rare10 |
-| 1282 | Namielle Hardclaw | | rare10 |
-| 1283 | Shara Ishvalda Tenderscale | | rare10 |
-| 1284 | Shara Ishvalda Boulderplate | | rare10 |
-| 1285 | Shara Ishvalda Tenderplate | | rare11 |
-| 1286 | Shara Ishvalda Petalstone | | rare4 |
-| 1287 | Shara Ishvalda Tenderclaw | | rare4 |
-| 1288 | Shara Ishvalda Gem | | rare4 |
-| 1289 | Ancient Feystone | | rare4 |
-| 1290 | Carved Feystone | | rare10 |
-| 1291 | Sealed Feystone | | rare10 |
-| 1292 | Decayed Scale | | rare10 |
-| 1293 | Luminous Scale | | rare10 |
-| 1294 | Old Dragon Treasure | | rare10 |
-| 1295 | ??? Shard | | rare10 |
-| 1296 | ??? Boulderplate | | rare10 |
-| 1297 | ??? Cortex | | rare9 |
-| 1298 | ??? Rock | | rare9 |
-| 1299 | ??? Hardclaw | | rare9 |
-| 1300 | Large ??? Gem | | rare9 |
-| 1301 | Celestial Wyverian Print | | rare9 |
-| 1302 | Conqueror's Seal | | rare9 |
-| 1303 | Research Commission Ticket+ | | rare10 |
-| 1304 | Banbaro Coin | | rare11 |
-| 1305 | Paolumu Coin | | rare4 |
-| 1306 | Nargacuga Coin | | rare4 |
-| 1307 | Glavenus Coin | | rare4 |
-| 1308 | Odogaron Coin | | rare4 |
-| 1309 | Zinogre Coin | | rare4 |
-| 1310 | Black Belt Coin | | rare4 |
-| 1311 | Hero King Coin | | rare4 |
-| 1312 | Tigrex Coin | | rare4 |
-| 1313 | Giant Scale | | rare11 |
-| 1314 | Magnificent Scale | | rare11 |
-| 1315 | Boaboa Ticket | | rare11 |
-| 1316 | Young Butterbur | | rare11 |
-| 1317 | Exquisite Butterbur | | rare11 |
-| 1318 | Millennium Butterbur | | rare11 |
-| 1319 | Icebloom | | rare11 |
-| 1320 | Moonlight Icebloom | | rare11 |
-| 1321 | Snowpeak Icebloom | | rare11 |
-| 1322 | Snow White | | rare4 |
-| 1323 | Petalcryst | | rare11 |
+| 1000 | Pure Dragon Blood | Material | rare1 |
+| 1001 | Large Elder Dragon Gem | Material | rare4 |
+| 1002 | Prized Pelt | Material | rare4 |
+| 1003 | Anteka Antler | Material | rare5 |
+| 1004 | Vespoid Razorwing | Material | rare4 |
+| 1005 | Hornetaur Razorwing | Material | rare4 |
+| 1006 | Gajau Thickhide | Material | rare1 |
+| 1007 | Steel Gajau Whisker | Material | rare4 |
+| 1008 | Wingdrake Finehide | Material | rare6 |
+| 1009 | Barnos Hardclaw | Material | rare9 |
+| 1010 | Cortos Hardclaw | Material | rare10 |
+| 1011 | Kestodon Husk | Material | rare11 |
+| 1012 | Gastodon Husk | Material | rare4 |
+| 1013 | Jagras Shard | Material | rare4 |
+| 1014 | Shamos Shard | Material | rare4 |
+| 1015 | Girros Shard | Material | rare4 |
+| 1016 | Wulg Thickfur | Material | rare4 |
+| 1017 | Great Jagras Shard | Material | rare4 |
+| 1018 | Great Jagras Thickhide | Material | rare4 |
+| 1019 | Great Jagras Hardclaw | Material | rare4 |
+| 1020 | Great Jagras Mane+ | Material | rare4 |
+| 1021 | Kulu-Ya-Ku Shard | Material | rare1 |
+| 1022 | Kulu-Ya-Ku Thickhide | Material | rare4 |
+| 1023 | Large Kulu-Ya-Ku Plume | Material | rare4 |
+| 1024 | Large Kulu-Ya-Ku Beak | Material | rare4 |
+| 1025 | Pukei-Pukei Shard | Material | rare4 |
+| 1026 | Pukei-Pukei Cortex | Material | rare4 |
+| 1027 | Pukei-Pukei Fellwing | Material | rare4 |
+| 1028 | Large Pukei-Pukei Sac | Material | rare1 |
+| 1029 | Pukei-Pukei Lash | Material | rare1 |
+| 1030 | Coral Pukei-Pukei Shard | Material | rare9 |
+| 1031 | Coral Pukei-Pukei Cortex | Material | rare9 |
+| 1032 | Coral Pukei-Pukei Fellwing | Material | rare9 |
+| 1033 | Large Coral Pukei-Pukei Sac | Material | rare4 |
+| 1034 | Coral Pukei-Pukei Lash | Material | rare10 |
+| 1035 | Barroth Cortex | Material | rare4 |
+| 1036 | Barroth Chine | Material | rare9 |
+| 1037 | Barroth Hardclaw | Material | rare9 |
+| 1038 | Barroth Crown | Material | rare10 |
+| 1039 | Barroth Lash | Material | rare11 |
+| 1040 | Rich Mud | Material | rare9 |
+| 1041 | Jyuratodus Shard | Material | rare10 |
+| 1042 | Jyuratodus Cortex | Material | rare9 |
+| 1043 | Jyuratodus Hardfang | Material | rare9 |
+| 1044 | Jyuratodus Grandfin | Material | rare10 |
+| 1045 | Beotodus Shard | Material | rare4 |
+| 1046 | Beotodus Cortex | Material | rare4 |
+| 1047 | Beotodus Hardhorn | Material | rare4 |
+| 1048 | Beotodus Grandfin | Material | rare9 |
+| 1049 | Tobi-Kadachi Shard | Material | rare9 |
+| 1050 | Tobi-Kadachi Thickfur | Material | rare10 |
+| 1051 | Tobi-Kadachi Membrane+ | Material | rare10 |
+| 1052 | Tobi-Kadachi Hardclaw | Material | rare4 |
+| 1053 | Tobi-Kadachi Cathode | Material | rare12 |
+| 1054 | Viper Tobi-Kadachi Shard | Material | rare9 |
+| 1055 | Viper Tobi-Kadachi Thickfur | Material | rare9 |
+| 1056 | Viper Tobi-Kadachi Membrane+ | Material | rare9 |
+| 1057 | Viper Tobi-Kadachi Hardclaw | Material | rare9 |
+| 1058 | Viper Tobi-Kadachi Thorn | Material | rare9 |
+| 1059 | Banbaro Cortex | Material | rare9 |
+| 1060 | Banbaro Chine | Material | rare9 |
+| 1061 | Banbaro Great Horn | Material | rare9 |
+| 1062 | Banbaro Lash | Material | rare9 |
+| 1063 | Anjanath Shard | Material | rare9 |
+| 1064 | Anjanath Fur | Material | rare9 |
+| 1065 | Anjanath Hardfang | Material | rare11 |
+| 1066 | Heavy Anjanath Nosebone | Material | rare12 |
+| 1067 | Anjanath Lash | Material | rare4 |
+| 1068 | Anjanath Mantle | Material | rare9 |
+| 1069 | Fulgur Anjanath Shard | Material | rare9 |
+| 1070 | Fulgur Anjanath Thickfur | Material | rare4 |
+| 1071 | Fulgur Anjanath Hardfang | Material | rare9 |
+| 1072 | Heavy Fulgur Anjanath Nosebone | Material | rare4 |
+| 1073 | Fulgur Anjanath Lash | Material | rare9 |
+| 1074 | Fulgur Anjanath Mantle | Material | rare4 |
+| 1075 | Rathian Shard | Material | rare9 |
+| 1076 | Rathian Cortex | Material | rare9 |
+| 1077 | Rathian Weave | Material | rare9 |
+| 1078 | Rathian Surspike | Material | rare9 |
+| 1079 | Rathian Mantle | Material | rare4 |
+| 1080 | Pink Rathian Shard | Material | rare9 |
+| 1081 | Pink Rathian Cortex | Material | rare9 |
+| 1082 | Gold Rathian Shard | Material | rare4 |
+| 1083 | Gold Rathian Cortex | Material | rare9 |
+| 1084 | Gold Rathian Surspike | Material | rare4 |
+| 1085 | Tzitzi-Ya-Ku Shard | Material | rare9 |
+| 1086 | Tzitzi-Ya-Ku Thickhide | Material | rare4 |
+| 1087 | Tzitzi-Ya-Ku Hardclaw | Material | rare9 |
+| 1088 | Tzitzi-Ya-Ku Photomembrane | Material | rare4 |
+| 1089 | Paolumu Thickfur | Material | rare9 |
+| 1090 | Paolumu Shard | Material | rare4 |
+| 1091 | Paolumu Cortex | Material | rare9 |
+| 1092 | Paolumu Fellwing | Material | rare4 |
+| 1093 | Nightshade Paolumu Thickfur | Material | rare9 |
+| 1094 | Nightshade Paolumu Shard | Material | rare9 |
+| 1095 | Nightshade Paolumu Fellwing | Material | rare9 |
+| 1096 | Great Girros Shard | Material | rare9 |
+| 1097 | Great Girros Thickhide | Material | rare9 |
+| 1098 | Great Girros Hardhood | Material | rare9 |
+| 1099 | Great Girros Hardfang | Material | rare9 |
+| 1100 | Great Girros Lash | Material | rare9 |
+| 1101 | Radobaan Shard | Material | rare9 |
+| 1102 | Radobaan Cortex | Material | rare9 |
+| 1103 | Radobaan Oilshell+ | Material | rare9 |
+| 1104 | Large Wyvern Bonemass | Material | rare9 |
+| 1105 | Legiana Shard | Material | rare9 |
+| 1106 | Legiana Thickhide | Material | rare9 |
+| 1107 | Legiana Hardclaw | Material | rare9 |
+| 1108 | Legiana Fellwing | Material | rare9 |
+| 1109 | Legiana Tail Webbing+ | Material | rare9 |
+| 1110 | Legiana Mantle | Material | rare9 |
+| 1111 | Rimed Hide | Material | rare9 |
+| 1112 | Obsidian Icetalon | Material | rare9 |
+| 1113 | Stark Wing | Material | rare9 |
+| 1114 | Odogaron Shard | Material | rare9 |
+| 1115 | Hard Odogaron Sinew | Material | rare9 |
+| 1116 | Odogaron Hardclaw | Material | rare9 |
+| 1117 | Odogaron Hardfang | Material | rare9 |
+| 1118 | Odogaron Lash | Material | rare9 |
+| 1119 | Odogaron Mantle | Material | rare9 |
+| 1120 | Ebony Odogaron Shard | Material | rare9 |
+| 1121 | Hard Ebony Odogaron Sinew | Material | rare9 |
+| 1122 | Ebony Odogaron Hardclaw | Material | rare9 |
+| 1123 | Ebony Odogaron Hardfang | Material | rare9 |
+| 1124 | Ebony Odogaron Lash | Material | rare9 |
+| 1125 | Ebony Odogaron Mantle | Material | rare9 |
+| 1126 | Rathalos Shard | Material | rare9 |
+| 1127 | Rathalos Cortex | Material | rare9 |
+| 1128 | Rathalos Fellwing | Material | rare9 |
+| 1129 | Rathalos Lash | Material | rare9 |
+| 1130 | Rath Wingtalon+ | Material | rare9 |
+| 1131 | Rathalos Mantle | Material | rare9 |
+| 1132 | Azure Rathalos Shard | Material | rare9 |
+| 1133 | Azure Rathalos Cortex | Material | rare9 |
+| 1134 | Azure Rathalos Lash | Material | rare9 |
+| 1135 | Azure Rathalos Fellwing | Material | rare9 |
+| 1136 | Silver Rathalos Shard | Material | rare9 |
+| 1137 | Silver Rathalos Cortex | Material | rare9 |
+| 1138 | Silver Rathalos Fellwing | Material | rare9 |
+| 1139 | Silver Rathalos Lash | Material | rare9 |
+| 1140 | Rath Gleam | Material | rare9 |
+| 1141 | Diablos Cortex | Material | rare9 |
+| 1142 | Diablos Chine | Material | rare9 |
+| 1143 | Diablos Tailcase+ | Material | rare9 |
+| 1144 | Twisted Stouthorn | Material | rare11 |
+| 1145 | Diablos Hardhorn | Material | rare10 |
+| 1146 | Black Diablos Cortex | Material | rare10 |
+| 1147 | Black Diablos Chine | Material | rare10 |
+| 1148 | Blackcurl Stouthorn | Material | rare10 |
+| 1149 | Dodogama Shard | Material | rare10 |
+| 1150 | Dodogama Thickhide | Material | rare11 |
+| 1151 | Dodogama Mandible | Material | rare9 |
+| 1152 | Dodogama Hardclaw | Material | rare9 |
+| 1153 | Dodogama Lash | Material | rare9 |
+| 1154 | Lavasioth Shard | Material | rare9 |
+| 1155 | Lavasioth Cortex | Material | rare11 |
+| 1156 | Lavasioth Hardfang | Material | rare9 |
+| 1157 | Lavasioth Grandfin | Material | rare9 |
+| 1158 | Uragaan Shard | Material | rare11 |
+| 1159 | Uragaan Cortex | Material | rare11 |
+| 1160 | Uragaan Jaw+ | Material | rare11 |
+| 1161 | Uragaan Scute+ | Material | rare9 |
+| 1162 | Uragaan Pallium | Material | rare9 |
+| 1163 | Barioth Cortex | Material | rare9 |
+| 1164 | Barioth Thickfur | Material | rare9 |
+| 1165 | Barioth Hardclaw | Material | rare9 |
+| 1166 | Barioth Greatspike | Material | rare9 |
+| 1167 | Barioth Lash | Material | rare9 |
+| 1168 | Amber Hardfang | Material | rare9 |
+| 1169 | Nargacuga Shard | Material | rare9 |
+| 1170 | Nargacuga Blackfur+ | Material | rare9 |
+| 1171 | Nargacuga Lash | Material | rare9 |
+| 1172 | Nargacuga Tailspear | Material | rare9 |
+| 1173 | Nargacuga Cutwing+ | Material | rare9 |
+| 1174 | Nargacuga Hardfang | Material | rare9 |
+| 1175 | Nargacuga Mantle | Material | rare9 |
+| 1176 | Tigrex Shard | Material | rare9 |
+| 1177 | Tigrex Cortex | Material | rare9 |
+| 1178 | Tigrex Lash | Material | rare9 |
+| 1179 | Tigrex Hardclaw | Material | rare9 |
+| 1180 | Tigrex Hardfang | Material | rare9 |
+| 1181 | Tigrex Mantle | Material | rare10 |
+| 1182 | Brute Tigrex Shard | Material | rare10 |
+| 1183 | Brute Tigrex Cortex | Material | rare10 |
+| 1184 | Brute Tigrex Hardclaw | Material | rare10 |
+| 1185 | Brute Tigrex Hardfang | Material | rare10 |
+| 1186 | Glavenus Shard | Material | rare11 |
+| 1187 | Glavenus Cortex | Material | rare4 |
+| 1188 | Glavenus Hardfang | Material | rare10 |
+| 1189 | Glavenus Hellshell | Material | rare10 |
+| 1190 | Glavenus Tailedge | Material | rare10 |
+| 1191 | Molten Bursa | Material | rare4 |
+| 1192 | Glavenus Mantle | Material | rare4 |
+| 1193 | Acidic Glavenus Shard | Material | rare10 |
+| 1194 | Acidic Glavenus Cortex | Material | rare10 |
+| 1195 | Acidic Glavenus Hardfang | Material | rare10 |
+| 1196 | Acidic Glavenus Spineshell | Material | rare10 |
+| 1197 | Acidic Glavenus Tailedge | Material | rare10 |
+| 1198 | Honed Acidcryst | Material | rare11 |
+| 1199 | Brachydios Cortex | Material | rare10 |
+| 1200 | Fine Brachydios Ebonshell | Material | rare10 |
+| 1201 | Brachydios Crown | Material | rare10 |
+| 1202 | Glowing Slime | Material | rare10 |
+| 1203 | Brachydios Pounder+ | Material | rare10 |
+| 1204 | Brachydios Lash | Material | rare11 |
+| 1205 | Brachydios Pallium | Material | rare10 |
+| 1206 | Garuga Shard | Material | rare10 |
+| 1207 | Garuga Cortex | Material | rare10 |
+| 1208 | Garuga Auricle | Material | rare10 |
+| 1209 | Fancy Beak | Material | rare10 |
+| 1210 | Garuga Fellwing | Material | rare11 |
+| 1211 | Garuga Lash | Material | rare10 |
+| 1212 | Garuga Silverpelt | Material | rare10 |
+| 1213 | Zinogre Cortex | Material | rare10 |
+| 1214 | Zinogre Electrofur+ | Material | rare10 |
+| 1215 | Zinogre Hardhorn | Material | rare11 |
+| 1216 | Zinogre Hardclaw | Material | rare11 |
+| 1217 | Zinogre Lash | Material | rare11 |
+| 1218 | Zinogre Deathly Shocker | Material | rare11 |
+| 1219 | Fulgurbug | Material | rare11 |
+| 1220 | Zinogre Skymerald | Material | rare10 |
+| 1221 | Bazelgeuse Shard | Material | rare10 |
+| 1222 | Flickering Silvershell | Material | rare10 |
+| 1223 | Bazelgeuse Flail | Material | rare10 |
+| 1224 | Distilled Blast Fluid | Material | rare11 |
+| 1225 | Bazelgeuse Hardclaw | Material | rare10 |
+| 1226 | Scorching Silverwing | Material | rare10 |
+| 1227 | Bazelgeuse Mantle | Material | rare10 |
+| 1228 | Deviljho Shard | Material | rare9 |
+| 1229 | Deviljho Blackpiel | Material | rare9 |
+| 1230 | Vile Fang | Material | rare9 |
+| 1231 | Deviljho Ripper | Material | rare9 |
+| 1232 | Deviljho Flail | Material | rare9 |
+| 1233 | Black Blood | Material | rare10 |
+| 1234 | Deviljho Crook | Material | rare10 |
+| 1235 | Kirin Finehide | Material | rare10 |
+| 1236 | Kirin Thundertail+ | Material | rare10 |
+| 1237 | Kirin Silvermane | Material | rare10 |
+| 1238 | Kirin Azure Horn+ | Material | rare10 |
+| 1239 | Immortal Shard | Material | rare10 |
+| 1240 | Nergigante Cortex | Material | rare10 |
+| 1241 | Nergigante Flail | Material | rare11 |
+| 1242 | Annihilating Greathorn | Material | rare10 |
+| 1243 | Nergigante Hardclaw | Material | rare10 |
+| 1244 | Eternal Regrowth Plate | Material | rare10 |
+| 1245 | Crystal Shard | Material | rare10 |
+| 1246 | Velkhana Cortex | Material | rare10 |
+| 1247 | Velkhana Fellwing | Material | rare10 |
+| 1248 | Velkhana Crownhorn | Material | rare10 |
+| 1249 | Velkhana Lash | Material | rare10 |
+| 1250 | Velkhana Hardclaw | Material | rare10 |
+| 1251 | Velkhana Crystal | Material | rare10 |
+| 1252 | Teostra Cortex | Material | rare10 |
+| 1253 | Teostra Mane+ | Material | rare10 |
+| 1254 | Teostra Lash | Material | rare11 |
+| 1255 | Teostra Hardhorn | Material | rare10 |
+| 1256 | Hellfire Shard | Material | rare10 |
+| 1257 | Fire Dragon Hardclaw | Material | rare10 |
+| 1258 | Teostra Fellwing | Material | rare10 |
+| 1259 | Lunastra Cortex | Material | rare10 |
+| 1260 | Lunastra Mane+ | Material | rare11 |
+| 1261 | Lunastra Lash | Material | rare10 |
+| 1262 | Lunastra Hardhorn | Material | rare10 |
+| 1263 | Lunastra Shard | Material | rare10 |
+| 1264 | Lunastra Fellwing | Material | rare10 |
+| 1265 | Daora Cortex | Material | rare10 |
+| 1266 | Daora Shard | Material | rare10 |
+| 1267 | Daora Fellwing | Material | rare10 |
+| 1268 | Daora Hardhorn | Material | rare10 |
+| 1269 | Daora Lash | Material | rare10 |
+| 1270 | Daora Hardclaw | Material | rare10 |
+| 1271 | Deceased Shard | Material | rare11 |
+| 1272 | Vaal Hazak Cortex | Material | rare10 |
+| 1273 | Deathweaver Membrane | Material | rare10 |
+| 1274 | Vaal Hazak Flail | Material | rare10 |
+| 1275 | Shadowpierce Fang | Material | rare10 |
+| 1276 | Vaal Hazak Hardclaw | Material | rare10 |
+| 1277 | Vaal Hazak Fellwing | Material | rare10 |
+| 1278 | Namielle Finehide | Material | rare4 |
+| 1279 | Namielle Fellwing | Material | rare10 |
+| 1280 | Namielle Whisker | Material | rare10 |
+| 1281 | Namielle Lash | Material | rare10 |
+| 1282 | Namielle Hardclaw | Material | rare10 |
+| 1283 | Shara Ishvalda Tenderscale | Material | rare10 |
+| 1284 | Shara Ishvalda Boulderplate | Material | rare10 |
+| 1285 | Shara Ishvalda Tenderplate | Material | rare11 |
+| 1286 | Shara Ishvalda Petalstone | Material | rare4 |
+| 1287 | Shara Ishvalda Tenderclaw | Material | rare4 |
+| 1288 | Shara Ishvalda Gem | Material | rare4 |
+| 1289 | Ancient Feystone | Material | rare4 |
+| 1290 | Carved Feystone | Material | rare10 |
+| 1291 | Sealed Feystone | Material | rare10 |
+| 1292 | Decayed Scale | Material | rare10 |
+| 1293 | Luminous Scale | Material | rare10 |
+| 1294 | Old Dragon Treasure | Material | rare10 |
+| 1295 | ??? Shard | Material | rare10 |
+| 1296 | ??? Boulderplate | Material | rare10 |
+| 1297 | ??? Cortex | Material | rare9 |
+| 1298 | ??? Rock | Material | rare9 |
+| 1299 | ??? Hardclaw | Material | rare9 |
+| 1300 | Large ??? Gem | Material | rare9 |
+| 1301 | Celestial Wyverian Print | Material | rare9 |
+| 1302 | Conqueror's Seal | Material | rare9 |
+| 1303 | Research Commission Ticket+ | Material | rare10 |
+| 1304 | Banbaro Coin | Material | rare11 |
+| 1305 | Paolumu Coin | Material | rare4 |
+| 1306 | Nargacuga Coin | Material | rare4 |
+| 1307 | Glavenus Coin | Material | rare4 |
+| 1308 | Odogaron Coin | Material | rare4 |
+| 1309 | Zinogre Coin | Material | rare4 |
+| 1310 | Black Belt Coin | Material | rare4 |
+| 1311 | Hero King Coin | Material | rare4 |
+| 1312 | Tigrex Coin | Material | rare4 |
+| 1313 | Giant Scale | Material | rare11 |
+| 1314 | Magnificent Scale | Material | rare11 |
+| 1315 | Boaboa Ticket | Material | rare11 |
+| 1316 | Young Butterbur | Material | rare11 |
+| 1317 | Exquisite Butterbur | Material | rare11 |
+| 1318 | Millennium Butterbur | Material | rare11 |
+| 1319 | Icebloom | Material | rare11 |
+| 1320 | Moonlight Icebloom | Material | rare11 |
+| 1321 | Snowpeak Icebloom | Material | rare11 |
+| 1322 | Snow White | Material | rare4 |
+| 1323 | Petalcryst | Material | rare11 |
 | 1324 | EZ Dust of Life | | rare11 |
 | 1325 | Pearlspring Macaque | | rare11 |
 | 1326 | Goldspring Macaque | | rare11 |
@@ -1346,220 +1346,220 @@
 | 1341 | Dragonvein Shard | | rare11 |
 | 1342 | Dragonvein Coal | | rare11 |
 | 1343 | Dragonvein Coal Chunk | | rare11 |
-| 1344 | Cloth Curtain (Small) | | rare11 |
-| 1345 | Pelt Curtain (Small) | | rare11 |
-| 1346 | Elegant Curtain (Small) | | rare11 |
-| 1347 | Cloth Curtain (Large) | | rare11 |
-| 1348 | Pelt Curtain (Large) | | rare11 |
-| 1349 | Elegant Curtain (Large) | | rare11 |
-| 1350 | Familiar Sofa | | rare11 |
-| 1351 | Luxury Sofa | | rare11 |
-| 1352 | Elegant Sofa | | rare11 |
-| 1353 | Rustic Bed | | rare12 |
-| 1354 | Familiar Bed | | rare11 |
-| 1355 | Luxury Bed | | rare11 |
-| 1356 | Familiar Table | | rare11 |
-| 1357 | Luxury Table | | rare11 |
-| 1358 | Elegant Table | | rare11 |
-| 1359 | Rustic Chairs | | rare11 |
-| 1360 | Familiar Chairs | | rare11 |
-| 1361 | Luxury Chairs | | rare11 |
-| 1362 | Elegant Chairs | | rare11 |
-| 1363 | Carnivore Carnival | | rare11 |
-| 1364 | Party Platter | | rare11 |
-| 1365 | Tropical Lunch | | rare11 |
-| 1366 | Sumptuous Stew | | rare11 |
-| 1367 | Hunter's Brunch | | rare11 |
-| 1368 | Familiar Chest | | rare11 |
-| 1369 | Luxury Chest | | rare11 |
-| 1370 | Hoarfrost Reach Plant 1 | | rare11 |
-| 1371 | Hoarfrost Reach Plant 2 | | rare11 |
-| 1372 | Hoarfrost Reach Plant 3 | | rare11 |
-| 1373 | Ancient Forest Plant 1 | | rare11 |
-| 1374 | Ancient Forest Plant 4 | | rare11 |
-| 1375 | Ancient Forest Plant 5 | | rare11 |
-| 1376 | Ancient Forest Plant 3 | | rare11 |
-| 1377 | Wildspire Wastes Plant 2 | | rare11 |
-| 1378 | Wildspire Wastes Plant 1 | | rare11 |
-| 1379 | Ancient Forest Plant 2 | | rare11 |
-| 1380 | Simple Urn | | rare11 |
-| 1381 | Grimalkyne Doll | | rare4 |
-| 1382 | Gajalaka Doll | | rare11 |
-| 1383 | Boaboa Doll | | rare11 |
-| 1384 | Felyne Doll | | rare11 |
-| 1385 | Grimalkyne Doll (Black) | | rare11 |
-| 1386 | Grimalkyne Doll (Navy) | | rare4 |
-| 1387 | Grimalkyne Doll (Blue) | | rare4 |
-| 1388 | Poogie Doll (Memorial Stripes) | | rare4 |
-| 1389 | Poogie Doll (Emperor's Duds) | | rare4 |
-| 1390 | Simple Urn Set | | rare4 |
-| 1391 | Burlap Sacks | | rare4 |
-| 1392 | Bottled Spirit | | rare4 |
-| 1393 | Assorted Bottle Set | | rare4 |
-| 1394 | Crafting Tools | | rare4 |
-| 1395 | Dyed Silk Rolls | | rare11 |
-| 1396 | Ornamental Horn | | rare11 |
-| 1397 | Display Fossil | | rare4 |
-| 1398 | Simple Pottery | | rare11 |
-| 1399 | Pottery Set | | rare11 |
-| 1400 | Ornamental Plate (Large) | | rare11 |
-| 1401 | Basket of Ore | | rare12 |
-| 1402 | First Aid Kit | | rare4 |
-| 1403 | Potted Plant | | rare4 |
-| 1404 | Research Tomes | | rare4 |
-| 1405 | Scholarly Tomes | | rare4 |
-| 1406 | Refined Vase (Large) | | rare4 |
-| 1407 | Potted Cactus | | rare4 |
-| 1408 | Colorful Planting | | rare4 |
-| 1409 | Basket of Mushrooms | | rare9 |
-| 1410 | Vegetable Display | | rare10 |
-| 1411 | Fierce Gajalaka Mask | | rare11 |
-| 1412 | Grimacing Gajalaka Mask | | rare4 |
-| 1413 | Surprised Gajalaka Mask | | rare4 |
-| 1414 | Amber | | rare9 |
-| 1415 | Seashell | | rare4 |
-| 1416 | Symbol of Assistance | | rare4 |
-| 1417 | Symbol of Contribution | | rare11 |
-| 1418 | Symbol of Dedication | | rare11 |
-| 1419 | Symbol of Valor | | rare11 |
-| 1420 | Goldenfry Mobile | | rare11 |
-| 1421 | Whetfish Mobile | | rare11 |
-| 1422 | Marlin Mobile | | rare12 |
-| 1423 | Barrel Ornament | | rare4 |
-| 1424 | Catch-of-the-Day Ornament | | rare4 |
-| 1425 | Fish Ornament | | rare4 |
-| 1426 | Marlin Ornament | | rare4 |
-| 1427 | Elegant Flag | | rare4 |
-| 1428 | Nargacuga Painting | | rare4 |
-| 1429 | Research Base Painting | | rare4 |
-| 1430 | Handler Portrait | | rare4 |
-| 1431 | Elegant Ornamental Plate | | rare9 |
-| 1432 | Gajalaka Painting 1 | | rare9 |
-| 1433 | Boaboa Painting 1 | | rare11 |
-| 1434 | Grimalkyne Painting 1 | | rare9 |
-| 1435 | Poogie Painting | | rare9 |
-| 1436 | Palico Portraits | | rare9 |
-| 1437 | Familiar Desk | | rare9 |
-| 1438 | Luxury Desk | | rare9 |
-| 1439 | Familiar Shelves | | rare9 |
-| 1440 | Intellectual Shelves | | rare9 |
-| 1441 | Cluttered Shelves | | rare10 |
-| 1442 | Luxury Shelves | | rare11 |
-| 1443 | Elegant Shelves | | rare9 |
-| 1444 | Familiar Lights | | rare10 |
-| 1445 | Sturdy Lights | | rare9 |
-| 1446 | Luxury Lights | | rare2 |
-| 1447 | Simple Lights | | rare3 |
-| 1448 | Familiar Rack | | rare4 |
-| 1449 | Luxury Rack | | rare2 |
-| 1450 | Simple Wall Shelf (Large) | | rare3 |
-| 1451 | Luxury Wall Shelf (Large) | | rare4 |
-| 1452 | Simple Wall Shelf (Small) | | rare4 |
-| 1453 | Luxury Wall Shelf (Small) | | rare4 |
-| 1454 | Zorah Magdaros Painting | | rare2 |
-| 1455 | Cloth Wall-Hanging | | rare3 |
-| 1456 | Fur Wall-Hanging | | rare4 |
-| 1457 | Ship's Wheel Wall-Hanging | | rare4 |
-| 1458 | Gajalaka Painting 2 | | rare3 |
-| 1459 | Boaboa Painting 2 | | rare3 |
-| 1460 | Grimalkyne Painting 2 | | rare3 |
-| 1461 | Ancient Forest Painting | | rare4 |
-| 1462 | Wildspire Wastes Painting | | rare4 |
-| 1463 | Coral Highlands Painting | | rare4 |
-| 1464 | Rotten Vale Painting | | rare3 |
-| 1465 | Elder's Recess Painting | | rare4 |
-| 1466 | Hoarfrost Reach Painting | | rare4 |
-| 1467 | Books and Documents | | rare4 |
-| 1468 | Healthy Refreshments | | rare4 |
-| 1469 | Maps | | rare4 |
-| 1470 | Crafting Set | | rare4 |
-| 1471 | Baking Set | | rare4 |
-| 1472 | Tool Set | | rare4 |
-| 1473 | Familiar Rugs (1F) | | rare4 |
-| 1474 | Luxury Rugs (1F) | | rare4 |
-| 1475 | Fur Rugs (1F) | | rare4 |
-| 1476 | Familiar Rugs (2F) | | rare4 |
-| 1477 | Luxury Rugs (2F) | | rare4 |
-| 1478 | Fur Rugs (2F) | | rare4 |
-| 1479 | Lantern | | rare5 |
-| 1480 | Candle | | rare6 |
-| 1481 | Candlestick | | rare4 |
-| 1482 | Songbird Lamp | | rare4 |
-| 1483 | Jellyfish Lamp | | rare4 |
-| 1484 | Angler Fish Lamp | | rare4 |
-| 1485 | Botanical Pattern | | rare4 |
-| 1486 | Elegant Pattern | | rare4 |
-| 1487 | Patchwork | | rare4 |
-| 1488 | Patchwork (Brown) | | rare4 |
-| 1489 | Patchwork (Gray) | | rare4 |
-| 1490 | Check (Red) | | rare4 |
-| 1491 | Check (White) | | rare4 |
-| 1492 | Check (Blue) | | rare4 |
-| 1493 | Trap and Beast (Brown) | | rare4 |
-| 1494 | Trap and Beast (Navy) | | rare4 |
-| 1495 | Trap and Beast (Aqua) | | rare4 |
-| 1496 | Trap and Beast (Yellow) | | rare4 |
-| 1497 | Wild Nature (Vibrant) | | rare4 |
-| 1498 | Wild Nature (Red) | | rare4 |
-| 1499 | Wild Nature (Green) | | rare4 |
-| 1500 | Nature Check (Green) | | rare4 |
-| 1501 | Nature Check (Blue) | | rare4 |
-| 1502 | Traditional Pattern (Black) | | rare4 |
-| 1503 | Traditional Pattern (Vibrant) | | rare4 |
-| 1504 | Traditional Pattern (Brown) | | rare4 |
-| 1505 | Traditional Pattern (Pink) | | rare4 |
-| 1506 | Traditional Pattern (Aqua) | | rare4 |
-| 1507 | Traditional Pattern (Warm) | | rare4 |
-| 1508 | Traditional Pattern (Red) | | rare4 |
-| 1509 | Hunter Pattern (Brown) | | rare4 |
-| 1510 | Hunter Pattern (White) | | rare4 |
-| 1511 | Hunter Pattern (Gold) | | rare4 |
-| 1512 | Hunter Pattern (Red) | | rare4 |
-| 1513 | Palico Print (Pink) | | rare4 |
-| 1514 | Palico Print (Brown) | | rare4 |
-| 1515 | Light Wood | | rare4 |
-| 1516 | Dark Wood | | rare4 |
-| 1517 | Light Iron | | rare4 |
-| 1518 | Dark Iron | | rare4 |
-| 1519 | Silver | | rare4 |
-| 1520 | Stone | | rare4 |
-| 1521 | Home Sweet Home | | rare4 |
-| 1522 | Traditional Room | | rare4 |
-| 1523 | Wooden Floor | | rare4 |
-| 1524 | Chic Wooden Floor | | rare4 |
-| 1525 | Simple Stone Floor | | rare4 |
-| 1526 | Marble Tile Floor | | rare4 |
-| 1527 | Chic Stone Floor | | rare4 |
-| 1528 | Wooden Wall | | rare4 |
-| 1529 | Chic Wooden Wall | | rare4 |
-| 1530 | Simple Stone Wall | | rare4 |
-| 1531 | Simple Stucco Wall | | rare4 |
-| 1532 | Elegant Stucco Wall | | rare4 |
-| 1533 | Wooden Floor (White) | | rare4 |
-| 1534 | Wooden Floor (Green) | | rare4 |
-| 1535 | Wooden Floor (Blue) | | rare4 |
-| 1536 | Wooden Floor (Red) | | rare4 |
-| 1537 | Wooden Floor (Yellow) | | rare4 |
-| 1538 | Light Wooden Floor | | rare4 |
-| 1539 | Wooden Wall (White) | | rare4 |
-| 1540 | Wooden Wall (Green) | | rare4 |
-| 1541 | Wooden Wall (Blue) | | rare4 |
-| 1542 | Wooden Wall (Red) | | rare4 |
-| 1543 | Wooden Wall (Yellow) | | rare4 |
-| 1544 | Stucco Wall (Orange) | | rare4 |
-| 1545 | Stucco Wall (Green) | | rare4 |
-| 1546 | Stucco Wall (Red) | | rare4 |
-| 1547 | Stucco Wall (Blue) | | rare4 |
-| 1548 | Traditional Bench | | rare4 |
-| 1549 | Traditional Bed | | rare4 |
-| 1550 | Traditional Table | | rare4 |
-| 1551 | Traditional Meal | | rare4 |
-| 1552 | Traditional Chest | | rare4 |
-| 1553 | Traditional Rugs (1F) | | rare4 |
-| 1554 | Traditional Rugs (2F) | | rare4 |
-| 1555 | Traditional Wall | | rare4 |
-| 1556 | Traditional Floor | | rare4 |
-| 1557 | Traditional Lights | | rare4 |
+| 1344 | Cloth Curtain (Small) | Furniture | rare11 |
+| 1345 | Pelt Curtain (Small) | Furniture | rare11 |
+| 1346 | Elegant Curtain (Small) | Furniture | rare11 |
+| 1347 | Cloth Curtain (Large) | Furniture | rare11 |
+| 1348 | Pelt Curtain (Large) | Furniture | rare11 |
+| 1349 | Elegant Curtain (Large) | Furniture | rare11 |
+| 1350 | Familiar Sofa | Furniture | rare11 |
+| 1351 | Luxury Sofa | Furniture | rare11 |
+| 1352 | Elegant Sofa | Furniture | rare11 |
+| 1353 | Rustic Bed | Furniture | rare12 |
+| 1354 | Familiar Bed | Furniture | rare11 |
+| 1355 | Luxury Bed | Furniture | rare11 |
+| 1356 | Familiar Table | Furniture | rare11 |
+| 1357 | Luxury Table | Furniture | rare11 |
+| 1358 | Elegant Table | Furniture | rare11 |
+| 1359 | Rustic Chairs | Furniture | rare11 |
+| 1360 | Familiar Chairs | Furniture | rare11 |
+| 1361 | Luxury Chairs | Furniture | rare11 |
+| 1362 | Elegant Chairs | Furniture | rare11 |
+| 1363 | Carnivore Carnival | Furniture | rare11 |
+| 1364 | Party Platter | Furniture | rare11 |
+| 1365 | Tropical Lunch | Furniture | rare11 |
+| 1366 | Sumptuous Stew | Furniture | rare11 |
+| 1367 | Hunter's Brunch | Furniture | rare11 |
+| 1368 | Familiar Chest | Furniture | rare11 |
+| 1369 | Luxury Chest | Furniture | rare11 |
+| 1370 | Hoarfrost Reach Plant 1 | Furniture | rare11 |
+| 1371 | Hoarfrost Reach Plant 2 | Furniture | rare11 |
+| 1372 | Hoarfrost Reach Plant 3 | Furniture | rare11 |
+| 1373 | Ancient Forest Plant 1 | Furniture | rare11 |
+| 1374 | Ancient Forest Plant 4 | Furniture | rare11 |
+| 1375 | Ancient Forest Plant 5 | Furniture | rare11 |
+| 1376 | Ancient Forest Plant 3 | Furniture | rare11 |
+| 1377 | Wildspire Wastes Plant 2 | Furniture | rare11 |
+| 1378 | Wildspire Wastes Plant 1 | Furniture | rare11 |
+| 1379 | Ancient Forest Plant 2 | Furniture | rare11 |
+| 1380 | Simple Urn | Furniture | rare11 |
+| 1381 | Grimalkyne Doll | Furniture | rare4 |
+| 1382 | Gajalaka Doll | Furniture | rare11 |
+| 1383 | Boaboa Doll | Furniture | rare11 |
+| 1384 | Felyne Doll | Furniture | rare11 |
+| 1385 | Grimalkyne Doll (Black) | Furniture | rare11 |
+| 1386 | Grimalkyne Doll (Navy) | Furniture | rare4 |
+| 1387 | Grimalkyne Doll (Blue) | Furniture | rare4 |
+| 1388 | Poogie Doll (Memorial Stripes) | Furniture | rare4 |
+| 1389 | Poogie Doll (Emperor's Duds) | Furniture | rare4 |
+| 1390 | Simple Urn Set | Furniture | rare4 |
+| 1391 | Burlap Sacks | Furniture | rare4 |
+| 1392 | Bottled Spirit | Furniture | rare4 |
+| 1393 | Assorted Bottle Set | Furniture | rare4 |
+| 1394 | Crafting Tools | Furniture | rare4 |
+| 1395 | Dyed Silk Rolls | Furniture | rare11 |
+| 1396 | Ornamental Horn | Furniture | rare11 |
+| 1397 | Display Fossil | Furniture | rare4 |
+| 1398 | Simple Pottery | Furniture | rare11 |
+| 1399 | Pottery Set | Furniture | rare11 |
+| 1400 | Ornamental Plate (Large) | Furniture | rare11 |
+| 1401 | Basket of Ore | Furniture | rare12 |
+| 1402 | First Aid Kit | Furniture | rare4 |
+| 1403 | Potted Plant | Furniture | rare4 |
+| 1404 | Research Tomes | Furniture | rare4 |
+| 1405 | Scholarly Tomes | Furniture | rare4 |
+| 1406 | Refined Vase (Large) | Furniture | rare4 |
+| 1407 | Potted Cactus | Furniture | rare4 |
+| 1408 | Colorful Planting | Furniture | rare4 |
+| 1409 | Basket of Mushrooms | Furniture | rare9 |
+| 1410 | Vegetable Display | Furniture | rare10 |
+| 1411 | Fierce Gajalaka Mask | Furniture | rare11 |
+| 1412 | Grimacing Gajalaka Mask | Furniture | rare4 |
+| 1413 | Surprised Gajalaka Mask | Furniture | rare4 |
+| 1414 | Amber | Furniture | rare9 |
+| 1415 | Seashell | Furniture | rare4 |
+| 1416 | Symbol of Assistance | Furniture | rare4 |
+| 1417 | Symbol of Contribution | Furniture | rare11 |
+| 1418 | Symbol of Dedication | Furniture | rare11 |
+| 1419 | Symbol of Valor | Furniture | rare11 |
+| 1420 | Goldenfry Mobile | Furniture | rare11 |
+| 1421 | Whetfish Mobile | Furniture | rare11 |
+| 1422 | Marlin Mobile | Furniture | rare12 |
+| 1423 | Barrel Ornament | Furniture | rare4 |
+| 1424 | Catch-of-the-Day Ornament | Furniture | rare4 |
+| 1425 | Fish Ornament | Furniture | rare4 |
+| 1426 | Marlin Ornament | Furniture | rare4 |
+| 1427 | Elegant Flag | Furniture | rare4 |
+| 1428 | Nargacuga Painting | Furniture | rare4 |
+| 1429 | Research Base Painting | Furniture | rare4 |
+| 1430 | Handler Portrait | Furniture | rare4 |
+| 1431 | Elegant Ornamental Plate | Furniture | rare9 |
+| 1432 | Gajalaka Painting 1 | Furniture | rare9 |
+| 1433 | Boaboa Painting 1 | Furniture | rare11 |
+| 1434 | Grimalkyne Painting 1 | Furniture | rare9 |
+| 1435 | Poogie Painting | Furniture | rare9 |
+| 1436 | Palico Portraits | Furniture | rare9 |
+| 1437 | Familiar Desk | Furniture | rare9 |
+| 1438 | Luxury Desk | Furniture | rare9 |
+| 1439 | Familiar Shelves | Furniture | rare9 |
+| 1440 | Intellectual Shelves | Furniture | rare9 |
+| 1441 | Cluttered Shelves | Furniture | rare10 |
+| 1442 | Luxury Shelves | Furniture | rare11 |
+| 1443 | Elegant Shelves | Furniture | rare9 |
+| 1444 | Familiar Lights | Furniture | rare10 |
+| 1445 | Sturdy Lights | Furniture | rare9 |
+| 1446 | Luxury Lights | Furniture | rare2 |
+| 1447 | Simple Lights | Furniture | rare3 |
+| 1448 | Familiar Rack | Furniture | rare4 |
+| 1449 | Luxury Rack | Furniture | rare2 |
+| 1450 | Simple Wall Shelf (Large) | Furniture | rare3 |
+| 1451 | Luxury Wall Shelf (Large) | Furniture | rare4 |
+| 1452 | Simple Wall Shelf (Small) | Furniture | rare4 |
+| 1453 | Luxury Wall Shelf (Small) | Furniture | rare4 |
+| 1454 | Zorah Magdaros Painting | Furniture | rare2 |
+| 1455 | Cloth Wall-Hanging | Furniture | rare3 |
+| 1456 | Fur Wall-Hanging | Furniture | rare4 |
+| 1457 | Ship's Wheel Wall-Hanging | Furniture | rare4 |
+| 1458 | Gajalaka Painting 2 | Furniture | rare3 |
+| 1459 | Boaboa Painting 2 | Furniture | rare3 |
+| 1460 | Grimalkyne Painting 2 | Furniture | rare3 |
+| 1461 | Ancient Forest Painting | Furniture | rare4 |
+| 1462 | Wildspire Wastes Painting | Furniture | rare4 |
+| 1463 | Coral Highlands Painting | Furniture | rare4 |
+| 1464 | Rotten Vale Painting | Furniture | rare3 |
+| 1465 | Elder's Recess Painting | Furniture | rare4 |
+| 1466 | Hoarfrost Reach Painting | Furniture | rare4 |
+| 1467 | Books and Documents | Furniture | rare4 |
+| 1468 | Healthy Refreshments | Furniture | rare4 |
+| 1469 | Maps | Furniture | rare4 |
+| 1470 | Crafting Set | Furniture | rare4 |
+| 1471 | Baking Set | Furniture | rare4 |
+| 1472 | Tool Set | Furniture | rare4 |
+| 1473 | Familiar Rugs (1F) | Furniture | rare4 |
+| 1474 | Luxury Rugs (1F) | Furniture | rare4 |
+| 1475 | Fur Rugs (1F) | Furniture | rare4 |
+| 1476 | Familiar Rugs (2F) | Furniture | rare4 |
+| 1477 | Luxury Rugs (2F) | Furniture | rare4 |
+| 1478 | Fur Rugs (2F) | Furniture | rare4 |
+| 1479 | Lantern | Furniture | rare5 |
+| 1480 | Candle | Furniture | rare6 |
+| 1481 | Candlestick | Furniture | rare4 |
+| 1482 | Songbird Lamp | Furniture | rare4 |
+| 1483 | Jellyfish Lamp | Furniture | rare4 |
+| 1484 | Angler Fish Lamp | Furniture | rare4 |
+| 1485 | Botanical Pattern | Furniture | rare4 |
+| 1486 | Elegant Pattern | Furniture | rare4 |
+| 1487 | Patchwork | Furniture | rare4 |
+| 1488 | Patchwork (Brown) | Furniture | rare4 |
+| 1489 | Patchwork (Gray) | Furniture | rare4 |
+| 1490 | Check (Red) | Furniture | rare4 |
+| 1491 | Check (White) | Furniture | rare4 |
+| 1492 | Check (Blue) | Furniture | rare4 |
+| 1493 | Trap and Beast (Brown) | Furniture | rare4 |
+| 1494 | Trap and Beast (Navy) | Furniture | rare4 |
+| 1495 | Trap and Beast (Aqua) | Furniture | rare4 |
+| 1496 | Trap and Beast (Yellow) | Furniture | rare4 |
+| 1497 | Wild Nature (Vibrant) | Furniture | rare4 |
+| 1498 | Wild Nature (Red) | Furniture | rare4 |
+| 1499 | Wild Nature (Green) | Furniture | rare4 |
+| 1500 | Nature Check (Green) | Furniture | rare4 |
+| 1501 | Nature Check (Blue) | Furniture | rare4 |
+| 1502 | Traditional Pattern (Black) | Furniture | rare4 |
+| 1503 | Traditional Pattern (Vibrant) | Furniture | rare4 |
+| 1504 | Traditional Pattern (Brown) | Furniture | rare4 |
+| 1505 | Traditional Pattern (Pink) | Furniture | rare4 |
+| 1506 | Traditional Pattern (Aqua) | Furniture | rare4 |
+| 1507 | Traditional Pattern (Warm) | Furniture | rare4 |
+| 1508 | Traditional Pattern (Red) | Furniture | rare4 |
+| 1509 | Hunter Pattern (Brown) | Furniture | rare4 |
+| 1510 | Hunter Pattern (White) | Furniture | rare4 |
+| 1511 | Hunter Pattern (Gold) | Furniture | rare4 |
+| 1512 | Hunter Pattern (Red) | Furniture | rare4 |
+| 1513 | Palico Print (Pink) | Furniture | rare4 |
+| 1514 | Palico Print (Brown) | Furniture | rare4 |
+| 1515 | Light Wood | Furniture | rare4 |
+| 1516 | Dark Wood | Furniture | rare4 |
+| 1517 | Light Iron | Furniture | rare4 |
+| 1518 | Dark Iron | Furniture | rare4 |
+| 1519 | Silver | Furniture | rare4 |
+| 1520 | Stone | Furniture | rare4 |
+| 1521 | Home Sweet Home | Furniture | rare4 |
+| 1522 | Traditional Room | Furniture | rare4 |
+| 1523 | Wooden Floor | Furniture | rare4 |
+| 1524 | Chic Wooden Floor | Furniture | rare4 |
+| 1525 | Simple Stone Floor | Furniture | rare4 |
+| 1526 | Marble Tile Floor | Furniture | rare4 |
+| 1527 | Chic Stone Floor | Furniture | rare4 |
+| 1528 | Wooden Wall | Furniture | rare4 |
+| 1529 | Chic Wooden Wall | Furniture | rare4 |
+| 1530 | Simple Stone Wall | Furniture | rare4 |
+| 1531 | Simple Stucco Wall | Furniture | rare4 |
+| 1532 | Elegant Stucco Wall | Furniture | rare4 |
+| 1533 | Wooden Floor (White) | Furniture | rare4 |
+| 1534 | Wooden Floor (Green) | Furniture | rare4 |
+| 1535 | Wooden Floor (Blue) | Furniture | rare4 |
+| 1536 | Wooden Floor (Red) | Furniture | rare4 |
+| 1537 | Wooden Floor (Yellow) | Furniture | rare4 |
+| 1538 | Light Wooden Floor | Furniture | rare4 |
+| 1539 | Wooden Wall (White) | Furniture | rare4 |
+| 1540 | Wooden Wall (Green) | Furniture | rare4 |
+| 1541 | Wooden Wall (Blue) | Furniture | rare4 |
+| 1542 | Wooden Wall (Red) | Furniture | rare4 |
+| 1543 | Wooden Wall (Yellow) | Furniture | rare4 |
+| 1544 | Stucco Wall (Orange) | Furniture | rare4 |
+| 1545 | Stucco Wall (Green) | Furniture | rare4 |
+| 1546 | Stucco Wall (Red) | Furniture | rare4 |
+| 1547 | Stucco Wall (Blue) | Furniture | rare4 |
+| 1548 | Traditional Bench | Furniture | rare4 |
+| 1549 | Traditional Bed | Furniture | rare4 |
+| 1550 | Traditional Table | Furniture | rare4 |
+| 1551 | Traditional Meal | Furniture | rare4 |
+| 1552 | Traditional Chest | Furniture | rare4 |
+| 1553 | Traditional Rugs (1F) | Furniture | rare4 |
+| 1554 | Traditional Rugs (2F) | Furniture | rare4 |
+| 1555 | Traditional Wall | Furniture | rare4 |
+| 1556 | Traditional Floor | Furniture | rare4 |
+| 1557 | Traditional Lights | Furniture | rare4 |
 | 1558 | Dragonrazer Fuel Cell | | rare4 |
 | 1559 | Tailraider Signal | | rare4 |
 | 1560 | Bugtrappers: Fried Dragonfly | | rare4 |
@@ -1589,453 +1589,454 @@
 | 1584 | Effluvial Crystal | | rare4 |
 | 1585 | Twilight Crystal | | rare4 |
 | 1586 | Guiding Effluvial Crystal | | rare4 |
-| 1587 | Mossy Greatbone | | rare4 |
-| 1588 | Woodland Greatbone | | rare4 |
-| 1589 | Slumbering Greatbone | | rare4 |
-| 1590 | Guiding Forest Dragonbone | | rare4 |
-| 1591 | Weathered Cragbone | | rare4 |
-| 1592 | Wasteland Cragbone | | rare4 |
-| 1593 | Tempered Cragbone | | rare4 |
-| 1594 | Guiding Wasteland Dragonbone | | rare4 |
-| 1595 | Vivid Crimsonbone | | rare4 |
-| 1596 | Coral Crimsonbone | | rare4 |
-| 1597 | Vibrant Crimsonbone | | rare4 |
-| 1598 | Guiding Coral Dragonbone | | rare4 |
-| 1599 | Malformed Frenzybone | | rare4 |
-| 1600 | Effluvial Frenzybone | | rare4 |
-| 1601 | Afflicted Frenzybone | | rare4 |
-| 1602 | Guiding Rotted Dragonbone | | rare4 |
-| 1603 | Fierce Dragonvein Bone | | rare4 |
-| 1604 | Heavy Dragonvein Bone | | rare4 |
-| 1605 | Dragonvein Solidbone | | rare4 |
-| 1606 | Elder Dragonvein Bone | | rare4 |
-| 1607 | Spiritvein Slogbone | | rare4 |
-| 1608 | Spiritvein Solidbone | | rare4 |
-| 1609 | Elder Spiritvein Bone | | rare4 |
-| 1610 | Spiritvein Gem Shard | | rare4 |
-| 1611 | Spiritvein Gem | | rare4 |
-| 1612 | Great Spiritvein Gem | | rare4 |
-| 1613 | Rugged Mane | | rare4 |
-| 1614 | Colorful Plume | | rare4 |
-| 1615 | Fragrant Poison Sac | | rare4 |
-| 1616 | Tempered Poison Sac | | rare4 |
-| 1617 | Hydrated Sac | | rare4 |
-| 1618 | Tempered Torrent Sac | | rare4 |
-| 1619 | Muddy Crown | | rare4 |
-| 1620 | Tempered Crown | | rare4 |
-| 1621 | Blinding Cathode | | rare4 |
-| 1622 | Tempered Cathode | | rare4 |
-| 1623 | Ancient Great Horn | | rare4 |
-| 1624 | Tempered Great Horn | | rare4 |
-| 1625 | Flickering Flamepelt | | rare4 |
-| 1626 | Tempered Flamepelt | | rare4 |
-| 1627 | Crackling Thunderpelt | | rare4 |
-| 1628 | Tempered Thunderpelt | | rare4 |
-| 1629 | Queen's Scale | | rare4 |
-| 1630 | Tempered Green Scale | | rare4 |
-| 1631 | Pink Scale | | rare4 |
-| 1632 | Tempered Pink Scale | | rare4 |
-| 1633 | Dazzling Photophore+ | | rare4 |
-| 1634 | Rubbery Shell | | rare4 |
-| 1635 | Tempered Rubbery Shell | | rare4 |
-| 1636 | Obsidian Fur | | rare4 |
-| 1637 | Tempered Hide | | rare4 |
-| 1638 | Night Hood | | rare4 |
-| 1639 | Inkstained Oilshell+ | | rare4 |
-| 1640 | Tempered Oilshell+ | | rare4 |
-| 1641 | Sinister Silverpelt | | rare4 |
-| 1642 | Tempered Silverpelt | | rare4 |
-| 1643 | Smooth Icehide | | rare4 |
-| 1644 | Tempered Icehide | | rare4 |
-| 1645 | Fatal Rendclaw | | rare4 |
-| 1646 | Tempered Rendclaw | | rare4 |
-| 1647 | Soulrender Talon | | rare4 |
-| 1648 | Tempered Talon | | rare4 |
-| 1649 | King's Scale | | rare4 |
-| 1650 | Tempered Red Scale | | rare4 |
-| 1651 | Azure Scale | | rare4 |
-| 1652 | Tempered Azure Scale | | rare4 |
-| 1653 | Twisted Bravehorn | | rare4 |
-| 1654 | Twisted Temperhorn | | rare4 |
-| 1655 | Blackcurl Tyranthorn | | rare4 |
-| 1656 | Blackcurl Temperhorn | | rare4 |
-| 1657 | Assassin Cutwing | | rare4 |
-| 1658 | Tempered Cutwing | | rare4 |
-| 1659 | Smoldering Tailedge | | rare4 |
-| 1660 | Tempered Tailedge | | rare4 |
-| 1661 | Honed Tailblade | | rare4 |
-| 1662 | Tempered Tailblade | | rare4 |
-| 1663 | Strongman's Jaw | | rare4 |
-| 1664 | Tempered Jaw | | rare4 |
-| 1665 | Shuddering Darkjaw | | rare4 |
-| 1666 | Tempered Ebonjaw | | rare4 |
-| 1667 | Charged Deathly Shocker | | rare4 |
-| 1668 | Tempered Shocker | | rare4 |
-| 1669 | Bloodstained Ebonhide | | rare4 |
-| 1670 | Spattered Hide | | rare4 |
-| 1671 | Solemn Azure Horn | | rare4 |
-| 1672 | Tempered Azure Horn | | rare4 |
-| 1673 | Hellfire Mane | | rare4 |
-| 1674 | Tempered Crimson Mane | | rare4 |
-| 1675 | Stormcall Steelwing | | rare4 |
-| 1676 | Tempered Steelwing | | rare4 |
-| 1677 | Azure Mane | | rare4 |
-| 1678 | Tempered Azure Mane | | rare4 |
-| 1679 | Aurora Crownhorn | | rare4 |
-| 1680 | Tempered Crownhorn | | rare4 |
-| 1681 | Twilight Fang | | rare4 |
-| 1682 | Tempered Twilight Fang | | rare4 |
-| 1683 | Enchanting Finehide | | rare4 |
-| 1684 | Tempered Trancehide | | rare4 |
-| 1685 | Extinction Greathorn | | rare4 |
-| 1686 | Moonlight Scale | | rare4 |
-| 1687 | Scorching Scale | | rare4 |
-| 1688 | Special Scope | | rare4 |
-| 1689 | Sublime First Wyverian Print | | rare4 |
-| 1690 | Steam Ticket | | rare4 |
-| 1691 | Giant Dragonvein Coal | | rare4 |
-| 1692 | Phoenix Jewel 3 | | rare4 |
-| 1693 | Guardian Jewel 2 | | rare4 |
-| 1694 | Cooling Jewel 2 | | rare4 |
-| 1695 | Fire Res Jewel+ 4 | | rare4 |
-| 1696 | Water Res Jewel+ 4 | | rare4 |
-| 1697 | Ice Res Jewel+ 4 | | rare4 |
-| 1698 | Thunder Res Jewel+ 4 | | rare4 |
-| 1699 | Dragon Res Jewel+ 4 | | rare4 |
-| 1700 | Blaze Jewel+ 4 | | rare4 |
-| 1701 | Stream Jewel+ 4 | | rare4 |
-| 1702 | Frost Jewel+ 4 | | rare4 |
-| 1703 | Bolt Jewel+ 4 | | rare4 |
-| 1704 | Dragon Jewel+ 4 | | rare4 |
-| 1705 | Venom Jewel+ 4 | | rare4 |
-| 1706 | Paralyzer Jewel+ 4 | | rare4 |
-| 1707 | Sleep Jewel+ 4 | | rare4 |
-| 1708 | Blast Jewel+ 4 | | rare4 |
-| 1709 | Hard Fire Res Jewel 4 | | rare4 |
-| 1710 | Hard Water Res Jewel 4 | | rare4 |
-| 1711 | Hard Ice Res Jewel 4 | | rare4 |
-| 1712 | Hard Thunder Res Jewel 4 | | rare4 |
-| 1713 | Hard Dragon Res Jewel 4 | | rare4 |
-| 1714 | Antidote Jewel+ 4 | | rare4 |
-| 1715 | Antipara Jewel+ 4 | | rare4 |
-| 1716 | Pep Jewel+ 4 | | rare4 |
-| 1717 | Steadfast Jewel+ 4 | | rare4 |
-| 1718 | Antiblast Jewel+ 4 | | rare4 |
-| 1719 | Suture Jewel+ 4 | | rare4 |
-| 1720 | Def Lock Jewel+ 4 | | rare4 |
-| 1721 | Miasma Jewel+ 4 | | rare4 |
-| 1722 | Hungerless Jewel+ 4 | | rare4 |
-| 1723 | Recovery Jewel+ 4 | | rare4 |
-| 1724 | Tip Toe Jewel+ 4 | | rare4 |
-| 1725 | Intimidator Jewel+ 4 | | rare4 |
-| 1726 | Meowster Jewel+ 4 | | rare4 |
-| 1727 | Hard Tip Toe Jewel 4 | | rare4 |
-| 1728 | Hard Intimidator Jewel 4 | | rare4 |
-| 1729 | Hard Meowster Jewel 4 | | rare4 |
-| 1730 | Trueshot Jewel+ 4 | | rare4 |
-| 1731 | Heavy Artillery Jewel+ 4 | | rare4 |
-| 1732 | Botany Jewel+ 4 | | rare4 |
-| 1733 | Geology Jewel+ 4 | | rare4 |
-| 1734 | Survival Jewel+ 4 | | rare4 |
-| 1735 | Mirewalker Jewel+ 4 | | rare4 |
-| 1736 | Specimen Jewel+ 4 | | rare4 |
-| 1737 | Sonorous Jewel+ 4 | | rare4 |
-| 1738 | Hard Botany Jewel+ 4 | | rare4 |
-| 1739 | Hard Geology Jewel 4 | | rare4 |
-| 1740 | Hard Survival Jewel 4 | | rare4 |
-| 1741 | Hard Specimen Jewel 4 | | rare4 |
-| 1742 | Enduring Jewel+ 4 | | rare4 |
-| 1743 | Defense Jewel+ 4 | | rare4 |
-| 1744 | Hard Enduring Jewel 4 | | rare4 |
-| 1745 | Hard Defense Jewel 4 | | rare4 |
-| 1746 | Artillery Jewel+ 4 | | rare4 |
-| 1747 | Earplug Jewel+ 4 | | rare4 |
-| 1748 | Wind Resist Jewel+ 4 | | rare4 |
-| 1749 | Attack Jewel+ 4 | | rare4 |
-| 1750 | Expert Jewel+ 4 | | rare4 |
-| 1751 | Handicraft Jewel+ 4 | | rare4 |
-| 1752 | Throttle Jewel+ 4 | | rare4 |
-| 1753 | Challenger Jewel+ 4 | | rare4 |
-| 1754 | Potential Jewel+ 4 | | rare4 |
-| 1755 | Furor Jewel+ 4 | | rare4 |
-| 1756 | Physique Jewel+ 4 | | rare4 |
-| 1757 | Evasion Jewel+ 4 | | rare4 |
-| 1758 | Ironwall Jewel+ 4 | | rare4 |
-| 1759 | Friendship Jewel+ 4 | | rare4 |
-| 1760 | Drain/Physique Jewel 4 | | rare4 |
-| 1761 | Fortitude/Physique Jewel 4 | | rare4 |
-| 1762 | Crisis/Physique Jewel 4 | | rare4 |
-| 1763 | Ironwall/Physique Jewel 4 | | rare4 |
-| 1764 | Friendship/Physique Jewel 4 | | rare4 |
-| 1765 | Satiated/Physique Jewel 4 | | rare4 |
-| 1766 | Stonethrower/Physique Jewel 4 | | rare4 |
-| 1767 | Resistor/Physique Jewel 4 | | rare4 |
-| 1768 | Flight/Physique Jewel 4 | | rare4 |
-| 1769 | Sprinter/Physique Jewel 4 | | rare4 |
-| 1770 | Refresh/Physique Jewel 4 | | rare4 |
-| 1771 | Jumping/Physique Jewel 4 | | rare4 |
-| 1772 | Sheath/Physique Jewel 4 | | rare4 |
-| 1773 | Gobbler/Physique Jewel 4 | | rare4 |
-| 1774 | Grinder/Physique Jewel 4 | | rare4 |
-| 1775 | Bomber/Physique Jewel 4 | | rare4 |
-| 1776 | Fungiform/Physique Jewel 4 | | rare4 |
-| 1777 | Slider/Physique Jewel 4 | | rare4 |
-| 1778 | Guardian/Physique Jewel 4 | | rare4 |
-| 1779 | Drain/Evasion Jewel 4 | | rare4 |
-| 1780 | Fortitude/Evasion Jewel 4 | | rare4 |
-| 1781 | Crisis/Evasion Jewel 4 | | rare4 |
-| 1782 | Ironwall/Evasion Jewel 4 | | rare4 |
-| 1783 | Friendship/Evasion Jewel 4 | | rare4 |
-| 1784 | Satiated/Evasion Jewel 4 | | rare5 |
-| 1785 | Stonethrower/Evasion Jewel 4 | | rare5 |
-| 1786 | Resistor/Evasion Jewel 4 | | rare5 |
-| 1787 | Flight/Evasion Jewel 4 | | rare5 |
-| 1788 | Sprinter/Evasion Jewel 4 | | rare5 |
-| 1789 | Refresh/Evasion Jewel 4 | | rare5 |
-| 1790 | Jumping/Evasion Jewel 4 | | rare9 |
-| 1791 | Sheath/Evasion Jewel 4 | | rare10 |
-| 1792 | Gobbler/Evasion Jewel 4 | | rare3 |
-| 1793 | Grinder/Evasion Jewel 4 | | rare3 |
-| 1794 | Bomber/Evasion Jewel 4 | | rare4 |
-| 1795 | Fungiform/Evasion Jewel 4 | | rare9 |
-| 1796 | Slider/Evasion Jewel 4 | | rare9 |
-| 1797 | Guardian/Evasion Jewel 4 | | rare10 |
-| 1798 | Drain/Attack Jewel 4 | | rare11 |
-| 1799 | Fortitude/Attack Jewel 4 | | rare9 |
-| 1800 | Crisis/Attack Jewel 4 | | rare9 |
-| 1801 | Ironwall/Attack Jewel 4 | | rare10 |
-| 1802 | Friendship/Attack Jewel 4 | | rare11 |
-| 1803 | Satiated/Attack Jewel 4 | | rare9 |
-| 1804 | Stonethrower/Attack Jewel 4 | | rare9 |
-| 1805 | Resistor/Attack Jewel 4 | | rare10 |
-| 1806 | Flight/Attack Jewel 4 | | rare11 |
-| 1807 | Sprinter/Attack Jewel 4 | | rare9 |
-| 1808 | Refresh/Attack Jewel 4 | | rare9 |
-| 1809 | Jumping/Attack Jewel 4 | | rare10 |
-| 1810 | Sheath/Attack Jewel 4 | | rare11 |
-| 1811 | Gobbler/Attack Jewel 4 | | rare4 |
-| 1812 | Grinder/Attack Jewel 4 | | rare4 |
-| 1813 | Bomber/Attack Jewel 4 | | rare4 |
-| 1814 | Fungiform/Attack Jewel 4 | | rare4 |
-| 1815 | Slider/Attack Jewel 4 | | rare4 |
-| 1816 | Guardian/Attack Jewel 4 | | rare4 |
-| 1817 | Drain/Expert Jewel 4 | | rare4 |
-| 1818 | Fortitude/Expert Jewel 4 | | rare4 |
-| 1819 | Crisis/Expert Jewel 4 | | rare9 |
-| 1820 | Ironwall/Expert Jewel 4 | | rare9 |
-| 1821 | Friendship/Expert Jewel 4 | | rare10 |
-| 1822 | Satiated/Expert Jewel 4 | | rare11 |
-| 1823 | Stonethrower/Expert Jewel 4 | | rare9 |
-| 1824 | Resistor/Expert Jewel 4 | | rare9 |
-| 1825 | Flight/Expert Jewel 4 | | rare10 |
-| 1826 | Sprinter/Expert Jewel 4 | | rare11 |
-| 1827 | Refresh/Expert Jewel 4 | | rare9 |
-| 1828 | Jumping/Expert Jewel 4 | | rare9 |
-| 1829 | Sheath/Expert Jewel 4 | | rare10 |
-| 1830 | Gobbler/Expert Jewel 4 | | rare11 |
-| 1831 | Grinder/Expert Jewel 4 | | rare9 |
-| 1832 | Bomber/Expert Jewel 4 | | rare9 |
-| 1833 | Fungiform/Expert Jewel 4 | | rare10 |
-| 1834 | Slider/Expert Jewel 4 | | rare11 |
-| 1835 | Guardian/Expert Jewel 4 | | rare4 |
-| 1836 | Drain/Release Jewel 4 | | rare4 |
-| 1837 | Fortitude/Release Jewel 4 | | rare4 |
-| 1838 | Crisis/Release Jewel 4 | | rare4 |
-| 1839 | Ironwall/Release Jewel 4 | | rare4 |
-| 1840 | Friendship/Release Jewel 4 | | rare4 |
-| 1841 | Satiated/Release Jewel 4 | | rare4 |
-| 1842 | Stonethrower/Release Jewel 4 | | rare4 |
-| 1843 | Resistor/Release Jewel 4 | | rare9 |
-| 1844 | Flight/Release Jewel 4 | | rare9 |
-| 1845 | Sprinter/Release Jewel 4 | | rare10 |
-| 1846 | Refresh/Release Jewel 4 | | rare11 |
-| 1847 | Jumping/Release Jewel 4 | | rare4 |
-| 1848 | Sheath/Release Jewel 4 | | rare9 |
-| 1849 | Gobbler/Release Jewel 4 | | rare10 |
-| 1850 | Grinder/Release Jewel 4 | | rare11 |
-| 1851 | Bomber/Release Jewel 4 | | rare10 |
-| 1852 | Fungiform/Release Jewel 4 | | rare11 |
-| 1853 | Slider/Release Jewel 4 | | rare11 |
-| 1854 | Guardian/Release Jewel 4 | | rare9 |
-| 1855 | Drain/Handicraft Jewel 4 | | rare4 |
-| 1856 | Fortitude/Handicraft Jewel 4 | | rare9 |
-| 1857 | Crisis/Handicraft Jewel 4 | | rare4 |
-| 1858 | Ironwall/Handicraft Jewel 4 | | rare9 |
-| 1859 | Friendship/Handicraft Jewel 4 | | rare9 |
-| 1860 | Satiated/Handicraft Jewel 4 | | rare9 |
-| 1861 | Stonethrower/Handicraft Jewel 4 | | rare9 |
-| 1862 | Resistor/Handicraft Jewel 4 | | rare9 |
-| 1863 | Flight/Handicraft Jewel 4 | | rare9 |
-| 1864 | Sprinter/Handicraft Jewel 4 | | rare4 |
-| 1865 | Refresh/Handicraft Jewel 4 | | rare4 |
-| 1866 | Jumping/Handicraft Jewel 4 | | rare4 |
-| 1867 | Sheath/Handicraft Jewel 4 | | rare4 |
-| 1868 | Gobbler/Handicraft Jewel 4 | | rare9 |
-| 1869 | Grinder/Handicraft Jewel 4 | | rare9 |
-| 1870 | Bomber/Handicraft Jewel 4 | | rare4 |
-| 1871 | Fungiform/Handicraft Jewel 4 | | rare4 |
-| 1872 | Slider/Handicraft Jewel 4 | | rare9 |
-| 1873 | Guardian/Handicraft Jewel 4 | | rare9 |
-| 1874 | Footing/Protection Jewel 4 | | rare9 |
-| 1875 | Charger/Protection Jewel 4 | | rare9 |
-| 1876 | Enhancer/Protection Jewel 4 | | rare10 |
-| 1877 | Destroyer/Protection Jewel 4 | | rare10 |
-| 1878 | KO/Protection Jewel 4 | | rare9 |
-| 1879 | Potential/Protection Jewel 4 | | rare9 |
-| 1880 | Wind Resist/Protection Jewel 4 | | rare9 |
-| 1881 | Draw/Protection Jewel 4 | | rare9 |
-| 1882 | Throttle/Protection Jewel 4 | | rare9 |
-| 1883 | Challenger/Protection Jewel 4 | | rare4 |
-| 1884 | Flawless/Protection Jewel 4 | | rare9 |
-| 1885 | Furor/Protection Jewel 4 | | rare9 |
-| 1886 | Mighty/Protection Jewel 4 | | rare9 |
-| 1887 | Brace/Protection Jewel 4 | | rare9 |
-| 1888 | Phoenix/Protection Jewel 4 | | rare9 |
-| 1889 | Earplug/Protection Jewel 4 | | rare4 |
-| 1890 | Critical/Protection Jewel 4 | | rare9 |
-| 1891 | Tenderizer/Protection Jewel 4 | | rare9 |
-| 1892 | Handicraft/Protection Jewel 4 | | rare4 |
-| 1893 | Release/Protection Jewel 4 | | rare4 |
-| 1894 | Footing/Medicine Jewel 4 | | rare4 |
-| 1895 | Charger/Medicine Jewel 4 | | rare4 |
-| 1896 | Enhancer/Medicine Jewel 4 | | rare4 |
-| 1897 | Destroyer/Medicine Jewel 4 | | rare4 |
-| 1898 | KO/Medicine Jewel 4 | | rare4 |
-| 1899 | Potential/Medicine Jewel 4 | | rare4 |
-| 1900 | Wind Resist/Medicine Jewel 4 | | rare10 |
-| 1901 | Draw/Medicine Jewel 4 | | rare10 |
-| 1902 | Throttle/Medicine Jewel 4 | | rare10 |
-| 1903 | Challenger/Medicine Jewel 4 | | rare10 |
-| 1904 | Flawless/Medicine Jewel 4 | | rare4 |
-| 1905 | Furor/Medicine Jewel 4 | | rare4 |
-| 1906 | Mighty/Medicine Jewel 4 | | rare10 |
-| 1907 | Brace/Medicine Jewel 4 | | rare10 |
-| 1908 | Phoenix/Medicine Jewel 4 | | rare10 |
-| 1909 | Earplug/Medicine Jewel 4 | | rare10 |
-| 1910 | Critical/Medicine Jewel 4 | | rare10 |
-| 1911 | Tenderizer/Medicine Jewel 4 | | rare10 |
-| 1912 | Handicraft/Medicine Jewel 4 | | rare10 |
-| 1913 | Release/Medicine Jewel 4 | | rare10 |
-| 1914 | Footing/Vitality Jewel 4 | | rare10 |
-| 1915 | Charger/Vitality Jewel 4 | | rare10 |
-| 1916 | Enhancer/Vitality Jewel 4 | | rare10 |
-| 1917 | Destroyer/Vitality Jewel 4 | | rare10 |
-| 1918 | KO/Vitality Jewel 4 | | rare10 |
-| 1919 | Potential/Vitality Jewel 4 | | rare10 |
-| 1920 | Wind Resist/Vitality Jewel 4 | | rare10 |
-| 1921 | Draw/Vitality Jewel 4 | | rare10 |
-| 1922 | Throttle/Vitality Jewel 4 | | rare10 |
-| 1923 | Challenger/Vitality Jewel 4 | | rare10 |
-| 1924 | Flawless/Vitality Jewel 4 | | rare4 |
-| 1925 | Furor/Vitality Jewel 4 | | rare4 |
-| 1926 | Mighty/Vitality Jewel 4 | | rare10 |
-| 1927 | Brace/Vitality Jewel 4 | | rare10 |
-| 1928 | Phoenix/Vitality Jewel 4 | | rare10 |
-| 1929 | Earplug/Vitality Jewel 4 | | rare10 |
-| 1930 | Critical/Vitality Jewel 4 | | rare10 |
-| 1931 | Tenderizer/Vitality Jewel 4 | | rare10 |
-| 1932 | Handicraft/Vitality Jewel 4 | | rare4 |
-| 1933 | Release/Vitality Jewel 4 | | rare4 |
-| 1934 | Footing/Maintenance Jewel 4 | | rare11 |
-| 1935 | Charger/Maintenance Jewel 4 | | rare11 |
-| 1936 | Enhancer/Maintenance Jewel 4 | | rare11 |
-| 1937 | Destroyer/Maintenance Jewel 4 | | rare11 |
-| 1938 | KO/Maintenance Jewel 4 | | rare11 |
-| 1939 | Potential/Maintenance Jewel 4 | | rare11 |
-| 1940 | Wind Resist/Maintenance Jewel 4 | | rare11 |
-| 1941 | Draw/Maintenance Jewel 4 | | rare11 |
-| 1942 | Throttle/Maintenance Jewel 4 | | rare11 |
-| 1943 | Challenger/Maintenance Jewel 4 | | rare11 |
-| 1944 | Flawless/Maintenance Jewel 4 | | rare11 |
-| 1945 | Furor/Maintenance Jewel 4 | | rare11 |
-| 1946 | Mighty/Maintenance Jewel 4 | | rare11 |
-| 1947 | Brace/Maintenance Jewel 4 | | rare11 |
-| 1948 | Phoenix/Maintenance Jewel 4 | | rare11 |
-| 1949 | Earplug/Maintenance Jewel 4 | | rare11 |
-| 1950 | Critical/Maintenance Jewel 4 | | rare11 |
-| 1951 | Tenderizer/Maintenance Jewel 4 | | rare4 |
-| 1952 | Handicraft/Maintenance Jewel 4 | | rare11 |
-| 1953 | Release/Maintenance Jewel 4 | | rare4 |
-| 1954 | Footing/Physique Jewel 4 | | rare11 |
-| 1955 | Charger/Physique Jewel 4 | | rare4 |
-| 1956 | Enhancer/Physique Jewel 4 | | rare4 |
-| 1957 | Destroyer/Physique Jewel 4 | | rare4 |
-| 1958 | KO/Physique Jewel 4 | | rare4 |
-| 1959 | Potential/Physique Jewel 4 | | rare4 |
-| 1960 | Wind Resist/Physique Jewel 4 | | rare4 |
-| 1961 | Draw/Physique Jewel 4 | | rare4 |
-| 1962 | Throttle/Physique Jewel 4 | | rare4 |
-| 1963 | Challenger/Physique Jewel 4 | | rare4 |
-| 1964 | Flawless/Physique Jewel 4 | | rare1 |
-| 1965 | Furor/Physique Jewel 4 | | rare6 |
-| 1966 | Mighty/Physique Jewel 4 | | rare11 |
-| 1967 | Brace/Physique Jewel 4 | | rare7 |
-| 1968 | Phoenix/Physique Jewel 4 | | rare11 |
-| 1969 | Earplug/Physique Jewel 4 | | rare10 |
-| 1970 | Critical/Physique Jewel 4 | | rare9 |
-| 1971 | Tenderizer/Physique Jewel 4 | | rare9 |
-| 1972 | Handicraft/Physique Jewel 4 | | rare9 |
-| 1973 | Release/Physique Jewel 4 | | rare9 |
-| 1974 | Footing/Evasion Jewel 4 | | rare9 |
-| 1975 | Charger/Evasion Jewel 4 | | rare9 |
-| 1976 | Enhancer/Evasion Jewel 4 | | rare11 |
-| 1977 | Destroyer/Evasion Jewel 4 | | rare11 |
-| 1978 | KO/Evasion Jewel 4 | | rare11 |
-| 1979 | Potential/Evasion Jewel 4 | | rare11 |
-| 1980 | Wind Resist/Evasion Jewel 4 | | rare11 |
-| 1981 | Draw/Evasion Jewel 4 | | rare11 |
-| 1982 | Throttle/Evasion Jewel 4 | | rare11 |
-| 1983 | Challenger/Evasion Jewel 4 | | rare11 |
-| 1984 | Flawless/Evasion Jewel 4 | | rare11 |
-| 1985 | Furor/Evasion Jewel 4 | | rare11 |
-| 1986 | Mighty/Evasion Jewel 4 | | rare11 |
-| 1987 | Brace/Evasion Jewel 4 | | rare11 |
-| 1988 | Phoenix/Evasion Jewel 4 | | rare11 |
-| 1989 | Earplug/Evasion Jewel 4 | | rare11 |
-| 1990 | Critical/Evasion Jewel 4 | | rare9 |
-| 1991 | Tenderizer/Evasion Jewel 4 | | rare9 |
-| 1992 | Handicraft/Evasion Jewel 4 | | rare9 |
-| 1993 | Release/Evasion Jewel 4 | | rare9 |
-| 1994 | Survival Jewel 1 | | rare9 |
-| 1995 | Warming Jewel 2 | | rare9 |
-| 1996 | Plum Flower Pot | | rare9 |
-| 1997 | Decorative Tree | | rare9 |
-| 1998 | Felyne Balloon | | rare9 |
-| 1999 | Grimalkyne Balloon (White) | | rare9 |
-| 2000 | Grimalkyne Balloon (Black) | | rare9 |
-| 2001 | Gajalaka Balloon | | rare9 |
-| 2002 | Joyful Lanterns | | rare9 |
-| 2003 | Sky Lantern Lights | | rare9 |
-| 2004 | Paper Lantern | | rare9 |
-| 2005 | Round Paper Lanterns | | rare9 |
-| 2006 | Joyful Platter | | rare12 |
-| 2007 | Luxury Platter | | rare9 |
-| 2008 | Joyful Snowman | | rare9 |
-| 2009 | Appreciative Snowman | | rare9 |
-| 2010 | Sky Lanterns | | rare9 |
-| 2011 | Masterpiece Sketches | | rare9 |
-| 2012 | Freezer Ticket | | rare9 |
-| 2013 | Pearlspring Ticket | | rare9 |
-| 2014 | Snowball | | rare11 |
-| 2015 | Snowman | | rare11 |
-| 2016 | Steel Melding Ticket | | rare11 |
-| 2017 | Silver Melding Ticket | | rare11 |
-| 2018 | Steel Melding Feystone | | rare9 |
-| 2019 | Silver Melding Feystone | | rare9 |
-| 2020 | Gold Melding Ticket | | rare11 |
-| 2021 | Astral Melding Ticket | | rare10 |
-| 2022 | Gold Melding Feystone | | rare9 |
-| 2023 | Astral Melding Feystone | | rare12 |
-| 2024 | Joyful Ticket | | rare12 |
-| 2025 | Penguin Ticket | | rare12 |
-| 2026 | Sealed Dragon Cloth | | rare12 |
-| 2027 | Buff Ticket | | rare12 |
-| 2028 | Pickaxe Ticket | | rare11 |
-| 2029 | Gratitude Ticket | | rare11 |
-| 2030 | Wyverian Ticket | | rare11 |
-| 2031 | Fest Ticket | | rare11 |
-| 2032 | Meaty Canteen Ticket | | rare10 |
-| 2033 | Unity Symbol | | rare11 |
-| 2034 | VIP Joyful Ticket | | rare10 |
-| 2035 | VIP Gratitude Ticket | | rare10 |
+| 1587 | Mossy Greatbone | Material | rare4 |
+| 1588 | Woodland Greatbone | Material | rare4 |
+| 1589 | Slumbering Greatbone | Material | rare4 |
+| 1590 | Guiding Forest Dragonbone | Material | rare4 |
+| 1591 | Weathered Cragbone | Material | rare4 |
+| 1592 | Wasteland Cragbone | Material | rare4 |
+| 1593 | Tempered Cragbone | Material | rare4 |
+| 1594 | Guiding Wasteland Dragonbone | Material | rare4 |
+| 1595 | Vivid Crimsonbone | Material | rare4 |
+| 1596 | Coral Crimsonbone | Material | rare4 |
+| 1597 | Vibrant Crimsonbone | Material | rare4 |
+| 1598 | Guiding Coral Dragonbone | Material | rare4 |
+| 1599 | Malformed Frenzybone | Material | rare4 |
+| 1600 | Effluvial Frenzybone | Material | rare4 |
+| 1601 | Afflicted Frenzybone | Material | rare4 |
+| 1602 | Guiding Rotted Dragonbone | Material | rare4 |
+| 1603 | Fierce Dragonvein Bone | Material | rare4 |
+| 1604 | Heavy Dragonvein Bone | Material | rare4 |
+| 1605 | Dragonvein Solidbone | Material | rare4 |
+| 1606 | Elder Dragonvein Bone | Material | rare4 |
+| 1607 | Spiritvein Slogbone | Material | rare4 |
+| 1608 | Spiritvein Solidbone | Material | rare4 |
+| 1609 | Elder Spiritvein Bone | Material | rare4 |
+| 1610 | Spiritvein Gem Shard | Material | rare4 |
+| 1611 | Spiritvein Gem | Material | rare4 |
+| 1612 | Great Spiritvein Gem | Material | rare4 |
+| 1613 | Rugged Mane | Material | rare4 |
+| 1614 | Colorful Plume | Material | rare4 |
+| 1615 | Fragrant Poison Sac | Material | rare4 |
+| 1616 | Tempered Poison Sac | Material | rare4 |
+| 1617 | Hydrated Sac | Material | rare4 |
+| 1618 | Tempered Torrent Sac | Material | rare4 |
+| 1619 | Muddy Crown | Material | rare4 |
+| 1620 | Tempered Crown | Material | rare4 |
+| 1621 | Blinding Cathode | Material | rare4 |
+| 1622 | Tempered Cathode | Material | rare4 |
+| 1623 | Ancient Great Horn | Material | rare4 |
+| 1624 | Tempered Great Horn | Material | rare4 |
+| 1625 | Flickering Flamepelt | Material | rare4 |
+| 1626 | Tempered Flamepelt | Material | rare4 |
+| 1627 | Crackling Thunderpelt | Material | rare4 |
+| 1628 | Tempered Thunderpelt | Material | rare4 |
+| 1629 | Queen's Scale | Material | rare4 |
+| 1630 | Tempered Green Scale | Material | rare4 |
+| 1631 | Pink Scale | Material | rare4 |
+| 1632 | Tempered Pink Scale | Material | rare4 |
+| 1633 | Dazzling Photophore+ | Material | rare4 |
+| 1634 | Rubbery Shell | Material | rare4 |
+| 1635 | Tempered Rubbery Shell | Material | rare4 |
+| 1636 | Obsidian Fur | Material | rare4 |
+| 1637 | Tempered Hide | Material | rare4 |
+| 1638 | Night Hood | Material | rare4 |
+| 1639 | Inkstained Oilshell+ | Material | rare4 |
+| 1640 | Tempered Oilshell+ | Material | rare4 |
+| 1641 | Sinister Silverpelt | Material | rare4 |
+| 1642 | Tempered Silverpelt | Material | rare4 |
+| 1643 | Smooth Icehide | Material | rare4 |
+| 1644 | Tempered Icehide | Material | rare4 |
+| 1645 | Fatal Rendclaw | Material | rare4 |
+| 1646 | Tempered Rendclaw | Material | rare4 |
+| 1647 | Soulrender Talon | Material | rare4 |
+| 1648 | Tempered Talon | Material | rare4 |
+| 1649 | King's Scale | Material | rare4 |
+| 1650 | Tempered Red Scale | Material | rare4 |
+| 1651 | Azure Scale | Material | rare4 |
+| 1652 | Tempered Azure Scale | Material | rare4 |
+| 1653 | Twisted Bravehorn | Material | rare4 |
+| 1654 | Twisted Temperhorn | Material | rare4 |
+| 1655 | Blackcurl Tyranthorn | Material | rare4 |
+| 1656 | Blackcurl Temperhorn | Material | rare4 |
+| 1657 | Assassin Cutwing | Material | rare4 |
+| 1658 | Tempered Cutwing | Material | rare4 |
+| 1659 | Smoldering Tailedge | Material | rare4 |
+| 1660 | Tempered Tailedge | Material | rare4 |
+| 1661 | Honed Tailblade | Material | rare4 |
+| 1662 | Tempered Tailblade | Material | rare4 |
+| 1663 | Strongman's Jaw | Material | rare4 |
+| 1664 | Tempered Jaw | Material | rare4 |
+| 1665 | Shuddering Darkjaw | Material | rare4 |
+| 1666 | Tempered Ebonjaw | Material | rare4 |
+| 1667 | Charged Deathly Shocker | Material | rare4 |
+| 1668 | Tempered Shocker | Material | rare4 |
+| 1669 | Bloodstained Ebonhide | Material | rare4 |
+| 1670 | Spattered Hide | Material | rare4 |
+| 1671 | Solemn Azure Horn | Material | rare4 |
+| 1672 | Tempered Azure Horn | Material | rare4 |
+| 1673 | Hellfire Mane | Material | rare4 |
+| 1674 | Tempered Crimson Mane | Material | rare4 |
+| 1675 | Stormcall Steelwing | Material | rare4 |
+| 1676 | Tempered Steelwing | Material | rare4 |
+| 1677 | Azure Mane | Material | rare4 |
+| 1678 | Tempered Azure Mane | Material | rare4 |
+| 1679 | Aurora Crownhorn | Material | rare4 |
+| 1680 | Tempered Crownhorn | Material | rare4 |
+| 1681 | Twilight Fang | Material | rare4 |
+| 1682 | Tempered Twilight Fang | Material | rare4 |
+| 1683 | Enchanting Finehide | Material | rare4 |
+| 1684 | Tempered Trancehide | Material | rare4 |
+| 1685 | Extinction Greathorn | Material | rare4 |
+| 1686 | Moonlight Scale | Material | rare4 |
+| 1687 | Scorching Scale | Material | rare4 |
+| 1688 | Special Scope | Material | rare4 |
+| 1689 | Sublime First Wyverian Print | Material | rare4 |
+| 1690 | Steam Ticket | Material | rare4 |
+| 1691 | Giant Dragonvein Coal | Material | rare4 |
+| 1692 | Phoenix Jewel 3 | Decorate Jewel | rare4 |
+| 1693 | Guardian Jewel 2 | Decorate Jewel | rare4 |
+| 1694 | Cooling Jewel 2 | Decorate Jewel | rare4 |
+| 1695 | Fire Res Jewel+ 4 | Decorate Jewel | rare4 |
+| 1696 | Water Res Jewel+ 4 | Decorate Jewel | rare4 |
+| 1697 | Ice Res Jewel+ 4 | Decorate Jewel | rare4 |
+| 1698 | Thunder Res Jewel+ 4 | Decorate Jewel | rare4 |
+| 1699 | Dragon Res Jewel+ 4 | Decorate Jewel | rare4 |
+| 1700 | Blaze Jewel+ 4 | Decorate Jewel | rare4 |
+| 1701 | Stream Jewel+ 4 | Decorate Jewel | rare4 |
+| 1702 | Frost Jewel+ 4 | Decorate Jewel | rare4 |
+| 1703 | Bolt Jewel+ 4 | Decorate Jewel | rare4 |
+| 1704 | Dragon Jewel+ 4 | Decorate Jewel | rare4 |
+| 1705 | Venom Jewel+ 4 | Decorate Jewel | rare4 |
+| 1706 | Paralyzer Jewel+ 4 | Decorate Jewel | rare4 |
+| 1707 | Sleep Jewel+ 4 | Decorate Jewel | rare4 |
+| 1708 | Blast Jewel+ 4 | Decorate Jewel | rare4 |
+| 1709 | Hard Fire Res Jewel 4 | Decorate Jewel | rare4 |
+| 1710 | Hard Water Res Jewel 4 | Decorate Jewel | rare4 |
+| 1711 | Hard Ice Res Jewel 4 | Decorate Jewel | rare4 |
+| 1712 | Hard Thunder Res Jewel 4 | Decorate Jewel | rare4 |
+| 1713 | Hard Dragon Res Jewel 4 | Decorate Jewel | rare4 |
+| 1714 | Antidote Jewel+ 4 | Decorate Jewel | rare4 |
+| 1715 | Antipara Jewel+ 4 | Decorate Jewel | rare4 |
+| 1716 | Pep Jewel+ 4 | Decorate Jewel | rare4 |
+| 1717 | Steadfast Jewel+ 4 | Decorate Jewel | rare4 |
+| 1718 | Antiblast Jewel+ 4 | Decorate Jewel | rare4 |
+| 1719 | Suture Jewel+ 4 | Decorate Jewel | rare4 |
+| 1720 | Def Lock Jewel+ 4 | Decorate Jewel | rare4 |
+| 1721 | Miasma Jewel+ 4 | Decorate Jewel | rare4 |
+| 1722 | Hungerless Jewel+ 4 | Decorate Jewel | rare4 |
+| 1723 | Recovery Jewel+ 4 | Decorate Jewel | rare4 |
+| 1724 | Tip Toe Jewel+ 4 | Decorate Jewel | rare4 |
+| 1725 | Intimidator Jewel+ 4 | Decorate Jewel | rare4 |
+| 1726 | Meowster Jewel+ 4 | Decorate Jewel | rare4 |
+| 1727 | Hard Tip Toe Jewel 4 | Decorate Jewel | rare4 |
+| 1728 | Hard Intimidator Jewel 4 | Decorate Jewel | rare4 |
+| 1729 | Hard Meowster Jewel 4 | Decorate Jewel | rare4 |
+| 1730 | Trueshot Jewel+ 4 | Decorate Jewel | rare4 |
+| 1731 | Heavy Artillery Jewel+ 4 | Decorate Jewel | rare4 |
+| 1732 | Botany Jewel+ 4 | Decorate Jewel | rare4 |
+| 1733 | Geology Jewel+ 4 | Decorate Jewel | rare4 |
+| 1734 | Survival Jewel+ 4 | Decorate Jewel | rare4 |
+| 1735 | Mirewalker Jewel+ 4 | Decorate Jewel | rare4 |
+| 1736 | Specimen Jewel+ 4 | Decorate Jewel | rare4 |
+| 1737 | Sonorous Jewel+ 4 | Decorate Jewel | rare4 |
+| 1738 | Hard Botany Jewel+ 4 | Decorate Jewel | rare4 |
+| 1739 | Hard Geology Jewel 4 | Decorate Jewel | rare4 |
+| 1740 | Hard Survival Jewel 4 | Decorate Jewel | rare4 |
+| 1741 | Hard Specimen Jewel 4 | Decorate Jewel | rare4 |
+| 1742 | Enduring Jewel+ 4 | Decorate Jewel | rare4 |
+| 1743 | Defense Jewel+ 4 | Decorate Jewel | rare4 |
+| 1744 | Hard Enduring Jewel 4 | Decorate Jewel | rare4 |
+| 1745 | Hard Defense Jewel 4 | Decorate Jewel | rare4 |
+| 1746 | Artillery Jewel+ 4 | Decorate Jewel | rare4 |
+| 1747 | Earplug Jewel+ 4 | Decorate Jewel | rare4 |
+| 1748 | Wind Resist Jewel+ 4 | Decorate Jewel | rare4 |
+| 1749 | Attack Jewel+ 4 | Decorate Jewel | rare4 |
+| 1750 | Expert Jewel+ 4 | Decorate Jewel | rare4 |
+| 1751 | Handicraft Jewel+ 4 | Decorate Jewel | rare4 |
+| 1752 | Throttle Jewel+ 4 | Decorate Jewel | rare4 |
+| 1753 | Challenger Jewel+ 4 | Decorate Jewel | rare4 |
+| 1754 | Potential Jewel+ 4 | Decorate Jewel | rare4 |
+| 1755 | Furor Jewel+ 4 | Decorate Jewel | rare4 |
+| 1756 | Physique Jewel+ 4 | Decorate Jewel | rare4 |
+| 1757 | Evasion Jewel+ 4 | Decorate Jewel | rare4 |
+| 1758 | Ironwall Jewel+ 4 | Decorate Jewel | rare4 |
+| 1759 | Friendship Jewel+ 4 | Decorate Jewel | rare4 |
+| 1760 | Drain/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1761 | Fortitude/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1762 | Crisis/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1763 | Ironwall/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1764 | Friendship/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1765 | Satiated/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1766 | Stonethrower/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1767 | Resistor/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1768 | Flight/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1769 | Sprinter/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1770 | Refresh/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1771 | Jumping/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1772 | Sheath/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1773 | Gobbler/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1774 | Grinder/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1775 | Bomber/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1776 | Fungiform/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1777 | Slider/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1778 | Guardian/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1779 | Drain/Evasion Jewel 4 | Decorate Jewel | rare4 |
+| 1780 | Fortitude/Evasion Jewel 4 | Decorate Jewel | rare4 |
+| 1781 | Crisis/Evasion Jewel 4 | Decorate Jewel | rare4 |
+| 1782 | Ironwall/Evasion Jewel 4 | Decorate Jewel | rare4 |
+| 1783 | Friendship/Evasion Jewel 4 | Decorate Jewel | rare4 |
+| 1784 | Satiated/Evasion Jewel 4 | Decorate Jewel | rare5 |
+| 1785 | Stonethrower/Evasion Jewel 4 | Decorate Jewel | rare5 |
+| 1786 | Resistor/Evasion Jewel 4 | Decorate Jewel | rare5 |
+| 1787 | Flight/Evasion Jewel 4 | Decorate Jewel | rare5 |
+| 1788 | Sprinter/Evasion Jewel 4 | Decorate Jewel | rare5 |
+| 1789 | Refresh/Evasion Jewel 4 | Decorate Jewel | rare5 |
+| 1790 | Jumping/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1791 | Sheath/Evasion Jewel 4 | Decorate Jewel | rare10 |
+| 1792 | Gobbler/Evasion Jewel 4 | Decorate Jewel | rare3 |
+| 1793 | Grinder/Evasion Jewel 4 | Decorate Jewel | rare3 |
+| 1794 | Bomber/Evasion Jewel 4 | Decorate Jewel | rare4 |
+| 1795 | Fungiform/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1796 | Slider/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1797 | Guardian/Evasion Jewel 4 | Decorate Jewel | rare10 |
+| 1798 | Drain/Attack Jewel 4 | Decorate Jewel | rare11 |
+| 1799 | Fortitude/Attack Jewel 4 | Decorate Jewel | rare9 |
+| 1800 | Crisis/Attack Jewel 4 | Decorate Jewel | rare9 |
+| 1801 | Ironwall/Attack Jewel 4 | Decorate Jewel | rare10 |
+| 1802 | Friendship/Attack Jewel 4 | Decorate Jewel | rare11 |
+| 1803 | Satiated/Attack Jewel 4 | Decorate Jewel | rare9 |
+| 1804 | Stonethrower/Attack Jewel 4 | Decorate Jewel | rare9 |
+| 1805 | Resistor/Attack Jewel 4 | Decorate Jewel | rare10 |
+| 1806 | Flight/Attack Jewel 4 | Decorate Jewel | rare11 |
+| 1807 | Sprinter/Attack Jewel 4 | Decorate Jewel | rare9 |
+| 1808 | Refresh/Attack Jewel 4 | Decorate Jewel | rare9 |
+| 1809 | Jumping/Attack Jewel 4 | Decorate Jewel | rare10 |
+| 1810 | Sheath/Attack Jewel 4 | Decorate Jewel | rare11 |
+| 1811 | Gobbler/Attack Jewel 4 | Decorate Jewel | rare4 |
+| 1812 | Grinder/Attack Jewel 4 | Decorate Jewel | rare4 |
+| 1813 | Bomber/Attack Jewel 4 | Decorate Jewel | rare4 |
+| 1814 | Fungiform/Attack Jewel 4 | Decorate Jewel | rare4 |
+| 1815 | Slider/Attack Jewel 4 | Decorate Jewel | rare4 |
+| 1816 | Guardian/Attack Jewel 4 | Decorate Jewel | rare4 |
+| 1817 | Drain/Expert Jewel 4 | Decorate Jewel | rare4 |
+| 1818 | Fortitude/Expert Jewel 4 | Decorate Jewel | rare4 |
+| 1819 | Crisis/Expert Jewel 4 | Decorate Jewel | rare9 |
+| 1820 | Ironwall/Expert Jewel 4 | Decorate Jewel | rare9 |
+| 1821 | Friendship/Expert Jewel 4 | Decorate Jewel | rare10 |
+| 1822 | Satiated/Expert Jewel 4 | Decorate Jewel | rare11 |
+| 1823 | Stonethrower/Expert Jewel 4 | Decorate Jewel | rare9 |
+| 1824 | Resistor/Expert Jewel 4 | Decorate Jewel | rare9 |
+| 1825 | Flight/Expert Jewel 4 | Decorate Jewel | rare10 |
+| 1826 | Sprinter/Expert Jewel 4 | Decorate Jewel | rare11 |
+| 1827 | Refresh/Expert Jewel 4 | Decorate Jewel | rare9 |
+| 1828 | Jumping/Expert Jewel 4 | Decorate Jewel | rare9 |
+| 1829 | Sheath/Expert Jewel 4 | Decorate Jewel | rare10 |
+| 1830 | Gobbler/Expert Jewel 4 | Decorate Jewel | rare11 |
+| 1831 | Grinder/Expert Jewel 4 | Decorate Jewel | rare9 |
+| 1832 | Bomber/Expert Jewel 4 | Decorate Jewel | rare9 |
+| 1833 | Fungiform/Expert Jewel 4 | Decorate Jewel | rare10 |
+| 1834 | Slider/Expert Jewel 4 | Decorate Jewel | rare11 |
+| 1835 | Guardian/Expert Jewel 4 | Decorate Jewel | rare4 |
+| 1836 | Drain/Release Jewel 4 | Decorate Jewel | rare4 |
+| 1837 | Fortitude/Release Jewel 4 | Decorate Jewel | rare4 |
+| 1838 | Crisis/Release Jewel 4 | Decorate Jewel | rare4 |
+| 1839 | Ironwall/Release Jewel 4 | Decorate Jewel | rare4 |
+| 1840 | Friendship/Release Jewel 4 | Decorate Jewel | rare4 |
+| 1841 | Satiated/Release Jewel 4 | Decorate Jewel | rare4 |
+| 1842 | Stonethrower/Release Jewel 4 | Decorate Jewel | rare4 |
+| 1843 | Resistor/Release Jewel 4 | Decorate Jewel | rare9 |
+| 1844 | Flight/Release Jewel 4 | Decorate Jewel | rare9 |
+| 1845 | Sprinter/Release Jewel 4 | Decorate Jewel | rare10 |
+| 1846 | Refresh/Release Jewel 4 | Decorate Jewel | rare11 |
+| 1847 | Jumping/Release Jewel 4 | Decorate Jewel | rare4 |
+| 1848 | Sheath/Release Jewel 4 | Decorate Jewel | rare9 |
+| 1849 | Gobbler/Release Jewel 4 | Decorate Jewel | rare10 |
+| 1850 | Grinder/Release Jewel 4 | Decorate Jewel | rare11 |
+| 1851 | Bomber/Release Jewel 4 | Decorate Jewel | rare10 |
+| 1852 | Fungiform/Release Jewel 4 | Decorate Jewel | rare11 |
+| 1853 | Slider/Release Jewel 4 | Decorate Jewel | rare11 |
+| 1854 | Guardian/Release Jewel 4 | Decorate Jewel | rare9 |
+| 1855 | Drain/Handicraft Jewel 4 | Decorate Jewel | rare4 |
+| 1856 | Fortitude/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1857 | Crisis/Handicraft Jewel 4 | Decorate Jewel | rare4 |
+| 1858 | Ironwall/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1859 | Friendship/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1860 | Satiated/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1861 | Stonethrower/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1862 | Resistor/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1863 | Flight/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1864 | Sprinter/Handicraft Jewel 4 | Decorate Jewel | rare4 |
+| 1865 | Refresh/Handicraft Jewel 4 | Decorate Jewel | rare4 |
+| 1866 | Jumping/Handicraft Jewel 4 | Decorate Jewel | rare4 |
+| 1867 | Sheath/Handicraft Jewel 4 | Decorate Jewel | rare4 |
+| 1868 | Gobbler/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1869 | Grinder/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1870 | Bomber/Handicraft Jewel 4 | Decorate Jewel | rare4 |
+| 1871 | Fungiform/Handicraft Jewel 4 | Decorate Jewel | rare4 |
+| 1872 | Slider/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1873 | Guardian/Handicraft Jewel 4 | Decorate Jewel | rare9 |
+| 1874 | Footing/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1875 | Charger/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1876 | Enhancer/Protection Jewel 4 | Decorate Jewel | rare10 |
+| 1877 | Destroyer/Protection Jewel 4 | Decorate Jewel | rare10 |
+| 1878 | KO/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1879 | Potential/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1880 | Wind Resist/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1881 | Draw/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1882 | Throttle/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1883 | Challenger/Protection Jewel 4 | Decorate Jewel | rare4 |
+| 1884 | Flawless/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1885 | Furor/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1886 | Mighty/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1887 | Brace/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1888 | Phoenix/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1889 | Earplug/Protection Jewel 4 | Decorate Jewel | rare4 |
+| 1890 | Critical/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1891 | Tenderizer/Protection Jewel 4 | Decorate Jewel | rare9 |
+| 1892 | Handicraft/Protection Jewel 4 | Decorate Jewel | rare4 |
+| 1893 | Release/Protection Jewel 4 | Decorate Jewel | rare4 |
+| 1894 | Footing/Medicine Jewel 4 | Decorate Jewel | rare4 |
+| 1895 | Charger/Medicine Jewel 4 | Decorate Jewel | rare4 |
+| 1896 | Enhancer/Medicine Jewel 4 | Decorate Jewel | rare4 |
+| 1897 | Destroyer/Medicine Jewel 4 | Decorate Jewel | rare4 |
+| 1898 | KO/Medicine Jewel 4 | Decorate Jewel | rare4 |
+| 1899 | Potential/Medicine Jewel 4 | Decorate Jewel | rare4 |
+| 1900 | Wind Resist/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1901 | Draw/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1902 | Throttle/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1903 | Challenger/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1904 | Flawless/Medicine Jewel 4 | Decorate Jewel | rare4 |
+| 1905 | Furor/Medicine Jewel 4 | Decorate Jewel | rare4 |
+| 1906 | Mighty/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1907 | Brace/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1908 | Phoenix/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1909 | Earplug/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1910 | Critical/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1911 | Tenderizer/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1912 | Handicraft/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1913 | Release/Medicine Jewel 4 | Decorate Jewel | rare10 |
+| 1914 | Footing/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1915 | Charger/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1916 | Enhancer/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1917 | Destroyer/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1918 | KO/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1919 | Potential/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1920 | Wind Resist/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1921 | Draw/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1922 | Throttle/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1923 | Challenger/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1924 | Flawless/Vitality Jewel 4 | Decorate Jewel | rare4 |
+| 1925 | Furor/Vitality Jewel 4 | Decorate Jewel | rare4 |
+| 1926 | Mighty/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1927 | Brace/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1928 | Phoenix/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1929 | Earplug/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1930 | Critical/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1931 | Tenderizer/Vitality Jewel 4 | Decorate Jewel | rare10 |
+| 1932 | Handicraft/Vitality Jewel 4 | Decorate Jewel | rare4 |
+| 1933 | Release/Vitality Jewel 4 | Decorate Jewel | rare4 |
+| 1934 | Footing/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1935 | Charger/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1936 | Enhancer/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1937 | Destroyer/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1938 | KO/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1939 | Potential/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1940 | Wind Resist/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1941 | Draw/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1942 | Throttle/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1943 | Challenger/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1944 | Flawless/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1945 | Furor/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1946 | Mighty/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1947 | Brace/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1948 | Phoenix/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1949 | Earplug/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1950 | Critical/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1951 | Tenderizer/Maintenance Jewel 4 | Decorate Jewel | rare4 |
+| 1952 | Handicraft/Maintenance Jewel 4 | Decorate Jewel | rare11 |
+| 1953 | Release/Maintenance Jewel 4 | Decorate Jewel | rare4 |
+| 1954 | Footing/Physique Jewel 4 | Decorate Jewel | rare11 |
+| 1955 | Charger/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1956 | Enhancer/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1957 | Destroyer/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1958 | KO/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1959 | Potential/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1960 | Wind Resist/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1961 | Draw/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1962 | Throttle/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1963 | Challenger/Physique Jewel 4 | Decorate Jewel | rare4 |
+| 1964 | Flawless/Physique Jewel 4 | Decorate Jewel | rare1 |
+| 1965 | Furor/Physique Jewel 4 | Decorate Jewel | rare6 |
+| 1966 | Mighty/Physique Jewel 4 | Decorate Jewel | rare11 |
+| 1967 | Brace/Physique Jewel 4 | Decorate Jewel | rare7 |
+| 1968 | Phoenix/Physique Jewel 4 | Decorate Jewel | rare11 |
+| 1969 | Earplug/Physique Jewel 4 | Decorate Jewel | rare10 |
+| 1970 | Critical/Physique Jewel 4 | Decorate Jewel | rare9 |
+| 1971 | Tenderizer/Physique Jewel 4 | Decorate Jewel | rare9 |
+| 1972 | Handicraft/Physique Jewel 4 | Decorate Jewel | rare9 |
+| 1973 | Release/Physique Jewel 4 | Decorate Jewel | rare9 |
+| 1974 | Footing/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1975 | Charger/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1976 | Enhancer/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1977 | Destroyer/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1978 | KO/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1979 | Potential/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1980 | Wind Resist/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1981 | Draw/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1982 | Throttle/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1983 | Challenger/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1984 | Flawless/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1985 | Furor/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1986 | Mighty/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1987 | Brace/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1988 | Phoenix/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1989 | Earplug/Evasion Jewel 4 | Decorate Jewel | rare11 |
+| 1990 | Critical/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1991 | Tenderizer/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1992 | Handicraft/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1993 | Release/Evasion Jewel 4 | Decorate Jewel | rare9 |
+| 1994 | Survival Jewel 1 | Decorate Jewel | rare9 |
+| 1995 | Warming Jewel 2 | Decorate Jewel | rare9 |
+| 1996 | Plum Flower Pot | Furniture | rare9 |
+| 1997 | Decorative Tree | Furniture | rare9 |
+| 1998 | Felyne Balloon | Furniture | rare9 |
+| 1999 | Grimalkyne Balloon (White) | Furniture | rare9 |
+| 2000 | Grimalkyne Balloon (Black) | Furniture | rare9 |
+| 2001 | Gajalaka Balloon | Furniture | rare9 |
+| 2002 | Joyful Lanterns | Furniture | rare9 |
+| 2003 | Sky Lantern Lights | Furniture | rare9 |
+| 2004 | Paper Lantern | Furniture | rare9 |
+| 2005 | Round Paper Lanterns | Furniture | rare9 |
+| 2006 | Joyful Platter | Furniture | rare12 |
+| 2007 | Luxury Platter | Furniture | rare9 |
+| 2008 | Joyful Snowman | Furniture | rare9 |
+| 2009 | Appreciative Snowman | Furniture | rare9 |
+| 2010 | Sky Lanterns | Furniture | rare9 |
+| 2011 | Masterpiece Sketches | Furniture | rare9 |
+| 2012 | Freezer Ticket | Material | rare9 |
+| 2013 | Pearlspring Ticket | Material | rare9 |
+| 2014 | Snowball | Material | rare11 |
+| 2015 | Snowman | Material | rare11 |
+| 2016 | Steel Melding Ticket | Material | rare11 |
+| 2017 | Silver Melding Ticket | Material | rare11 |
+| 2018 | Steel Melding Feystone | Material | rare9 |
+| 2019 | Silver Melding Feystone | Material | rare9 |
+| 2020 | Gold Melding Ticket | Material | rare11 |
+| 2021 | Astral Melding Ticket | Material | rare10 |
+| 2022 | Gold Melding Feystone | Material | rare9 |
+| 2023 | Astral Melding Feystone | Material | rare12 |
+| 2024 | Joyful Ticket | Material | rare12 |
+| 2025 | Penguin Ticket | Material | rare12 |
+| 2026 | Sealed Dragon Cloth | Material | rare12 |
+| 2027 | Buff Ticket | Material | rare12 |
+| 2028 | Pickaxe Ticket | Material | rare11 |
+| 2029 | Gratitude Ticket | Material | rare11 |
+| 2030 | Wyverian Ticket | Material | rare11 |
+| 2031 | Fest Ticket | Material | rare11 |
+| 2032 | Meaty Canteen Ticket | Material | rare10 |
+| 2033 | Unity Symbol | Material | rare11 |
+| 2034 | VIP Joyful Ticket | Material | rare10 |
+| 2035 | VIP Gratitude Ticket | Material | rare10 |
+
 _Credit to Jodo, Dallagen, Ezekial and lsp_
