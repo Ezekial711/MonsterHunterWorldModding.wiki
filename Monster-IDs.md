@@ -11,15 +11,24 @@
 | EM002_01 | Azure Rathalos  | Chunk0 |
 | EM007 | Diablos  | Chunk0 |
 | EM007_01 | Black Diablos  | Chunk0 |
-| EM011 | Kirin  | Chunk0 |
+| EM018 | Kirin  | Chunk0 |
+| EM011 | Yian Garuga  | Chunk0 |
 | EM024 | Kushala Daora  | Chunk0 |
 | EM026 | Lunastra  | Chunk5 |
 | EM027 | Teostra  | Chunk0 |
+| EM032 | Tigrex  | Chunkg0 |
+| EM032_01 | Brute Tigrex  | Chunkg0 |
 | EM036 | Lavasioth  | Chunk0 |
+| EM037 | Nargacuga  | Chunkg0 |
+| EM042 | Barioth  | Chunkg0 |
 | EM043 | Deviljho  | Chunk3 |
 | EM044 | Barroth  | Chunk0 |
 | EM045 | Uragaan  | Chunk0 |
 | EM050 | Unavailable  | Chunk0 |
+| EM057 | Zinogre  | Chunkg0 |
+| EM063 | Brachydios  | Chunkg0 |
+| EM080_00 | Glavenous  | Chunkg0 |
+| EM080_01 | Acidic Glavenous  | Chunkg0 |
 | EM100 | Anjanath  | Chunk0 |
 | EM101 | Great Jagras  | Chunk0 |
 | EM102 | Pukei-Pukei  | Chunk0 |
@@ -40,6 +49,11 @@
 | EM118 | Bazelgeuse  | Chunk0 |
 | EM120 | Tzitzi-Ya-Ku  | Chunk0 |
 | EM121 | Behemoth  | Chunk6 |
+| EM122 | Beotodus?  | Chunkg0 |
+| EM123 | Banbaro?  | Chunkg0 |
+| EM124 | Velkhana?  | Chunkg0 |
+| EM125 | Namielle?  | Chunkg0 |
+| EM126 | Shara Ishvalda?  | Chunkg0 |
 | EM127 | Leshen  | Chunk10 |
 | EMS001 | Aptonoth  | Chunk0 |
 | EMS002 | Apceros  | Chunk0 |
