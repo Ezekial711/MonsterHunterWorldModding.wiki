@@ -2038,4 +2038,4 @@
 | 2033 | Unity Symbol | | rare11 |
 | 2034 | VIP Joyful Ticket | | rare10 |
 | 2035 | VIP Gratitude Ticket | | rare10 |
-_Credit to Jodo, Dallagen and lsp_
+_Credit to Jodo, Dallagen, Ezekial and lsp_
