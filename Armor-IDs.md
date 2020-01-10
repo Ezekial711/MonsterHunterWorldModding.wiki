@@ -4,9 +4,8 @@
 
 **pl = player armor folder**
 
-| Armor ID | Armor Name | ModelAddress(Male) | Chunk Number |
+| Armor ID | Armor Name | Model Path | Chunk Number |
 | ------------- | ------------------- | ----------------- | ----------------- |
- | Armor Id | Name | ModelAddre ß(Male) | Chunk Number
 | 1 | Hunter's  | pl002_0000 | Chunk G0 | 
 | 2 | Leather  | pl001_0000 | Chunk G0 | 
 | 3 | Anja | pl020_0000 | Chunk G0 | 
