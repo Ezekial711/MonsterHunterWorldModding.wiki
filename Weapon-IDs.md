@@ -732,8 +732,12 @@ bs_one006 | Baan Claw | Bone III |   | Chunkg0 |
 bs_one007 | Gold Scimitar | Kulve Taroth R6 |  | Chunkg0 | 
 bs_one008 | Taroth Slicer | Kulve Taroth R7+ | | Chunkg0 |
 bs_one009 | Empress Edge | Lunastra |   | Chunkg0 |
+bs_one010 |  | MR Iron |   | Chunkg0 |
+bs_one011 |  | MR Bone |   | Chunkg0 |
+bs_one012 |  | Velkhana |   | Chunkg0 |
 bs_one013 | Kjarr all elements besides below | Kulve |  | Chunkg0 |
 bs_one014 | Kjarr Water + Dragon + Blast | Kulve |  | Chunkg0 |
+
 **Final Tier Models**  
 
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
@@ -747,7 +751,23 @@ one006 | Flammensucher + Gnashing Flammensucher | Anjanath | | Chunkg0 |
 one007 | Heavy Bang + Heavy Bang+ + Master Bang | Workshop Weapon |  | Chunkg0 | 
 one008 | Queen Rose + Royal Rose | Pink Rathian |   | Chunkg0 |
 one009 | Fatal Jho + Fatal Bite | Deviljho |   | Chunkg0 |
+one010 |  | Tigrex |   | Chunkg0 |
+one011 |  | Fulgur Anjanath |   | Chunkg0 |
+one012 |  | Shreiking Legiana |   | Chunkg0 |
+one013 |  | Ruiner Nergigante |   | Chunkg0 |
+one014 |  | Nargacuga |   | Chunkg0 |
+one015 |  | Brachydios |   | Chunkg0 |
+one016 |  | Shara Ishivalda |   | Chunkg0 |
+one017 |  | Savage Deviljho |   | Chunkg0 |
+one018 |  | Barioth |   | Chunkg0 |
+one019 |  | Zinogre |   | Chunkg0 |
+one021 |  | Gold Rathian |   | Chunkg0 |
+one022 |  | Silver\Gold Rath |   | Chunkg0 |
+one028 | Legendary Bang | MR Workshop |   | Chunkg0 |
+one029 |  | Azure Rathalos |   | Chunkg0 |
 one030 | Witcher SnS | Witcher Collab |   | Chunkg00 |
+one031 |  | Guild Palace |   | Chunkg0 |
+one032 |  | Brute Tigrex |   | Chunkg0 |
 one999 | looks like test wep. Rectangles no texture | Test? |   | Chunkg00 |
 
 **Parts**  
@@ -766,6 +786,11 @@ op_one009 | Flame Knife I/II | Rathalos |   Chunkg0 |
 op_one010 | Fulminator + Thunderbolt Sword I/II | Kirin |   Chunkg0 |
 op_one011 | Xeno Mabura | Xeno'jiiva |   Chunkg0 |
 op_one013 | Girros Knife I/II + Malady's Tabar I/II/III | Great Girros |   Chunkg0 |
+op_one014 |  | Coral Pukei-Pukei |   Chunkg0 |
+op_one015 |  | Nightshade Paolomu |   Chunkg0 |
+op_one018 |  | Glavenus |   Chunkg0 |
+op_one019 |  | Acidic Glavenus |   Chunkg0 |
+op_one021 |  | Namielle |   Chunkg0 |
 
 ### Switch Axe
 ![](https://cdn.discordapp.com/attachments/500939877551177730/507384901453086720/unknown.png)
