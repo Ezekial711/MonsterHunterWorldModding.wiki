@@ -1,2042 +1,2781 @@
 # Item IDs
 
-| Item ID | Name                           | Type           | Rarity |
-| ------- | ------------------------------ | -------------- | ------ |
-| 0 | -------- | Material    | rare1 |
-| 1 | Potion | Normal Item | rare1 |
-| 2 | Mega Potion | Normal Item | rare2 |
-| 3 | Max Potion | Normal Item | rare3 |
-| 4 | Ancient Potion | Normal Item | rare5 |
-| 5 | Antidote | Normal Item | rare1 |
-| 6 | Herbal Medicine | Normal Item | rare2 |
-| 7 | Nulberry | Normal Item | rare2 |
-| 8 | Energy Drink | Normal Item | rare2 |
-| 9 | Ration | Normal Item | rare1 |
-| 10 | Rare Steak | Normal Item | rare1 |
-| 11 | Well-done Steak | Normal Item | rare2 |
-| 12 | Burnt Meat | Normal Item | rare1 |
-| 13 | Cool Drink | Normal Item | rare1 |
-| 14 | Nutrients | Normal Item | rare2 |
-| 15 | Mega Nutrients | Normal Item | rare3 |
-| 16 | Immunizer | Normal Item | rare3 |
-| 17 | Astera Jerky | Normal Item | rare2 |
-| 18 | Dash Juice | Normal Item | rare2 |
-| 19 | Mega Dash Juice | Normal Item | rare3 |
-| 20 | Might Seed | Normal Item | rare2 |
-| 21 | Demondrug | Normal Item | rare4 |
-| 22 | Mega Demondrug | Normal Item | rare5 |
-| 23 | Might Pill | Normal Item | rare4 |
-| 24 | Adamant Seed | Normal Item | rare2 |
-| 25 | Armorskin | Normal Item | rare4 |
-| 26 | Mega Armorskin | Normal Item | rare5 |
-| 27 | Adamant Pill | Normal Item | rare4 |
-| 28 | Lifepowder | Normal Item | rare4 |
-| 29 | Herbal Powder | Normal Item | rare4 |
-| 30 | Demon Powder | Normal Item | rare4 |
-| 31 | Hardshell Powder | Normal Item | rare4 |
-| 32 | Honey | Normal Item | rare2 |
-| 33 | Herb | Normal Item | rare1 |
-| 34 | Antidote Herb | Normal Item | rare1 |
-| 35 | Fire Herb | Normal Item | rare2 |
-| 36 | Flowfern | Normal Item | rare1 |
-| 37 | Snow Herb | Normal Item | rare2 |
-| 38 | Sleep Herb | Normal Item | rare1 |
-| 39 | Ivy | Normal Item | rare1 |
-| 40 | Smokenut | Normal Item | rare1 |
-| 41 | Dragonfell Berry | Normal Item | rare4 |
-| 42 | Blue Mushroom | Normal Item | rare2 |
-| 43 | Mandragora | Normal Item | rare3 |
-| 44 | Nitroshroom | Normal Item | rare2 |
-| 45 | Devil's Blight | Normal Item | rare2 |
-| 46 | Parashroom | Normal Item | rare3 |
-| 47 | Toadstool | Normal Item | rare2 |
-| 48 | Exciteshroom | Normal Item | rare3 |
-| 49 | Bitterbug | Normal Item | rare1 |
-| 50 | Flashbug | Normal Item | rare2 |
-| 51 | Godbug | Normal Item | rare4 |
-| 52 | Thunderbug | Normal Item | rare4 |
-| 53 | Baitbug | Normal Item | rare3 |
-| 54 | Kelbi Horn | Normal Item | rare4 |
-| 55 | Dash Extract | Normal Item | rare4 |
-| 56 | Nourishing Extract | Normal Item | rare4 |
-| 57 | Screamer Sac | Normal Item | rare2 |
-| 58 | Catalyst | Normal Item | rare2 |
-| 59 | Tranq Bomb | Normal Item | rare3 |
-| 60 | Flash Pod | Normal Item | rare2 |
-| 61 | Screamer Pod | Normal Item | rare2 |
-| 62 | Smoke Bomb | Normal Item | rare2 |
-| 63 | Poison Smoke Bomb | Normal Item | rare2 |
-| 64 | Farcaster | Normal Item | rare3 |
-| 65 | Raw Meat | Normal Item | rare1 |
-| 66 | Poisoned Meat | Normal Item | rare2 |
-| 67 | Tinged Meat | Normal Item | rare2 |
-| 68 | Drugged Meat | Normal Item | rare2 |
-| 69 | Gunpowder | Normal Item | rare2 |
-| 70 | Small Barrel | Normal Item | rare1 |
-| 71 | Barrel Bomb | Normal Item | rare2 |
-| 72 | Bounce Bomb | Normal Item | rare2 |
-| 73 | Mega Bounce Bomb | Normal Item | rare4 |
-| 74 | Large Barrel | Normal Item | rare2 |
-| 75 | Large Barrel Bomb | Normal Item | rare3 |
-| 76 | Mega Barrel Bomb | Normal Item | rare4 |
-| 77 | Spider Web | Normal Item | rare1 |
-| 78 | Net | Normal Item | rare2 |
-| 79 | Trap Tool | Normal Item | rare3 |
-| 80 | Pitfall Trap | Normal Item | rare3 |
-| 81 | Shock Trap | Normal Item | rare3 |
-| 82 | Rolled-up Dung | Normal Item | rare1 |
-| 83 | Dung | Normal Item | rare1 |
-| 84 | Dung Pod | Normal Item | rare2 |
-| 85 | Arowana Bait | Normal Item | rare2 |
-| 86 | Gunpowderfish Bait | Normal Item | rare2 |
-| 87 | Goldenfish Bait | Normal Item | rare2 |
-| 88 | Boomerang | Normal Item | rare4 |
-| 89 | Binoculars | Normal Item | rare1 |
-| 90 | Powercharm | Normal Item | rare5 |
-| 91 | Powertalon | Normal Item | rare5 |
-| 92 | Armorcharm | Normal Item | rare5 |
-| 93 | Armortalon | Normal Item | rare5 |
-| 94 | Needleberry | Normal Item | rare1 |
-| 95 | Blastnut | Normal Item | rare1 |
-| 96 | Dragonstrike Nut | Normal Item | rare2 |
-| 97 | Slashberry | Normal Item | rare1 |
-| 98 | Latchberry | Normal Item | rare1 |
-| 99 | Bomberry | Normal Item | rare2 |
-| 100 | Flamenut | Normal Item | rare2 |
-| 101 | Blazenut | Normal Item | rare2 |
-| 102 | Gunpowder Level 2 | Normal Item | rare2 |
-| 103 | Gunpowder Level 3 | Normal Item | rare2 |
-| 104 | Whetfish Fin | Normal Item | rare2 |
-| 105 | Whetfish Fin+ | Normal Item | rare4 |
-| 106 | Sushifish Scale | Normal Item | rare2 |
-| 107 | Great Sushifish Scale | Normal Item | rare4 |
-| 108 | Gunpowderfish Scale | Normal Item | rare3 |
-| 109 | Great Gunpowderfish Scale | Normal Item | rare4 |
-| 110 | Burst Arowana Scale | Normal Item | rare2 |
-| 111 | Great Burst Arowana Scale | Normal Item | rare4 |
-| 112 | Bomb Arowana Scale | Normal Item | rare2 |
-| 113 | Great Bomb Arowana Scale | Normal Item | rare4 |
-| 114 | Whetstone | Normal Item | rare4 |
-| 115 | Capture Net | Normal Item | rare4 |
-| 116 | Fishing Rod | Normal Item | rare4 |
-| 117 | BBQ Spit | Normal Item | rare4 |
-| 118 | Ghillie Mantle | Normal Item | rare4 |
-| 119 | Temporal Mantle | Normal Item | rare4 |
-| 120 | Health Booster | Normal Item | rare4 |
-| 121 | Rocksteady Mantle | Normal Item | rare4 |
-| 122 | Challenger Mantle | Normal Item | rare4 |
-| 123 | Vitality Mantle | Normal Item | rare4 |
-| 124 | Fireproof Mantle | Normal Item | rare4 |
-| 125 | Waterproof Mantle | Normal Item | rare4 |
-| 126 | Iceproof Mantle | Normal Item | rare4 |
-| 127 | Thunderproof Mantle | Normal Item | rare4 |
-| 128 | Dragonproof Mantle | Normal Item | rare4 |
-| 129 | Cleanser Booster | Normal Item | rare4 |
-| 130 | Glider Mantle | Normal Item | rare4 |
-| 131 | Evasion Mantle | Normal Item | rare4 |
-| 132 | Impact Mantle | Normal Item | rare4 |
-| 133 | Apothecary Mantle | Normal Item | rare4 |
-| 134 | Immunity Mantle | Normal Item | rare4 |
-| 135 | Affinity Booster | Normal Item | rare4 |
-| 136 | Bandit Mantle | Normal Item | rare4 |
-| 137 | Normal Ammo 1 | Bowgun Ammo | rare4 |
-| 138 | Normal Ammo 2 | Bowgun Ammo | rare2 |
-| 139 | Normal Ammo 3 | Bowgun Ammo | rare3 |
-| 140 | Pierce Ammo 1 | Bowgun Ammo | rare1 |
-| 141 | Pierce Ammo 2 | Bowgun Ammo | rare2 |
-| 142 | Pierce Ammo 3 | Bowgun Ammo | rare3 |
-| 143 | Spread Ammo 1 | Bowgun Ammo | rare1 |
-| 144 | Spread Ammo 2 | Bowgun Ammo | rare2 |
-| 145 | Spread Ammo 3 | Bowgun Ammo | rare3 |
-| 146 | Sticky Ammo 1 | Bowgun Ammo | rare1 |
-| 147 | Sticky Ammo 2 | Bowgun Ammo | rare2 |
-| 148 | Sticky Ammo 3 | Bowgun Ammo | rare3 |
-| 149 | Cluster Bomb 1 | Bowgun Ammo | rare2 |
-| 150 | Cluster Bomb 2 | Bowgun Ammo | rare3 |
-| 151 | Cluster Bomb 3 | Bowgun Ammo | rare4 |
-| 152 | Flaming Ammo | Bowgun Ammo | rare2 |
-| 153 | Water Ammo | Bowgun Ammo | rare2 |
-| 154 | Thunder Ammo | Bowgun Ammo | rare2 |
-| 155 | Freeze Ammo | Bowgun Ammo | rare2 |
-| 156 | Dragon Ammo | Bowgun Ammo | rare3 |
-| 157 | Poison Ammo 1 | Bowgun Ammo | rare2 |
-| 158 | Poison Ammo 2 | Bowgun Ammo | rare3 |
-| 159 | Paralysis Ammo 1 | Bowgun Ammo | rare2 |
-| 160 | Paralysis Ammo 2 | Bowgun Ammo | rare3 |
-| 161 | Sleep Ammo 1 | Bowgun Ammo | rare2 |
-| 162 | Sleep Ammo 2 | Bowgun Ammo | rare3 |
-| 163 | Exhaust Ammo 1 | Bowgun Ammo | rare2 |
-| 164 | Exhaust Ammo 2 | Bowgun Ammo | rare3 |
-| 165 | Recover Ammo 1 | Bowgun Ammo | rare2 |
-| 166 | Recover Ammo 2 | Bowgun Ammo | rare3 |
-| 167 | Wyvern Ammo | Bowgun Ammo | rare3 |
-| 168 | Slicing Ammo | Bowgun Ammo | rare2 |
-| 169 | Tranq Ammo | Bowgun Ammo | rare3 |
-| 170 | Demon Ammo | Bowgun Ammo | rare4 |
-| 171 | Armor Ammo | Bowgun Ammo | rare4 |
-| 172 | (None) | Bowgun Ammo | rare1 |
-| 173 | Close-range Coating | Bowgun Ammo | rare4 |
-| 174 | Empty Phial | Normal Item | rare1 |
-| 175 | Power Coating | Bowgun Ammo | rare2 |
-| 176 | Poison Coating | Bowgun Ammo | rare3 |
-| 177 | Paralysis Coating | Bowgun Ammo | rare3 |
-| 178 | Sleep Coating | Bowgun Ammo | rare3 |
-| 179 | Exhaust Coating | Bowgun Ammo | rare3 |
-| 180 | Blast Coating | Bowgun Ammo | rare3 |
-| 181 | First-aid Med | Normal Item | rare1 |
-| 182 | First-aid Med+ | Normal Item | rare2 |
-| 183 | EZ Ration | Normal Item | rare1 |
-| 184 | EZ Lifepowder | Normal Item | rare2 |
-| 185 | EZ Max Potion | Normal Item | rare2 |
-| 186 | EZ Large Barrel Bomb | Normal Item | rare3 |
-| 187 | EZ Shock Trap | Normal Item | rare3 |
-| 188 | EZ Pitfall Trap | Normal Item | rare3 |
-| 189 | EZ Herbal Powder | Normal Item | rare4 |
-| 190 | EZ Demon Powder | Normal Item | rare4 |
-| 191 | EZ Hardshell Powder | Normal Item | rare4 |
-| 192 | EZ Dung Pod | Normal Item | rare2 |
-| 193 | EZ Flash Pod | Normal Item | rare2 |
-| 194 | EZ Screamer Pod | Normal Item | rare2 |
-| 195 | Throwing Knife | Normal Item | rare1 |
-| 196 | Poison Knife | Normal Item | rare2 |
-| 197 | Sleep Knife | Normal Item | rare2 |
-| 198 | Paralysis Knife | Normal Item | rare2 |
-| 199 | Tranq Knife | Normal Item | rare3 |
-| 200 | EZ Farcaster | Normal Item | rare3 |
-| 201 | EZ Tranq Bomb | Normal Item | rare3 |
-| 202 | Ballista Ammo | Bowgun Ammo | rare4 |
-| 203 | One-shot Binder | Bowgun Ammo | rare4 |
-| 204 | Cannon Ammo | Normal Item | rare4 |
-| 205 | Iron Ore | Material    | rare4 |
-| 206 | Machalite Ore | Material    | rare4 |
-| 207 | Dragonite Ore | Material    | rare4 |
-| 208 | Carbalite Ore | Material    | rare6 |
-| 209 | Fucium Ore | Material    | rare6 |
-| 210 | Earth Crystal | Material    | rare4 |
-| 211 | Coral Crystal | Material    | rare4 |
-| 212 | Dragonvein Crystal | Material    | rare6 |
-| 213 | Lightcrystal | Material    | rare5 |
-| 214 | Novacrystal | Material    | rare7 |
-| 215 | Firecell Stone | Material    | rare7 |
-| 216 | Aquacore Ore | Material    | rare4 |
-| 217 | Spiritcore Ore | Material    | rare6 |
-| 218 | Dreamcore Ore | Material    | rare7 |
-| 219 | Dragoncore Ore | Material    | rare8 |
-| 220 | Armor Sphere | Material    | rare4 |
-| 221 | Armor Sphere+ | Material    | rare5 |
-| 222 | Advanced Armor Sphere | Material    | rare6 |
-| 223 | Hard Armor Sphere | Material    | rare7 |
-| 224 | Heavy Armor Sphere | Material    | rare8 |
-| 225 | Sturdy Bone | Material    | rare4 |
-| 226 | Quality Bone | Material    | rare6 |
-| 227 | Ancient Bone | Material    | rare4 |
-| 228 | Boulder Bone | Material    | rare4 |
-| 229 | Coral Bone | Material    | rare4 |
-| 230 | Warped Bone | Material    | rare4 |
-| 231 | Brutal Bone | Material    | rare6 |
-| 232 | Dragonbone Relic | Material    | rare7 |
-| 233 | Unknown Skull | Material    | rare7 |
-| 234 | Great Hornfly | Material    | rare5 |
-| 235 | Sinister Cloth | Material    | rare5 |
-| 236 | Monster Bone S | Material    | rare4 |
-| 237 | Monster Bone M | Material    | rare4 |
-| 238 | Monster Bone L | Material    | rare4 |
-| 239 | Monster Bone+ | Material    | rare4 |
-| 240 | Monster Keenbone | Material    | rare6 |
-| 241 | Monster Hardbone | Material    | rare6 |
-| 242 | Elder Dragon Bone | Material    | rare7 |
-| 243 | Sharp Claw | Material    | rare4 |
-| 244 | Piercing Claw | Material    | rare6 |
-| 245 | Monster Fluid | Material    | rare4 |
-| 246 | Monster Broth | Material    | rare6 |
-| 247 | Poison Sac | Material    | rare4 |
-| 248 | Toxin Sac | Material    | rare6 |
-| 249 | Paralysis Sac | Material    | rare4 |
-| 250 | Omniplegia Sac | Material    | rare6 |
-| 251 | Sleep Sac | Material    | rare4 |
-| 252 | Coma Sac | Material    | rare6 |
-| 253 | Flame Sac | Material    | rare4 |
-| 254 | Inferno Sac | Material    | rare6 |
-| 255 | Aqua Sac | Material    | rare4 |
-| 256 | Torrent Sac | Material    | rare6 |
-| 257 | Frost Sac | Material    | rare4 |
-| 258 | Freezer Sac | Material    | rare6 |
-| 259 | Electro Sac | Material    | rare4 |
-| 260 | Thunder Sac | Material    | rare6 |
-| 261 | Bird Wyvern Gem | Material    | rare7 |
-| 262 | Wyvern Gem | Material    | rare7 |
-| 263 | Elder Dragon Blood | Material    | rare7 |
-| 264 | Mosswine Hide | Material    | rare4 |
-| 265 | Warm Pelt | Material    | rare4 |
-| 266 | High-quality Pelt | Material    | rare6 |
-| 267 | Vespoid Shell | Material    | rare4 |
-| 268 | Vespoid Carapace | Material    | rare6 |
-| 269 | Vespoid Wing | Material    | rare4 |
-| 270 | Vespoid Innerwing | Material    | rare6 |
-| 271 | Hornetaur Shell | Material    | rare4 |
-| 272 | Hornetaur Wing | Material    | rare4 |
-| 273 | Hornetaur Head | Material    | rare4 |
-| 274 | Hornetaur Carapace | Material    | rare6 |
-| 275 | Hornetaur Innerwing | Material    | rare6 |
-| 276 | Gajau Skin | Material    | rare4 |
-| 277 | Gajau Whisker | Material    | rare4 |
-| 278 | Gajau Scale | Material    | rare6 |
-| 279 | Grand Gajau Whisker | Material    | rare6 |
-| 280 | Wingdrake Hide | Material    | rare4 |
-| 281 | Wingdrake Hide+ | Material    | rare6 |
-| 282 | Barnos Hide+ | Material    | rare6 |
-| 283 | Barnos Talon | Material    | rare6 |
-| 284 | Kestodon Shell | Material    | rare4 |
-| 285 | Kestodon Scalp | Material    | rare4 |
-| 286 | Kestodon Carapace | Material    | rare6 |
-| 287 | Gastodon Carapace | Material    | rare6 |
-| 288 | Gastodon Horn | Material    | rare6 |
-| 289 | Jagras Scale | Material    | rare4 |
-| 290 | Jagras Hide | Material    | rare4 |
-| 291 | Jagras Scale+ | Material    | rare6 |
-| 292 | Jagras Hide+ | Material    | rare6 |
-| 293 | Shamos Scale | Material    | rare4 |
-| 294 | Shamos Hide | Material    | rare4 |
-| 295 | Shamos Scale+ | Material    | rare6 |
-| 296 | Shamos Hide+ | Material    | rare6 |
-| 297 | Girros Scale | Material    | rare4 |
-| 298 | Girros Hide | Material    | rare4 |
-| 299 | Girros Fang | Material    | rare4 |
-| 300 | Girros Scale+ | Material    | rare6 |
-| 301 | Girros Hide+ | Material    | rare6 |
-| 302 | Great Jagras Scale | Material    | rare4 |
-| 303 | Great Jagras Hide | Material    | rare4 |
-| 304 | Great Jagras Mane | Material    | rare4 |
-| 305 | Great Jagras Claw | Material    | rare4 |
-| 306 | Great Jagras Scale+ | Material    | rare6 |
-| 307 | Great Jagras Hide+ | Material    | rare6 |
-| 308 | Great Jagras Claw+ | Material    | rare6 |
-| 309 | Kulu-Ya-Ku Scale | Material    | rare4 |
-| 310 | Kulu-Ya-Ku Hide | Material    | rare4 |
-| 311 | Kulu-Ya-Ku Plume | Material    | rare4 |
-| 312 | Kulu-Ya-Ku Beak | Material    | rare4 |
-| 313 | Kulu-Ya-Ku Scale+ | Material    | rare6 |
-| 314 | Kulu-Ya-Ku Hide+ | Material    | rare6 |
-| 315 | Kulu-Ya-Ku Plume+ | Material    | rare6 |
-| 316 | Kulu-Ya-Ku Beak+ | Material    | rare6 |
-| 317 | Pukei-Pukei Scale | Material    | rare4 |
-| 318 | Pukei-Pukei Shell | Material    | rare4 |
-| 319 | Pukei-Pukei Quill | Material    | rare4 |
-| 320 | Pukei-Pukei Sac | Material    | rare4 |
-| 321 | Pukei-Pukei Tail | Material    | rare4 |
-| 322 | Pukei-Pukei Scale+ | Material    | rare6 |
-| 323 | Pukei-Pukei Carapace | Material    | rare6 |
-| 324 | Pukei-Pukei Wing | Material    | rare6 |
-| 325 | Pukei-Pukei Sac+ | Material    | rare6 |
-| 326 | Barroth Shell | Material    | rare4 |
-| 327 | Barroth Ridge | Material    | rare4 |
-| 328 | Barroth Claw | Material    | rare4 |
-| 329 | Barroth Scalp | Material    | rare4 |
-| 330 | Barroth Tail | Material    | rare4 |
-| 331 | Fertile Mud | Material    | rare4 |
-| 332 | Barroth Carapace | Material    | rare6 |
-| 333 | Barroth Ridge+ | Material    | rare6 |
-| 334 | Barroth Claw+ | Material    | rare6 |
-| 335 | Jyuratodus Scale | Material    | rare4 |
-| 336 | Jyuratodus Shell | Material    | rare4 |
-| 337 | Jyuratodus Fang | Material    | rare4 |
-| 338 | Jyuratodus Fin | Material    | rare4 |
-| 339 | Jyuratodus Scale+ | Material    | rare6 |
-| 340 | Jyuratodus Carapace | Material    | rare6 |
-| 341 | Jyuratodus Fang+ | Material    | rare6 |
-| 342 | Jyuratodus Fin+ | Material    | rare6 |
-| 343 | Tobi-Kadachi Scale | Material    | rare4 |
-| 344 | Tobi-Kadachi Pelt | Material    | rare4 |
-| 345 | Tobi-Kadachi Membrane | Material    | rare4 |
-| 346 | Tobi-Kadachi Claw | Material    | rare4 |
-| 347 | Tobi-Kadachi Electrode | Material    | rare4 |
-| 348 | Tobi-Kadachi Scale+ | Material    | rare6 |
-| 349 | Tobi-Kadachi Pelt+ | Material    | rare6 |
-| 350 | Tobi-Kadachi Claw+ | Material    | rare6 |
-| 351 | Tobi-Kadachi Electrode+ | Material    | rare6 |
-| 352 | Anjanath Scale | Material    | rare4 |
-| 353 | Anjanath Pelt | Material    | rare4 |
-| 354 | Anjanath Fang | Material    | rare4 |
-| 355 | Anjanath Nosebone | Material    | rare4 |
-| 356 | Anjanath Tail | Material    | rare4 |
-| 357 | Anjanath Plate | Material    | rare5 |
-| 358 | Anjanath Scale+ | Material    | rare6 |
-| 359 | Anjanath Pelt+ | Material    | rare6 |
-| 360 | Anjanath Fang+ | Material    | rare6 |
-| 361 | Anjanath Nosebone+ | Material    | rare6 |
-| 362 | Anjanath Gem | Material    | rare7 |
-| 363 | Rathian Scale | Material    | rare4 |
-| 364 | Rathian Shell | Material    | rare4 |
-| 365 | Rathian Webbing | Material    | rare4 |
-| 366 | Rathian Spike | Material    | rare4 |
-| 367 | Rathian Plate | Material    | rare5 |
-| 368 | Rathian Scale+ | Material    | rare6 |
-| 369 | Rathian Carapace | Material    | rare6 |
-| 370 | Rathian Spike+ | Material    | rare6 |
-| 371 | Rathian Ruby | Material    | rare7 |
-| 372 | Pink Rathian Scale+ | Material    | rare6 |
-| 373 | Pink Rathian Carapace | Material    | rare6 |
-| 374 | Tzitzi-Ya-Ku Scale | Material    | rare4 |
-| 375 | Tzitzi-Ya-Ku Hide | Material    | rare4 |
-| 376 | Tzitzi-Ya-Ku Claw | Material    | rare4 |
-| 377 | Tzitzi-Ya-Ku Photophore | Material    | rare4 |
-| 378 | Tzitzi-Ya-Ku Scale+ | Material    | rare6 |
-| 379 | Tzitzi-Ya-Ku Hide+ | Material    | rare6 |
-| 380 | Tzitzi-Ya-Ku Claw+ | Material    | rare6 |
-| 381 | Tzitzi-Ya-Ku Photophore+ | Material    | rare6 |
-| 382 | Paolumu Pelt | Material    | rare4 |
-| 383 | Paolumu Scale | Material    | rare4 |
-| 384 | Paolumu Shell | Material    | rare4 |
-| 385 | Paolumu Webbing | Material    | rare4 |
-| 386 | Paolumu Pelt+ | Material    | rare6 |
-| 387 | Paolumu Scale+ | Material    | rare6 |
-| 388 | Paolumu Carapace+ | Material    | rare6 |
-| 389 | Paolumu Wing | Material    | rare6 |
-| 390 | Great Girros Scale | Material    | rare4 |
-| 391 | Great Girros Hide | Material    | rare4 |
-| 392 | Great Girros Hood | Material    | rare4 |
-| 393 | Great Girros Fang | Material    | rare4 |
-| 394 | Great Girros Tail | Material    | rare4 |
-| 395 | Great Girros Scale+ | Material    | rare6 |
-| 396 | Great Girros Hide+ | Material    | rare6 |
-| 397 | Great Girros Hood+ | Material    | rare6 |
-| 398 | Great Girros Fang+ | Material    | rare6 |
-| 399 | Radobaan Scale | Material    | rare4 |
-| 400 | Radobaan Shell | Material    | rare4 |
-| 401 | Radobaan Oilshell | Material    | rare4 |
-| 402 | Wyvern Bonemass | Material    | rare4 |
-| 403 | Radobaan Marrow | Material    | rare4 |
-| 404 | Radobaan Scale+ | Material    | rare4 |
-| 405 | Radobaan Carapace | Material    | rare6 |
-| 406 | Radobaan Medulla | Material    | rare6 |
-| 407 | Legiana Scale | Material    | rare6 |
-| 408 | Legiana Hide | Material    | rare4 |
-| 409 | Legiana Claw | Material    | rare4 |
-| 410 | Legiana Webbing | Material    | rare4 |
-| 411 | Legiana Tail Webbing | Material    | rare4 |
-| 412 | Legiana Plate | Material    | rare4 |
-| 413 | Legiana Scale+ | Material    | rare5 |
-| 414 | Legiana Hide+ | Material    | rare6 |
-| 415 | Legiana Claw+ | Material    | rare6 |
-| 416 | Legiana Wing | Material    | rare6 |
-| 417 | Legiana Gem | Material    | rare6 |
-| 418 | Odogaron Scale | Material    | rare7 |
-| 419 | Odogaron Sinew | Material    | rare4 |
-| 420 | Odogaron Claw | Material    | rare4 |
-| 421 | Odogaron Fang | Material    | rare4 |
-| 422 | Odogaron Tail | Material    | rare4 |
-| 423 | Odogaron Plate | Material    | rare4 |
-| 424 | Odogaron Scale+ | Material    | rare5 |
-| 425 | Odogaron Sinew+ | Material    | rare6 |
-| 426 | Odogaron Claw+ | Material    | rare6 |
-| 427 | Odogaron Fang+ | Material    | rare6 |
-| 428 | Odogaron Gem | Material    | rare6 |
-| 429 | Rathalos Scale | Material    | rare7 |
-| 430 | Rathalos Shell | Material    | rare4 |
-| 431 | Rathalos Webbing | Material    | rare4 |
-| 432 | Rathalos Tail | Material    | rare4 |
-| 433 | Rath Wingtalon | Material    | rare4 |
-| 434 | Rathalos Marrow | Material    | rare4 |
-| 435 | Rathalos Plate | Material    | rare4 |
-| 436 | Rathalos Scale+ | Material    | rare5 |
-| 437 | Rathalos Carapace | Material    | rare6 |
-| 438 | Rathalos Wing | Material    | rare6 |
-| 439 | Rathalos Medulla | Material    | rare6 |
-| 440 | Rathalos Ruby | Material    | rare6 |
-| 441 | Azure Rathalos Scale+ | Material    | rare7 |
-| 442 | Azure Rathalos Carapace | Material    | rare6 |
-| 443 | Azure Rathalos Tail | Material    | rare6 |
-| 444 | Azure Rathalos Wing | Material    | rare6 |
-| 445 | Diablos Shell | Material    | rare6 |
-| 446 | Diablos Ridge | Material    | rare4 |
-| 447 | Diablos Tailcase | Material    | rare4 |
-| 448 | Diablos Fang | Material    | rare4 |
-| 449 | Twisted Horn | Material    | rare4 |
-| 450 | Diablos Marrow | Material    | rare4 |
-| 451 | Diablos Carapace | Material    | rare4 |
-| 452 | Diablos Ridge+ | Material    | rare6 |
-| 453 | Majestic Horn | Material    | rare6 |
-| 454 | Blos Medulla | Material    | rare6 |
-| 455 | Black Diablos Carapace | Material    | rare6 |
-| 456 | Black Diablos Ridge+ | Material    | rare6 |
-| 457 | Black Spiral Horn+ | Material    | rare6 |
-| 458 | Kirin Hide | Material    | rare6 |
-| 459 | Kirin Tail | Material    | rare4 |
-| 460 | Kirin Mane | Material    | rare4 |
-| 461 | Kirin Thunderhorn | Material    | rare4 |
-| 462 | Kirin Hide+ | Material    | rare4 |
-| 463 | Kirin Thundertail | Material    | rare7 |
-| 464 | Kirin Azure Horn | Material    | rare7 |
-| 465 | Zorah Magdaros Heat Scale | Material    | rare7 |
-| 466 | Zorah Magdaros Carapace | Material    | rare6 |
-| 467 | Zorah Magdaros Ridge | Material    | rare6 |
-| 468 | Zorah Magdaros Pleura | Material    | rare6 |
-| 469 | Zorah Magdaros Magma | Material    | rare6 |
-| 470 | Zorah Magdaros Gem | Material    | rare6 |
-| 471 | Dodogama Scale+ | Material    | rare6 |
-| 472 | Dodogama Hide+ | Material    | rare6 |
-| 473 | Dodogama Jaw | Material    | rare7 |
-| 474 | Dodogama Talon | Material    | rare6 |
-| 475 | Dodogama Tail | Material    | rare6 |
-| 476 | Lavasioth Scale+ | Material    | rare6 |
-| 477 | Lavasioth Carapace | Material    | rare6 |
-| 478 | Lavasioth Fang+ | Material    | rare6 |
-| 479 | Lavasioth Fin+ | Material    | rare6 |
-| 480 | Uragaan Scale+ | Material    | rare6 |
-| 481 | Uragaan Carapace | Material    | rare6 |
-| 482 | Uragaan Jaw | Material    | rare6 |
-| 483 | Uragaan Scute | Material    | rare6 |
-| 484 | Uragaan Marrow | Material    | rare6 |
-| 485 | Uragaan Ruby | Material    | rare6 |
-| 486 | Lava Nugget | Material    | rare6 |
-| 487 | Bazelgeuse Scale+ | Material    | rare6 |
-| 488 | Bazelgeuse Carapace | Material    | rare7 |
-| 489 | Bazelgeuse Tail | Material    | rare6 |
-| 490 | Bazelgeuse Fuse | Material    | rare6 |
-| 491 | Bazelgeuse Talon | Material    | rare6 |
-| 492 | Bazelgeuse Wing | Material    | rare6 |
-| 493 | Bazelgeuse Gem | Material    | rare6 |
-| 494 | Immortal Dragonscale | Material    | rare6 |
-| 495 | Nergigante Carapace | Material    | rare6 |
-| 496 | Nergigante Tail | Material    | rare7 |
-| 497 | Nergigante Horn+ | Material    | rare7 |
-| 498 | Nergigante Talon | Material    | rare7 |
-| 499 | Nergigante Regrowth Plate | Material    | rare7 |
-| 500 | Nergigante Gem | Material    | rare7 |
-| 501 | Deceased Scale | Material    | rare7 |
-| 502 | Vaal Hazak Carapace | Material    | rare7 |
-| 503 | Vaal Hazak Membrane | Material    | rare7 |
-| 504 | Vaal Hazak Tail | Material    | rare8 |
-| 505 | Vaal Hazak Fang+ | Material    | rare7 |
-| 506 | Vaal Hazak Talon | Material    | rare7 |
-| 507 | Vaal Hazak Wing | Material    | rare7 |
-| 508 | Vaal Hazak Gem | Material    | rare7 |
-| 509 | Teostra Carapace | Material    | rare7 |
-| 510 | Teostra Mane | Material    | rare7 |
-| 511 | Teostra Tail | Material    | rare7 |
-| 512 | Teostra Horn+ | Material    | rare7 |
-| 513 | Fire Dragon Scale+ | Material    | rare8 |
-| 514 | Teostra Claw+ | Material    | rare7 |
-| 515 | Teostra Webbing | Material    | rare7 |
-| 516 | Teostra Powder | Material    | rare7 |
-| 517 | Teostra Gem | Material    | rare7 |
-| 518 | Daora Carapace | Material    | rare7 |
-| 519 | Daora Dragon Scale+ | Material    | rare7 |
-| 520 | Daora Webbing | Material    | rare7 |
-| 521 | Daora Horn+ | Material    | rare7 |
-| 522 | Daora Tail | Material    | rare8 |
-| 523 | Daora Claw+ | Material    | rare7 |
-| 524 | Daora Gem | Material    | rare7 |
-| 525 | Xeno'jiiva Soulscale | Material    | rare7 |
-| 526 | Xeno'jiiva Shell | Material    | rare7 |
-| 527 | Xeno'jiiva Veil | Material    | rare7 |
-| 528 | Xeno'jiiva Tail | Material    | rare7 |
-| 529 | Xeno'jiiva Horn | Material    | rare8 |
-| 530 | Xeno'jiiva Claw | Material    | rare7 |
-| 531 | Xeno'jiiva Wing | Material    | rare7 |
-| 532 | Xeno'jiiva Gem | Material    | rare7 |
-| 533 | ??? Scale | Material    | rare7 |
-| 534 | ??? Shell | Material    | rare7 |
-| 535 | ??? Membrane | Material    | rare7 |
-| 536 | ??? Tail | Material    | rare7 |
-| 537 | ??? Horn | Material    | rare7 |
-| 538 | ??? Claw | Material    | rare8 |
-| 539 | ??? Wing | Material    | rare7 |
-| 540 | ??? Crystal | Material    | rare7 |
-| 541 | ??? Gem | Material    | rare7 |
-| 542 | Mysterious Feystone | Material    | rare7 |
-| 543 | Glowing Feystone | Material    | rare7 |
-| 544 | Worn Feystone | Material    | rare7 |
-| 545 | Warped Feystone | Material    | rare7 |
-| 546 | Sullied Streamstone | Material    | rare7 |
-| 547 | Shining Streamstone | Material    | rare8 |
-| 548 | Streamstone Shard | Material    | rare4 |
-| 549 | Streamstone | Material    | rare5 |
-| 550 | Gleaming Streamstone | Material    | rare6 |
-| 551 | Warrior's Streamstone: Sword | Material    | rare7 |
-| 552 | Warrior's Streamstone: Blade | Material    | rare6 |
-| 553 | Warrior's Streamstone: Hammer | Material    | rare8 |
-| 554 | Warrior's Streamstone: Lance | Material    | rare6 |
-| 555 | Warrior's Streamstone: Axe | Material    | rare7 |
-| 556 | Warrior's Streamstone: Shaft | Material    | rare8 |
-| 557 | Warrior's Streamstone: Ranged | Material    | rare6 |
-| 558 | Hero's Streamstone: Sword | Material    | rare6 |
-| 559 | Hero's Streamstone: Blade | Material    | rare6 |
-| 560 | Hero's Streamstone: Hammer | Material    | rare6 |
-| 561 | Hero's Streamstone: Lance | Material    | rare6 |
-| 562 | Hero's Streamstone: Axe | Material    | rare6 |
-| 563 | Hero's Streamstone: Shaft | Material    | rare6 |
-| 564 | Hero's Streamstone: Ranged | Material    | rare8 |
-| 565 | Voucher | Material    | rare8 |
-| 566 | First Wyverian Print | Material    | rare8 |
-| 567 | Deluxe First Wyverian Print | Material    | rare8 |
-| 568 | Steel Wyverian Print | Material    | rare8 |
-| 569 | Silver Wyverian Print | Material    | rare8 |
-| 570 | Gold Wyverian Print | Material    | rare8 |
-| 571 | Commendation | Material    | rare4 |
-| 572 | High Commendation | Material    | rare4 |
-| 573 | Research Commission Ticket | Material    | rare4 |
-| 574 | Pukei Coin | Material    | rare4 |
-| 575 | Kulu Coin | Material    | rare4 |
-| 576 | Rathian Coin | Material    | rare4 |
-| 577 | Tzitzi Coin | Material    | rare5 |
-| 578 | Barroth Coin | Material    | rare7 |
-| 579 | Gama Coin | Material    | rare7 |
-| 580 | Rathalos Coin | Material    | rare4 |
-| 581 | Brute Coin | Material    | rare4 |
-| 582 | Flying Coin | Material    | rare4 |
-| 583 | Pinnacle Coin | Material    | rare4 |
-| 584 | Hunter King Coin | Material    | rare4 |
-| 585 | Ace Hunter Coin | Material    | rare4 |
-| 586 | Steel Egg | Material    | rare4 |
-| 587 | Silver Egg | Material    | rare4 |
-| 588 | Golden Egg | Material    | rare4 |
-| 589 | Chipped Scale | Material    | rare4 |
-| 590 | Large Scale | Material    | rare6 |
-| 591 | Beautiful Scale | Material    | rare8 |
-| 592 | Lustrous Scale | Material    | rare4 |
-| 593 | Glimmering Scale | Material    | rare4 |
-| 594 | Bhernastone | Material    | rare4 |
-| 595 | Dundormarin | Material    | rare4 |
-| 596 | Loc Lac Ore | Material    | rare4 |
-| 597 | Val Habar Quartz | Material    | rare5 |
-| 598 | Minegardenite | Material    | rare6 |
-| 599 | Golden Scale | Material    | rare7 |
-| 600 | Golden Scale+ | Material    | rare4 |
-| 601 | Platinum Scale | Material    | rare4 |
-| 602 | Platinum Scale+ | Material    | rare5 |
-| 603 | Gilded Scale | Material    | rare6 |
-| 604 | Gilded Scale+ | Material    | rare7 |
-| 605 | White Liver | Material    | rare4 |
-| 606 | Wyvern Tear | Material    | rare5 |
-| 607 | Large Wyvern Tear | Material    | rare4 |
-| 608 | Dragon Treasure | Material    | rare5 |
-| 609 | Sunbloom | Material    | rare4 |
-| 610 | Shinebloom | Material    | rare5 |
-| 611 | Goldbloom | Account Item    | rare2 |
-| 612 | Gourmet Shroomcap | Account Item    | rare3 |
-| 613 | Exquisite Shroomcap | Account Item    | rare5 |
-| 614 | Spirit Shroomcap | Account Item    | rare3 |
-| 615 | Bauble Cactus | Account Item    | rare5 |
-| 616 | Jewel Cactus | Account Item    | rare2 |
-| 617 | Kingly Cactus | Account Item    | rare3 |
-| 618 | Hardfruit | Account Item    | rare4 |
-| 619 | Rockfruit | Account Item    | rare2 |
-| 620 | Wildfruit | Account Item    | rare3 |
-| 621 | Super Abalone | Account Item    | rare4 |
-| 622 | Choice Abalone | Account Item    | rare2 |
-| 623 | Precious Abalone | Account Item    | rare3 |
-| 624 | Light Pearl | Account Item    | rare4 |
-| 625 | Deep Pearl | Account Item    | rare2 |
-| 626 | Innocent Pearl | Account Item    | rare3 |
-| 627 | Forgotten Fossil | Account Item    | rare4 |
-| 628 | Legendary Fossil | Account Item    | rare2 |
-| 629 | Mystical Fossil | Account Item    | rare3 |
-| 630 | Underground Fruit | Account Item    | rare4 |
-| 631 | Tainted Fruit | Account Item    | rare2 |
-| 632 | Elysian Fruit | Account Item    | rare3 |
-| 633 | Gaia Amber | Account Item    | rare4 |
-| 634 | Dragonvein Amber | Account Item    | rare2 |
-| 635 | Ancient Amber | Account Item    | rare3 |
-| 636 | Blue Beryl | Account Item    | rare4 |
-| 637 | True Beryl | Account Item    | rare2 |
-| 638 | Abyssal Beryl | Account Item    | rare3 |
-| 639 | Sunkissed Grass | Account Item    | rare4 |
-| 640 | Moonlit Mushroom | Account Item    | rare2 |
-| 641 | Dragonbloom | Account Item    | rare3 |
-| 642 | Divineapple | Account Item    | rare4 |
-| 643 | Violet Abalone | Account Item    | rare2 |
-| 644 | Platinum Pearl | Account Item    | rare3 |
-| 645 | Wicked Fossil | Account Item    | rare4 |
-| 646 | Heavenberry | Account Item    | rare4 |
-| 647 | Twilight Stone | Account Item    | rare4 |
-| 648 | Noahstone | Account Item    | rare4 |
-| 649 | Wyvern Egg | Account Item    | rare4 |
-| 650 | Herbivore Egg | Account Item    | rare4 |
-| 651 | Lump of Meat | Account Item    | rare4 |
-| 652 | Shepherd Hare | Account Item    | rare4 |
-| 653 | Pilot Hare | Account Item    | rare4 |
-| 654 | Woodland Pteryx | Account Item    | rare4 |
-| 655 | Forest Pteryx | Account Item    | rare4 |
-| 656 | Cobalt Flutterfly | Account Item    | rare5 |
-| 657 | Phantom Flutterfly | Account Item    | rare4 |
-| 658 | Climbing Joyperch | Account Item    | rare4 |
-| 659 | Forest Gekko | Account Item    | rare2 |
-| 660 | Wildspire Gekko | Account Item    | rare4 |
-| 661 | Gloom Gekko | Account Item    | rare2 |
-| 662 | Moonlight Gekko | Account Item    | rare4 |
-| 663 | Vaporonid | Account Item    | rare2 |
-| 664 | Scavantula | Account Item    | rare4 |
-| 665 | Revolture | Account Item    | rare2 |
-| 666 | Blissbill | Account Item    | rare2 |
-| 667 | Omenfly | Account Item    | rare2 |
-| 668 | Augurfly | Account Item    | rare3 |
-| 669 | Scalebat | Account Item    | rare4 |
-| 670 | Dung Beetle | Account Item    | rare2 |
-| 671 | Bomb Beetle | Account Item    | rare3 |
-| 672 | Pink Parexus | Account Item    | rare2 |
-| 673 | Great Pink Parexus | Account Item    | rare2 |
-| 674 | Burst Arowana | Account Item    | rare2 |
-| 675 | Bomb Arowana | Account Item    | rare4 |
-| 676 | Great Burst Arowana | Account Item    | rare2 |
-| 677 | Great Bomb Arowana | Account Item    | rare2 |
-| 678 | Elegant Coralbird | Account Item    | rare3 |
-| 679 | Dapper Coralbird | Account Item    | rare2 |
-| 680 | Andangler | Account Item    | rare4 |
-| 681 | Downy Crake | Account Item    | rare2 |
-| 682 | Bristly Crake | Account Item    | rare2 |
-| 683 | Hopguppy | Account Item    | rare4 |
-| 684 | Petricanths | Account Item    | rare4 |
-| 685 | Paratoad | Account Item    | rare3 |
-| 686 | Sleeptoad | Account Item    | rare4 |
-| 687 | Nitrotoad | Account Item    | rare3 |
-| 688 | Wiggler | Account Item    | rare4 |
-| 689 | Wiggler Queen | Account Item    | rare4 |
-| 690 | Vigorwasp | Account Item    | rare2 |
-| 691 | Giant Vigorwasp | Account Item    | rare4 |
-| 692 | Flying Meduso | Account Item    | rare2 |
-| 693 | Carrier Ant | Account Item    | rare3 |
-| 694 | Hercudrome | Account Item    | rare3 |
-| 695 | Gold Hercudrome | Account Item    | rare3 |
-| 696 | Prism Hercudrome | Account Item    | rare4 |
-| 697 | Emperor Hopper | Account Item    | rare2 |
-| 698 | Tyrant Hopper | Account Item    | rare2 |
-| 699 | Flashfly | Account Item    | rare3 |
-| 700 | Grandfather Mantagrell | Account Item    | rare2 |
-| 701 | Iron Helmcrab | Account Item    | rare2 |
-| 702 | Soldier Helmcrab | Account Item    | rare2 |
-| 703 | Emerald Helmcrab | Account Item    | rare4 |
-| 704 | Whetfish | Account Item    | rare2 |
-| 705 | Great Whetfish | Account Item    | rare4 |
-| 706 | Gastronome Tuna | Account Item    | rare2 |
-| 707 | Great Gastronome Tuna | Account Item    | rare3 |
-| 708 | King Marlin | Account Item    | rare2 |
-| 709 | Great King Marlin | Account Item    | rare3 |
-| 710 | Goldenfish | Account Item    | rare4 |
-| 711 | Platinumfish | Account Item    | rare2 |
-| 712 | Great Goldenfish | Account Item    | rare4 |
-| 713 | Great Platinumfish | Account Item    | rare2 |
-| 714 | Goldenfry | Account Item    | rare4 |
-| 715 | Great Goldenfry | Account Item    | rare4 |
-| 716 | Sushifish | Account Item    | rare4 |
-| 717 | Great Sushifish | Account Item    | rare3 |
-| 718 | Gunpowderfish | Account Item    | rare3 |
-| 719 | Great Gunpowderfish | Account Item    | rare4 |
-| 720 | Antidote Jewel 1 | Account Item    | rare4 |
-| 721 | Antipara Jewel 1 | Account Item    | rare2 |
-| 722 | Pep Jewel 1 | Account Item    | rare4 |
-| 723 | Steadfast Jewel 1 | Account Item    | rare2 |
-| 724 | Antiblast Jewel 1 | Account Item    | rare4 |
-| 725 | Suture Jewel 1 | Account Item    | rare3 |
-| 726 | Def Lock Jewel 1 | Account Item    | rare4 |
-| 727 | Earplug Jewel 3 | Decorate Jewel  | rare5 |
-| 728 | Wind Resist Jewel 2 | Decorate Jewel  | rare5 |
-| 729 | Footing Jewel 2 | Decorate Jewel  | rare5 |
-| 730 | Attack Jewel 1 | Decorate Jewel  | rare6 |
-| 731 | Defense Jewel 1 | Decorate Jewel  | rare5 |
-| 732 | Vitality Jewel 1 | Decorate Jewel  | rare5 |
-| 733 | Recovery Jewel 1 | Decorate Jewel  | rare5 |
-| 734 | Fire Res Jewel 1 | Decorate Jewel  | rare6 |
-| 735 | Water Res Jewel 1 | Decorate Jewel  | rare6 |
-| 736 | Ice Res Jewel 1 | Decorate Jewel  | rare6 |
-| 737 | Thunder Res Jewel 1 | Decorate Jewel  | rare5 |
-| 738 | Dragon Res Jewel 1 | Decorate Jewel  | rare5 |
-| 739 | Resistor Jewel 1 | Decorate Jewel  | rare7 |
-| 740 | Blaze Jewel 1 | Decorate Jewel  | rare6 |
-| 741 | Stream Jewel 1 | Decorate Jewel  | rare6 |
-| 742 | Frost Jewel 1 | Decorate Jewel  | rare6 |
-| 743 | Bolt Jewel 1 | Decorate Jewel  | rare5 |
-| 744 | Dragon Jewel 1 | Decorate Jewel  | rare5 |
-| 745 | Venom Jewel 1 | Decorate Jewel  | rare5 |
-| 746 | Paralyzer Jewel 1 | Decorate Jewel  | rare5 |
-| 747 | Sleep Jewel 1 | Decorate Jewel  | rare5 |
-| 748 | Blast Jewel 1 | Decorate Jewel  | rare6 |
-| 749 | Poisoncoat Jewel 3 | Decorate Jewel  | rare6 |
-| 750 | Paracoat Jewel 3 | Decorate Jewel  | rare6 |
-| 751 | Sleepcoat Jewel 3 | Decorate Jewel  | rare6 |
-| 752 | Blastcoat Jewel 3 | Decorate Jewel  | rare6 |
-| 753 | Release Jewel 3 | Decorate Jewel  | rare6 |
-| 754 | Expert Jewel 1 | Decorate Jewel  | rare6 |
-| 755 | Critical Jewel 2 | Decorate Jewel  | rare7 |
-| 756 | Tenderizer Jewel 2 | Decorate Jewel  | rare7 |
-| 757 | Charger Jewel 2 | Decorate Jewel  | rare7 |
-| 758 | Handicraft Jewel 3 | Decorate Jewel  | rare6 |
-| 759 | Draw Jewel 2 | Decorate Jewel  | rare7 |
-| 760 | Destroyer Jewel 2 | Decorate Jewel  | rare7 |
-| 761 | KO Jewel 2 | Decorate Jewel  | rare7 |
-| 762 | Drain Jewel 1 | Decorate Jewel  | rare8 |
-| 763 | Flight Jewel 2 | Decorate Jewel  | rare8 |
-| 764 | Throttle Jewel 2 | Decorate Jewel  | rare6 |
-| 765 | Challenger Jewel 2 | Decorate Jewel  | rare8 |
-| 766 | Flawless Jewel 2 | Decorate Jewel  | rare6 |
-| 767 | Potential Jewel 2 | Decorate Jewel  | rare8 |
-| 768 | Fortitude Jewel 1 | Decorate Jewel  | rare8 |
-| 769 | Furor Jewel 2 | Decorate Jewel  | rare8 |
-| 770 | Sonorous Jewel 1 | Decorate Jewel  | rare6 |
-| 771 | Magazine Jewel 2 | Decorate Jewel  | rare6 |
-| 772 | Trueshot Jewel 1 | Decorate Jewel  | rare6 |
-| 773 | Artillery Jewel 1 | Decorate Jewel  | rare6 |
-| 774 | Heavy Artillery Jewel 1 | Decorate Jewel  | rare5 |
-| 775 | Sprinter Jewel 2 | Decorate Jewel  | rare7 |
-| 776 | Physique Jewel 2 | Decorate Jewel  | rare7 |
-| 777 | Refresh Jewel 2 | Decorate Jewel  | rare7 |
-| 778 | Hungerless Jewel 1 | Decorate Jewel  | rare7 |
-| 779 | Evasion Jewel 2 | Decorate Jewel  | rare5 |
-| 780 | Jumping Jewel 2 | Decorate Jewel  | rare7 |
-| 781 | Ironwall Jewel 1 | Decorate Jewel  | rare6 |
-| 782 | Sheath Jewel 1 | Decorate Jewel  | rare7 |
-| 783 | Friendship Jewel 1 | Decorate Jewel  | rare7 |
-| 784 | Enduring Jewel 1 | Decorate Jewel  | rare8 |
-| 785 | Satiated Jewel 1 | Decorate Jewel  | rare5 |
-| 786 | Gobbler Jewel 1 | Decorate Jewel  | rare8 |
-| 787 | Grinder Jewel 1 | Decorate Jewel  | rare6 |
-| 788 | Bomber Jewel 1 | Decorate Jewel  | rare5 |
-| 789 | Fungiform Jewel 1 | Decorate Jewel  | rare7 |
-| 790 | Protection Jewel 1 | Decorate Jewel  | rare5 |
-| 791 | Meowster Jewel 1 | Decorate Jewel  | rare6 |
-| 792 | Botany Jewel 1 | Decorate Jewel  | rare6 |
-| 793 | Geology Jewel 1 | Decorate Jewel  | rare7 |
-| 794 | Mighty Jewel 2 | Decorate Jewel  | rare6 |
-| 795 | Stonethrower Jewel 1 | Decorate Jewel  | rare6 |
-| 796 | Tip Toe Jewel 1 | Decorate Jewel  | rare6 |
-| 797 | Brace Jewel 3 | Decorate Jewel  | rare5 |
-| 798 | Smoke Jewel 1 | Decorate Jewel  | rare6 |
-| 799 | Mirewalker Jewel 1 | Decorate Jewel  | rare6 |
-| 800 | Specimen Jewel 1 | Decorate Jewel  | rare6 |
-| 801 | Miasma Jewel 1 | Decorate Jewel  | rare8 |
-| 802 | Scent Jewel 1 | Decorate Jewel  | rare5 |
-| 803 | Intimidator Jewel 1 | Decorate Jewel  | rare5 |
-| 804 | Slider Jewel 2 | Decorate Jewel  | rare5 |
-| 805 | Medicine Jewel 1 | Decorate Jewel  | rare5 |
-| 806 | Forceshot Jewel 3 | Decorate Jewel  | rare5 |
-| 807 | Pierce Jewel 3 | Decorate Jewel  | rare5 |
-| 808 | Spread Jewel 3 | Decorate Jewel  | rare5 |
-| 809 | Enhancer Jewel 2 | Decorate Jewel  | rare5 |
-| 810 | Crisis Jewel 1 | Decorate Jewel  | rare5 |
-| 811 | Dragonseal Jewel 3 | Decorate Jewel  | rare5 |
-| 812 | Maintenance Jewel 1 | Decorate Jewel  | rare7 |
-| 813 | Vigorwasp Delivery | Decorate Jewel  | rare6 |
-| 814 | Vigorwasp Station | Decorate Jewel  | rare5 |
-| 815 | Flashfly Cage | Decorate Jewel  | rare6 |
-| 816 | Thunderbug Cage | Decorate Jewel  | rare5 |
-| 817 | Shieldspire Taunt | Decorate Jewel  | rare5 |
-| 818 | Shieldspire Bash | Decorate Jewel  | rare5 |
-| 819 | Coral Cheerhorn | Decorate Jewel  | rare5 |
-| 820 | Coral Cheerbongo | Decorate Jewel  | rare5 |
-| 821 | Plunderblade | Decorate Jewel  | rare5 |
-| 822 | Palarang | Decorate Jewel  | rare5 |
-| 823 | Meowlotov Assault | Decorate Jewel  | rare5 |
-| 824 | Rath-of-Meow | Decorate Jewel  | rare5 |
-| 825 | Stone | Decorate Jewel  | rare5 |
-| 826 | Redpit | Decorate Jewel  | rare5 |
-| 827 | Brightmoss | Decorate Jewel  | rare6 |
-| 828 | Scatternut | Decorate Jewel  | rare5 |
-| 829 | Torch Pod | Decorate Jewel  | rare5 |
-| 830 | Bomb Pod | Decorate Jewel  | rare5 |
-| 831 | Thorn Pod | Decorate Jewel  | rare5 |
-| 832 | Piercing Pod | Decorate Jewel  | rare6 |
-| 833 | Dragon Pod | Decorate Jewel  | rare6 |
-| 834 | Crystalburst | Decorate Jewel  | rare7 |
-| 835 | Puddle Pod | Decorate Jewel  | rare8 |
-| 836 | Chillshroom | Decorate Jewel  | rare8 |
-| 837 | Tailraider Voucher | Decorate Jewel  | rare7 |
-| 838 | Emerald Shell | Decorate Jewel  | rare5 |
-| 839 | Gajalaka Sketch | Decorate Jewel  | rare7 |
-| 840 | Mighty Bow Jewel 2 | Decorate Jewel  | rare5 |
-| 841 | Mind's Eye Jewel 2 | Decorate Jewel  | rare5 |
-| 842 | Shield Jewel 2 | Decorate Jewel  | rare5 |
-| 843 | Sharp Jewel 2 | Normal Item | rare4 |
-| 844 | Elementless Jewel 2 | Normal Item | rare4 |
-| 845 | Deviljho Scale | Normal Item | rare4 |
-| 846 | Deviljho Hide | Normal Item | rare4 |
-| 847 | Deviljho Tallfang | Normal Item | rare4 |
-| 848 | Deviljho Talon | Normal Item | rare4 |
-| 849 | Deviljho Scalp | Normal Item | rare4 |
-| 850 | Deviljho Tail | Normal Item | rare4 |
-| 851 | Deviljho Saliva | Normal Item | rare4 |
-| 852 | Deviljho Gem | Normal Item | rare4 |
-| 853 | Kulve Taroth Golden Scale | Normal Item | rare4 |
-| 854 | Kulve Taroth Golden Shell | Normal Item | rare4 |
-| 855 | Kulve Taroth Golden Nugget | Normal Item | rare1 |
-| 856 | Kulve Taroth Golden Spiralhorn | Normal Item | rare1 |
-| 857 | Kulve Taroth Golden Tailshell | Normal Item | rare1 |
-| 858 | Kulve Taroth Golden Glimstone | Normal Item | rare1 |
-| 859 | Golden Fragment | Normal Item | rare1 |
-| 860 | Golden Chunk | Normal Item | rare1 |
-| 861 | Lunastra Scale+ | Normal Item | rare1 |
-| 862 | Lunastra Wing | Normal Item | rare1 |
-| 863 | Lunastra Gem | Normal Item | rare1 |
-| 864 | Lunastra Carapace | Normal Item | rare1 |
-| 865 | Lunastra Mane | Normal Item | rare1 |
-| 866 | Lunastra Tail | Normal Item | rare1 |
-| 867 | Lunastra Horn | Normal Item | rare1 |
-| 868 | Behemoth Mane | Normal Item | rare1 |
-| 869 | Behemoth Bone | Normal Item | rare1 |
-| 870 | Behemoth Great Horn | Normal Item | rare3 |
-| 871 | Behemoth Shearclaw | Material    | rare4 |
-| 872 | Behemoth Tail | Material    | rare4 |
-| 873 | Aetheryte Shard | Material    | rare4 |
-| 874 | Spring Blossom Ticket | Decorate Jewel  | rare8 |
-| 875 | Summer Twilight Ticket | Decorate Jewel  | rare8 |
-| 876 | Autumn Harvest Ticket | Decorate Jewel  | rare7 |
-| 877 | Winter Star Ticket | Decorate Jewel  | rare7 |
-| 878 | Appreciation Ticket | Decorate Jewel  | rare6 |
-| 879 | Spring Insect Field Guide | Material    | rare6 |
-| 880 | Summer Insect Field Guide | Material    | rare6 |
-| 881 | Vaal Hazak Ticket | Material    | rare6 |
-| 882 | Kirin Ticket | Material    | rare6 |
-| 883 | Teostra Ticket | Material    | rare6 |
-| 884 | Kushala Daora Ticket | Material    | rare6 |
-| 885 | Nergigante Ticket | Material    | rare6 |
-| 886 | Zorah Magdaros Ticket | Material    | rare7 |
-| 887 | Xeno'jiiva Ticket | Material    | rare7 |
-| 888 | Black Bandage | Material    | rare7 |
-| 889 | Black Crystal Ticket | Material    | rare7 |
-| 890 | Kulu-Ya-Ku Ticket | Material    | rare7 |
-| 891 | Wiggler Ticket | Material    | rare7 |
-| 892 | HARDUMMY | Material    | rare8 |
-| 893 | HARDUMMY | Material    | rare4 |
-| 894 | Mega Man Ticket | Material    | rare4 |
-| 895 | HARDUMMY | Material    | rare7 |
-| 896 | HARDUMMY | Material    | rare7 |
-| 897 | HARDUMMY | Material    | rare8 |
-| 898 | Azure Star Shard | Material    | rare7 |
-| 899 | Azure Stargem | Material    | rare7 |
-| 900 | Red Orb | Material    | rare7 |
-| 901 | Master Craftsman's Blueprint | Material    | rare7 |
-| 902 | Dissolved Weapon | Material    | rare7 |
-| 903 | Melded Weapon | Material    | rare7 |
-| 904 | Sublimated Weapon | Material    | rare8 |
-| 905 | Bushi Ticket | Material    | rare8 |
-| 906 | Blossom Fireworks | Material    | rare8 |
-| 907 | Twilight Fireworks | Material    | rare7 |
-| 908 | Harvest Fireworks | Material    | rare4 |
-| 909 | Star Fireworks | Material    | rare4 |
-| 910 | Appreciation Fireworks | Material    | rare4 |
-| 911 | Gold Scalebat | Material    | rare4 |
-| 912 | Gold Helmcrab | Material    | rare4 |
-| 913 | Shiny Gold Helmcrab | Material    | rare4 |
-| 914 | Copper Calappa | Material    | rare4 |
-| 915 | Gold Calappa | Material    | rare8 |
-| 916 | Tsuchinoko | Material    | rare8 |
-| 917 | Cactuar Cutting | Material    | rare8 |
-| 918 | Gold Chip Fragment | Material    | rare8 |
-| 919 | Gold Nugget Fragment | Material    | rare8 |
-| 920 | Senu's Feather | Material    | rare8 |
-| 921 | Igni Sign | Material    | rare8 |
-| 922 | Hunter Runestone | Material    | rare6 |
-| 923 | Nekker | Material    | rare6 |
-| 924 | Downy Crake Ticket | Material    | rare6 |
-| 925 | Bristly Crake Ticket | Material    | rare6 |
-| 926 | First Fleet Ticket | Material    | rare4 |
-| 927 | Fifth Fleet Ticket | Material    | rare6 |
-| 928 | Lunastra Ticket | Material    | rare6 |
-| 929 | Transparent Stone | Material    | rare4 |
-| 930 | Flowering Cactuar Cutting | Material    | rare6 |
-| 931 | Cactuar | Material    | rare6 |
-| 932 | Faux Ticket | Material    | rare4 |
-| 933 | Faux Ticket II | Material    | rare6 |
-| 934 | Faux Ticket III | Material    | rare8 |
-| 935 | Beetle Ticket | Material    | rare6 |
-| 936 | Glamour Prism | Material    | rare4 |
-| 937 | HARDUMMY | Material    | rare5 |
-| 938 | Incandescent Weapon | Material    | rare6 |
-| 939 | Kulve Taroth Emperor Nugget | Material    | rare4 |
-| 940 | Leshen Claw | Normal Item | rare3 |
-| 941 | Ancient Leshen Claw | Normal Item | rare3 |
-| 942 | Leshen Skull | Normal Item | rare3 |
-| 943 | Ancient Leshen Skull | Normal Item | rare3 |
-| 944 | Cursed Bone | Normal Item | rare3 |
-| 945 | Ancient Cursed Bone | Account Item    | rare2 |
-| 946 | Leshen Antlers | Account Item    | rare3 |
-| 947 | Ancient Leshen Antlers | Account Item    | rare4 |
-| 948 | Leshen Resin | Account Item    | rare3 |
-| 949 | Mutagen | Account Item    | rare4 |
-| 950 | Nekker Card (Weapon) | Account Item    | rare4 |
-| 951 | Nekker Card (Armor) | Account Item    | rare4 |
-| 952 | Assassin's Hood | Material    | rare4 |
-| 953 | Hot Drink | Material    | rare4 |
-| 954 | Gourmet Voucher | Material    | rare4 |
-| 955 | Surveyor Set | Material    | rare4 |
-| 956 | Raider Ride | Normal Item | rare4 |
-| 957 | Hot Pepper | Normal Item | rare4 |
-| 958 | Gloamgrass Bud | Account Item    | rare4 |
-| 959 | Dust of Life | Material    | rare4 |
-| 960 | Crystalized Bone Shard | Material    | rare4 |
-| 961 | Crystalized Monster Bone | Material    | rare4 |
-| 962 | Crystalized Elder Dragon Bone | Material    | rare4 |
-| 963 | Vigorwasp Revival | Material    | rare4 |
-| 964 | Boombug Cage | Material    | rare4 |
-| 965 | Shieldspire Stooge | Material    | rare8 |
-| 966 | Coral Sonicgong | Account Item    | rare5 |
-| 967 | Mount & Plunder | Account Item    | rare4 |
-| 968 | Meowcano | Account Item    | rare4 |
-| 969 | zenny | Material    | rare4 |
-| 970 | Research Points | Material    | rare4 |
-| 971 | Eltalite Ore | Material    | rare4 |
-| 972 | Meldspar Ore | Material    | rare4 |
-| 973 | Spiritvein Crystal | Material    | rare4 |
-| 974 | Purecrystal | Material    | rare4 |
-| 975 | Bathycite Ore | Material    | rare8 |
-| 976 | Gracium | Material    | rare8 |
-| 977 | Phantomcore Ore | Material    | rare7 |
-| 978 | Shadowcore Ore | Material    | rare8 |
-| 979 | King Armor Sphere | Material    | rare6 |
-| 980 | True Armor Sphere | Material    | rare7 |
-| 981 | Thick Bone | Material    | rare7 |
-| 982 | Frozen Bone | Material    | rare8 |
-| 983 | Dragonbone Artifact | Material    | rare6 |
-| 984 | Ancient Fragment | Material    | rare7 |
-| 985 | Monster Toughbone | Material    | rare6 |
-| 986 | Monster Slogbone | Material    | rare7 |
-| 987 | Monster Solidbone | Material    | rare6 |
-| 988 | Large Elder Dragon Bone | Material    | rare8 |
-| 989 | Tough Claw | Material    | rare8 |
-| 990 | Monster Essence | Material    | rare8 |
-| 991 | Deadly Poison Sac | Material    | rare4 |
-| 992 | Ultraplegia Sac | Material    | rare4 |
-| 993 | Torpor Sac | Material    | rare4 |
-| 994 | Conflagrant Sac | Material    | rare4 |
-| 995 | Flood Sac | Material    | rare4 |
-| 996 | Cryo Sac | Material    | rare4 |
-| 997 | Lightning Sac | Material    | rare4 |
-| 998 | Fey Wyvern Gem | Material    | rare4 |
-| 999 | Large Wyvern Gem | Normal Item | rare4 |
-| 1000 | Pure Dragon Blood | Material | rare1 |
-| 1001 | Large Elder Dragon Gem | Material | rare4 |
-| 1002 | Prized Pelt | Material | rare4 |
-| 1003 | Anteka Antler | Material | rare5 |
-| 1004 | Vespoid Razorwing | Material | rare4 |
-| 1005 | Hornetaur Razorwing | Material | rare4 |
-| 1006 | Gajau Thickhide | Material | rare1 |
-| 1007 | Steel Gajau Whisker | Material | rare4 |
-| 1008 | Wingdrake Finehide | Material | rare6 |
-| 1009 | Barnos Hardclaw | Material | rare9 |
-| 1010 | Cortos Hardclaw | Material | rare10 |
-| 1011 | Kestodon Husk | Material | rare11 |
-| 1012 | Gastodon Husk | Material | rare4 |
-| 1013 | Jagras Shard | Material | rare4 |
-| 1014 | Shamos Shard | Material | rare4 |
-| 1015 | Girros Shard | Material | rare4 |
-| 1016 | Wulg Thickfur | Material | rare4 |
-| 1017 | Great Jagras Shard | Material | rare4 |
-| 1018 | Great Jagras Thickhide | Material | rare4 |
-| 1019 | Great Jagras Hardclaw | Material | rare4 |
-| 1020 | Great Jagras Mane+ | Material | rare4 |
-| 1021 | Kulu-Ya-Ku Shard | Material | rare1 |
-| 1022 | Kulu-Ya-Ku Thickhide | Material | rare4 |
-| 1023 | Large Kulu-Ya-Ku Plume | Material | rare4 |
-| 1024 | Large Kulu-Ya-Ku Beak | Material | rare4 |
-| 1025 | Pukei-Pukei Shard | Material | rare4 |
-| 1026 | Pukei-Pukei Cortex | Material | rare4 |
-| 1027 | Pukei-Pukei Fellwing | Material | rare4 |
-| 1028 | Large Pukei-Pukei Sac | Material | rare1 |
-| 1029 | Pukei-Pukei Lash | Material | rare1 |
-| 1030 | Coral Pukei-Pukei Shard | Material | rare9 |
-| 1031 | Coral Pukei-Pukei Cortex | Material | rare9 |
-| 1032 | Coral Pukei-Pukei Fellwing | Material | rare9 |
-| 1033 | Large Coral Pukei-Pukei Sac | Material | rare4 |
-| 1034 | Coral Pukei-Pukei Lash | Material | rare10 |
-| 1035 | Barroth Cortex | Material | rare4 |
-| 1036 | Barroth Chine | Material | rare9 |
-| 1037 | Barroth Hardclaw | Material | rare9 |
-| 1038 | Barroth Crown | Material | rare10 |
-| 1039 | Barroth Lash | Material | rare11 |
-| 1040 | Rich Mud | Material | rare9 |
-| 1041 | Jyuratodus Shard | Material | rare10 |
-| 1042 | Jyuratodus Cortex | Material | rare9 |
-| 1043 | Jyuratodus Hardfang | Material | rare9 |
-| 1044 | Jyuratodus Grandfin | Material | rare10 |
-| 1045 | Beotodus Shard | Material | rare4 |
-| 1046 | Beotodus Cortex | Material | rare4 |
-| 1047 | Beotodus Hardhorn | Material | rare4 |
-| 1048 | Beotodus Grandfin | Material | rare9 |
-| 1049 | Tobi-Kadachi Shard | Material | rare9 |
-| 1050 | Tobi-Kadachi Thickfur | Material | rare10 |
-| 1051 | Tobi-Kadachi Membrane+ | Material | rare10 |
-| 1052 | Tobi-Kadachi Hardclaw | Material | rare4 |
-| 1053 | Tobi-Kadachi Cathode | Material | rare12 |
-| 1054 | Viper Tobi-Kadachi Shard | Material | rare9 |
-| 1055 | Viper Tobi-Kadachi Thickfur | Material | rare9 |
-| 1056 | Viper Tobi-Kadachi Membrane+ | Material | rare9 |
-| 1057 | Viper Tobi-Kadachi Hardclaw | Material | rare9 |
-| 1058 | Viper Tobi-Kadachi Thorn | Material | rare9 |
-| 1059 | Banbaro Cortex | Material | rare9 |
-| 1060 | Banbaro Chine | Material | rare9 |
-| 1061 | Banbaro Great Horn | Material | rare9 |
-| 1062 | Banbaro Lash | Material | rare9 |
-| 1063 | Anjanath Shard | Material | rare9 |
-| 1064 | Anjanath Fur | Material | rare9 |
-| 1065 | Anjanath Hardfang | Material | rare11 |
-| 1066 | Heavy Anjanath Nosebone | Material | rare12 |
-| 1067 | Anjanath Lash | Material | rare4 |
-| 1068 | Anjanath Mantle | Material | rare9 |
-| 1069 | Fulgur Anjanath Shard | Material | rare9 |
-| 1070 | Fulgur Anjanath Thickfur | Material | rare4 |
-| 1071 | Fulgur Anjanath Hardfang | Material | rare9 |
-| 1072 | Heavy Fulgur Anjanath Nosebone | Material | rare4 |
-| 1073 | Fulgur Anjanath Lash | Material | rare9 |
-| 1074 | Fulgur Anjanath Mantle | Material | rare4 |
-| 1075 | Rathian Shard | Material | rare9 |
-| 1076 | Rathian Cortex | Material | rare9 |
-| 1077 | Rathian Weave | Material | rare9 |
-| 1078 | Rathian Surspike | Material | rare9 |
-| 1079 | Rathian Mantle | Material | rare4 |
-| 1080 | Pink Rathian Shard | Material | rare9 |
-| 1081 | Pink Rathian Cortex | Material | rare9 |
-| 1082 | Gold Rathian Shard | Material | rare4 |
-| 1083 | Gold Rathian Cortex | Material | rare9 |
-| 1084 | Gold Rathian Surspike | Material | rare4 |
-| 1085 | Tzitzi-Ya-Ku Shard | Material | rare9 |
-| 1086 | Tzitzi-Ya-Ku Thickhide | Material | rare4 |
-| 1087 | Tzitzi-Ya-Ku Hardclaw | Material | rare9 |
-| 1088 | Tzitzi-Ya-Ku Photomembrane | Material | rare4 |
-| 1089 | Paolumu Thickfur | Material | rare9 |
-| 1090 | Paolumu Shard | Material | rare4 |
-| 1091 | Paolumu Cortex | Material | rare9 |
-| 1092 | Paolumu Fellwing | Material | rare4 |
-| 1093 | Nightshade Paolumu Thickfur | Material | rare9 |
-| 1094 | Nightshade Paolumu Shard | Material | rare9 |
-| 1095 | Nightshade Paolumu Fellwing | Material | rare9 |
-| 1096 | Great Girros Shard | Material | rare9 |
-| 1097 | Great Girros Thickhide | Material | rare9 |
-| 1098 | Great Girros Hardhood | Material | rare9 |
-| 1099 | Great Girros Hardfang | Material | rare9 |
-| 1100 | Great Girros Lash | Material | rare9 |
-| 1101 | Radobaan Shard | Material | rare9 |
-| 1102 | Radobaan Cortex | Material | rare9 |
-| 1103 | Radobaan Oilshell+ | Material | rare9 |
-| 1104 | Large Wyvern Bonemass | Material | rare9 |
-| 1105 | Legiana Shard | Material | rare9 |
-| 1106 | Legiana Thickhide | Material | rare9 |
-| 1107 | Legiana Hardclaw | Material | rare9 |
-| 1108 | Legiana Fellwing | Material | rare9 |
-| 1109 | Legiana Tail Webbing+ | Material | rare9 |
-| 1110 | Legiana Mantle | Material | rare9 |
-| 1111 | Rimed Hide | Material | rare9 |
-| 1112 | Obsidian Icetalon | Material | rare9 |
-| 1113 | Stark Wing | Material | rare9 |
-| 1114 | Odogaron Shard | Material | rare9 |
-| 1115 | Hard Odogaron Sinew | Material | rare9 |
-| 1116 | Odogaron Hardclaw | Material | rare9 |
-| 1117 | Odogaron Hardfang | Material | rare9 |
-| 1118 | Odogaron Lash | Material | rare9 |
-| 1119 | Odogaron Mantle | Material | rare9 |
-| 1120 | Ebony Odogaron Shard | Material | rare9 |
-| 1121 | Hard Ebony Odogaron Sinew | Material | rare9 |
-| 1122 | Ebony Odogaron Hardclaw | Material | rare9 |
-| 1123 | Ebony Odogaron Hardfang | Material | rare9 |
-| 1124 | Ebony Odogaron Lash | Material | rare9 |
-| 1125 | Ebony Odogaron Mantle | Material | rare9 |
-| 1126 | Rathalos Shard | Material | rare9 |
-| 1127 | Rathalos Cortex | Material | rare9 |
-| 1128 | Rathalos Fellwing | Material | rare9 |
-| 1129 | Rathalos Lash | Material | rare9 |
-| 1130 | Rath Wingtalon+ | Material | rare9 |
-| 1131 | Rathalos Mantle | Material | rare9 |
-| 1132 | Azure Rathalos Shard | Material | rare9 |
-| 1133 | Azure Rathalos Cortex | Material | rare9 |
-| 1134 | Azure Rathalos Lash | Material | rare9 |
-| 1135 | Azure Rathalos Fellwing | Material | rare9 |
-| 1136 | Silver Rathalos Shard | Material | rare9 |
-| 1137 | Silver Rathalos Cortex | Material | rare9 |
-| 1138 | Silver Rathalos Fellwing | Material | rare9 |
-| 1139 | Silver Rathalos Lash | Material | rare9 |
-| 1140 | Rath Gleam | Material | rare9 |
-| 1141 | Diablos Cortex | Material | rare9 |
-| 1142 | Diablos Chine | Material | rare9 |
-| 1143 | Diablos Tailcase+ | Material | rare9 |
-| 1144 | Twisted Stouthorn | Material | rare11 |
-| 1145 | Diablos Hardhorn | Material | rare10 |
-| 1146 | Black Diablos Cortex | Material | rare10 |
-| 1147 | Black Diablos Chine | Material | rare10 |
-| 1148 | Blackcurl Stouthorn | Material | rare10 |
-| 1149 | Dodogama Shard | Material | rare10 |
-| 1150 | Dodogama Thickhide | Material | rare11 |
-| 1151 | Dodogama Mandible | Material | rare9 |
-| 1152 | Dodogama Hardclaw | Material | rare9 |
-| 1153 | Dodogama Lash | Material | rare9 |
-| 1154 | Lavasioth Shard | Material | rare9 |
-| 1155 | Lavasioth Cortex | Material | rare11 |
-| 1156 | Lavasioth Hardfang | Material | rare9 |
-| 1157 | Lavasioth Grandfin | Material | rare9 |
-| 1158 | Uragaan Shard | Material | rare11 |
-| 1159 | Uragaan Cortex | Material | rare11 |
-| 1160 | Uragaan Jaw+ | Material | rare11 |
-| 1161 | Uragaan Scute+ | Material | rare9 |
-| 1162 | Uragaan Pallium | Material | rare9 |
-| 1163 | Barioth Cortex | Material | rare9 |
-| 1164 | Barioth Thickfur | Material | rare9 |
-| 1165 | Barioth Hardclaw | Material | rare9 |
-| 1166 | Barioth Greatspike | Material | rare9 |
-| 1167 | Barioth Lash | Material | rare9 |
-| 1168 | Amber Hardfang | Material | rare9 |
-| 1169 | Nargacuga Shard | Material | rare9 |
-| 1170 | Nargacuga Blackfur+ | Material | rare9 |
-| 1171 | Nargacuga Lash | Material | rare9 |
-| 1172 | Nargacuga Tailspear | Material | rare9 |
-| 1173 | Nargacuga Cutwing+ | Material | rare9 |
-| 1174 | Nargacuga Hardfang | Material | rare9 |
-| 1175 | Nargacuga Mantle | Material | rare9 |
-| 1176 | Tigrex Shard | Material | rare9 |
-| 1177 | Tigrex Cortex | Material | rare9 |
-| 1178 | Tigrex Lash | Material | rare9 |
-| 1179 | Tigrex Hardclaw | Material | rare9 |
-| 1180 | Tigrex Hardfang | Material | rare9 |
-| 1181 | Tigrex Mantle | Material | rare10 |
-| 1182 | Brute Tigrex Shard | Material | rare10 |
-| 1183 | Brute Tigrex Cortex | Material | rare10 |
-| 1184 | Brute Tigrex Hardclaw | Material | rare10 |
-| 1185 | Brute Tigrex Hardfang | Material | rare10 |
-| 1186 | Glavenus Shard | Material | rare11 |
-| 1187 | Glavenus Cortex | Material | rare4 |
-| 1188 | Glavenus Hardfang | Material | rare10 |
-| 1189 | Glavenus Hellshell | Material | rare10 |
-| 1190 | Glavenus Tailedge | Material | rare10 |
-| 1191 | Molten Bursa | Material | rare4 |
-| 1192 | Glavenus Mantle | Material | rare4 |
-| 1193 | Acidic Glavenus Shard | Material | rare10 |
-| 1194 | Acidic Glavenus Cortex | Material | rare10 |
-| 1195 | Acidic Glavenus Hardfang | Material | rare10 |
-| 1196 | Acidic Glavenus Spineshell | Material | rare10 |
-| 1197 | Acidic Glavenus Tailedge | Material | rare10 |
-| 1198 | Honed Acidcryst | Material | rare11 |
-| 1199 | Brachydios Cortex | Material | rare10 |
-| 1200 | Fine Brachydios Ebonshell | Material | rare10 |
-| 1201 | Brachydios Crown | Material | rare10 |
-| 1202 | Glowing Slime | Material | rare10 |
-| 1203 | Brachydios Pounder+ | Material | rare10 |
-| 1204 | Brachydios Lash | Material | rare11 |
-| 1205 | Brachydios Pallium | Material | rare10 |
-| 1206 | Garuga Shard | Material | rare10 |
-| 1207 | Garuga Cortex | Material | rare10 |
-| 1208 | Garuga Auricle | Material | rare10 |
-| 1209 | Fancy Beak | Material | rare10 |
-| 1210 | Garuga Fellwing | Material | rare11 |
-| 1211 | Garuga Lash | Material | rare10 |
-| 1212 | Garuga Silverpelt | Material | rare10 |
-| 1213 | Zinogre Cortex | Material | rare10 |
-| 1214 | Zinogre Electrofur+ | Material | rare10 |
-| 1215 | Zinogre Hardhorn | Material | rare11 |
-| 1216 | Zinogre Hardclaw | Material | rare11 |
-| 1217 | Zinogre Lash | Material | rare11 |
-| 1218 | Zinogre Deathly Shocker | Material | rare11 |
-| 1219 | Fulgurbug | Material | rare11 |
-| 1220 | Zinogre Skymerald | Material | rare10 |
-| 1221 | Bazelgeuse Shard | Material | rare10 |
-| 1222 | Flickering Silvershell | Material | rare10 |
-| 1223 | Bazelgeuse Flail | Material | rare10 |
-| 1224 | Distilled Blast Fluid | Material | rare11 |
-| 1225 | Bazelgeuse Hardclaw | Material | rare10 |
-| 1226 | Scorching Silverwing | Material | rare10 |
-| 1227 | Bazelgeuse Mantle | Material | rare10 |
-| 1228 | Deviljho Shard | Material | rare9 |
-| 1229 | Deviljho Blackpiel | Material | rare9 |
-| 1230 | Vile Fang | Material | rare9 |
-| 1231 | Deviljho Ripper | Material | rare9 |
-| 1232 | Deviljho Flail | Material | rare9 |
-| 1233 | Black Blood | Material | rare10 |
-| 1234 | Deviljho Crook | Material | rare10 |
-| 1235 | Kirin Finehide | Material | rare10 |
-| 1236 | Kirin Thundertail+ | Material | rare10 |
-| 1237 | Kirin Silvermane | Material | rare10 |
-| 1238 | Kirin Azure Horn+ | Material | rare10 |
-| 1239 | Immortal Shard | Material | rare10 |
-| 1240 | Nergigante Cortex | Material | rare10 |
-| 1241 | Nergigante Flail | Material | rare11 |
-| 1242 | Annihilating Greathorn | Material | rare10 |
-| 1243 | Nergigante Hardclaw | Material | rare10 |
-| 1244 | Eternal Regrowth Plate | Material | rare10 |
-| 1245 | Crystal Shard | Material | rare10 |
-| 1246 | Velkhana Cortex | Material | rare10 |
-| 1247 | Velkhana Fellwing | Material | rare10 |
-| 1248 | Velkhana Crownhorn | Material | rare10 |
-| 1249 | Velkhana Lash | Material | rare10 |
-| 1250 | Velkhana Hardclaw | Material | rare10 |
-| 1251 | Velkhana Crystal | Material | rare10 |
-| 1252 | Teostra Cortex | Material | rare10 |
-| 1253 | Teostra Mane+ | Material | rare10 |
-| 1254 | Teostra Lash | Material | rare11 |
-| 1255 | Teostra Hardhorn | Material | rare10 |
-| 1256 | Hellfire Shard | Material | rare10 |
-| 1257 | Fire Dragon Hardclaw | Material | rare10 |
-| 1258 | Teostra Fellwing | Material | rare10 |
-| 1259 | Lunastra Cortex | Material | rare10 |
-| 1260 | Lunastra Mane+ | Material | rare11 |
-| 1261 | Lunastra Lash | Material | rare10 |
-| 1262 | Lunastra Hardhorn | Material | rare10 |
-| 1263 | Lunastra Shard | Material | rare10 |
-| 1264 | Lunastra Fellwing | Material | rare10 |
-| 1265 | Daora Cortex | Material | rare10 |
-| 1266 | Daora Shard | Material | rare10 |
-| 1267 | Daora Fellwing | Material | rare10 |
-| 1268 | Daora Hardhorn | Material | rare10 |
-| 1269 | Daora Lash | Material | rare10 |
-| 1270 | Daora Hardclaw | Material | rare10 |
-| 1271 | Deceased Shard | Material | rare11 |
-| 1272 | Vaal Hazak Cortex | Material | rare10 |
-| 1273 | Deathweaver Membrane | Material | rare10 |
-| 1274 | Vaal Hazak Flail | Material | rare10 |
-| 1275 | Shadowpierce Fang | Material | rare10 |
-| 1276 | Vaal Hazak Hardclaw | Material | rare10 |
-| 1277 | Vaal Hazak Fellwing | Material | rare10 |
-| 1278 | Namielle Finehide | Material | rare4 |
-| 1279 | Namielle Fellwing | Material | rare10 |
-| 1280 | Namielle Whisker | Material | rare10 |
-| 1281 | Namielle Lash | Material | rare10 |
-| 1282 | Namielle Hardclaw | Material | rare10 |
-| 1283 | Shara Ishvalda Tenderscale | Material | rare10 |
-| 1284 | Shara Ishvalda Boulderplate | Material | rare10 |
-| 1285 | Shara Ishvalda Tenderplate | Material | rare11 |
-| 1286 | Shara Ishvalda Petalstone | Material | rare4 |
-| 1287 | Shara Ishvalda Tenderclaw | Material | rare4 |
-| 1288 | Shara Ishvalda Gem | Material | rare4 |
-| 1289 | Ancient Feystone | Material | rare4 |
-| 1290 | Carved Feystone | Material | rare10 |
-| 1291 | Sealed Feystone | Material | rare10 |
-| 1292 | Decayed Scale | Material | rare10 |
-| 1293 | Luminous Scale | Material | rare10 |
-| 1294 | Old Dragon Treasure | Material | rare10 |
-| 1295 | ??? Shard | Material | rare10 |
-| 1296 | ??? Boulderplate | Material | rare10 |
-| 1297 | ??? Cortex | Material | rare9 |
-| 1298 | ??? Rock | Material | rare9 |
-| 1299 | ??? Hardclaw | Material | rare9 |
-| 1300 | Large ??? Gem | Material | rare9 |
-| 1301 | Celestial Wyverian Print | Material | rare9 |
-| 1302 | Conqueror's Seal | Material | rare9 |
-| 1303 | Research Commission Ticket+ | Material | rare10 |
-| 1304 | Banbaro Coin | Material | rare11 |
-| 1305 | Paolumu Coin | Material | rare4 |
-| 1306 | Nargacuga Coin | Material | rare4 |
-| 1307 | Glavenus Coin | Material | rare4 |
-| 1308 | Odogaron Coin | Material | rare4 |
-| 1309 | Zinogre Coin | Material | rare4 |
-| 1310 | Black Belt Coin | Material | rare4 |
-| 1311 | Hero King Coin | Material | rare4 |
-| 1312 | Tigrex Coin | Material | rare4 |
-| 1313 | Giant Scale | Material | rare11 |
-| 1314 | Magnificent Scale | Material | rare11 |
-| 1315 | Boaboa Ticket | Material | rare11 |
-| 1316 | Young Butterbur | Material | rare11 |
-| 1317 | Exquisite Butterbur | Material | rare11 |
-| 1318 | Millennium Butterbur | Material | rare11 |
-| 1319 | Icebloom | Material | rare11 |
-| 1320 | Moonlight Icebloom | Material | rare11 |
-| 1321 | Snowpeak Icebloom | Material | rare11 |
-| 1322 | Snow White | Material | rare4 |
-| 1323 | Petalcryst | Material | rare11 |
-| 1324 | EZ Dust of Life | | rare11 |
-| 1325 | Pearlspring Macaque | | rare11 |
-| 1326 | Goldspring Macaque | | rare11 |
-| 1327 | Crowned Prawn | | rare11 |
-| 1328 | Moon Slug | | rare4 |
-| 1329 | Duffel Penguin | | rare4 |
-| 1330 | Arrowhead Gekko | | rare4 |
-| 1331 | Blue Diva | | rare4 |
-| 1332 | Sealord's Crestfish | | rare4 |
-| 1333 | Glass Parexus | | rare4 |
-| 1334 | Wintermoon Nettle | | rare4 |
-| 1335 | Moly | | rare4 |
-| 1336 | Mossy Moly | | rare4 |
-| 1337 | Rocky Moly | | rare11 |
-| 1338 | Fluffy Moly | | rare11 |
-| 1339 | Spiny Moly | | rare11 |
-| 1340 | Great Glass Parexus | | rare11 |
-| 1341 | Dragonvein Shard | | rare11 |
-| 1342 | Dragonvein Coal | | rare11 |
-| 1343 | Dragonvein Coal Chunk | | rare11 |
-| 1344 | Cloth Curtain (Small) | Furniture | rare11 |
-| 1345 | Pelt Curtain (Small) | Furniture | rare11 |
-| 1346 | Elegant Curtain (Small) | Furniture | rare11 |
-| 1347 | Cloth Curtain (Large) | Furniture | rare11 |
-| 1348 | Pelt Curtain (Large) | Furniture | rare11 |
-| 1349 | Elegant Curtain (Large) | Furniture | rare11 |
-| 1350 | Familiar Sofa | Furniture | rare11 |
-| 1351 | Luxury Sofa | Furniture | rare11 |
-| 1352 | Elegant Sofa | Furniture | rare11 |
-| 1353 | Rustic Bed | Furniture | rare12 |
-| 1354 | Familiar Bed | Furniture | rare11 |
-| 1355 | Luxury Bed | Furniture | rare11 |
-| 1356 | Familiar Table | Furniture | rare11 |
-| 1357 | Luxury Table | Furniture | rare11 |
-| 1358 | Elegant Table | Furniture | rare11 |
-| 1359 | Rustic Chairs | Furniture | rare11 |
-| 1360 | Familiar Chairs | Furniture | rare11 |
-| 1361 | Luxury Chairs | Furniture | rare11 |
-| 1362 | Elegant Chairs | Furniture | rare11 |
-| 1363 | Carnivore Carnival | Furniture | rare11 |
-| 1364 | Party Platter | Furniture | rare11 |
-| 1365 | Tropical Lunch | Furniture | rare11 |
-| 1366 | Sumptuous Stew | Furniture | rare11 |
-| 1367 | Hunter's Brunch | Furniture | rare11 |
-| 1368 | Familiar Chest | Furniture | rare11 |
-| 1369 | Luxury Chest | Furniture | rare11 |
-| 1370 | Hoarfrost Reach Plant 1 | Furniture | rare11 |
-| 1371 | Hoarfrost Reach Plant 2 | Furniture | rare11 |
-| 1372 | Hoarfrost Reach Plant 3 | Furniture | rare11 |
-| 1373 | Ancient Forest Plant 1 | Furniture | rare11 |
-| 1374 | Ancient Forest Plant 4 | Furniture | rare11 |
-| 1375 | Ancient Forest Plant 5 | Furniture | rare11 |
-| 1376 | Ancient Forest Plant 3 | Furniture | rare11 |
-| 1377 | Wildspire Wastes Plant 2 | Furniture | rare11 |
-| 1378 | Wildspire Wastes Plant 1 | Furniture | rare11 |
-| 1379 | Ancient Forest Plant 2 | Furniture | rare11 |
-| 1380 | Simple Urn | Furniture | rare11 |
-| 1381 | Grimalkyne Doll | Furniture | rare4 |
-| 1382 | Gajalaka Doll | Furniture | rare11 |
-| 1383 | Boaboa Doll | Furniture | rare11 |
-| 1384 | Felyne Doll | Furniture | rare11 |
-| 1385 | Grimalkyne Doll (Black) | Furniture | rare11 |
-| 1386 | Grimalkyne Doll (Navy) | Furniture | rare4 |
-| 1387 | Grimalkyne Doll (Blue) | Furniture | rare4 |
-| 1388 | Poogie Doll (Memorial Stripes) | Furniture | rare4 |
-| 1389 | Poogie Doll (Emperor's Duds) | Furniture | rare4 |
-| 1390 | Simple Urn Set | Furniture | rare4 |
-| 1391 | Burlap Sacks | Furniture | rare4 |
-| 1392 | Bottled Spirit | Furniture | rare4 |
-| 1393 | Assorted Bottle Set | Furniture | rare4 |
-| 1394 | Crafting Tools | Furniture | rare4 |
-| 1395 | Dyed Silk Rolls | Furniture | rare11 |
-| 1396 | Ornamental Horn | Furniture | rare11 |
-| 1397 | Display Fossil | Furniture | rare4 |
-| 1398 | Simple Pottery | Furniture | rare11 |
-| 1399 | Pottery Set | Furniture | rare11 |
-| 1400 | Ornamental Plate (Large) | Furniture | rare11 |
-| 1401 | Basket of Ore | Furniture | rare12 |
-| 1402 | First Aid Kit | Furniture | rare4 |
-| 1403 | Potted Plant | Furniture | rare4 |
-| 1404 | Research Tomes | Furniture | rare4 |
-| 1405 | Scholarly Tomes | Furniture | rare4 |
-| 1406 | Refined Vase (Large) | Furniture | rare4 |
-| 1407 | Potted Cactus | Furniture | rare4 |
-| 1408 | Colorful Planting | Furniture | rare4 |
-| 1409 | Basket of Mushrooms | Furniture | rare9 |
-| 1410 | Vegetable Display | Furniture | rare10 |
-| 1411 | Fierce Gajalaka Mask | Furniture | rare11 |
-| 1412 | Grimacing Gajalaka Mask | Furniture | rare4 |
-| 1413 | Surprised Gajalaka Mask | Furniture | rare4 |
-| 1414 | Amber | Furniture | rare9 |
-| 1415 | Seashell | Furniture | rare4 |
-| 1416 | Symbol of Assistance | Furniture | rare4 |
-| 1417 | Symbol of Contribution | Furniture | rare11 |
-| 1418 | Symbol of Dedication | Furniture | rare11 |
-| 1419 | Symbol of Valor | Furniture | rare11 |
-| 1420 | Goldenfry Mobile | Furniture | rare11 |
-| 1421 | Whetfish Mobile | Furniture | rare11 |
-| 1422 | Marlin Mobile | Furniture | rare12 |
-| 1423 | Barrel Ornament | Furniture | rare4 |
-| 1424 | Catch-of-the-Day Ornament | Furniture | rare4 |
-| 1425 | Fish Ornament | Furniture | rare4 |
-| 1426 | Marlin Ornament | Furniture | rare4 |
-| 1427 | Elegant Flag | Furniture | rare4 |
-| 1428 | Nargacuga Painting | Furniture | rare4 |
-| 1429 | Research Base Painting | Furniture | rare4 |
-| 1430 | Handler Portrait | Furniture | rare4 |
-| 1431 | Elegant Ornamental Plate | Furniture | rare9 |
-| 1432 | Gajalaka Painting 1 | Furniture | rare9 |
-| 1433 | Boaboa Painting 1 | Furniture | rare11 |
-| 1434 | Grimalkyne Painting 1 | Furniture | rare9 |
-| 1435 | Poogie Painting | Furniture | rare9 |
-| 1436 | Palico Portraits | Furniture | rare9 |
-| 1437 | Familiar Desk | Furniture | rare9 |
-| 1438 | Luxury Desk | Furniture | rare9 |
-| 1439 | Familiar Shelves | Furniture | rare9 |
-| 1440 | Intellectual Shelves | Furniture | rare9 |
-| 1441 | Cluttered Shelves | Furniture | rare10 |
-| 1442 | Luxury Shelves | Furniture | rare11 |
-| 1443 | Elegant Shelves | Furniture | rare9 |
-| 1444 | Familiar Lights | Furniture | rare10 |
-| 1445 | Sturdy Lights | Furniture | rare9 |
-| 1446 | Luxury Lights | Furniture | rare2 |
-| 1447 | Simple Lights | Furniture | rare3 |
-| 1448 | Familiar Rack | Furniture | rare4 |
-| 1449 | Luxury Rack | Furniture | rare2 |
-| 1450 | Simple Wall Shelf (Large) | Furniture | rare3 |
-| 1451 | Luxury Wall Shelf (Large) | Furniture | rare4 |
-| 1452 | Simple Wall Shelf (Small) | Furniture | rare4 |
-| 1453 | Luxury Wall Shelf (Small) | Furniture | rare4 |
-| 1454 | Zorah Magdaros Painting | Furniture | rare2 |
-| 1455 | Cloth Wall-Hanging | Furniture | rare3 |
-| 1456 | Fur Wall-Hanging | Furniture | rare4 |
-| 1457 | Ship's Wheel Wall-Hanging | Furniture | rare4 |
-| 1458 | Gajalaka Painting 2 | Furniture | rare3 |
-| 1459 | Boaboa Painting 2 | Furniture | rare3 |
-| 1460 | Grimalkyne Painting 2 | Furniture | rare3 |
-| 1461 | Ancient Forest Painting | Furniture | rare4 |
-| 1462 | Wildspire Wastes Painting | Furniture | rare4 |
-| 1463 | Coral Highlands Painting | Furniture | rare4 |
-| 1464 | Rotten Vale Painting | Furniture | rare3 |
-| 1465 | Elder's Recess Painting | Furniture | rare4 |
-| 1466 | Hoarfrost Reach Painting | Furniture | rare4 |
-| 1467 | Books and Documents | Furniture | rare4 |
-| 1468 | Healthy Refreshments | Furniture | rare4 |
-| 1469 | Maps | Furniture | rare4 |
-| 1470 | Crafting Set | Furniture | rare4 |
-| 1471 | Baking Set | Furniture | rare4 |
-| 1472 | Tool Set | Furniture | rare4 |
-| 1473 | Familiar Rugs (1F) | Furniture | rare4 |
-| 1474 | Luxury Rugs (1F) | Furniture | rare4 |
-| 1475 | Fur Rugs (1F) | Furniture | rare4 |
-| 1476 | Familiar Rugs (2F) | Furniture | rare4 |
-| 1477 | Luxury Rugs (2F) | Furniture | rare4 |
-| 1478 | Fur Rugs (2F) | Furniture | rare4 |
-| 1479 | Lantern | Furniture | rare5 |
-| 1480 | Candle | Furniture | rare6 |
-| 1481 | Candlestick | Furniture | rare4 |
-| 1482 | Songbird Lamp | Furniture | rare4 |
-| 1483 | Jellyfish Lamp | Furniture | rare4 |
-| 1484 | Angler Fish Lamp | Furniture | rare4 |
-| 1485 | Botanical Pattern | Furniture | rare4 |
-| 1486 | Elegant Pattern | Furniture | rare4 |
-| 1487 | Patchwork | Furniture | rare4 |
-| 1488 | Patchwork (Brown) | Furniture | rare4 |
-| 1489 | Patchwork (Gray) | Furniture | rare4 |
-| 1490 | Check (Red) | Furniture | rare4 |
-| 1491 | Check (White) | Furniture | rare4 |
-| 1492 | Check (Blue) | Furniture | rare4 |
-| 1493 | Trap and Beast (Brown) | Furniture | rare4 |
-| 1494 | Trap and Beast (Navy) | Furniture | rare4 |
-| 1495 | Trap and Beast (Aqua) | Furniture | rare4 |
-| 1496 | Trap and Beast (Yellow) | Furniture | rare4 |
-| 1497 | Wild Nature (Vibrant) | Furniture | rare4 |
-| 1498 | Wild Nature (Red) | Furniture | rare4 |
-| 1499 | Wild Nature (Green) | Furniture | rare4 |
-| 1500 | Nature Check (Green) | Furniture | rare4 |
-| 1501 | Nature Check (Blue) | Furniture | rare4 |
-| 1502 | Traditional Pattern (Black) | Furniture | rare4 |
-| 1503 | Traditional Pattern (Vibrant) | Furniture | rare4 |
-| 1504 | Traditional Pattern (Brown) | Furniture | rare4 |
-| 1505 | Traditional Pattern (Pink) | Furniture | rare4 |
-| 1506 | Traditional Pattern (Aqua) | Furniture | rare4 |
-| 1507 | Traditional Pattern (Warm) | Furniture | rare4 |
-| 1508 | Traditional Pattern (Red) | Furniture | rare4 |
-| 1509 | Hunter Pattern (Brown) | Furniture | rare4 |
-| 1510 | Hunter Pattern (White) | Furniture | rare4 |
-| 1511 | Hunter Pattern (Gold) | Furniture | rare4 |
-| 1512 | Hunter Pattern (Red) | Furniture | rare4 |
-| 1513 | Palico Print (Pink) | Furniture | rare4 |
-| 1514 | Palico Print (Brown) | Furniture | rare4 |
-| 1515 | Light Wood | Furniture | rare4 |
-| 1516 | Dark Wood | Furniture | rare4 |
-| 1517 | Light Iron | Furniture | rare4 |
-| 1518 | Dark Iron | Furniture | rare4 |
-| 1519 | Silver | Furniture | rare4 |
-| 1520 | Stone | Furniture | rare4 |
-| 1521 | Home Sweet Home | Furniture | rare4 |
-| 1522 | Traditional Room | Furniture | rare4 |
-| 1523 | Wooden Floor | Furniture | rare4 |
-| 1524 | Chic Wooden Floor | Furniture | rare4 |
-| 1525 | Simple Stone Floor | Furniture | rare4 |
-| 1526 | Marble Tile Floor | Furniture | rare4 |
-| 1527 | Chic Stone Floor | Furniture | rare4 |
-| 1528 | Wooden Wall | Furniture | rare4 |
-| 1529 | Chic Wooden Wall | Furniture | rare4 |
-| 1530 | Simple Stone Wall | Furniture | rare4 |
-| 1531 | Simple Stucco Wall | Furniture | rare4 |
-| 1532 | Elegant Stucco Wall | Furniture | rare4 |
-| 1533 | Wooden Floor (White) | Furniture | rare4 |
-| 1534 | Wooden Floor (Green) | Furniture | rare4 |
-| 1535 | Wooden Floor (Blue) | Furniture | rare4 |
-| 1536 | Wooden Floor (Red) | Furniture | rare4 |
-| 1537 | Wooden Floor (Yellow) | Furniture | rare4 |
-| 1538 | Light Wooden Floor | Furniture | rare4 |
-| 1539 | Wooden Wall (White) | Furniture | rare4 |
-| 1540 | Wooden Wall (Green) | Furniture | rare4 |
-| 1541 | Wooden Wall (Blue) | Furniture | rare4 |
-| 1542 | Wooden Wall (Red) | Furniture | rare4 |
-| 1543 | Wooden Wall (Yellow) | Furniture | rare4 |
-| 1544 | Stucco Wall (Orange) | Furniture | rare4 |
-| 1545 | Stucco Wall (Green) | Furniture | rare4 |
-| 1546 | Stucco Wall (Red) | Furniture | rare4 |
-| 1547 | Stucco Wall (Blue) | Furniture | rare4 |
-| 1548 | Traditional Bench | Furniture | rare4 |
-| 1549 | Traditional Bed | Furniture | rare4 |
-| 1550 | Traditional Table | Furniture | rare4 |
-| 1551 | Traditional Meal | Furniture | rare4 |
-| 1552 | Traditional Chest | Furniture | rare4 |
-| 1553 | Traditional Rugs (1F) | Furniture | rare4 |
-| 1554 | Traditional Rugs (2F) | Furniture | rare4 |
-| 1555 | Traditional Wall | Furniture | rare4 |
-| 1556 | Traditional Floor | Furniture | rare4 |
-| 1557 | Traditional Lights | Furniture | rare4 |
-| 1558 | Dragonrazer Fuel Cell | | rare4 |
-| 1559 | Tailraider Signal | | rare4 |
-| 1560 | Bugtrappers: Fried Dragonfly | | rare4 |
-| 1561 | Protectors: Dried Goldenfish | | rare4 |
-| 1562 | Troupers: Horned Urchin | | rare4 |
-| 1563 | Plunderers: Steamed Cricket | | rare4 |
-| 1564 | Grimalkyne: Pot-au-magma | | rare4 |
-| 1565 | Boaboa: Boaboa Bread | | rare4 |
-| 1566 | Thermae Ticket | | rare4 |
-| 1567 | Scratched Shell | | rare4 |
-| 1568 | Stonebill | | rare4 |
-| 1569 | Rime Beetle | | rare4 |
-| 1570 | Hot Spring Stone | | rare4 |
-| 1571 | Decayed Crystal | | rare4 |
-| 1572 | Forest Crystal | | rare4 |
-| 1573 | Prosperous Crystal | | rare4 |
-| 1574 | Guiding Forest Crystal | | rare4 |
-| 1575 | Cracked Crystal | | rare4 |
-| 1576 | Wasteland Crystal | | rare4 |
-| 1577 | Serene Crystal | | rare4 |
-| 1578 | Guiding Wasteland Crystal | | rare4 |
-| 1579 | Pale Crystal | | rare4 |
-| 1580 | Coral Crystal | | rare4 |
-| 1581 | Deepsea Crystal | | rare4 |
-| 1582 | Guiding Coral Crystal | | rare4 |
-| 1583 | Distorted Crystal | | rare4 |
-| 1584 | Effluvial Crystal | | rare4 |
-| 1585 | Twilight Crystal | | rare4 |
-| 1586 | Guiding Effluvial Crystal | | rare4 |
-| 1587 | Mossy Greatbone | Material | rare4 |
-| 1588 | Woodland Greatbone | Material | rare4 |
-| 1589 | Slumbering Greatbone | Material | rare4 |
-| 1590 | Guiding Forest Dragonbone | Material | rare4 |
-| 1591 | Weathered Cragbone | Material | rare4 |
-| 1592 | Wasteland Cragbone | Material | rare4 |
-| 1593 | Tempered Cragbone | Material | rare4 |
-| 1594 | Guiding Wasteland Dragonbone | Material | rare4 |
-| 1595 | Vivid Crimsonbone | Material | rare4 |
-| 1596 | Coral Crimsonbone | Material | rare4 |
-| 1597 | Vibrant Crimsonbone | Material | rare4 |
-| 1598 | Guiding Coral Dragonbone | Material | rare4 |
-| 1599 | Malformed Frenzybone | Material | rare4 |
-| 1600 | Effluvial Frenzybone | Material | rare4 |
-| 1601 | Afflicted Frenzybone | Material | rare4 |
-| 1602 | Guiding Rotted Dragonbone | Material | rare4 |
-| 1603 | Fierce Dragonvein Bone | Material | rare4 |
-| 1604 | Heavy Dragonvein Bone | Material | rare4 |
-| 1605 | Dragonvein Solidbone | Material | rare4 |
-| 1606 | Elder Dragonvein Bone | Material | rare4 |
-| 1607 | Spiritvein Slogbone | Material | rare4 |
-| 1608 | Spiritvein Solidbone | Material | rare4 |
-| 1609 | Elder Spiritvein Bone | Material | rare4 |
-| 1610 | Spiritvein Gem Shard | Material | rare4 |
-| 1611 | Spiritvein Gem | Material | rare4 |
-| 1612 | Great Spiritvein Gem | Material | rare4 |
-| 1613 | Rugged Mane | Material | rare4 |
-| 1614 | Colorful Plume | Material | rare4 |
-| 1615 | Fragrant Poison Sac | Material | rare4 |
-| 1616 | Tempered Poison Sac | Material | rare4 |
-| 1617 | Hydrated Sac | Material | rare4 |
-| 1618 | Tempered Torrent Sac | Material | rare4 |
-| 1619 | Muddy Crown | Material | rare4 |
-| 1620 | Tempered Crown | Material | rare4 |
-| 1621 | Blinding Cathode | Material | rare4 |
-| 1622 | Tempered Cathode | Material | rare4 |
-| 1623 | Ancient Great Horn | Material | rare4 |
-| 1624 | Tempered Great Horn | Material | rare4 |
-| 1625 | Flickering Flamepelt | Material | rare4 |
-| 1626 | Tempered Flamepelt | Material | rare4 |
-| 1627 | Crackling Thunderpelt | Material | rare4 |
-| 1628 | Tempered Thunderpelt | Material | rare4 |
-| 1629 | Queen's Scale | Material | rare4 |
-| 1630 | Tempered Green Scale | Material | rare4 |
-| 1631 | Pink Scale | Material | rare4 |
-| 1632 | Tempered Pink Scale | Material | rare4 |
-| 1633 | Dazzling Photophore+ | Material | rare4 |
-| 1634 | Rubbery Shell | Material | rare4 |
-| 1635 | Tempered Rubbery Shell | Material | rare4 |
-| 1636 | Obsidian Fur | Material | rare4 |
-| 1637 | Tempered Hide | Material | rare4 |
-| 1638 | Night Hood | Material | rare4 |
-| 1639 | Inkstained Oilshell+ | Material | rare4 |
-| 1640 | Tempered Oilshell+ | Material | rare4 |
-| 1641 | Sinister Silverpelt | Material | rare4 |
-| 1642 | Tempered Silverpelt | Material | rare4 |
-| 1643 | Smooth Icehide | Material | rare4 |
-| 1644 | Tempered Icehide | Material | rare4 |
-| 1645 | Fatal Rendclaw | Material | rare4 |
-| 1646 | Tempered Rendclaw | Material | rare4 |
-| 1647 | Soulrender Talon | Material | rare4 |
-| 1648 | Tempered Talon | Material | rare4 |
-| 1649 | King's Scale | Material | rare4 |
-| 1650 | Tempered Red Scale | Material | rare4 |
-| 1651 | Azure Scale | Material | rare4 |
-| 1652 | Tempered Azure Scale | Material | rare4 |
-| 1653 | Twisted Bravehorn | Material | rare4 |
-| 1654 | Twisted Temperhorn | Material | rare4 |
-| 1655 | Blackcurl Tyranthorn | Material | rare4 |
-| 1656 | Blackcurl Temperhorn | Material | rare4 |
-| 1657 | Assassin Cutwing | Material | rare4 |
-| 1658 | Tempered Cutwing | Material | rare4 |
-| 1659 | Smoldering Tailedge | Material | rare4 |
-| 1660 | Tempered Tailedge | Material | rare4 |
-| 1661 | Honed Tailblade | Material | rare4 |
-| 1662 | Tempered Tailblade | Material | rare4 |
-| 1663 | Strongman's Jaw | Material | rare4 |
-| 1664 | Tempered Jaw | Material | rare4 |
-| 1665 | Shuddering Darkjaw | Material | rare4 |
-| 1666 | Tempered Ebonjaw | Material | rare4 |
-| 1667 | Charged Deathly Shocker | Material | rare4 |
-| 1668 | Tempered Shocker | Material | rare4 |
-| 1669 | Bloodstained Ebonhide | Material | rare4 |
-| 1670 | Spattered Hide | Material | rare4 |
-| 1671 | Solemn Azure Horn | Material | rare4 |
-| 1672 | Tempered Azure Horn | Material | rare4 |
-| 1673 | Hellfire Mane | Material | rare4 |
-| 1674 | Tempered Crimson Mane | Material | rare4 |
-| 1675 | Stormcall Steelwing | Material | rare4 |
-| 1676 | Tempered Steelwing | Material | rare4 |
-| 1677 | Azure Mane | Material | rare4 |
-| 1678 | Tempered Azure Mane | Material | rare4 |
-| 1679 | Aurora Crownhorn | Material | rare4 |
-| 1680 | Tempered Crownhorn | Material | rare4 |
-| 1681 | Twilight Fang | Material | rare4 |
-| 1682 | Tempered Twilight Fang | Material | rare4 |
-| 1683 | Enchanting Finehide | Material | rare4 |
-| 1684 | Tempered Trancehide | Material | rare4 |
-| 1685 | Extinction Greathorn | Material | rare4 |
-| 1686 | Moonlight Scale | Material | rare4 |
-| 1687 | Scorching Scale | Material | rare4 |
-| 1688 | Special Scope | Material | rare4 |
-| 1689 | Sublime First Wyverian Print | Material | rare4 |
-| 1690 | Steam Ticket | Material | rare4 |
-| 1691 | Giant Dragonvein Coal | Material | rare4 |
-| 1692 | Phoenix Jewel 3 | Decorate Jewel | rare4 |
-| 1693 | Guardian Jewel 2 | Decorate Jewel | rare4 |
-| 1694 | Cooling Jewel 2 | Decorate Jewel | rare4 |
-| 1695 | Fire Res Jewel+ 4 | Decorate Jewel | rare4 |
-| 1696 | Water Res Jewel+ 4 | Decorate Jewel | rare4 |
-| 1697 | Ice Res Jewel+ 4 | Decorate Jewel | rare4 |
-| 1698 | Thunder Res Jewel+ 4 | Decorate Jewel | rare4 |
-| 1699 | Dragon Res Jewel+ 4 | Decorate Jewel | rare4 |
-| 1700 | Blaze Jewel+ 4 | Decorate Jewel | rare4 |
-| 1701 | Stream Jewel+ 4 | Decorate Jewel | rare4 |
-| 1702 | Frost Jewel+ 4 | Decorate Jewel | rare4 |
-| 1703 | Bolt Jewel+ 4 | Decorate Jewel | rare4 |
-| 1704 | Dragon Jewel+ 4 | Decorate Jewel | rare4 |
-| 1705 | Venom Jewel+ 4 | Decorate Jewel | rare4 |
-| 1706 | Paralyzer Jewel+ 4 | Decorate Jewel | rare4 |
-| 1707 | Sleep Jewel+ 4 | Decorate Jewel | rare4 |
-| 1708 | Blast Jewel+ 4 | Decorate Jewel | rare4 |
-| 1709 | Hard Fire Res Jewel 4 | Decorate Jewel | rare4 |
-| 1710 | Hard Water Res Jewel 4 | Decorate Jewel | rare4 |
-| 1711 | Hard Ice Res Jewel 4 | Decorate Jewel | rare4 |
-| 1712 | Hard Thunder Res Jewel 4 | Decorate Jewel | rare4 |
-| 1713 | Hard Dragon Res Jewel 4 | Decorate Jewel | rare4 |
-| 1714 | Antidote Jewel+ 4 | Decorate Jewel | rare4 |
-| 1715 | Antipara Jewel+ 4 | Decorate Jewel | rare4 |
-| 1716 | Pep Jewel+ 4 | Decorate Jewel | rare4 |
-| 1717 | Steadfast Jewel+ 4 | Decorate Jewel | rare4 |
-| 1718 | Antiblast Jewel+ 4 | Decorate Jewel | rare4 |
-| 1719 | Suture Jewel+ 4 | Decorate Jewel | rare4 |
-| 1720 | Def Lock Jewel+ 4 | Decorate Jewel | rare4 |
-| 1721 | Miasma Jewel+ 4 | Decorate Jewel | rare4 |
-| 1722 | Hungerless Jewel+ 4 | Decorate Jewel | rare4 |
-| 1723 | Recovery Jewel+ 4 | Decorate Jewel | rare4 |
-| 1724 | Tip Toe Jewel+ 4 | Decorate Jewel | rare4 |
-| 1725 | Intimidator Jewel+ 4 | Decorate Jewel | rare4 |
-| 1726 | Meowster Jewel+ 4 | Decorate Jewel | rare4 |
-| 1727 | Hard Tip Toe Jewel 4 | Decorate Jewel | rare4 |
-| 1728 | Hard Intimidator Jewel 4 | Decorate Jewel | rare4 |
-| 1729 | Hard Meowster Jewel 4 | Decorate Jewel | rare4 |
-| 1730 | Trueshot Jewel+ 4 | Decorate Jewel | rare4 |
-| 1731 | Heavy Artillery Jewel+ 4 | Decorate Jewel | rare4 |
-| 1732 | Botany Jewel+ 4 | Decorate Jewel | rare4 |
-| 1733 | Geology Jewel+ 4 | Decorate Jewel | rare4 |
-| 1734 | Survival Jewel+ 4 | Decorate Jewel | rare4 |
-| 1735 | Mirewalker Jewel+ 4 | Decorate Jewel | rare4 |
-| 1736 | Specimen Jewel+ 4 | Decorate Jewel | rare4 |
-| 1737 | Sonorous Jewel+ 4 | Decorate Jewel | rare4 |
-| 1738 | Hard Botany Jewel+ 4 | Decorate Jewel | rare4 |
-| 1739 | Hard Geology Jewel 4 | Decorate Jewel | rare4 |
-| 1740 | Hard Survival Jewel 4 | Decorate Jewel | rare4 |
-| 1741 | Hard Specimen Jewel 4 | Decorate Jewel | rare4 |
-| 1742 | Enduring Jewel+ 4 | Decorate Jewel | rare4 |
-| 1743 | Defense Jewel+ 4 | Decorate Jewel | rare4 |
-| 1744 | Hard Enduring Jewel 4 | Decorate Jewel | rare4 |
-| 1745 | Hard Defense Jewel 4 | Decorate Jewel | rare4 |
-| 1746 | Artillery Jewel+ 4 | Decorate Jewel | rare4 |
-| 1747 | Earplug Jewel+ 4 | Decorate Jewel | rare4 |
-| 1748 | Wind Resist Jewel+ 4 | Decorate Jewel | rare4 |
-| 1749 | Attack Jewel+ 4 | Decorate Jewel | rare4 |
-| 1750 | Expert Jewel+ 4 | Decorate Jewel | rare4 |
-| 1751 | Handicraft Jewel+ 4 | Decorate Jewel | rare4 |
-| 1752 | Throttle Jewel+ 4 | Decorate Jewel | rare4 |
-| 1753 | Challenger Jewel+ 4 | Decorate Jewel | rare4 |
-| 1754 | Potential Jewel+ 4 | Decorate Jewel | rare4 |
-| 1755 | Furor Jewel+ 4 | Decorate Jewel | rare4 |
-| 1756 | Physique Jewel+ 4 | Decorate Jewel | rare4 |
-| 1757 | Evasion Jewel+ 4 | Decorate Jewel | rare4 |
-| 1758 | Ironwall Jewel+ 4 | Decorate Jewel | rare4 |
-| 1759 | Friendship Jewel+ 4 | Decorate Jewel | rare4 |
-| 1760 | Drain/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1761 | Fortitude/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1762 | Crisis/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1763 | Ironwall/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1764 | Friendship/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1765 | Satiated/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1766 | Stonethrower/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1767 | Resistor/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1768 | Flight/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1769 | Sprinter/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1770 | Refresh/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1771 | Jumping/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1772 | Sheath/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1773 | Gobbler/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1774 | Grinder/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1775 | Bomber/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1776 | Fungiform/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1777 | Slider/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1778 | Guardian/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1779 | Drain/Evasion Jewel 4 | Decorate Jewel | rare4 |
-| 1780 | Fortitude/Evasion Jewel 4 | Decorate Jewel | rare4 |
-| 1781 | Crisis/Evasion Jewel 4 | Decorate Jewel | rare4 |
-| 1782 | Ironwall/Evasion Jewel 4 | Decorate Jewel | rare4 |
-| 1783 | Friendship/Evasion Jewel 4 | Decorate Jewel | rare4 |
-| 1784 | Satiated/Evasion Jewel 4 | Decorate Jewel | rare5 |
-| 1785 | Stonethrower/Evasion Jewel 4 | Decorate Jewel | rare5 |
-| 1786 | Resistor/Evasion Jewel 4 | Decorate Jewel | rare5 |
-| 1787 | Flight/Evasion Jewel 4 | Decorate Jewel | rare5 |
-| 1788 | Sprinter/Evasion Jewel 4 | Decorate Jewel | rare5 |
-| 1789 | Refresh/Evasion Jewel 4 | Decorate Jewel | rare5 |
-| 1790 | Jumping/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1791 | Sheath/Evasion Jewel 4 | Decorate Jewel | rare10 |
-| 1792 | Gobbler/Evasion Jewel 4 | Decorate Jewel | rare3 |
-| 1793 | Grinder/Evasion Jewel 4 | Decorate Jewel | rare3 |
-| 1794 | Bomber/Evasion Jewel 4 | Decorate Jewel | rare4 |
-| 1795 | Fungiform/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1796 | Slider/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1797 | Guardian/Evasion Jewel 4 | Decorate Jewel | rare10 |
-| 1798 | Drain/Attack Jewel 4 | Decorate Jewel | rare11 |
-| 1799 | Fortitude/Attack Jewel 4 | Decorate Jewel | rare9 |
-| 1800 | Crisis/Attack Jewel 4 | Decorate Jewel | rare9 |
-| 1801 | Ironwall/Attack Jewel 4 | Decorate Jewel | rare10 |
-| 1802 | Friendship/Attack Jewel 4 | Decorate Jewel | rare11 |
-| 1803 | Satiated/Attack Jewel 4 | Decorate Jewel | rare9 |
-| 1804 | Stonethrower/Attack Jewel 4 | Decorate Jewel | rare9 |
-| 1805 | Resistor/Attack Jewel 4 | Decorate Jewel | rare10 |
-| 1806 | Flight/Attack Jewel 4 | Decorate Jewel | rare11 |
-| 1807 | Sprinter/Attack Jewel 4 | Decorate Jewel | rare9 |
-| 1808 | Refresh/Attack Jewel 4 | Decorate Jewel | rare9 |
-| 1809 | Jumping/Attack Jewel 4 | Decorate Jewel | rare10 |
-| 1810 | Sheath/Attack Jewel 4 | Decorate Jewel | rare11 |
-| 1811 | Gobbler/Attack Jewel 4 | Decorate Jewel | rare4 |
-| 1812 | Grinder/Attack Jewel 4 | Decorate Jewel | rare4 |
-| 1813 | Bomber/Attack Jewel 4 | Decorate Jewel | rare4 |
-| 1814 | Fungiform/Attack Jewel 4 | Decorate Jewel | rare4 |
-| 1815 | Slider/Attack Jewel 4 | Decorate Jewel | rare4 |
-| 1816 | Guardian/Attack Jewel 4 | Decorate Jewel | rare4 |
-| 1817 | Drain/Expert Jewel 4 | Decorate Jewel | rare4 |
-| 1818 | Fortitude/Expert Jewel 4 | Decorate Jewel | rare4 |
-| 1819 | Crisis/Expert Jewel 4 | Decorate Jewel | rare9 |
-| 1820 | Ironwall/Expert Jewel 4 | Decorate Jewel | rare9 |
-| 1821 | Friendship/Expert Jewel 4 | Decorate Jewel | rare10 |
-| 1822 | Satiated/Expert Jewel 4 | Decorate Jewel | rare11 |
-| 1823 | Stonethrower/Expert Jewel 4 | Decorate Jewel | rare9 |
-| 1824 | Resistor/Expert Jewel 4 | Decorate Jewel | rare9 |
-| 1825 | Flight/Expert Jewel 4 | Decorate Jewel | rare10 |
-| 1826 | Sprinter/Expert Jewel 4 | Decorate Jewel | rare11 |
-| 1827 | Refresh/Expert Jewel 4 | Decorate Jewel | rare9 |
-| 1828 | Jumping/Expert Jewel 4 | Decorate Jewel | rare9 |
-| 1829 | Sheath/Expert Jewel 4 | Decorate Jewel | rare10 |
-| 1830 | Gobbler/Expert Jewel 4 | Decorate Jewel | rare11 |
-| 1831 | Grinder/Expert Jewel 4 | Decorate Jewel | rare9 |
-| 1832 | Bomber/Expert Jewel 4 | Decorate Jewel | rare9 |
-| 1833 | Fungiform/Expert Jewel 4 | Decorate Jewel | rare10 |
-| 1834 | Slider/Expert Jewel 4 | Decorate Jewel | rare11 |
-| 1835 | Guardian/Expert Jewel 4 | Decorate Jewel | rare4 |
-| 1836 | Drain/Release Jewel 4 | Decorate Jewel | rare4 |
-| 1837 | Fortitude/Release Jewel 4 | Decorate Jewel | rare4 |
-| 1838 | Crisis/Release Jewel 4 | Decorate Jewel | rare4 |
-| 1839 | Ironwall/Release Jewel 4 | Decorate Jewel | rare4 |
-| 1840 | Friendship/Release Jewel 4 | Decorate Jewel | rare4 |
-| 1841 | Satiated/Release Jewel 4 | Decorate Jewel | rare4 |
-| 1842 | Stonethrower/Release Jewel 4 | Decorate Jewel | rare4 |
-| 1843 | Resistor/Release Jewel 4 | Decorate Jewel | rare9 |
-| 1844 | Flight/Release Jewel 4 | Decorate Jewel | rare9 |
-| 1845 | Sprinter/Release Jewel 4 | Decorate Jewel | rare10 |
-| 1846 | Refresh/Release Jewel 4 | Decorate Jewel | rare11 |
-| 1847 | Jumping/Release Jewel 4 | Decorate Jewel | rare4 |
-| 1848 | Sheath/Release Jewel 4 | Decorate Jewel | rare9 |
-| 1849 | Gobbler/Release Jewel 4 | Decorate Jewel | rare10 |
-| 1850 | Grinder/Release Jewel 4 | Decorate Jewel | rare11 |
-| 1851 | Bomber/Release Jewel 4 | Decorate Jewel | rare10 |
-| 1852 | Fungiform/Release Jewel 4 | Decorate Jewel | rare11 |
-| 1853 | Slider/Release Jewel 4 | Decorate Jewel | rare11 |
-| 1854 | Guardian/Release Jewel 4 | Decorate Jewel | rare9 |
-| 1855 | Drain/Handicraft Jewel 4 | Decorate Jewel | rare4 |
-| 1856 | Fortitude/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1857 | Crisis/Handicraft Jewel 4 | Decorate Jewel | rare4 |
-| 1858 | Ironwall/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1859 | Friendship/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1860 | Satiated/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1861 | Stonethrower/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1862 | Resistor/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1863 | Flight/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1864 | Sprinter/Handicraft Jewel 4 | Decorate Jewel | rare4 |
-| 1865 | Refresh/Handicraft Jewel 4 | Decorate Jewel | rare4 |
-| 1866 | Jumping/Handicraft Jewel 4 | Decorate Jewel | rare4 |
-| 1867 | Sheath/Handicraft Jewel 4 | Decorate Jewel | rare4 |
-| 1868 | Gobbler/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1869 | Grinder/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1870 | Bomber/Handicraft Jewel 4 | Decorate Jewel | rare4 |
-| 1871 | Fungiform/Handicraft Jewel 4 | Decorate Jewel | rare4 |
-| 1872 | Slider/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1873 | Guardian/Handicraft Jewel 4 | Decorate Jewel | rare9 |
-| 1874 | Footing/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1875 | Charger/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1876 | Enhancer/Protection Jewel 4 | Decorate Jewel | rare10 |
-| 1877 | Destroyer/Protection Jewel 4 | Decorate Jewel | rare10 |
-| 1878 | KO/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1879 | Potential/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1880 | Wind Resist/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1881 | Draw/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1882 | Throttle/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1883 | Challenger/Protection Jewel 4 | Decorate Jewel | rare4 |
-| 1884 | Flawless/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1885 | Furor/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1886 | Mighty/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1887 | Brace/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1888 | Phoenix/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1889 | Earplug/Protection Jewel 4 | Decorate Jewel | rare4 |
-| 1890 | Critical/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1891 | Tenderizer/Protection Jewel 4 | Decorate Jewel | rare9 |
-| 1892 | Handicraft/Protection Jewel 4 | Decorate Jewel | rare4 |
-| 1893 | Release/Protection Jewel 4 | Decorate Jewel | rare4 |
-| 1894 | Footing/Medicine Jewel 4 | Decorate Jewel | rare4 |
-| 1895 | Charger/Medicine Jewel 4 | Decorate Jewel | rare4 |
-| 1896 | Enhancer/Medicine Jewel 4 | Decorate Jewel | rare4 |
-| 1897 | Destroyer/Medicine Jewel 4 | Decorate Jewel | rare4 |
-| 1898 | KO/Medicine Jewel 4 | Decorate Jewel | rare4 |
-| 1899 | Potential/Medicine Jewel 4 | Decorate Jewel | rare4 |
-| 1900 | Wind Resist/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1901 | Draw/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1902 | Throttle/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1903 | Challenger/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1904 | Flawless/Medicine Jewel 4 | Decorate Jewel | rare4 |
-| 1905 | Furor/Medicine Jewel 4 | Decorate Jewel | rare4 |
-| 1906 | Mighty/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1907 | Brace/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1908 | Phoenix/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1909 | Earplug/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1910 | Critical/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1911 | Tenderizer/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1912 | Handicraft/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1913 | Release/Medicine Jewel 4 | Decorate Jewel | rare10 |
-| 1914 | Footing/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1915 | Charger/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1916 | Enhancer/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1917 | Destroyer/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1918 | KO/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1919 | Potential/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1920 | Wind Resist/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1921 | Draw/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1922 | Throttle/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1923 | Challenger/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1924 | Flawless/Vitality Jewel 4 | Decorate Jewel | rare4 |
-| 1925 | Furor/Vitality Jewel 4 | Decorate Jewel | rare4 |
-| 1926 | Mighty/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1927 | Brace/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1928 | Phoenix/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1929 | Earplug/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1930 | Critical/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1931 | Tenderizer/Vitality Jewel 4 | Decorate Jewel | rare10 |
-| 1932 | Handicraft/Vitality Jewel 4 | Decorate Jewel | rare4 |
-| 1933 | Release/Vitality Jewel 4 | Decorate Jewel | rare4 |
-| 1934 | Footing/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1935 | Charger/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1936 | Enhancer/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1937 | Destroyer/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1938 | KO/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1939 | Potential/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1940 | Wind Resist/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1941 | Draw/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1942 | Throttle/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1943 | Challenger/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1944 | Flawless/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1945 | Furor/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1946 | Mighty/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1947 | Brace/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1948 | Phoenix/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1949 | Earplug/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1950 | Critical/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1951 | Tenderizer/Maintenance Jewel 4 | Decorate Jewel | rare4 |
-| 1952 | Handicraft/Maintenance Jewel 4 | Decorate Jewel | rare11 |
-| 1953 | Release/Maintenance Jewel 4 | Decorate Jewel | rare4 |
-| 1954 | Footing/Physique Jewel 4 | Decorate Jewel | rare11 |
-| 1955 | Charger/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1956 | Enhancer/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1957 | Destroyer/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1958 | KO/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1959 | Potential/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1960 | Wind Resist/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1961 | Draw/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1962 | Throttle/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1963 | Challenger/Physique Jewel 4 | Decorate Jewel | rare4 |
-| 1964 | Flawless/Physique Jewel 4 | Decorate Jewel | rare1 |
-| 1965 | Furor/Physique Jewel 4 | Decorate Jewel | rare6 |
-| 1966 | Mighty/Physique Jewel 4 | Decorate Jewel | rare11 |
-| 1967 | Brace/Physique Jewel 4 | Decorate Jewel | rare7 |
-| 1968 | Phoenix/Physique Jewel 4 | Decorate Jewel | rare11 |
-| 1969 | Earplug/Physique Jewel 4 | Decorate Jewel | rare10 |
-| 1970 | Critical/Physique Jewel 4 | Decorate Jewel | rare9 |
-| 1971 | Tenderizer/Physique Jewel 4 | Decorate Jewel | rare9 |
-| 1972 | Handicraft/Physique Jewel 4 | Decorate Jewel | rare9 |
-| 1973 | Release/Physique Jewel 4 | Decorate Jewel | rare9 |
-| 1974 | Footing/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1975 | Charger/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1976 | Enhancer/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1977 | Destroyer/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1978 | KO/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1979 | Potential/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1980 | Wind Resist/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1981 | Draw/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1982 | Throttle/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1983 | Challenger/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1984 | Flawless/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1985 | Furor/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1986 | Mighty/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1987 | Brace/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1988 | Phoenix/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1989 | Earplug/Evasion Jewel 4 | Decorate Jewel | rare11 |
-| 1990 | Critical/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1991 | Tenderizer/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1992 | Handicraft/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1993 | Release/Evasion Jewel 4 | Decorate Jewel | rare9 |
-| 1994 | Survival Jewel 1 | Decorate Jewel | rare9 |
-| 1995 | Warming Jewel 2 | Decorate Jewel | rare9 |
-| 1996 | Plum Flower Pot | Furniture | rare9 |
-| 1997 | Decorative Tree | Furniture | rare9 |
-| 1998 | Felyne Balloon | Furniture | rare9 |
-| 1999 | Grimalkyne Balloon (White) | Furniture | rare9 |
-| 2000 | Grimalkyne Balloon (Black) | Furniture | rare9 |
-| 2001 | Gajalaka Balloon | Furniture | rare9 |
-| 2002 | Joyful Lanterns | Furniture | rare9 |
-| 2003 | Sky Lantern Lights | Furniture | rare9 |
-| 2004 | Paper Lantern | Furniture | rare9 |
-| 2005 | Round Paper Lanterns | Furniture | rare9 |
-| 2006 | Joyful Platter | Furniture | rare12 |
-| 2007 | Luxury Platter | Furniture | rare9 |
-| 2008 | Joyful Snowman | Furniture | rare9 |
-| 2009 | Appreciative Snowman | Furniture | rare9 |
-| 2010 | Sky Lanterns | Furniture | rare9 |
-| 2011 | Masterpiece Sketches | Furniture | rare9 |
-| 2012 | Freezer Ticket | Material | rare9 |
-| 2013 | Pearlspring Ticket | Material | rare9 |
-| 2014 | Snowball | Material | rare11 |
-| 2015 | Snowman | Material | rare11 |
-| 2016 | Steel Melding Ticket | Material | rare11 |
-| 2017 | Silver Melding Ticket | Material | rare11 |
-| 2018 | Steel Melding Feystone | Material | rare9 |
-| 2019 | Silver Melding Feystone | Material | rare9 |
-| 2020 | Gold Melding Ticket | Material | rare11 |
-| 2021 | Astral Melding Ticket | Material | rare10 |
-| 2022 | Gold Melding Feystone | Material | rare9 |
-| 2023 | Astral Melding Feystone | Material | rare12 |
-| 2024 | Joyful Ticket | Material | rare12 |
-| 2025 | Penguin Ticket | Material | rare12 |
-| 2026 | Sealed Dragon Cloth | Material | rare12 |
-| 2027 | Buff Ticket | Material | rare12 |
-| 2028 | Pickaxe Ticket | Material | rare11 |
-| 2029 | Gratitude Ticket | Material | rare11 |
-| 2030 | Wyverian Ticket | Material | rare11 |
-| 2031 | Fest Ticket | Material | rare11 |
-| 2032 | Meaty Canteen Ticket | Material | rare10 |
-| 2033 | Unity Symbol | Material | rare11 |
-| 2034 | VIP Joyful Ticket | Material | rare10 |
-| 2035 | VIP Gratitude Ticket | Material | rare10 |
+| Id   | Name                            | Type        | Rarity | Introduction                                                                                                                                          |
+|------|---------------------------------|-------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 0    | --------                        | Material    | rare1  | Unavailable                                                                                                                                           |
+| 1    | Potion                          | Normal      | rare1  | Restores a small amount of health.                                                                                                                    |
+| 2    | Mega Potion                     | Normal      | rare2  | Restores a moderate amount of health.                                                                                                                 |
+| 3    | Max Potion                      | Normal      | rare3  | Fully restores health and maximizes the size of your Health Gauge.                                                                                    |
+| 4    | Ancient Potion                  | Normal      | rare5  | Fully restores health and maximizes the size of your Health and Stamina   Gauges.                                                                     |
+| 5    | Antidote                        | Normal      | rare1  | A cure for poison.                                                                                                                                    |
+| 6    | Herbal Medicine                 | Normal      | rare2  | Removes all traces of poison and restores a slight amount of health.                                                                                  |
+| 7    | Nulberry                        | Normal      | rare2  | A mysterious berry that cures various blights.                                                                                                        |
+| 8    | Energy Drink                    | Normal      | rare2  | A Guild-approved beverage that boosts your stamina. Helps shake off   sleep, too!                                                                     |
+| 9    | Ration                          | Normal      | rare1  | Food that restores a bit of stamina.                                                                                                                  |
+| 10   | Rare Steak                      | Normal      | rare1  | Provides a moderate boost to your stamina. This one's still red in the   middle.                                                                      |
+| 11   | Well-done Steak                 | Normal      | rare2  | Provides a moderate boost to your stamina and keeps it at max for a   longer period. Meat done right!                                                 |
+| 12   | Burnt Meat                      | Normal      | rare1  | Provides a small boost to your stamina. Can be eaten quickly.                                                                                         |
+| 13   | Cool Drink                      | Normal      | rare1  | Provides temporary relief from extreme heat.                                                                                                          |
+| 14   | Nutrients                       | Normal      | rare2  | Very slightly increases your maximum health level.                                                                                                    |
+| 15   | Mega Nutrients                  | Normal      | rare3  | Slightly increases your maximum health level.                                                                                                         |
+| 16   | Immunizer                       | Normal      | rare3  | Boosts your natural ability to heal.                                                                                                                  |
+| 17   | Astera Jerky                    | Normal      | rare2  | Juicy, dried meat made by Astera's chef. Boosts natural healing and cures   bleeding.                                                                 |
+| 18   | Dash Juice                      | Normal      | rare2  | Dulls one's sense of exhaustion. Reduces stamina depletion for a time.                                                                                |
+| 19   | Mega Dash Juice                 | Normal      | rare3  | Lets you dash without tiring for longer than regular dash juice does.                                                                                 |
+| 20   | Might Seed                      | Normal      | rare2  | Temporarily strengthens your attacks when ingested by improving energy   flow.                                                                        |
+| 21   | Demondrug                       | Normal      | rare4  | Boosts your attack power by filling you with—guess what?—demonic   strength.                                                                          |
+| 22   | Mega Demondrug                  | Normal      | rare5  | Boosts your attack power even more than a regular Demondrug.                                                                                          |
+| 23   | Might Pill                      | Normal      | rare4  | Temporarily endows you with the strength of a mighty god. Potent!                                                                                     |
+| 24   | Adamant Seed                    | Normal      | rare2  | Temporarily raises your defense when ingested by hardening tissue.                                                                                    |
+| 25   | Armorskin                       | Normal      | rare4  | Boosts your defense by turning your skin as hard as rock.                                                                                             |
+| 26   | Mega Armorskin                  | Normal      | rare5  | Boosts your defense even more than a regular armorskin.                                                                                               |
+| 27   | Adamant Pill                    | Normal      | rare4  | Temporarily makes your skin as hard as adamant. Potent!                                                                                               |
+| 28   | Lifepowder                      | Normal      | rare4  | Produces a healing cloud in the area around the user.                                                                                                 |
+| 29   | Herbal Powder                   | Normal      | rare4  | A mysterious powder that produces a cloud around the area that restores   health and neutralizes poison.                                              |
+| 30   | Demon Powder                    | Normal      | rare4  | A mysterious powder that produces a cloud around the area that   temporarily strengthens attacks.                                                     |
+| 31   | Hardshell Powder                | Normal      | rare4  | A mysterious powder that produces a cloud around the area that   temporarily strengthens defense.                                                     |
+| 32   | Honey                           | Normal      | rare2  | Highly nutritious honey. Combine this with Potions to craft Mega Potions   for maximum potency.                                                       |
+| 33   | Herb                            | Normal      | rare1  | A primary ingredient in potions.                                                                                                                      |
+| 34   | Antidote Herb                   | Normal      | rare1  | A primary ingredient in antidotes.                                                                                                                    |
+| 35   | Fire Herb                       | Normal      | rare2  | A wondrous, flammable plant. Useful for crafting explosives.                                                                                          |
+| 36   | Flowfern                        | Normal      | rare1  | This plant's leaves store a great amount of water. A component for making   Water Ammo.                                                               |
+| 37   | Snow Herb                       | Normal      | rare2  | A plant that radiates ice-cold air. Use in combinations to create freeze   ammo.                                                                      |
+| 38   | Sleep Herb                      | Normal      | rare1  | A plant containing sleeping agents. Used to craft tranquilizers.                                                                                      |
+| 39   | Ivy                             | Normal      | rare1  | A lightweight and extremely strong plant. Used to make nets for pitfall   traps.                                                                      |
+| 40   | Smokenut                        | Normal      | rare1  | A nut that produces a copious amount of smoke. Combine with other items   to create smoke with various properties.                                    |
+| 41   | Dragonfell Berry                | Normal      | rare4  | A mysterious berry, rumored for eons to be loathed by dragons. Required   to craft Dragon Ammo.                                                       |
+| 42   | Blue Mushroom                   | Normal      | rare2  | A mushroom infused with power-enhancing effects. Used in restorative   items.                                                                         |
+| 43   | Mandragora                      | Normal      | rare3  | A dangerous fungus said to draw the life out of people. Beware. Required   to craft Max Potions.                                                      |
+| 44   | Nitroshroom                     | Normal      | rare2  | A hard-to-find mushroom with the power to generate blazing heat. Required   to craft Gunpowder.                                                       |
+| 45   | Devil's Blight                  | Normal      | rare2  | A very rare fungus that pulses with extreme heat. Add to a barrel bomb   for a dramatically stronger blast.                                           |
+| 46   | Parashroom                      | Normal      | rare3  | A mushroom that induces paralysis. Required to craft Tranq Bombs.                                                                                     |
+| 47   | Toadstool                       | Normal      | rare2  | A poisonous fungus. Can be used as a toxin for knives.                                                                                                |
+| 48   | Exciteshroom                    | Normal      | rare3  | This one has a very strange aroma. Is it edible? Only one way to find   out! Required to craft Farcasters.                                            |
+| 49   | Bitterbug                       | Normal      | rare1  | A sharp-tasting bug with innate healing abilities. Used as an ingredient   in many medicines.                                                         |
+| 50   | Flashbug                        | Normal      | rare2  | An insect that emits a powerful flash when it dies. Required to craft   Flash Pods.                                                                   |
+| 51   | Godbug                          | Normal      | rare4  | An insect said to live a millennium. Combine it with other items to add   their properties to the powder.                                             |
+| 52   | Thunderbug                      | Normal      | rare4  | An insect that emits electricity when struck. Required to craft Shock   Traps and Thunder Ammo.                                                       |
+| 53   | Baitbug                         | Normal      | rare3  | An insect used as fishing bait. A fish favorite, it practically races   down the nearest gilly gullet.                                                |
+| 54   | Kelbi Horn                      | Normal      | rare4  | While not practical when forging equipment, Kelbi horns are a vital   component of many items.                                                        |
+| 55   | Dash Extract                    | Normal      | rare4  | A mysterious substance culled from certain monsters that increases   endurance.                                                                       |
+| 56   | Nourishing Extract              | Normal      | rare4  | Can be obtained from certain large monsters. Has the ability to amplify   the effects of certain medicines.                                           |
+| 57   | Screamer Sac                    | Normal      | rare2  | A monster organ that emits an earsplitting sonic blast when ruptured.   Used to craft screamer pods.                                                  |
+| 58   | Catalyst                        | Normal      | rare2  | Works with other materials to enhance their effects. Cannot be used by   itself.                                                                      |
+| 59   | Tranq Bomb                      | Normal      | rare3  | A hand grenade used to capture monsters ensnared in traps. Can be slammed   against the ground.                                                       |
+| 60   | Flash Pod                       | Normal      | rare2  | Slinger ammo that flashes brightly on impact. Fire it right under a   monster's nose to blind it.                                                     |
+| 61   | Screamer Pod                    | Normal      | rare2  | Used as ammo for your slinger. Emits a harsh, high-frequency sound that   can disrupt sensitive monsters.                                             |
+| 62   | Smoke Bomb                      | Normal      | rare2  | Creates a large cloud of smoke wherever it lands.                                                                                                     |
+| 63   | Poison Smoke Bomb               | Normal      | rare2  | Releases a toxic cloud of mist when used. Also popular as a household bug   bomb.                                                                     |
+| 64   | Farcaster                       | Normal      | rare3  | Call for a wingdrake to transport you to the nearest camp. Can also be   used during battles.                                                         |
+| 65   | Raw Meat                        | Normal      | rare1  | Meat carved from a monster. Can be cooked, combined, or used to set a   trap.                                                                         |
+| 66   | Poisoned Meat                   | Normal      | rare2  | Raw meat that poisons whatever eats it. Makes great bait for traps.                                                                                   |
+| 67   | Tinged Meat                     | Normal      | rare2  | Raw meat that paralyzes whatever eats it. Makes great bait for traps.                                                                                 |
+| 68   | Drugged Meat                    | Normal      | rare2  | Raw meat that puts whatever eats it to sleep. Makes great bait for traps.                                                                             |
+| 69   | Gunpowder                       | Normal      | rare2  | A dangerous substance that explodes when struck or heated.                                                                                            |
+| 70   | Small Barrel                    | Normal      | rare1  | A small, empty barrel.                                                                                                                                |
+| 71   | Barrel Bomb                     | Normal      | rare2  | A small time bomb.                                                                                                                                    |
+| 72   | Bounce Bomb                     | Normal      | rare2  | Launches into the air when set. This modified bomb requires skill to use.                                                                             |
+| 73   | Mega Bounce Bomb                | Normal      | rare4  | An improved version of the bounce bomb. Requires some skill to use.                                                                                   |
+| 74   | Large Barrel                    | Normal      | rare2  | A large, empty barrel. Combine with gunpowder to make it into a bomb.                                                                                 |
+| 75   | Large Barrel Bomb               | Normal      | rare3  | A powerful bomb triggered by external physical impact.                                                                                                |
+| 76   | Mega Barrel Bomb                | Normal      | rare4  | An upgraded large barrel bomb. Effective against large monsters.                                                                                      |
+| 77   | Spider Web                      | Normal      | rare1  | A very sticky web. Used to craft pitfall traps.                                                                                                       |
+| 78   | Net                             | Normal      | rare2  | A sturdy net that supports a certain amount of weight without breaking.   Perfect for pitfall traps.                                                  |
+| 79   | Trap Tool                       | Normal      | rare3  | A must-have item for putting together pitfall traps and other kinds of   traps.                                                                       |
+| 80   | Pitfall Trap                    | Normal      | rare3  | A trap for catching certain large monsters. It is tripped by a heavy   weight.                                                                        |
+| 81   | Shock Trap                      | Normal      | rare3  | A trap that immobilizes a target. Use it to capture monsters.                                                                                         |
+| 82   | Rolled-up Dung                  | Normal      | rare1  | A ball of condensed monster dung. Used to make dung pods for your   slinger.                                                                          |
+| 83   | Dung                            | Normal      | rare1  | Exudes a prodigious smell. Used to make ammo for your slinger called dung   pods.                                                                     |
+| 84   | Dung Pod                        | Normal      | rare2  | Slinger ammo that releases a strong odor on impact. Causes certain   monsters to flee.                                                                |
+| 85   | Arowana Bait                    | Normal      | rare2  | A ball of bait favored by fish of the Arowana family.                                                                                                 |
+| 86   | Gunpowderfish Bait              | Normal      | rare2  | A ball of bait favored by fish of the Gunpowderfish family.                                                                                           |
+| 87   | Goldenfish Bait                 | Normal      | rare2  | A ball of bait favored by fish of the Goldenfish family.                                                                                              |
+| 88   | Boomerang                       | Normal      | rare4  | An unusually-shaped weapon from abroad that returns to its user when   thrown.                                                                        |
+| 89   | Binoculars                      | Normal      | rare1  | Allows you to see farther and observe from a distance.                                                                                                |
+| 90   | Powercharm                      | Normal      | rare5  | An amulet that strengthens attacks. Just carrying this gives you demonic   strength.                                                                  |
+| 91   | Powertalon                      | Normal      | rare5  | A charm that strengthens attacks. Its effects are amplified by the dragon   parts it contains.                                                        |
+| 92   | Armorcharm                      | Normal      | rare5  | An amulet that increases defense. Just carrying this hardens your skin   like stone.                                                                  |
+| 93   | Armortalon                      | Normal      | rare5  | A charm that increases defense. Its effects are amplified by the dragon   parts it contains.                                                          |
+| 94   | Needleberry                     | Normal      | rare1  | A nut covered in needle-like spines. Used to make spread ammo.                                                                                        |
+| 95   | Blastnut                        | Normal      | rare1  | A nut used to make sticky ammo.                                                                                                                       |
+| 96   | Dragonstrike Nut                | Normal      | rare2  | A nut that explodes on impact. Used to make wyvern ammo.                                                                                              |
+| 97   | Slashberry                      | Normal      | rare1  | Used to make slicing ammo.                                                                                                                            |
+| 98   | Latchberry                      | Normal      | rare1  | A nut that bears a spiral groove. Used to make pierce ammo.                                                                                           |
+| 99   | Bomberry                        | Normal      | rare2  | A nut that ruptures on impact. Used to make cluster bombs.                                                                                            |
+| 100  | Flamenut                        | Normal      | rare2  | Used to make gunpowder that increases ammo firepower.                                                                                                 |
+| 101  | Blazenut                        | Normal      | rare2  | Used to make gunpowder that greatly increases ammo firepower.                                                                                         |
+| 102  | Gunpowder Level 2               | Normal      | rare2  | Combustible powder. Combine with level 1 ammo to raise its level.                                                                                     |
+| 103  | Gunpowder Level 3               | Normal      | rare2  | Highly combustible powder. Combine with level 1 ammo to raise its level.                                                                              |
+| 104  | Whetfish Fin                    | Normal      | rare2  | A fish fin used to sharpen weapons. Restores sharpness greatly, but good   for fewer uses than a whetstone.                                           |
+| 105  | Whetfish Fin+                   | Normal      | rare4  | A fish fin used to sharpen weapons. Works better than a whetstone, and   can be reused if you're lucky.                                               |
+| 106  | Sushifish Scale                 | Normal      | rare2  | A scale from a Sushifish. Eat to restore a small amount of health. Also   works to treat bleeding.                                                    |
+| 107  | Great Sushifish Scale           | Normal      | rare4  | Scale from a Great Sushifish. Eat to get large health boost, a natural   healing boost, and treat bleeding.                                           |
+| 108  | Gunpowderfish Scale             | Normal      | rare3  | The scales of a Gunpowderfish. Combine with a large barrel bomb to   dramatically increase its firepower.                                             |
+| 109  | Great Gunpowderfish Scale       | Normal      | rare4  | The scales of a Great Gunpowderfish. Combine with a large barrel bomb to   make a mega barrel bomb.                                                   |
+| 110  | Burst Arowana Scale             | Normal      | rare2  | The scales of a Burst Arowana. Combine with fire herb to make a large   amount of level 2 gunpowder.                                                  |
+| 111  | Great Burst Arowana Scale       | Normal      | rare4  | The scales of a Great Burst Arowana. Combine with fire herb to make a   vast amount of level 2 gunpowder.                                             |
+| 112  | Bomb Arowana Scale              | Normal      | rare2  | The scales of a Bomb Arowana. Combine with fire herb to make a large   amount of Lv3 gunpowder.                                                       |
+| 113  | Great Bomb Arowana Scale        | Normal      | rare4  | The scales of a Great Bomb Arowana. Combine with fire herb to make a vast   amount of Lv3 gunpowder.                                                  |
+| 114  | Whetstone                       | Normal      | rare4  | A standard-sized whetstone. Use it to restore a weapon's sharpness.                                                                                   |
+| 115  | Capture Net                     | Normal      | rare4  | A net that can be fired from your slinger. Use it to capture small   creatures.                                                                       |
+| 116  | Fishing Rod                     | Normal      | rare4  | A tool used for fishing.                                                                                                                              |
+| 117  | BBQ Spit                        | Normal      | rare4  | Just what you need to cook meat. A must-have item for any hungry hunter.                                                                              |
+| 118  | Ghillie Mantle                  | Normal      | rare4  | Conceal yourself from view temporarily. The effect ends if you perform an   attack or take damage.                                                    |
+| 119  | Temporal Mantle                 | Normal      | rare4  | Nullify damage from powerful attacks by automatically evading.                                                                                        |
+| 120  | Health Booster                  | Normal      | rare4  | Once spiked into the ground, it emits a healing cloud that gradually   restores the health of anyone who stands in it.                                |
+| 121  | Rocksteady Mantle               | Normal      | rare4  | Stands firm against certain attacks, and gives you protection against   wind pressure, roars, tremors. Also lessens damage.                           |
+| 122  | Challenger Mantle               | Normal      | rare4  | Attracts monsters to you, making it easier to lure them to a favorable   position.                                                                    |
+| 123  | Vitality Mantle                 | Normal      | rare4  | Nullifies a set amount of damage. The effect ends if more than that   amount is taken.                                                                |
+| 124  | Fireproof Mantle                | Normal      | rare4  | Reduces fire element damage and nullifies fireblight, blastblight, and   heat damage.                                                                 |
+| 125  | Waterproof Mantle               | Normal      | rare4  | Reduces water element damage, nullifies waterblight and mud. Lets you   wade through deep water easier.                                               |
+| 126  | Iceproof Mantle                 | Normal      | rare4  | Reduces ice element damage and nullifies iceblight.                                                                                                   |
+| 127  | Thunderproof Mantle             | Normal      | rare4  | Reduces thunder element damage. Nullifies thunderblight and paralysis.                                                                                |
+| 128  | Dragonproof Mantle              | Normal      | rare4  | Reduces dragon element damage. Nullifies dragonblight while raising   dragon element attack.                                                          |
+| 129  | Cleanser Booster                | Normal      | rare4  | Once spiked into the ground, it emits a healing cloud that cures any   abnormal status of anyone who stands in it.                                    |
+| 130  | Glider Mantle                   | Normal      | rare4  | Extends air time when jumping, lets you ride on strong winds, and makes   it easier to mount monsters.                                                |
+| 131  | Evasion Mantle                  | Normal      | rare4  | Extends the invulnerability window of evasive actions. Dodge attacks at   the last minute for an attack boost.                                        |
+| 132  | Impact Mantle                   | Normal      | rare4  | Adds a stun value to most attacks, and enhances the effect of attacks   which cause stun.                                                             |
+| 133  | Apothecary Mantle               | Normal      | rare4  | Increases the likelihood of weapons with abnormal status attacks to   contribute to status buildup.                                                   |
+| 134  | Immunity Mantle                 | Normal      | rare4  | Clears all abnormal statuses and grants immunity from them for a limited   amount of time.                                                            |
+| 135  | Affinity Booster                | Normal      | rare4  | Once spiked into the ground, it emits a cloud of mist that boosts   affinity for you and surrounding teammates.                                       |
+| 136  | Bandit Mantle                   | Normal      | rare4  | Makes attacks against large monsters drop rare and valuable trade-in   items.                                                                         |
+| 137  | Normal Ammo 1                   | Ammo        | rare4  | Ammo for novices. Gets the job done, but it doesn't pack much oomph.                                                                                  |
+| 138  | Normal Ammo 2                   | Ammo        | rare2  | Non-specialized ammo. More powerful than Normal Ammo 1. Capacity: 99                                                                                  |
+| 139  | Normal Ammo 3                   | Ammo        | rare3  | Ammo made with high-quality gunpowder. Each shot packs considerable   punch. Capacity: 99                                                             |
+| 140  | Pierce Ammo 1                   | Ammo        | rare1  | Armor-piercing ammo that deals multiple hits to some monsters. Capacity:   60                                                                         |
+| 141  | Pierce Ammo 2                   | Ammo        | rare2  | High-grade armor-piercing ammo. Deals more hits than Pierce Ammo 1.   Capacity: 60                                                                    |
+| 142  | Pierce Ammo 3                   | Ammo        | rare3  | Max-grade armor-piercing ammo. Deals numerous hits. Capacity: 60                                                                                      |
+| 143  | Spread Ammo 1                   | Ammo        | rare1  | Ammo that covers a wide area. Deals multiple hits at close range.   Capacity: 80                                                                      |
+| 144  | Spread Ammo 2                   | Ammo        | rare2  | High-grade ammo that covers a wide area. Deals more hits than Spread Ammo   1. Capacity: 70                                                           |
+| 145  | Spread Ammo 3                   | Ammo        | rare3  | Max-grade ammo that covers a wide area and deals numerous hits. Capacity:   60                                                                        |
+| 146  | Sticky Ammo 1                   | Ammo        | rare1  | Powerful ammo that lodges in a target and explodes. Also stuns. Capacity:   9                                                                         |
+| 147  | Sticky Ammo 2                   | Ammo        | rare2  | Very powerful ammo that lodges in a target and explodes. Also stuns.   Capacity: 9                                                                    |
+| 148  | Sticky Ammo 3                   | Ammo        | rare3  | Extremely powerful ammo that lodges in a target and explodes. Also stuns.   Capacity: 9                                                               |
+| 149  | Cluster Bomb 1                  | Ammo        | rare2  | Ammo that fragments into three shells upon impact. Beware of friendly   fire! Capacity: 3                                                             |
+| 150  | Cluster Bomb 2                  | Ammo        | rare3  | Ammo that fragments into four shells upon impact. Beware of friendly   fire! Capacity: 3                                                              |
+| 151  | Cluster Bomb 3                  | Ammo        | rare4  | Ammo that fragments into five shells upon impact. Beware of friendly   fire! Capacity: 3                                                              |
+| 152  | Flaming Ammo                    | Ammo        | rare2  | Ammo that packs a punch against monsters susceptible to fire. Capacity:   60                                                                          |
+| 153  | Water Ammo                      | Ammo        | rare2  | Ammo that packs a punch against monsters susceptible to water. Capacity:   60                                                                         |
+| 154  | Thunder Ammo                    | Ammo        | rare2  | Ammo that packs a punch against monsters susceptible to thunder.   Capacity: 60                                                                       |
+| 155  | Freeze Ammo                     | Ammo        | rare2  | Ammo that packs a punch against monsters susceptible to ice. Capacity: 60                                                                             |
+| 156  | Dragon Ammo                     | Ammo        | rare3  | Elderseal-imbued ammo that packs a punch against monsters weak to dragon.   Capacity: 3                                                               |
+| 157  | Poison Ammo 1                   | Ammo        | rare2  | Poisons target, but may require several shots. Capacity: 12                                                                                           |
+| 158  | Poison Ammo 2                   | Ammo        | rare3  | Enhanced ammo that inflicts poison. Some targets require multiple shots.   Capacity: 12                                                               |
+| 159  | Paralysis Ammo 1                | Ammo        | rare2  | Ammo that causes paralysis. Some targets require multiple shots.   Capacity: 12                                                                       |
+| 160  | Paralysis Ammo 2                | Ammo        | rare3  | Enhanced ammo that causes paralysis. Some targets require multiple shots.   Capacity: 8                                                               |
+| 161  | Sleep Ammo 1                    | Ammo        | rare2  | Ammo that induces sleep. Some targets require multiple shots. Capacity:   12                                                                          |
+| 162  | Sleep Ammo 2                    | Ammo        | rare3  | Enhanced ammo that induces sleep. Some targets require multiple shots.   Capacity: 8                                                                  |
+| 163  | Exhaust Ammo 1                  | Ammo        | rare2  | Ammo that drains a monster's stamina. Capacity: 12                                                                                                    |
+| 164  | Exhaust Ammo 2                  | Ammo        | rare3  | Enhanced ammo that drains a monster's stamina. Capacity: 8                                                                                            |
+| 165  | Recover Ammo 1                  | Ammo        | rare2  | Ammo that restores a small amount of health to an ally upon impact.   Capacity: 12                                                                    |
+| 166  | Recover Ammo 2                  | Ammo        | rare3  | Ammo that restores a moderate amount of health to an ally upon impact.   Capacity: 12                                                                 |
+| 167  | Wyvern Ammo                     | Ammo        | rare3  | Ammo created through years of research into Wyvern's Fire. Capacity: 5                                                                                |
+| 168  | Slicing Ammo                    | Ammo        | rare2  | Ammo that ejects sharp blades on impact, which can sever tails. Capacity:   30                                                                        |
+| 169  | Tranq Ammo                      | Ammo        | rare3  | Bowgun ammo used to capture monsters ensnared in traps. Capacity: 8                                                                                   |
+| 170  | Demon Ammo                      | Ammo        | rare4  | Ammo that fills the target with savage amounts of strength. Capacity: 5                                                                               |
+| 171  | Armor Ammo                      | Ammo        | rare4  | Ammo that makes the target's skin as hard as stone. Capacity: 5                                                                                       |
+| 172  | (None)                          | Bottel      | rare1  | Unavailable                                                                                                                                           |
+| 173  | Close-range Coating             | Bottel      | rare4  | Arrows designed to deal more damage to nearby targets, at the cost of a   reduced maximum range.                                                      |
+| 174  | Empty Phial                     | Normal      | rare1  | A regular old empty phial. Nothing more, nothing less.                                                                                                |
+| 175  | Power Coating                   | Bottel      | rare2  | An arrow coating that increases the attack power of arrows. Capacity: 50                                                                              |
+| 176  | Poison Coating                  | Bottel      | rare3  | An arrow coating that applies poison effects to arrows. Capacity: 20                                                                                  |
+| 177  | Paralysis Coating               | Bottel      | rare3  | An arrow coating that applies paralysis effects to arrows. Capacity: 20                                                                               |
+| 178  | Sleep Coating                   | Bottel      | rare3  | An arrow coating that induces sleep. Capacity: 20                                                                                                     |
+| 179  | Exhaust Coating                 | Bottel      | rare3  | An arrow coating that causes arrows to drain monsters' stamina. Capacity:   20                                                                        |
+| 180  | Blast Coating                   | Bottel      | rare3  | An arrow coating that applies explosive powder to arrows. Capacity: 20                                                                                |
+| 181  | First-aid Med                   | Normal      | rare1  | Restores a small amount of health. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                                   |
+| 182  | First-aid Med+                  | Normal      | rare2  | Restores a moderate amount of health. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                                |
+| 183  | EZ Ration                       | Normal      | rare1  | Restores a small amount of stamina. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                                  |
+| 184  | EZ Lifepowder                   | Normal      | rare2  | Produces a healing cloud around the area that heals anyone that comes in   contact with it. <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>            |
+| 185  | EZ Max Potion                   | Normal      | rare2  | Fully restores health and maximizes your Health Gauge. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                               |
+| 186  | EZ Large Barrel Bomb            | Normal      | rare3  | A powered-up large barrel bomb. Just as powerful as a mega barrel bomb.   <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                              |
+| 187  | EZ Shock Trap                   | Normal      | rare3  | Immobilizes a target for easy capture. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                               |
+| 188  | EZ Pitfall Trap                 | Normal      | rare3  | Activates a pitfall to catch monsters with. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                          |
+| 189  | EZ Herbal Powder                | Normal      | rare4  | Cures poison and restores a bit of health for everyone nearby. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                       |
+| 190  | EZ Demon Powder                 | Normal      | rare4  | Temporarily strengthens attacks for everyone nearby. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                 |
+| 191  | EZ Hardshell Powder             | Normal      | rare4  | Temporarily increases defense strength for everyone nearby. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                          |
+| 192  | EZ Dung Pod                     | Normal      | rare2  | Releases a strong odor on impact. Causes certain monsters to flee.   <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                   |
+| 193  | EZ Flash Pod                    | Normal      | rare2  | Slinger ammo that flashes brightly on impact. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                        |
+| 194  | EZ Screamer Pod                 | Normal      | rare2  | Slinger ammo that emits an earsplitting sonic blast. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                 |
+| 195  | Throwing Knife                  | Normal      | rare1  | A knife that can be shot from your slinger. Can be coated with a range of   chemicals. <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                 |
+| 196  | Poison Knife                    | Normal      | rare2  | A knife coated with poison that can be shot from your slinger. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                       |
+| 197  | Sleep Knife                     | Normal      | rare2  | A knife coated with a sedative that can be shot from your slinger.   <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                   |
+| 198  | Paralysis Knife                 | Normal      | rare2  | A knife coated with a paralyzing toxin that can be shot from your   slinger. <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                           |
+| 199  | Tranq Knife                     | Normal      | rare3  | A knife coated with a tranquilizer that can be shot from your slinger.   <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                               |
+| 200  | EZ Farcaster                    | Normal      | rare3  | Call for a wingdrake to transport you to the nearest camp. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                           |
+| 201  | EZ Tranq Bomb                   | Normal      | rare3  | A hand grenade used to capture monsters ensnared in traps. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                           |
+| 202  | Ballista Ammo                   | Ammo        | rare4  | Ammunition for the large Ballista. <STYL   MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                                                   |
+| 203  | One-shot Binder                 | Ammo        | rare4  | Ballista ammo that restrains targets. Disposable ammo, no cooldown.   <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                  |
+| 204  | Cannon Ammo                     | Normal      | rare4  | Steel ammo made for hunting giant dragons. A real pain to lug around.   <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                |
+| 205  | Iron Ore                        | Material    | rare4  | Ore that can be smelted into metal and used for many different purposes.                                                                              |
+| 206  | Machalite Ore                   | Material    | rare4  | Ore that's more difficult to procure than Iron Ore. Produces fine metal.                                                                              |
+| 207  | Dragonite Ore                   | Material    | rare4  | An ore that yields metal superior to that of Machalite. Invaluable for   making durable armor.                                                        |
+| 208  | Carbalite Ore                   | Material    | rare6  | Ore obtained from mining outcrops. Still under research, but known to   yield highly pure metal.                                                      |
+| 209  | Fucium Ore                      | Material    | rare6  | Ore obtained from the Elder's Recess. A mysterious metal, capable of   fusing nearly any two materials together.                                      |
+| 210  | Earth Crystal                   | Material    | rare4  | Crystallized microbes prized as an abrasive when forging weapons. Mainly   found in the Wildspire Waste.                                              |
+| 211  | Coral Crystal                   | Material    | rare4  | Crystal prized at the Smithy for use in high-grade abrasives. Mainly   found in the Coral Highlands.                                                  |
+| 212  | Dragonvein Crystal              | Material    | rare6  | Mined from high rank areas. Many expect this newly-discovered crystal to   usher in a new era of metalwork.                                           |
+| 213  | Lightcrystal                    | Material    | rare5  | A precious and extremely hard substance with a faint glow. Sometimes used   for crafting tools.                                                       |
+| 214  | Novacrystal                     | Material    | rare7  | High quality Lightcrystal. Highly coveted for its rarity, it's used for   only the finest of metalworking.                                            |
+| 215  | Firecell Stone                  | Material    | rare7  | A magma-like deposit that only trained hands can work with. Armor made   from it is first-class.                                                      |
+| 216  | Aquacore Ore                    | Material    | rare4  | A valuable mineral used to create charms. Gives off a vibrant glow that   mirrors the ocean.                                                          |
+| 217  | Spiritcore Ore                  | Material    | rare6  | A valuable mineral used to create charms. Gives off a warm, sunny glow.                                                                               |
+| 218  | Dreamcore Ore                   | Material    | rare7  | A valuable mineral used to create charms. Gives off a blazing glow   reminiscent of a bonfire.                                                        |
+| 219  | Dragoncore Ore                  | Material    | rare8  | A valuable mineral used to create charms. Gives off a mysterious glow   that grants the holder sagely wisdom.                                         |
+| 220  | Armor Sphere                    | Material    | rare4  | Reacts uniquely to heat. Fuse this to armor to improve it by a tiny   amount.                                                                         |
+| 221  | Armor Sphere+                   | Material    | rare5  | Reacts uniquely to heat. Fuse this to armor to improve it by a small   amount.                                                                        |
+| 222  | Advanced Armor Sphere           | Material    | rare6  | Reacts uniquely to heat. Fuse this to armor to improve it.                                                                                            |
+| 223  | Hard Armor Sphere               | Material    | rare7  | Reacts uniquely to heat. Fuse this to armor to significantly improve it.                                                                              |
+| 224  | Heavy Armor Sphere              | Material    | rare8  | Reacts uniquely to heat. Fuse this to armor to greatly improve it.                                                                                    |
+| 225  | Sturdy Bone                     | Material    | rare4  | A bone used as crafting material. Can be found in bonepiles in the Coral   Highlands and Rotten Vale.                                                 |
+| 226  | Quality Bone                    | Material    | rare6  | A bone used as crafting material. Its ease of use and hardness allow it   to be shaped into better gear.                                              |
+| 227  | Ancient Bone                    | Material    | rare4  | A bone used as crafting material. Can be found in bonepiles in the   Ancient Forest. Its size evokes a certain primal quality.                        |
+| 228  | Boulder Bone                    | Material    | rare4  | A bone used as crafting material. Can be found in bonepiles in the   Wildspire Waste. Its size evokes a certain primal quality.                       |
+| 229  | Coral Bone                      | Material    | rare4  | A bone used as crafting material. Can be found in bonepiles in the Coral   Highlands. Its size evokes a certain primal quality.                       |
+| 230  | Warped Bone                     | Material    | rare4  | A bone used as crafting material. Can be found in bonepiles in the Rotten   Vale. Its size evokes a certain primal quality.                           |
+| 231  | Brutal Bone                     | Material    | rare6  | A bone used as crafting material. Can be found in bonepiles in the   Elder's Recess. Its size evokes a certain primal quality.                        |
+| 232  | Dragonbone Relic                | Material    | rare7  | A high quality material found in bone piles. The only remains left of a   species of dragon now lost to time.                                         |
+| 233  | Unknown Skull                   | Material    | rare7  | A rare material found in bonepiles in the Elder's Recess. It appears to   be some kind of animal skull.                                               |
+| 234  | Great Hornfly                   | Material    | rare5  | Discovered by Botanical Research. An insect with a giant horn, massive   shell, and butterfly-like wings.                                             |
+| 235  | Sinister Cloth                  | Material    | rare5  | Suspect cloth the Tailraider Safari dug up from who-knows-where. Drips   with an aura of pure evil.                                                   |
+| 236  | Monster Bone S                  | Material    | rare4  | A material found in bonepiles. Indispensable for both hunting and daily   life.                                                                       |
+| 237  | Monster Bone M                  | Material    | rare4  | Bone obtained from large monsters. Strong yet flexible, it's as reliable   as steel or wood.                                                          |
+| 238  | Monster Bone L                  | Material    | rare4  | Bone obtained from large monsters. Hard to work with due to its size, but   vital when crafting larger items.                                         |
+| 239  | Monster Bone+                   | Material    | rare4  | Bone obtained from large monsters. Hard to obtain, but vital for crafting   powerful equipment.                                                       |
+| 240  | Monster Keenbone                | Material    | rare6  | Bone obtained from high rank large monsters. It has a razor-sharp tip   that retains its strength after forging.                                      |
+| 241  | Monster Hardbone                | Material    | rare6  | Precious bone obtained from high rank large monsters. Their rarity makes   them highly sought after.                                                  |
+| 242  | Elder Dragon Bone               | Material    | rare7  | A bone from an elder dragon. It exudes the great majesty of the beast   that bore it.                                                                 |
+| 243  | Sharp Claw                      | Material    | rare4  | Obtained from small fanged wyverns. Unlike wyvern claws, this is shaped   to grip objects.                                                            |
+| 244  | Piercing Claw                   | Material    | rare6  | Material from high rank small fanged wyverns. Sharp enough that it might   serve as a makeshift knife.                                                |
+| 245  | Monster Fluid                   | Material    | rare4  | Material obtained from small insects. Mixes with insect gastric fluids to   form adhesive.                                                            |
+| 246  | Monster Broth                   | Material    | rare6  | Material from high rank insects. A rich broth made from only the thickest   of monster juices.                                                        |
+| 247  | Poison Sac                      | Material    | rare4  | A monster organ that contains a lethal toxin. Handle with extreme care.                                                                               |
+| 248  | Toxin Sac                       | Material    | rare6  | A monster organ filled with an extremely potent toxin. Just touching it   is dangerous.                                                               |
+| 249  | Paralysis Sac                   | Material    | rare4  | A monster organ that contains paralyzing neurotoxins.                                                                                                 |
+| 250  | Omniplegia Sac                  | Material    | rare6  | A monster organ filled with potent neurotoxins. A single touch can cause   paralysis.                                                                 |
+| 251  | Sleep Sac                       | Material    | rare4  | A monster organ that contains a knockout powder capable of inducing   sleep.                                                                          |
+| 252  | Coma Sac                        | Material    | rare6  | A monster organ that contains dangerous powder. One whiff can induce a   coma.                                                                        |
+| 253  | Flame Sac                       | Material    | rare4  | A monster organ filled with flammable powder. Handle with extreme care.                                                                               |
+| 254  | Inferno Sac                     | Material    | rare6  | A monster organ filled with powder that ignites if it so much as touches   air. Danger!                                                               |
+| 255  | Aqua Sac                        | Material    | rare4  | A monster organ designed to hold and preserve water.                                                                                                  |
+| 256  | Torrent Sac                     | Material    | rare6  | A monster organ designed to hold and preserve copious amounts of water.                                                                               |
+| 257  | Frost Sac                       | Material    | rare4  | A monster internal organ, filled with extremely low temperature fluid.   Handle with care.                                                            |
+| 258  | Freezer Sac                     | Material    | rare6  | A monster organ with tremendous freezing power. Turns its surroundings to   ice.                                                                      |
+| 259  | Electro Sac                     | Material    | rare4  | A monster organ that can store up electricity, which is released on   impact.                                                                         |
+| 260  | Thunder Sac                     | Material    | rare6  | A monster organ that can store up large amounts of high voltage   electricity.                                                                        |
+| 261  | Bird Wyvern Gem                 | Material    | rare7  | A valuable gem that can be harvested from bird wyverns. Said to fetch a   high price on the market.                                                   |
+| 262  | Wyvern Gem                      | Material    | rare7  | Throughout a wyvern's life, impurities gather and form this peculiar gem.                                                                             |
+| 263  | Elder Dragon Blood              | Material    | rare7  | Contains an unknown compound. The object of much scholarly research.                                                                                  |
+| 264  | Mosswine Hide                   | Material    | rare4  | A musty hide covered in moss.                                                                                                                         |
+| 265  | Warm Pelt                       | Material    | rare4  | A pelt from a small animal. Used for many things, but mostly just regular   clothes.                                                                  |
+| 266  | High-quality Pelt               | Material    | rare6  | Rare pelt from a small animal. Feels wonderful to the touch and valued   highly by the Commission.                                                    |
+| 267  | Vespoid Shell                   | Material    | rare4  | Vespoid material. Obtained by carving. Used for many purposes.                                                                                        |
+| 268  | Vespoid Carapace                | Material    | rare6  | Rare Vespoid material. Obtained by carving. Used for many purposes.                                                                                   |
+| 269  | Vespoid Wing                    | Material    | rare4  | Vespoid material. Obtained by carving. Light and sharp, used in many   weapons.                                                                       |
+| 270  | Vespoid Innerwing               | Material    | rare6  | Rare Vespoid material. Obtained by carving. Light and sharp, used in many   weapons.                                                                  |
+| 271  | Hornetaur Shell                 | Material    | rare4  | Hornetaur material. Obtained by carving. Used for many purposes.                                                                                      |
+| 272  | Hornetaur Wing                  | Material    | rare4  | Hornetaur material. Obtained by carving. Used for many purposes.                                                                                      |
+| 273  | Hornetaur Head                  | Material    | rare4  | Hornetaur material. Obtained by carving. Unusual, used in select gear.                                                                                |
+| 274  | Hornetaur Carapace              | Material    | rare6  | Rare Hornetaur material. Obtained by carving. Used for many purposes.                                                                                 |
+| 275  | Hornetaur Innerwing             | Material    | rare6  | Rare Hornetaur material. Obtained by carving. Light and sharp, used in   many weapons.                                                                |
+| 276  | Gajau Skin                      | Material    | rare4  | Gajau material. Obtained by carving. Water- resistant, used to craft   gear.                                                                          |
+| 277  | Gajau Whisker                   | Material    | rare4  | Gajau material. Obtained by carving. Hardy, used to craft gear.                                                                                       |
+| 278  | Gajau Scale                     | Material    | rare6  | Rare Gajau material. Obtained by carving. Water- resistant, used to craft   gear.                                                                     |
+| 279  | Grand Gajau Whisker             | Material    | rare6  | Rare Gajau material. Obtained by carving. Hardy, used to craft gear.                                                                                  |
+| 280  | Wingdrake Hide                  | Material    | rare4  | A material carved from wingdrakes. Lightweight and often used when   crafting armor.                                                                  |
+| 281  | Wingdrake Hide+                 | Material    | rare6  | A rare material carved from wingdrakes. Lightweight and often used when   crafting armor.                                                             |
+| 282  | Barnos Hide+                    | Material    | rare6  | Rare Barnos material. Obtained by carving. Supple, used to craft gear.                                                                                |
+| 283  | Barnos Talon                    | Material    | rare6  | Rare Barnos material. Obtained by carving. Unusual, used in select gear.                                                                              |
+| 284  | Kestodon Shell                  | Material    | rare4  | Kestodon material. Obtained by carving. Sturdy, used to craft gear.                                                                                   |
+| 285  | Kestodon Scalp                  | Material    | rare4  | Kestodon material. Obtained by carving. Unusual, used in select gear.                                                                                 |
+| 286  | Kestodon Carapace               | Material    | rare6  | Superior Kestodon material. Obtained by carving. Sturdy, used to craft   gear.                                                                        |
+| 287  | Gastodon Carapace               | Material    | rare6  | Rare Gastodon material. Obtained by carving. Sturdy, used to craft gear.                                                                              |
+| 288  | Gastodon Horn                   | Material    | rare6  | Rare Gastodon material. Obtained by carving. Unusual, used in select   gear.                                                                          |
+| 289  | Jagras Scale                    | Material    | rare4  | Jagras material. Obtained by carving. Used for many purposes.                                                                                         |
+| 290  | Jagras Hide                     | Material    | rare4  | Jagras material. Obtained by carving. Supple, used to craft gear.                                                                                     |
+| 291  | Jagras Scale+                   | Material    | rare6  | Rare Jagras material. Obtained by carving. Used for many purposes.                                                                                    |
+| 292  | Jagras Hide+                    | Material    | rare6  | Rare Jagras material. Obtained by carving. Supple, used to craft gear.                                                                                |
+| 293  | Shamos Scale                    | Material    | rare4  | Shamos material. Obtained by carving. Used for many purposes.                                                                                         |
+| 294  | Shamos Hide                     | Material    | rare4  | Shamos material. Obtained by carving. Supple, used to craft gear.                                                                                     |
+| 295  | Shamos Scale+                   | Material    | rare6  | Rare Shamos material. Obtained by carving. Used for many purposes.                                                                                    |
+| 296  | Shamos Hide+                    | Material    | rare6  | Rare Shamos material. Obtained by carving. Supple, used to craft gear.                                                                                |
+| 297  | Girros Scale                    | Material    | rare4  | Girros material. Obtained by carving. Used for many purposes.                                                                                         |
+| 298  | Girros Hide                     | Material    | rare4  | Girros material. Obtained by carving. Supple, used to craft gear.                                                                                     |
+| 299  | Girros Fang                     | Material    | rare4  | Girros material. Obtained by carving. Grants paralytic properties.                                                                                    |
+| 300  | Girros Scale+                   | Material    | rare6  | Rare Girros material. Obtained by carving. Used for many purposes.                                                                                    |
+| 301  | Girros Hide+                    | Material    | rare6  | Rare Girros material. Obtained by carving. Supple, used to craft gear.                                                                                |
+| 302  | Great Jagras Scale              | Material    | rare4  | Great Jagras material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 303  | Great Jagras Hide               | Material    | rare4  | Great Jagras material. Mostly obtained as a reward. Broadly used for many   purposes.                                                                 |
+| 304  | Great Jagras Mane               | Material    | rare4  | Great Jagras material. Obtained by breaking its head. Used for many   purposes.                                                                       |
+| 305  | Great Jagras Claw               | Material    | rare4  | Great Jagras material. Obtained by breaking its forelegs. Sharp, used in   many weapons.                                                              |
+| 306  | Great Jagras Scale+             | Material    | rare6  | Rare Great Jagras material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 307  | Great Jagras Hide+              | Material    | rare6  | Rare Great Jagras material. Mostly obtained as a reward. Supple, used to   craft gear.                                                                |
+| 308  | Great Jagras Claw+              | Material    | rare6  | Rare Great Jagras material. Obtained by breaking its forelegs. Sharp,   used in many weapons.                                                         |
+| 309  | Kulu-Ya-Ku Scale                | Material    | rare4  | Kulu-Ya-Ku material. Mostly obtained as a reward. Broadly used for many   purposes.                                                                   |
+| 310  | Kulu-Ya-Ku Hide                 | Material    | rare4  | Kulu-Ya-Ku material. Mostly obtained by carving. Supple, often used in   gear.                                                                        |
+| 311  | Kulu-Ya-Ku Plume                | Material    | rare4  | Kulu-Ya-Ku material. Obtained by breaking its forelimbs. Used for many   purposes.                                                                    |
+| 312  | Kulu-Ya-Ku Beak                 | Material    | rare4  | Kulu-Ya-Ku material. Obtained by breaking its head. Hard, used in many   weapons.                                                                     |
+| 313  | Kulu-Ya-Ku Scale+               | Material    | rare6  | Rare Kulu-Ya-Ku material. Mostly obtained by carving. Broadly used for   many purposes.                                                               |
+| 314  | Kulu-Ya-Ku Hide+                | Material    | rare6  | Rare Kulu-Ya-Ku material. Mostly obtained as a reward. Supple, often used   in gear.                                                                  |
+| 315  | Kulu-Ya-Ku Plume+               | Material    | rare6  | Rare Kulu-Ya-Ku material. Obtained by breaking its forelimbs. Used for   many purposes.                                                               |
+| 316  | Kulu-Ya-Ku Beak+                | Material    | rare6  | Rare Kulu-Ya-Ku material. Obtained by breaking its head. Hard, used in   many weapons.                                                                |
+| 317  | Pukei-Pukei Scale               | Material    | rare4  | Pukei-Pukei material. Mostly obtained by carving. Broadly used for many   purposes.                                                                   |
+| 318  | Pukei-Pukei Shell               | Material    | rare4  | Pukei-Pukei material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                       |
+| 319  | Pukei-Pukei Quill               | Material    | rare4  | Pukei-Pukei material. Obtained by breaking its wings. Used for many   purposes.                                                                       |
+| 320  | Pukei-Pukei Sac                 | Material    | rare4  | Pukei-Pukei material. Obtained by breaking its head. Grants poisonous   properties.                                                                   |
+| 321  | Pukei-Pukei Tail                | Material    | rare4  | Rare Pukei-Pukei material. Obtained by carving its severed tail. Unusual,   used to craft gear.                                                       |
+| 322  | Pukei-Pukei Scale+              | Material    | rare6  | Rare Pukei-Pukei material. Mostly obtained by carving. Broadly used for   many purposes.                                                              |
+| 323  | Pukei-Pukei Carapace            | Material    | rare6  | Rare Pukei-Pukei material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                  |
+| 324  | Pukei-Pukei Wing                | Material    | rare6  | Rare Pukei-Pukei material. Obtained by breaking its wings. Used for many   purposes.                                                                  |
+| 325  | Pukei-Pukei Sac+                | Material    | rare6  | Rare Pukei-Pukei material. Obtained by breaking its head. Grants   poisonous properties.                                                              |
+| 326  | Barroth Shell                   | Material    | rare4  | Barroth material. Mostly obtained by carving. Broadly used for many   purposes.                                                                       |
+| 327  | Barroth Ridge                   | Material    | rare4  | Barroth material. Mostly obtained as a reward. Solid, used to craft gear.                                                                             |
+| 328  | Barroth Claw                    | Material    | rare4  | Barroth material. Obtained by breaking its forelimbs. Hardy, used in many   weapons.                                                                  |
+| 329  | Barroth Scalp                   | Material    | rare4  | Barroth material. Obtained by breaking its scalp. Tough, used in many   weapons.                                                                      |
+| 330  | Barroth Tail                    | Material    | rare4  | Barroth material. Obtained by carving its severed tail. Stiff, used to   craft gear.                                                                  |
+| 331  | Fertile Mud                     | Material    | rare4  | Barroth material. Obtained by breaking its mud covering. Unusual, used in   select gear.                                                              |
+| 332  | Barroth Carapace                | Material    | rare6  | Rare Barroth material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 333  | Barroth Ridge+                  | Material    | rare6  | Rare Barroth material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                      |
+| 334  | Barroth Claw+                   | Material    | rare6  | Rare Barroth material. Obtained by breaking its forelimbs. Hardy, used in   many weapons.                                                             |
+| 335  | Jyuratodus Scale                | Material    | rare4  | Jyuratodus material. Mostly obtained by carving. Used for many purposes.                                                                              |
+| 336  | Jyuratodus Shell                | Material    | rare4  | Jyuratodus material. Mostly obtained as a reward. Hardy, used to craft   gear.                                                                        |
+| 337  | Jyuratodus Fang                 | Material    | rare4  | Jyuratodus material. Obtained by breaking its head. Sharp, used in many   weapons.                                                                    |
+| 338  | Jyuratodus Fin                  | Material    | rare4  | Jyuratodus material. Obtained by breaking its back. Used for many   purposes.                                                                         |
+| 339  | Jyuratodus Scale+               | Material    | rare6  | Rare Jyuratodus material. Mostly obtained by carving. Used for many   purposes.                                                                       |
+| 340  | Jyuratodus Carapace             | Material    | rare6  | Rare Jyuratodus material. Mostly obtained as a reward. Hardy, used to   craft gear.                                                                   |
+| 341  | Jyuratodus Fang+                | Material    | rare6  | Rare Jyuratodus material. Obtained by breaking its head. Sharp, used in   many weapons.                                                               |
+| 342  | Jyuratodus Fin+                 | Material    | rare6  | Rare Jyuratodus material. Obtained by breaking its back. Used for many   purposes.                                                                    |
+| 343  | Tobi-Kadachi Scale              | Material    | rare4  | Tobi-Kadachi material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 344  | Tobi-Kadachi Pelt               | Material    | rare4  | Tobi-Kadachi material. Mostly obtained as a reward. Highly   thunder-resistant, used to craft gear.                                                   |
+| 345  | Tobi-Kadachi Membrane           | Material    | rare4  | Tobi-Kadachi material. Mostly obtained by carving. Supple, used to craft   gear.                                                                      |
+| 346  | Tobi-Kadachi Claw               | Material    | rare4  | Tobi-Kadachi material. Obtained by breaking its forelimbs. Sharp, used in   many weapons.                                                             |
+| 347  | Tobi-Kadachi Electrode          | Material    | rare4  | Tobi-Kadachi material. Obtained by breaking its head. Grants thunder   element properties.                                                            |
+| 348  | Tobi-Kadachi Scale+             | Material    | rare6  | Rare Tobi-Kadachi material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 349  | Tobi-Kadachi Pelt+              | Material    | rare6  | Rare Tobi-Kadachi material. Mostly obtained as a reward. Highly   thunder-resistant, used to craft gear.                                              |
+| 350  | Tobi-Kadachi Claw+              | Material    | rare6  | Rare Tobi-Kadachi material. Obtained by breaking its forelimbs. Sharp,   used in many weapons.                                                        |
+| 351  | Tobi-Kadachi Electrode+         | Material    | rare6  | Rare Tobi-Kadachi material. Obtained by breaking its head. Grants thunder   element properties.                                                       |
+| 352  | Anjanath Scale                  | Material    | rare4  | Anjanath material. Mostly obtained by carving. Broadly used for many   purposes.                                                                      |
+| 353  | Anjanath Pelt                   | Material    | rare4  | Anjanath material. Mostly obtained as a reward. Highly heat-resistant,   used to craft gear.                                                          |
+| 354  | Anjanath Fang                   | Material    | rare4  | Anjanath material. Obtained by breaking its head. Sharp, used in many   weapons.                                                                      |
+| 355  | Anjanath Nosebone               | Material    | rare4  | Anjanath material. Obtained by breaking its head. Unusual and difficult   to handle.                                                                  |
+| 356  | Anjanath Tail                   | Material    | rare4  | Anjanath material. Obtained by carving its severed tail. Stiff, used to   craft gear.                                                                 |
+| 357  | Anjanath Plate                  | Material    | rare5  | Anjanath material. A valuable find, used to fortify gear. Said to be   quite hard to come by.                                                         |
+| 358  | Anjanath Scale+                 | Material    | rare6  | Rare Anjanath material. Mostly obtained by carving. Broadly used for many   purposes.                                                                 |
+| 359  | Anjanath Pelt+                  | Material    | rare6  | Rare Anjanath material. Mostly obtained as a reward. Highly   heat-resistant, used to craft gear.                                                     |
+| 360  | Anjanath Fang+                  | Material    | rare6  | Rare Anjanath material. Obtained by breaking its head. Sharp, used in   many weapons.                                                                 |
+| 361  | Anjanath Nosebone+              | Material    | rare6  | Rare Anjanath material. Obtained by breaking its head. Unusual, used in   select gear.                                                                |
+| 362  | Anjanath Gem                    | Material    | rare7  | A rare gem said to have formed within Anjanath tissue. Used to   dramatically improve gear.                                                           |
+| 363  | Rathian Scale                   | Material    | rare4  | Rathian material. Mostly obtained by carving. Broadly used for many   purposes.                                                                       |
+| 364  | Rathian Shell                   | Material    | rare4  | Rathian material. Mostly obtained as a reward. Solid, used to craft gear.                                                                             |
+| 365  | Rathian Webbing                 | Material    | rare4  | Rathian material. Obtained by breaking its wings. Supple, used to craft   gear.                                                                       |
+| 366  | Rathian Spike                   | Material    | rare4  | Rathian material. Obtained by carving its severed tail. Grants poisonous   properties.                                                                |
+| 367  | Rathian Plate                   | Material    | rare5  | Rathian material. A valuable find, used to fortify gear. Said to be quite   hard to come by.                                                          |
+| 368  | Rathian Scale+                  | Material    | rare6  | Rare Rathian material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 369  | Rathian Carapace                | Material    | rare6  | Rare Rathian material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                      |
+| 370  | Rathian Spike+                  | Material    | rare6  | Rare Rathian material. Obtained by carving its severed tail. Grants   poisonous properties.                                                           |
+| 371  | Rathian Ruby                    | Material    | rare7  | A rare gem said to have formed within Rathian tissue. Used to   dramatically improve gear.                                                            |
+| 372  | Pink Rathian Scale+             | Material    | rare6  | Rare Pink Rathian material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 373  | Pink Rathian Carapace           | Material    | rare6  | Rare Pink Rathian material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 374  | Tzitzi-Ya-Ku Scale              | Material    | rare4  | Tzitzi-Ya-Ku material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 375  | Tzitzi-Ya-Ku Hide               | Material    | rare4  | Tzitzi-Ya-Ku material. Mostly obtained as a reward. Supple, used to craft   gear.                                                                     |
+| 376  | Tzitzi-Ya-Ku Claw               | Material    | rare4  | Tzitzi-Ya-Ku material. Mostly obtained by carving. Sharp, used in many   weapons.                                                                     |
+| 377  | Tzitzi-Ya-Ku Photophore         | Material    | rare4  | Tzitzi-Ya-Ku material obtained by breaking its pulse organs. Unusual,   used for many purposes.                                                       |
+| 378  | Tzitzi-Ya-Ku Scale+             | Material    | rare6  | Rare Tzitzi-Ya-Ku material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 379  | Tzitzi-Ya-Ku Hide+              | Material    | rare6  | Rare Tzitzi-Ya-Ku material. Mostly obtained as a reward. Supple, used to   craft gear.                                                                |
+| 380  | Tzitzi-Ya-Ku Claw+              | Material    | rare6  | Rare Tzitzi-Ya-Ku material. Mostly obtained by carving. Sharp, used in   many weapons.                                                                |
+| 381  | Tzitzi-Ya-Ku Photophore+        | Material    | rare6  | Rare Tzitzi-Ya-Ku material obtained by breaking its pulse organs.   Unusual, used for many purposes.                                                  |
+| 382  | Paolumu Pelt                    | Material    | rare4  | Paolumu material. Mostly obtained as a reward. Broadly used for many   purposes.                                                                      |
+| 383  | Paolumu Scale                   | Material    | rare4  | Paolumu material. Mostly obtained by carving. Solid, used to craft gear.                                                                              |
+| 384  | Paolumu Shell                   | Material    | rare4  | Paolumu material. Obtained by breaking its tail. Used for many purposes.                                                                              |
+| 385  | Paolumu Webbing                 | Material    | rare4  | Paolumu material. Obtained by breaking its wings. Lightweight, used to   craft gear.                                                                  |
+| 386  | Paolumu Pelt+                   | Material    | rare6  | Rare Paolumu material. Mostly obtained as a reward. Broadly used for many   purposes.                                                                 |
+| 387  | Paolumu Scale+                  | Material    | rare6  | Rare Paolumu material. Mostly obtained by carving. Solid, used to craft   gear.                                                                       |
+| 388  | Paolumu Carapace+               | Material    | rare6  | Rare Paolumu material. Obtained by breaking its tail. Used for many   purposes.                                                                       |
+| 389  | Paolumu Wing                    | Material    | rare6  | Rare Paolumu material. Obtained by breaking its wings. Lightweight, used   to craft gear.                                                             |
+| 390  | Great Girros Scale              | Material    | rare4  | Great Girros material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 391  | Great Girros Hide               | Material    | rare4  | Great Girros material. Mostly obtained as a reward. Supple, used to craft   gear.                                                                     |
+| 392  | Great Girros Hood               | Material    | rare4  | Great Girros material. Obtained by breaking its head. Unusual and   difficult to handle.                                                              |
+| 393  | Great Girros Fang               | Material    | rare4  | Great Girros material. Obtained by breaking its head. Grants paralytic   properties.                                                                  |
+| 394  | Great Girros Tail               | Material    | rare4  | Great Girros material. Obtained by carving its severed tail. Stiff, used   to craft gear.                                                             |
+| 395  | Great Girros Scale+             | Material    | rare6  | Rare Great Girros material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 396  | Great Girros Hide+              | Material    | rare6  | Rare Great Girros material. Mostly obtained as a reward. Supple, used to   craft gear.                                                                |
+| 397  | Great Girros Hood+              | Material    | rare6  | Rare Great Girros material. Obtained by breaking its head. Unusual, used   in select gear.                                                            |
+| 398  | Great Girros Fang+              | Material    | rare6  | Rare Great Girros material. Obtained by breaking its head. Grants   paralytic properties.                                                             |
+| 399  | Radobaan Scale                  | Material    | rare4  | Radobaan material. Mostly obtained by carving. Broadly used for many   purposes.                                                                      |
+| 400  | Radobaan Shell                  | Material    | rare4  | Radobaan material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                          |
+| 401  | Radobaan Oilshell               | Material    | rare4  | Radobaan material. Obtained by carving its severed tail. Impact-   resistant, used to craft gear.                                                     |
+| 402  | Wyvern Bonemass                 | Material    | rare4  | Radobaan material. Obtained by collecting rare drops. Highly dense, used   for many purposes.                                                         |
+| 403  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 404  | Radobaan Marrow                 | Material    | rare4  | Radobaan material. A valuable find, used to fortify gear. Said to be   quite hard to come by.                                                         |
+| 405  | Radobaan Scale+                 | Material    | rare6  | Rare Radobaan material. Mostly obtained by carving. Broadly used for many   purposes.                                                                 |
+| 406  | Radobaan Carapace               | Material    | rare6  | Rare Radobaan material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                     |
+| 407  | Radobaan Medulla                | Material    | rare6  | Rare Radobaan material. A valuable find, used to fortify gear. Said to be   quite hard to come by.                                                    |
+| 408  | Legiana Scale                   | Material    | rare4  | Legiana material. Mostly obtained by carving. Broadly used for many   purposes.                                                                       |
+| 409  | Legiana Hide                    | Material    | rare4  | Legiana material. Mostly obtained as a reward. Solid, used to craft gear.                                                                             |
+| 410  | Legiana Claw                    | Material    | rare4  | Legiana material. Mostly obtained by carving. Grants ice element   properties.                                                                        |
+| 411  | Legiana Webbing                 | Material    | rare4  | Legiana material. Obtained by breaking its wings. Supple, used to craft   gear.                                                                       |
+| 412  | Legiana Tail Webbing            | Material    | rare4  | Legiana material. Obtained by breaking its tail. Supple, used to craft   gear.                                                                        |
+| 413  | Legiana Plate                   | Material    | rare5  | Legiana material. A valuable find, used to fortify gear. Said to be quite   hard to come by.                                                          |
+| 414  | Legiana Scale+                  | Material    | rare6  | Rare Legiana material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 415  | Legiana Hide+                   | Material    | rare6  | Rare Legiana material. Mostly obtained as a reward. Lightweight, used to   craft gear.                                                                |
+| 416  | Legiana Claw+                   | Material    | rare6  | Rare Legiana material. Mostly obtained by carving. Grants ice element   properties.                                                                   |
+| 417  | Legiana Wing                    | Material    | rare6  | Rare Legiana material. Obtained by breaking its wings. Supple, used to   craft gear.                                                                  |
+| 418  | Legiana Gem                     | Material    | rare7  | A rare gem said to have formed within Legiana tissue. Used to   dramatically improve gear.                                                            |
+| 419  | Odogaron Scale                  | Material    | rare4  | Odogaron material. Mostly obtained by carving. Broadly used for many   purposes.                                                                      |
+| 420  | Odogaron Sinew                  | Material    | rare4  | Odogaron material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                          |
+| 421  | Odogaron Claw                   | Material    | rare4  | Odogaron material. Obtained by breaking its forelegs. Sharp, used in many   weapons.                                                                  |
+| 422  | Odogaron Fang                   | Material    | rare4  | Odogaron material. Obtained by breaking its head. Sharp, used in many   weapons.                                                                      |
+| 423  | Odogaron Tail                   | Material    | rare4  | Odogaron material. Obtained by carving its severed tail. Stiff, used to   craft gear.                                                                 |
+| 424  | Odogaron Plate                  | Material    | rare5  | Odogaron material. A valuable find, used to fortify gear. Said to be   quite hard to come by.                                                         |
+| 425  | Odogaron Scale+                 | Material    | rare6  | Rare Odogaron material. Mostly obtained by carving. Broadly used for many   purposes.                                                                 |
+| 426  | Odogaron Sinew+                 | Material    | rare6  | Rare Odogaron material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                     |
+| 427  | Odogaron Claw+                  | Material    | rare6  | Rare Odogaron material. Obtained by breaking its forelegs. Sharp, used in   many weapons.                                                             |
+| 428  | Odogaron Fang+                  | Material    | rare6  | Rare Odogaron material. Obtained by breaking its head. Sharp, used in   many weapons.                                                                 |
+| 429  | Odogaron Gem                    | Material    | rare7  | A rare gem said to have formed within Odogaron tissue. Used to   dramatically improve gear.                                                           |
+| 430  | Rathalos Scale                  | Material    | rare4  | Rathalos material. Mostly obtained by carving. Broadly used for many   purposes.                                                                      |
+| 431  | Rathalos Shell                  | Material    | rare4  | Rathalos material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                          |
+| 432  | Rathalos Webbing                | Material    | rare4  | Rathalos material. Obtained by breaking its wings. Supple, used to craft   gear.                                                                      |
+| 433  | Rathalos Tail                   | Material    | rare4  | Rathalos material. Obtained by carving its severed tail. Compatible with   fire element.                                                              |
+| 434  | Rath Wingtalon                  | Material    | rare4  | Material from Rathian and Rathalos. Obtained by breaking its wings.   Sharp, used in many weapons.                                                    |
+| 435  | Rathalos Marrow                 | Material    | rare4  | Rathalos material. Mostly obtained by carving. Grants fire element   properties.                                                                      |
+| 436  | Rathalos Plate                  | Material    | rare5  | Rathalos material. A valuable find, used to fortify gear. Said to be   quite hard to come by.                                                         |
+| 437  | Rathalos Scale+                 | Material    | rare6  | Rare Rathalos material. Mostly obtained by carving. Broadly used for many   purposes.                                                                 |
+| 438  | Rathalos Carapace               | Material    | rare6  | Rare Rathalos material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                     |
+| 439  | Rathalos Wing                   | Material    | rare6  | Rare Rathalos material. Obtained by breaking its wings. Supple, used to   craft gear.                                                                 |
+| 440  | Rathalos Medulla                | Material    | rare6  | Rare Rathalos material. Obtained by carving. Grants fire element   properties.                                                                        |
+| 441  | Rathalos Ruby                   | Material    | rare7  | A rare gem said to have formed within Rathalos tissue. Almost too nice to   use.                                                                      |
+| 442  | Azure Rathalos Scale+           | Material    | rare6  | Rare Azure Rathalos material. Mostly obtained by carving. Broadly used   for many purposes.                                                           |
+| 443  | Azure Rathalos Carapace         | Material    | rare6  | Rare Azure Rathalos material. Mostly obtained as a reward. Solid, used to   craft gear.                                                               |
+| 444  | Azure Rathalos Tail             | Material    | rare6  | Rare Azure Rathalos material. Obtained by carving its severed tail.   Compatible with fire element.                                                   |
+| 445  | Azure Rathalos Wing             | Material    | rare6  | Rare Azure Rathalos material. Obtained by breaking its wings. Supple,   used to craft gear.                                                           |
+| 446  | Diablos Shell                   | Material    | rare4  | Diablos material. Mostly obtained by carving. Broadly used for many   purposes.                                                                       |
+| 447  | Diablos Ridge                   | Material    | rare4  | Diablos material. Mostly obtained as a reward. Solid, used to craft gear.                                                                             |
+| 448  | Diablos Tailcase                | Material    | rare4  | Diablos material. Obtained by carving its severed tail. Sturdy, but   difficult to handle.                                                            |
+| 449  | Diablos Fang                    | Material    | rare4  | Diablos material. Mostly obtained by carving. Sharp, used in many   weapons.                                                                          |
+| 450  | Twisted Horn                    | Material    | rare4  | Diablos material. Obtained by breaking its horns. Stout, used in many   weapons.                                                                      |
+| 451  | Diablos Marrow                  | Material    | rare4  | Diablos material. A valuable find, used to fortify gear. Said to be quite   hard to come by.                                                          |
+| 452  | Diablos Carapace                | Material    | rare6  | Rare Diablos material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 453  | Diablos Ridge+                  | Material    | rare6  | Rare Diablos material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                      |
+| 454  | Majestic Horn                   | Material    | rare6  | Rare Diablos material. Obtained by breaking its horns. Stout, used in   many weapons.                                                                 |
+| 455  | Blos Medulla                    | Material    | rare6  | Rare Diablos material. A valuable find, used to fortify gear. Said to be   quite hard to come by.                                                     |
+| 456  | Black Diablos Carapace          | Material    | rare6  | Rare Black Diablos material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 457  | Black Diablos Ridge+            | Material    | rare6  | Rare Black Diablos material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                |
+| 458  | Black Spiral Horn+              | Material    | rare6  | Rare Black Diablos material. Obtained by breaking its horns. Stout, used   in many weapons.                                                           |
+| 459  | Kirin Hide                      | Material    | rare4  | Kirin material. Mostly obtained by carving. Broadly used for many   purposes.                                                                         |
+| 460  | Kirin Tail                      | Material    | rare4  | Kirin material. Mostly obtained as a reward. Compatible with thunder   element.                                                                       |
+| 461  | Kirin Mane                      | Material    | rare4  | Kirin material. Mostly obtained by carving. Highly thunder-resistant,   used to craft gear.                                                           |
+| 462  | Kirin Thunderhorn               | Material    | rare4  | Kirin material. Obtain by breaking its horn. Grants thunder element   properties.                                                                     |
+| 463  | Kirin Hide+                     | Material    | rare7  | Rare Kirin material. Mostly obtained by carving. Broadly used for many   purposes.                                                                    |
+| 464  | Kirin Thundertail               | Material    | rare7  | Rare Kirin material. Mostly obtained as a reward. Compatible with thunder   element.                                                                  |
+| 465  | Kirin Azure Horn                | Material    | rare7  | Rare Kirin material. Obtain by breaking its horn. Grants thunder element   properties.                                                                |
+| 466  | Unavailable                     | Material    | rare6  | Unavailable                                                                                                                                           |
+| 467  | Zorah Magdaros Heat Scale       | Material    | rare6  | Zorah Magdaros material. Mostly obtained as a reward. Broadly used for   many purposes.                                                               |
+| 468  | Zorah Magdaros Carapace         | Material    | rare6  | Zorah Magdaros material. Obtained as a rare drop or by mining. Solid,   used to craft gear.                                                           |
+| 469  | Zorah Magdaros Ridge            | Material    | rare6  | Rare Zorah Magdaros material. Mostly obtained as a reward. Stout, used in   many weapons.                                                             |
+| 470  | Zorah Magdaros Pleura           | Material    | rare6  | Rare Zorah Magdaros material. Obtained by breaking its chest. Heavy, used   to craft armor.                                                           |
+| 471  | Unavailable                     | Material    | rare6  | Unavailable                                                                                                                                           |
+| 472  | Zorah Magdaros Magma            | Material    | rare6  | Rare Zorah Magdaros material. Obtained by breaking its head. Unusual and   difficult to handle.                                                       |
+| 473  | Zorah Magdaros Gem              | Material    | rare7  | A rare gem said to have formed within Zorah Magdaros tissue. Holds untold   potential.                                                                |
+| 474  | Dodogama Scale+                 | Material    | rare6  | Rare Dodogama material. Mostly obtained by carving. Broadly used for many   purposes.                                                                 |
+| 475  | Dodogama Hide+                  | Material    | rare6  | Rare Dodogama material. Mostly obtained as a reward. Supple, used to   craft gear.                                                                    |
+| 476  | Dodogama Jaw                    | Material    | rare6  | Rare Dodogama material. Obtained by breaking its head. Unusual and   difficult to handle.                                                             |
+| 477  | Dodogama Talon                  | Material    | rare6  | Rare Dodogama material. Obtained by breaking its forelegs. Heavy, used in   many weapons.                                                             |
+| 478  | Dodogama Tail                   | Material    | rare6  | Rare Dodogama material. Obtained by carving its severed tail. Tough, used   in many weapons.                                                          |
+| 479  | Lavasioth Scale+                | Material    | rare6  | Rare Lavasioth material. Mostly obtained by carving. Broadly used for   many purposes.                                                                |
+| 480  | Lavasioth Carapace              | Material    | rare6  | Rare Lavasioth material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                    |
+| 481  | Lavasioth Fang+                 | Material    | rare6  | Rare Lavasioth material. Obtained by breaking its head. Sharp, used in   many weapons.                                                                |
+| 482  | Lavasioth Fin+                  | Material    | rare6  | Rare Lavasioth material. Obtained by breaking its dorsal fin. Used for   many purposes.                                                               |
+| 483  | Uragaan Scale+                  | Material    | rare6  | Rare Uragaan material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 484  | Uragaan Carapace                | Material    | rare6  | Rare Uragaan material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                      |
+| 485  | Uragaan Jaw                     | Material    | rare6  | Rare Uragaan material. Obtained from breaking its jaw. Unusual, used in   select gear.                                                                |
+| 486  | Uragaan Scute                   | Material    | rare6  | Rare Uragaan material. Obtained by carving its severed tail. Highly heat-   resistant, used to craft gear.                                            |
+| 487  | Uragaan Marrow                  | Material    | rare6  | Rare Uragaan material. A valuable find, used to fortify gear. Said to be   quite hard to come by.                                                     |
+| 488  | Uragaan Ruby                    | Material    | rare7  | A rare gem said to have formed within Uragaan tissue. Used to   dramatically improve gear.                                                            |
+| 489  | Lava Nugget                     | Material    | rare6  | A rare conglomerate or ore found growing on an Uragaan. Comprised of   various ores, melted together.                                                 |
+| 490  | Bazelgeuse Scale+               | Material    | rare6  | Rare Bazelgeuse material. Mostly obtained by carving. Broadly used for   many purposes.                                                               |
+| 491  | Bazelgeuse Carapace             | Material    | rare6  | Rare Bazelgeuse material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                   |
+| 492  | Bazelgeuse Tail                 | Material    | rare6  | Rare Bazelgeuse material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                          |
+| 493  | Bazelgeuse Fuse                 | Material    | rare6  | Rare Bazelgeuse material. Obtained by breaking its head. Grants blast   element properties.                                                           |
+| 494  | Bazelgeuse Talon                | Material    | rare6  | Rare Bazelgeuse material. Mostly obtained by carving. Compatible with   blast element.                                                                |
+| 495  | Bazelgeuse Wing                 | Material    | rare6  | Rare Bazelgeuse material. Obtained by breaking its wings. Hard, used in   many weapons.                                                               |
+| 496  | Bazelgeuse Gem                  | Material    | rare7  | A rare gem said to have formed within Bazelgeuse tissue. Used to   dramatically improve gear.                                                         |
+| 497  | Immortal Dragonscale            | Material    | rare7  | Rare Nergigante material. Mostly obtained by carving. Broadly used for   many purposes.                                                               |
+| 498  | Nergigante Carapace             | Material    | rare7  | Rare Nergigante material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                   |
+| 499  | Unavailable                     | Material    | rare7  | Unavailable                                                                                                                                           |
+| 500  | Nergigante Tail                 | Material    | rare7  | Rare Nergigante material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                          |
+| 501  | Nergigante Horn+                | Material    | rare7  | Rare Nergigante material. Obtained by breaking its horns. Stout, used in   many weapons.                                                              |
+| 502  | Nergigante Talon                | Material    | rare7  | Rare Nergigante material. Mostly obtained by carving. Sharp, used in many   weapons.                                                                  |
+| 503  | Nergigante Regrowth Plate       | Material    | rare7  | Rare Nergigante material. Obtained by collecting rare drops. Unusual,   used to craft gear.                                                           |
+| 504  | Nergigante Gem                  | Material    | rare8  | A rare gem said to have formed within Nergigante tissue. Holds untold   potential.                                                                    |
+| 505  | Deceased Scale                  | Material    | rare7  | Rare Vaal Hazak material. Mostly obtained by carving. Broadly used for   many purposes.                                                               |
+| 506  | Vaal Hazak Carapace             | Material    | rare7  | Rare Vaal Hazak material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                   |
+| 507  | Vaal Hazak Membrane             | Material    | rare7  | Rare Vaal Hazak material. Obtained by collecting rare drops. Grants   dragon element properties.                                                      |
+| 508  | Vaal Hazak Tail                 | Material    | rare7  | Rare Vaal Hazak material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                          |
+| 509  | Vaal Hazak Fang+                | Material    | rare7  | Rare Vaal Hazak material. Obtained by breaking its head. Sharp, used in   many weapons.                                                               |
+| 510  | Vaal Hazak Talon                | Material    | rare7  | Rare Vaal Hazak material. Obtained by breaking its forelegs. Sharp, used   in many weapons.                                                           |
+| 511  | Vaal Hazak Wing                 | Material    | rare7  | Rare Vaal Hazak material. Obtained by breaking its torso. Light yet firm,   used to craft gear.                                                       |
+| 512  | Unavailable                     | Material    | rare7  | Unavailable                                                                                                                                           |
+| 513  | Vaal Hazak Gem                  | Material    | rare8  | A rare gem said to have formed within Vaal Hazak tissue. Holds untold   potential.                                                                    |
+| 514  | Teostra Carapace                | Material    | rare7  | Rare Teostra material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                      |
+| 515  | Teostra Mane                    | Material    | rare7  | Rare Teostra material. Obtained by breaking its head. Highly   fire-resistant, used to craft gear.                                                    |
+| 516  | Teostra Tail                    | Material    | rare7  | Rare Teostra material. Obtained by carving its severed tail. Stiff, used   to craft gear.                                                             |
+| 517  | Teostra Horn+                   | Material    | rare7  | Rare Teostra material. Obtained by breaking its head. Stout, used in many   weapons.                                                                  |
+| 518  | Fire Dragon Scale+              | Material    | rare7  | Rare Teostra material. Mostly obtained by carving. Broadly used for many   purposes.                                                                  |
+| 519  | Teostra Claw+                   | Material    | rare7  | Rare Teostra material. Mostly obtained by carving. Sharp, used in many   weapons.                                                                     |
+| 520  | Teostra Webbing                 | Material    | rare7  | Rare Teostra material. Obtained by breaking its wings. Supple, used to   craft gear.                                                                  |
+| 521  | Teostra Powder                  | Material    | rare7  | Rare Teostra material. Obtained by collecting rare drops. Unusual, used   in select gear.                                                             |
+| 522  | Teostra Gem                     | Material    | rare8  | A rare gem said to have formed within Teostra tissue. Within it lies   unimaginable power.                                                            |
+| 523  | Daora Carapace                  | Material    | rare7  | Rare Kushala Daora material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                |
+| 524  | Daora Dragon Scale+             | Material    | rare7  | Rare Kushala Daora material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 525  | Daora Webbing                   | Material    | rare7  | Rare Kushala Daora material. Obtained by breaking its wings. Lightweight,   used to craft gear.                                                       |
+| 526  | Daora Horn+                     | Material    | rare7  | Rare Kushala Daora material. Obtained by breaking its head. Stout, used   in many weapons.                                                            |
+| 527  | Daora Tail                      | Material    | rare7  | Rare Kushala Daora material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                       |
+| 528  | Daora Claw+                     | Material    | rare7  | Rare Kushala Daora material. Mostly obtained by carving. Imbued with   potent ice element.                                                            |
+| 529  | Daora Gem                       | Material    | rare8  | A rare gem said to have formed within Kushala Daora tissue. Holds untold   potential.                                                                 |
+| 530  | Xeno'jiiva Soulscale            | Material    | rare7  | Rare Xeno'jiiva material. The burnt scale still radiates vestiges of the   hereafter.                                                                 |
+| 531  | Xeno'jiiva Shell                | Material    | rare7  | A rare piece of Xeno'jiiva shell, tempered to act as a vessel for the   flames of the underworld.                                                     |
+| 532  | Xeno'jiiva Veil                 | Material    | rare7  | A rare Xeno'jiiva organ that stores energy that can be released in a   violent torrent.                                                               |
+| 533  | Xeno'jiiva Tail                 | Material    | rare7  | A rare, strong Xeno'jiiva tail that can brush aside all enemies in a   single lash.                                                                   |
+| 534  | Xeno'jiiva Horn                 | Material    | rare7  | A rare Xeno'jiiva horn. During growth, it's theorized that it helps   control the beast's power.                                                      |
+| 535  | Xeno'jiiva Claw                 | Material    | rare7  | A rare Xeno'jiiva claw, said to cleave soul from flesh.                                                                                               |
+| 536  | Xeno'jiiva Wing                 | Material    | rare7  | A rare Xeno'jiiva wing. The wing membrane shines with the divine light of   a powerful deity.                                                         |
+| 537  | Unavailable                     | Material    | rare7  | Unavailable                                                                                                                                           |
+| 538  | Xeno'jiiva Gem                  | Material    | rare8  | A phantasmal gem formed inside the tissue of Xeno'jiiva. The power it   holds defies comprehension.                                                   |
+| 539  | ??? Scale                       | Material    | rare7  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 540  | ??? Shell                       | Material    | rare7  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 541  | ??? Membrane                    | Material    | rare7  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 542  | ??? Tail                        | Material    | rare7  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 543  | ??? Horn                        | Material    | rare7  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 544  | ??? Claw                        | Material    | rare7  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 545  | ??? Wing                        | Material    | rare7  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 546  | ??? Crystal                     | Material    | rare7  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 547  | ??? Gem                         | Material    | rare8  | A part from an unknown monster. You sense a strange power within it.                                                                                  |
+| 548  | Mysterious Feystone             | Material    | rare4  | A jewel that conceals faint traces of power within it. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                            |
+| 549  | Glowing Feystone                | Material    | rare5  | A jewel that conceals an unknown power within it. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                                 |
+| 550  | Worn Feystone                   | Material    | rare6  | A jewel that conceals considerable power within it. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                               |
+| 551  | Warped Feystone                 | Material    | rare7  | A jewel that conceals a mystical power within it. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                                 |
+| 552  | Sullied Streamstone             | Material    | rare6  | Though dirty, this stone pulses with undeniable power. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                            |
+| 553  | Shining Streamstone             | Material    | rare8  | A stone that shines with the brilliance of endless possibility. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                   |
+| 554  | Streamstone Shard               | Material    | rare6  | A rare stone taken from a tempered monster. The longer a beast's reign of   terror, the larger the shard.                                             |
+| 555  | Streamstone                     | Material    | rare7  | A rare stone taken from a tempered monster. A crystal of pure power, born   of a beast's endless desires.                                             |
+| 556  | Gleaming Streamstone            | Material    | rare8  | A rare stone taken from a tempered monster. Proof that it ruled for an   age as a tyrant unchallenged.                                                |
+| 557  | Warrior's Streamstone: Sword    | Material    | rare6  | A material used by champions of old. Used to bring out the hidden power   in long swords and great swords.                                            |
+| 558  | Warrior's Streamstone: Blade    | Material    | rare6  | A material used by champions of old. Used to bring out the hidden power   in swords and shields and dual blades.                                      |
+| 559  | Warrior's Streamstone: Hammer   | Material    | rare6  | A material used by champions of old. Used to bring out the hidden power   in hammers and hunting horns.                                               |
+| 560  | Warrior's Streamstone: Lance    | Material    | rare6  | A material used by champions of old. Used to bring out the hidden power   in lances and gunlances.                                                    |
+| 561  | Warrior's Streamstone: Axe      | Material    | rare6  | A material used by champions of old. Used to bring out the hidden power   in switch axes and charge blades.                                           |
+| 562  | Warrior's Streamstone: Shaft    | Material    | rare6  | A material used by champions of old. Used to bring out the hidden power   in insect glaives and bows.                                                 |
+| 563  | Warrior's Streamstone: Ranged   | Material    | rare6  | A material used by champions of old. Used to bring out the hidden power   in light bowguns and heavy bowguns.                                         |
+| 564  | Hero's Streamstone: Sword       | Material    | rare8  | A material used by legendary heroes. Used to bring out the hidden power   in long swords and great swords.                                            |
+| 565  | Hero's Streamstone: Blade       | Material    | rare8  | A material used by legendary heroes. Used to bring out the hidden power   in swords and shields and dual blades.                                      |
+| 566  | Hero's Streamstone: Hammer      | Material    | rare8  | A material used by legendary heroes. Used to bring out the hidden power   in hammers and hunting horns.                                               |
+| 567  | Hero's Streamstone: Lance       | Material    | rare8  | A material used by legendary heroes. Used to bring out the hidden power   in lances and gunlances.                                                    |
+| 568  | Hero's Streamstone: Axe         | Material    | rare8  | A material used by legendary heroes. Used to bring out the hidden power   in switch axes and charge blades.                                           |
+| 569  | Hero's Streamstone: Shaft       | Material    | rare8  | A material used by legendary heroes. Used to bring out the hidden power   in insect glaives and bows.                                                 |
+| 570  | Hero's Streamstone: Ranged      | Material    | rare8  | A material used by legendary heroes. Used to bring out the hidden power   in light bowguns and heavy bowguns.                                         |
+| 571  | Voucher                         | Material    | rare4  | Redeem this for a special meal with stronger effects than usual.                                                                                      |
+| 572  | First Wyverian Print            | Material    | rare4  | A ticket with a handprint, used by the First Wyverians. You can exchange   it for items at the Melding Pot.                                           |
+| 573  | Deluxe First Wyverian Print     | Material    | rare4  | A ticket with a handprint, used by the First Wyverians. You can exchange   it for items at the Melding Pot.                                           |
+| 574  | Steel Wyverian Print            | Material    | rare4  | A ticket with a handprint, used by the First Wyverians. Exchange it for   materials at the Melding Pot.                                               |
+| 575  | Silver Wyverian Print           | Material    | rare4  | A ticket with a handprint, used by the First Wyverians. Exchange it for   rare materials at the Melding Pot.                                          |
+| 576  | Gold Wyverian Print             | Material    | rare4  | A ticket with a handprint, used by the First Wyverians. Exchange it for   very rare materials at the Melding Pot.                                     |
+| 577  | Commendation                    | Material    | rare5  | A ticket awarded for demonstrating courage. Collect them and something   wonderful may happen!                                                        |
+| 578  | High Commendation               | Material    | rare7  | A ticket awarded for demonstrating tremendous courage. Collect them and   something wonderful may happen!                                             |
+| 579  | Research Commission Ticket      | Material    | rare7  | A ticket issued by the commander to those who have aided the Research   Commission. Show it to the Smithy!                                            |
+| 580  | Pukei Coin                      | Material    | rare4  | A coin given to those who have bested a Pukei-Pukei in the Arena.                                                                                     |
+| 581  | Kulu Coin                       | Material    | rare4  | A coin given to those who have bested a Kulu-Ya-Ku in the Arena.                                                                                      |
+| 582  | Rathian Coin                    | Material    | rare4  | A coin given to those who have bested a Rathian in the Arena.                                                                                         |
+| 583  | Tzitzi Coin                     | Material    | rare4  | A coin given to those who have bested a Tzitzi-Ya-Ku in the Arena.                                                                                    |
+| 584  | Barroth Coin                    | Material    | rare4  | A coin given to those who have bested a Barroth in the Arena.                                                                                         |
+| 585  | Gama Coin                       | Material    | rare4  | A coin given to those who have bested a Dodogama in the Arena.                                                                                        |
+| 586  | Rathalos Coin                   | Material    | rare4  | A coin given to those who have bested a Rathalos in the Arena.                                                                                        |
+| 587  | Brute Coin                      | Material    | rare4  | A coin given to those who have bested multiple brute wyverns at the same   time in the Arena.                                                         |
+| 588  | Flying Coin                     | Material    | rare4  | A coin given to those who have bested multiple flying wyverns at the same   time in the Arena.                                                        |
+| 589  | Pinnacle Coin                   | Material    | rare4  | A commemorative coin bestowed on hunters who have mastered the craft. The   value of its sheen? Priceless.                                            |
+| 590  | Hunter King Coin                | Material    | rare6  | A silver coin given to true hunters. It shines with all the glory of the   Hunter King.                                                               |
+| 591  | Ace Hunter Coin                 | Material    | rare8  | A golden coin given to hunters at the pinnacle of their field. Only a   small handful ever know such honor.                                           |
+| 592  | Steel Egg                       | Material    | rare4  | An egg of glittering steel. Valuable and rare, but of no use to a hunter.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                          |
+| 593  | Silver Egg                      | Material    | rare4  | An egg of glittering silver. Valuable and rare, but of no use to a   hunter. <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                         |
+| 594  | Golden Egg                      | Material    | rare4  | An egg of glittering gold. Super valuable and rare, but of no use to a   hunter. <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                     |
+| 595  | Chipped Scale                   | Material    | rare4  | Acquired by using the Bandit Mantle. Chipped, but still prized by   collectors. <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                      |
+| 596  | Large Scale                     | Material    | rare4  | Acquired by using the Bandit Mantle. Consistently popular among   collectors. <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                        |
+| 597  | Beautiful Scale                 | Material    | rare5  | Acquired by using the Bandit Mantle. In perpetual demand among   collectors. <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                         |
+| 598  | Lustrous Scale                  | Material    | rare6  | Acquired by using the Bandit Mantle. A source of pride for any collector.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                          |
+| 599  | Glimmering Scale                | Material    | rare7  | Acquired by using the Bandit Mantle. A must-have for any collector.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                |
+| 600  | Bhernastone                     | Material    | rare4  | An Old World import. Beautiful, but not suitable for crafting. <STYL   MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                     |
+| 601  | Dundormarin                     | Material    | rare4  | An Old World import. Beautiful, but not suitable for crafting. <STYL   MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                     |
+| 602  | Loc Lac Ore                     | Material    | rare5  | An Old World import. Beautiful, but not suitable for crafting. <STYL   MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                     |
+| 603  | Val Habar Quartz                | Material    | rare6  | An Old World import. Beautiful, but not suitable for crafting. <STYL   MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                     |
+| 604  | Minegardenite                   | Material    | rare7  | An Old World import. Beautiful, but not suitable for crafting. <STYL   MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                     |
+| 605  | Golden Scale                    | Material    | rare4  | The scales of a Goldenfish. They shimmer like only pure gold can.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                  |
+| 606  | Golden Scale+                   | Material    | rare5  | The scales of a Great Goldenfish. Trades at the same price as actual   gold. <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                         |
+| 607  | Platinum Scale                  | Material    | rare4  | The scales of a Platinumfish. They give off a beautiful gleam. <STYL   MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                     |
+| 608  | Platinum Scale+                 | Material    | rare5  | The scales of a Great Platinumfish. Their shine is nigh on blinding.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                               |
+| 609  | Gilded Scale                    | Material    | rare4  | The scales of a Goldenfry. Used by artisans in their crafts. <STYL   MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                       |
+| 610  | Gilded Scale+                   | Material    | rare5  | The scales of a Great Goldenfry. Used in the very finest of crafts.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                |
+| 611  | White Liver                     | AccountItem | rare2  | A white-colored liver, popular for its juicy texture. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                               |
+| 612  | Wyvern Tear                     | AccountItem | rare3  | Bitter tears wept by wyverns on certain occasions. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                                  |
+| 613  | Large Wyvern Tear               | AccountItem | rare5  | Large, bitter tears wept by wyverns on certain occasions. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                           |
+| 614  | Dragon Treasure                 | AccountItem | rare3  | A shiny rock that elder dragons like to collect. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                                    |
+| 615  | Unavailable                     | AccountItem | rare5  | Unavailable                                                                                                                                           |
+| 616  | Sunbloom                        | AccountItem | rare2  | A flower from the Ancient Forest. It's been bathed in the warmth of the   sun. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                        |
+| 617  | Shinebloom                      | AccountItem | rare3  | A rare flower from the Ancient Forest. Has a scent of sunlight on its   petals. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                       |
+| 618  | Goldbloom                       | AccountItem | rare4  | A precious flower from the Ancient Forest. It glitters brighter than   gold. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                          |
+| 619  | Gourmet Shroomcap               | AccountItem | rare2  | A mushroom from the Ancient Forest. Known for its unique tenderness.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                |
+| 620  | Exquisite Shroomcap             | AccountItem | rare3  | A rare mushroom from the Ancient Forest. Highly sought after by elite   chefs. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                        |
+| 621  | Spirit Shroomcap                | AccountItem | rare4  | A precious mushroom from the Ancient Forest. Possesses a fantastical   glow. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                          |
+| 622  | Bauble Cactus                   | AccountItem | rare2  | A cactus from the Wildspire Waste. Small but fleshy. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                                |
+| 623  | Jewel Cactus                    | AccountItem | rare3  | A rare cactus from the Wildspire Waste. Big and meaty. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                              |
+| 624  | Kingly Cactus                   | AccountItem | rare4  | A precious cactus from the Wildspire Waste. The undeniable prickle king.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                            |
+| 625  | Hardfruit                       | AccountItem | rare2  | Fruit from the Wildspire Waste. Hard on the outside, juicy on the inside.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                           |
+| 626  | Rockfruit                       | AccountItem | rare3  | Rare fruit from the Wildspire Waste. Tasty, but brutal on the chompers.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                             |
+| 627  | Wildfruit                       | AccountItem | rare4  | Precious fruit from the Wildspire Waste. Not for the faint of heart.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                |
+| 628  | Super Abalone                   | AccountItem | rare2  | Coral Highlands seafood. A rare delicacy. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                                           |
+| 629  | Choice Abalone                  | AccountItem | rare3  | Rare Coral Highlands seafood. Big in size, big in flavor. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                           |
+| 630  | Precious Abalone                | AccountItem | rare4  | Precious Coral Highlands seafood. A delicacy among delicacies. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                      |
+| 631  | Light Pearl                     | AccountItem | rare2  | A jewel from the Coral Highlands. Gleams brilliantly. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                               |
+| 632  | Deep Pearl                      | AccountItem | rare3  | A rare jewel from the Coral Highlands. Glows with a profound luster.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                |
+| 633  | Innocent Pearl                  | AccountItem | rare4  | A precious jewel from the Coral Highlands. Glistens with purity. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                    |
+| 634  | Forgotten Fossil                | AccountItem | rare2  | A fossil from the Rotten Vale. It bears tracks from antiquity. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                      |
+| 635  | Legendary Fossil                | AccountItem | rare3  | A rare fossil from the Rotten Vale. The life it holds is long extinct.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                              |
+| 636  | Mystical Fossil                 | AccountItem | rare4  | A precious fossil from the Rotten Vale. The key to an ancient mystery.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                              |
+| 637  | Underground Fruit               | AccountItem | rare2  | Fruit from the Rotten Vale. It grows to maturity without sun. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                       |
+| 638  | Tainted Fruit                   | AccountItem | rare3  | Rare fruit from the Rotten Vale. It thrives under arduous conditions.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                               |
+| 639  | Elysian Fruit                   | AccountItem | rare4  | Precious fruit from the Rotten Vale. Its aroma is not of this world.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                |
+| 640  | Gaia Amber                      | AccountItem | rare2  | Amber from the Elder's Recess. A golden tear plucked from the earth.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                |
+| 641  | Dragonvein Amber                | AccountItem | rare3  | Rare amber from the Elder's Recess. It pulses with nature's raw energy.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                             |
+| 642  | Ancient Amber                   | AccountItem | rare4  | Precious amber from the Elder's Recess. A piece of antiquity. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                       |
+| 643  | Blue Beryl                      | AccountItem | rare2  | A gem from the Elder's Recess. It shines with the color of the waves.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                               |
+| 644  | True Beryl                      | AccountItem | rare3  | A rare gem from the Elder's Recess. It glints with the clarity of truth.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                            |
+| 645  | Abyssal Beryl                   | AccountItem | rare4  | A precious gem from the Elder's Recess. Has a deep, hypnotic hue.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                   |
+| 646  | Sunkissed Grass                 | AccountItem | rare4  | A special plant from the Ancient Forest. Known to cure all types of   diseases. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                       |
+| 647  | Moonlit Mushroom                | AccountItem | rare4  | A special plant from the Ancient Forest. Radiates like the full moon.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                               |
+| 648  | Dragonbloom                     | AccountItem | rare4  | A special flower from the Wildspire Waste. Hard as dragon scale. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                    |
+| 649  | Divineapple                     | AccountItem | rare4  | Special fruit from the Wildspire Waste. Quite difficult to cultivate.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                               |
+| 650  | Violet Abalone                  | AccountItem | rare4  | Special seafood from the Coral Highlands. Unique in both taste and aroma.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                           |
+| 651  | Platinum Pearl                  | AccountItem | rare4  | A special jewel from the Coral Highlands. Bears a metallic sheen.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                   |
+| 652  | Wicked Fossil                   | AccountItem | rare4  | A special fossil from the Rotten Vale. Unspeakably ominous. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                         |
+| 653  | Heavenberry                     | AccountItem | rare4  | Special fruit from the Rotten Vale. One bite'll send you to the pearly   gates. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                       |
+| 654  | Twilight Stone                  | AccountItem | rare4  | A special gem from the Elder's Recess. The color of a sinking sun.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                  |
+| 655  | Noahstone                       | AccountItem | rare4  | A special gem from the Elder's Recess. Its brilliance engulfs all.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                  |
+| 656  | Wyvern Egg                      | AccountItem | rare5  | A flying wyvern's egg. Deliver it back to camp...if you can. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                        |
+| 657  | Herbivore Egg                   | AccountItem | rare4  | An herbivore egg. Deliver it back to camp...if you can. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                             |
+| 658  | Lump of Meat                    | AccountItem | rare4  | A lump of meat left by an Odogaron. Its distinct odor lures carnivores.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                             |
+| 659  | Shepherd Hare                   | AccountItem | rare2  | An animal often seen scurrying down narrow side paths. Follow one and you   might discover a new shortcut.                                            |
+| 660  | Pilot Hare                      | AccountItem | rare4  | A rare animal that appears on sunny days. They've been said to guide   travelers who have lost their way.                                             |
+| 661  | Woodland Pteryx                 | AccountItem | rare2  | A bird common to forested areas. Its bones and feathers resemble those of   a prehistoric creature.                                                   |
+| 662  | Forest Pteryx                   | AccountItem | rare4  | A rare bird. Though it resembles fossilized species, it also has   unprecedented physical features.                                                   |
+| 663  | Cobalt Flutterfly               | AccountItem | rare2  | A beautiful, vibrant butterfly with cobalt-blue wings.                                                                                                |
+| 664  | Phantom Flutterfly              | AccountItem | rare4  | A brightly-colored, incredibly rare butterfly. The few sightings reported   of it have all been on sunny days.                                        |
+| 665  | Climbing Joyperch               | AccountItem | rare2  | An amphibian that has retained many of its ancient characteristics. Their   songs can be heard during rainfall.                                       |
+| 666  | Forest Gekko                    | AccountItem | rare2  | An arboreal lizard often found near brightmoss, predating on the insects   that are drawn to the light.                                               |
+| 667  | Wildspire Gekko                 | AccountItem | rare2  | A lizard found near ant hills. Exceptionally large ant hills can draw   surprisingly large numbers.                                                   |
+| 668  | Gloom Gekko                     | AccountItem | rare3  | A lizard found in caves and other dark places. Their coloration serves as   a warning to ward off predators.                                          |
+| 669  | Moonlight Gekko                 | AccountItem | rare4  | A rare lizard whose brightmoss diet causes its tail to glow, a trait it   uses to lure in prey.                                                       |
+| 670  | Vaporonid                       | AccountItem | rare2  | An Ancient Forest spider that spins webs larger in size than humans.                                                                                  |
+| 671  | Scavantula                      | AccountItem | rare3  | A ground-dwelling spider whose chief diet is rotting flesh. Often found   living in groups near bonepiles.                                            |
+| 672  | Revolture                       | AccountItem | rare2  | A carrion-eating bird that scavenges meat from carcasses. It is often   spotted flying above large monsters.                                          |
+| 673  | Blissbill                       | AccountItem | rare2  | An herbivorous bird that feeds on fruits and seeds. Comfortable around   humans and common near Astera.                                               |
+| 674  | Omenfly                         | AccountItem | rare2  | Insects that emit light from their tails. They usually glow white, but   will glow red when in danger.                                                |
+| 675  | Augurfly                        | AccountItem | rare4  | A strange, rare insect that appears during foul weather. They only enter   their adult stage during rainfall.                                         |
+| 676  | Scalebat                        | AccountItem | rare2  | A flying wyvern that evolved to adapt to life in caves, taking on a much   smaller, bat-like appearance.                                              |
+| 677  | Dung Beetle                     | AccountItem | rare2  | A beetle known to roll balls of monster dung. This process hardens the   dung into fine Slinger ammo.                                                 |
+| 678  | Bomb Beetle                     | AccountItem | rare3  | A beetle known to roll large stones. Gathering from those stones often   yields Slinger bomb pods.                                                    |
+| 679  | Pink Parexus                    | AccountItem | rare2  | A fish whose physiology remains almost unchanged from its ancient   ancestors. Its spiny fins help ward off predators.                                |
+| 680  | Great Pink Parexus              | AccountItem | rare4  | A jumbo-sized Pink Parexus. It must have lived for countless years to   reach this size.                                                              |
+| 681  | Burst Arowana                   | AccountItem | rare2  | Fish that smell of gunpowder. Use their scales and fire herbs to craft   large amounts of gunpowder.                                                  |
+| 682  | Bomb Arowana                    | AccountItem | rare2  | Fish that smell of gunpowder. Use their scales and fire herbs to craft   large amounts of quality gunpowder.                                          |
+| 683  | Great Burst Arowana             | AccountItem | rare4  | A jumbo-sized Burst Arowana. Greater in size and volatility. Handle with   extreme care.                                                              |
+| 684  | Great Bomb Arowana              | AccountItem | rare4  | A jumbo-sized Bomb Arowana. Greater in size and volatility. Handle with   extreme care.                                                               |
+| 685  | Elegant Coralbird               | AccountItem | rare3  | The common name for a female Coralbird. Their vibrant pink color is a   result of their coral diet.                                                   |
+| 686  | Dapper Coralbird                | AccountItem | rare4  | The common name for a Coralbird male. Extremely rare, as they only appear   for mating.                                                               |
+| 687  | Andangler                       | AccountItem | rare3  | A fish bearing a luminous protrusion on its head, which it uses to lure   Flying Meduso, its primary prey.                                            |
+| 688  | Downy Crake                     | AccountItem | rare4  | A legendarily rare bird, covered in decadently soft down. It travels atop   the back of its symbiotic host.                                           |
+| 689  | Bristly Crake                   | AccountItem | rare4  | A legendarily rare bird, covered in bizarrely stiff, bristly down. It   travels atop the back of its symbiotic host.                                  |
+| 690  | Hopguppy                        | AccountItem | rare2  | A fish that bounces across the surface of the water, spreading its   pectoral fins to glide farther.                                                  |
+| 691  | Petricanths                     | AccountItem | rare4  | Previously known via fossils, this species was thought extinct. Finding   otherwise was a real surprise.                                              |
+| 692  | Paratoad                        | AccountItem | rare2  | A toad that releases paralyzing gas on impact. Its effect is potent   enough to paralyze even large monsters.                                         |
+| 693  | Sleeptoad                       | AccountItem | rare3  | A toad that releases sleeping gas on impact. Its effect is potent enough   to put down even large monsters.                                           |
+| 694  | Nitrotoad                       | AccountItem | rare3  | A toad that secretes an explosive gel on impact. The blast is strong   enough to stagger even large monsters.                                         |
+| 695  | Wiggler                         | AccountItem | rare3  | A creature from the Coral Highlands. Match its eye level to put it at   ease, allowing you to approach it.                                            |
+| 696  | Wiggler Queen                   | AccountItem | rare4  | A rare creature that appears only on moonlit nights. Watching it dance on   the breeze is a truly magical sight.                                      |
+| 697  | Vigorwasp                       | AccountItem | rare2  | An insect that collects restorative nectar in its body, releasing it in a   cloud when struck.                                                        |
+| 698  | Giant Vigorwasp                 | AccountItem | rare2  | An insect that stores a highly concentrated nectar which leaves a   restorative cloud when released.                                                  |
+| 699  | Flying Meduso                   | AccountItem | rare3  | A native to the Coral Highlands that moves by riding the wind. Found in   areas with the strongest breezes.                                           |
+| 700  | Carrier Ant                     | AccountItem | rare2  | Ants that are known to carry about all sorts of items, including, rarely,   large monster materials.                                                  |
+| 701  | Hercudrome                      | AccountItem | rare2  | A large beetle with impressive horns. Hercudromes only inhabit seven   specific spots in the Ancient Forest.                                          |
+| 702  | Gold Hercudrome                 | AccountItem | rare2  | A glistening golden beetle, thought to bring good fortune. It only   appears at night.                                                                |
+| 703  | Prism Hercudrome                | AccountItem | rare4  | A shiny, rainbow-colored beetle. Due to its crepuscular nature, it is   only usually seen at dawn and dusk.                                           |
+| 704  | Emperor Hopper                  | AccountItem | rare2  | A grasshopper as big as its moniker would suggest. Its swift, frenetic   jumps make it hard to capture.                                               |
+| 705  | Tyrant Hopper                   | AccountItem | rare4  | This previously docile, herbivorous insect underwent phase variation to   become a vicious carrion-eater.                                             |
+| 706  | Flashfly                        | AccountItem | rare2  | An insect that emits a bright flash when struck, which is brighter when   in a swarm. The flash blinds monsters.                                      |
+| 707  | Grandfather Mantagrell          | AccountItem | rare3  | A creature that rides air currents to float in midair. Weak to impacts,   one good blow will bring it down.                                           |
+| 708  | Iron Helmcrab                   | AccountItem | rare2  | A crustacean found in muddy terrain. It frequently carries hard objects,   and occasionally drops piercing pods.                                      |
+| 709  | Soldier Helmcrab                | AccountItem | rare3  | A crustacean native to the Rotten Vale. They travel in large packs,   stripping meat from carcasses.                                                  |
+| 710  | Emerald Helmcrab                | AccountItem | rare4  | A beautiful crustacean usually seen during inclement weather. It's said   to be rarer than its gem namesake.                                          |
+| 711  | Whetfish                        | AccountItem | rare2  | A fish with a dorsal fin hard enough to be used to sharpen weapons.                                                                                   |
+| 712  | Great Whetfish                  | AccountItem | rare4  | A jumbo-sized Whetfish. Its dorsal fin surpasses even whetstones in its   sharpness.                                                                  |
+| 713  | Gastronome Tuna                 | AccountItem | rare2  | A fish that eats anything— allowing you to sometimes get items from its   stomach.                                                                    |
+| 714  | Great Gastronome Tuna           | AccountItem | rare4  | A jumbo-sized Gastronome Tuna. Its ravenous diet has ballooned it into   the king of gluttons.                                                        |
+| 715  | King Marlin                     | AccountItem | rare4  | A fish with a jaw shaped like a sword. Inhabits warm waters, and cannot   be seen during cold nights.                                                 |
+| 716  | Great King Marlin               | AccountItem | rare4  | A jumbo-sized King Marlin. Its overwhelming size makes it seem like a   different species entirely.                                                   |
+| 717  | Goldenfish                      | AccountItem | rare3  | A rare fish that glitters as if it was actual gold. Its scales can fetch   the same price as gold, too!                                               |
+| 718  | Platinumfish                    | AccountItem | rare3  | A rare fish that shines like platinum, with glimmering scales just as   valuable.                                                                     |
+| 719  | Great Goldenfish                | AccountItem | rare4  | A jumbo-sized Goldenfish. Not only is it bigger, its color and luster   rival the finest craftsman's art.                                             |
+| 720  | Great Platinumfish              | AccountItem | rare4  | A jumbo-sized Platinumfish. Not only is it bigger, its color and luster   rival the finest craftsman's art.                                           |
+| 721  | Goldenfry                       | AccountItem | rare2  | A small, rare fish that glitters like gold, and whose beautiful scales   sell for just as much.                                                       |
+| 722  | Great Goldenfry                 | AccountItem | rare4  | A jumbo-sized Goldenfry. Not only is it bigger, its color and luster   rival the finest craftsman's art.                                              |
+| 723  | Sushifish                       | AccountItem | rare2  | A fatty fish popular among hunters. Its scales are rich in nutrients and   can restore health.                                                        |
+| 724  | Great Sushifish                 | AccountItem | rare4  | A jumbo-sized Sushifish. Generously plump from its bountiful supply of   food.                                                                        |
+| 725  | Gunpowderfish                   | AccountItem | rare3  | A fish that smells of gunpowder. Its unique scales can be used as   explosive powder.                                                                 |
+| 726  | Great Gunpowderfish             | AccountItem | rare4  | A jumbo-sized Gunpowderfish. Greater in size and volatility. Handle with   extreme care.                                                              |
+| 727  | Antidote Jewel 1                | Jewel       | rare5  | A decoration that enhances the Poison Resistance skill.                                                                                               |
+| 728  | Antipara Jewel 1                | Jewel       | rare5  | A decoration that enhances the Paralysis Resistance skill.                                                                                            |
+| 729  | Pep Jewel 1                     | Jewel       | rare5  | A decoration that enhances the Sleep Resistance skill.                                                                                                |
+| 730  | Steadfast Jewel 1               | Jewel       | rare6  | A decoration that enhances the Stun Resistance skill.                                                                                                 |
+| 731  | Antiblast Jewel 1               | Jewel       | rare5  | A decoration that enhances the Blast Resistance skill.                                                                                                |
+| 732  | Suture Jewel 1                  | Jewel       | rare5  | A decoration that enhances the Bleeding Resistance skill.                                                                                             |
+| 733  | Def Lock Jewel 1                | Jewel       | rare5  | A decoration that enhances the Iron Skin skill.                                                                                                       |
+| 734  | Earplug Jewel 3                 | Jewel       | rare6  | A decoration that enhances the Earplugs skill.                                                                                                        |
+| 735  | Wind Resist Jewel 2             | Jewel       | rare6  | A decoration that enhances the Windproof skill.                                                                                                       |
+| 736  | Footing Jewel 2                 | Jewel       | rare6  | A decoration that enhances the Tremor Resistance skill.                                                                                               |
+| 737  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 738  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 739  | Attack Jewel 1                  | Jewel       | rare7  | A decoration that enhances the Attack Boost skill.                                                                                                    |
+| 740  | Defense Jewel 1                 | Jewel       | rare6  | A decoration that enhances the Defense Boost skill.                                                                                                   |
+| 741  | Vitality Jewel 1                | Jewel       | rare6  | A decoration that enhances the Health Boost skill.                                                                                                    |
+| 742  | Recovery Jewel 1                | Jewel       | rare6  | A decoration that enhances the Recovery Speed skill.                                                                                                  |
+| 743  | Fire Res Jewel 1                | Jewel       | rare5  | A decoration that enhances the Fire Resistance skill.                                                                                                 |
+| 744  | Water Res Jewel 1               | Jewel       | rare5  | A decoration that enhances the Water Resistance skill.                                                                                                |
+| 745  | Ice Res Jewel 1                 | Jewel       | rare5  | A decoration that enhances the Ice Resistance skill.                                                                                                  |
+| 746  | Thunder Res Jewel 1             | Jewel       | rare5  | A decoration that enhances the Thunder Resistance skill.                                                                                              |
+| 747  | Dragon Res Jewel 1              | Jewel       | rare5  | A decoration that enhances the Dragon Resistance skill.                                                                                               |
+| 748  | Resistor Jewel 1                | Jewel       | rare6  | A decoration that enhances the Blight Resistance skill.                                                                                               |
+| 749  | Blaze Jewel 1                   | Jewel       | rare6  | A decoration that enhances the Fire Attack skill.                                                                                                     |
+| 750  | Stream Jewel 1                  | Jewel       | rare6  | A decoration that enhances the Water Attack skill.                                                                                                    |
+| 751  | Frost Jewel 1                   | Jewel       | rare6  | A decoration that enhances the Ice Attack skill.                                                                                                      |
+| 752  | Bolt Jewel 1                    | Jewel       | rare6  | A decoration that enhances the Thunder Attack skill.                                                                                                  |
+| 753  | Dragon Jewel 1                  | Jewel       | rare6  | A decoration that enhances the Dragon Attack skill.                                                                                                   |
+| 754  | Venom Jewel 1                   | Jewel       | rare6  | A decoration that enhances the Poison Attack skill.                                                                                                   |
+| 755  | Paralyzer Jewel 1               | Jewel       | rare7  | A decoration that enhances the Paralysis Attack skill.                                                                                                |
+| 756  | Sleep Jewel 1                   | Jewel       | rare7  | A decoration that enhances the Sleep Attack skill.                                                                                                    |
+| 757  | Blast Jewel 1                   | Jewel       | rare7  | A decoration that enhances the Blast Attack skill.                                                                                                    |
+| 758  | Poisoncoat Jewel 3              | Jewel       | rare6  | A decoration that enhances the Poison Functionality skill.                                                                                            |
+| 759  | Paracoat Jewel 3                | Jewel       | rare7  | A decoration that enhances the Para Functionality skill.                                                                                              |
+| 760  | Sleepcoat Jewel 3               | Jewel       | rare7  | A decoration that enhances the Sleep Functionality skill.                                                                                             |
+| 761  | Blastcoat Jewel 3               | Jewel       | rare7  | A decoration that enhances the Blast Functionality skill.                                                                                             |
+| 762  | Unavailable                     | Jewel       | rare8  | Unavailable                                                                                                                                           |
+| 763  | Release Jewel 3                 | Jewel       | rare8  | A decoration that enhances the Free Element/Ammo Up skill.                                                                                            |
+| 764  | Expert Jewel 1                  | Jewel       | rare6  | A decoration that enhances the Critical Eye skill.                                                                                                    |
+| 765  | Critical Jewel 2                | Jewel       | rare8  | A decoration that enhances the Critical Boost skill.                                                                                                  |
+| 766  | Tenderizer Jewel 2              | Jewel       | rare6  | A decoration that enhances the Weakness Exploit skill.                                                                                                |
+| 767  | Charger Jewel 2                 | Jewel       | rare8  | A decoration that enhances the Focus skill.                                                                                                           |
+| 768  | Handicraft Jewel 3              | Jewel       | rare8  | A decoration that enhances the Handicraft skill.                                                                                                      |
+| 769  | Draw Jewel 2                    | Jewel       | rare8  | A decoration that enhances the Critical Draw skill.                                                                                                   |
+| 770  | Destroyer Jewel 2               | Jewel       | rare6  | A decoration that enhances the Partbreaker skill.                                                                                                     |
+| 771  | KO Jewel 2                      | Jewel       | rare6  | A decoration that enhances the Slugger skill.                                                                                                         |
+| 772  | Drain Jewel 1                   | Jewel       | rare6  | A decoration that enhances the Stamina Thief skill.                                                                                                   |
+| 773  | Unavailable                     | Jewel       | rare6  | Unavailable                                                                                                                                           |
+| 774  | Flight Jewel 2                  | Jewel       | rare5  | A decoration that enhances the Airborne skill.                                                                                                        |
+| 775  | Throttle Jewel 2                | Jewel       | rare7  | A decoration that enhances the Latent Power skill.                                                                                                    |
+| 776  | Challenger Jewel 2              | Jewel       | rare7  | A decoration that enhances the Agitator skill.                                                                                                        |
+| 777  | Flawless Jewel 2                | Jewel       | rare7  | A decoration that enhances the Peak Performance skill.                                                                                                |
+| 778  | Potential Jewel 2               | Jewel       | rare7  | A decoration that enhances the Heroics skill.                                                                                                         |
+| 779  | Fortitude Jewel 1               | Jewel       | rare5  | A decoration that enhances the Fortify skill.                                                                                                         |
+| 780  | Furor Jewel 2                   | Jewel       | rare7  | A decoration that enhances the Resentment skill.                                                                                                      |
+| 781  | Sonorous Jewel 1                | Jewel       | rare6  | A decoration that enhances the Horn Maestro skill.                                                                                                    |
+| 782  | Magazine Jewel 2                | Jewel       | rare7  | A decoration that enhances the Capacity Boost skill.                                                                                                  |
+| 783  | Trueshot Jewel 1                | Jewel       | rare7  | A decoration that enhances the Special Ammo Boost skill.                                                                                              |
+| 784  | Artillery Jewel 1               | Jewel       | rare8  | A decoration that enhances the Artillery skill.                                                                                                       |
+| 785  | Heavy Artillery Jewel 1         | Jewel       | rare5  | A decoration that enhances the Heavy Artillery skill.                                                                                                 |
+| 786  | Sprinter Jewel 2                | Jewel       | rare8  | A decoration that enhances the Marathon Runner skill.                                                                                                 |
+| 787  | Physique Jewel 2                | Jewel       | rare6  | A decoration that enhances the Constitution skill.                                                                                                    |
+| 788  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 789  | Refresh Jewel 2                 | Jewel       | rare7  | A decoration that enhances the Stamina Surge skill.                                                                                                   |
+| 790  | Hungerless Jewel 1              | Jewel       | rare5  | A decoration that enhances the Hunger Resistance skill.                                                                                               |
+| 791  | Evasion Jewel 2                 | Jewel       | rare6  | A decoration that enhances the Evade Window skill.                                                                                                    |
+| 792  | Jumping Jewel 2                 | Jewel       | rare6  | A decoration that enhances the Evade Extender skill.                                                                                                  |
+| 793  | Ironwall Jewel 1                | Jewel       | rare7  | A decoration that enhances the Guard skill.                                                                                                           |
+| 794  | Sheath Jewel 1                  | Jewel       | rare6  | A decoration that enhances the Quick Sheath skill.                                                                                                    |
+| 795  | Friendship Jewel 1              | Jewel       | rare6  | A decoration that enhances the Wide-Range skill.                                                                                                      |
+| 796  | Enduring Jewel 1                | Jewel       | rare6  | A decoration that enhances the Item Prolonger skill.                                                                                                  |
+| 797  | Satiated Jewel 1                | Jewel       | rare5  | A decoration that enhances the Free Meal skill.                                                                                                       |
+| 798  | Gobbler Jewel 1                 | Jewel       | rare6  | A decoration that enhances the Speed Eating skill.                                                                                                    |
+| 799  | Grinder Jewel 1                 | Jewel       | rare6  | A decoration that enhances the Speed Sharpening skill.                                                                                                |
+| 800  | Bomber Jewel 1                  | Jewel       | rare6  | A decoration that enhances the Bombardier skill.                                                                                                      |
+| 801  | Fungiform Jewel 1               | Jewel       | rare8  | A decoration that enhances the Mushroomancer skill.                                                                                                   |
+| 802  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 803  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 804  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 805  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 806  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 807  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 808  | Protection Jewel 1              | Jewel       | rare5  | A decoration that enhances the Divine Blessing skill.                                                                                                 |
+| 809  | Meowster Jewel 1                | Jewel       | rare5  | A decoration that enhances the Palico Rally skill.                                                                                                    |
+| 810  | Botany Jewel 1                  | Jewel       | rare5  | A decoration that enhances the Botanist skill.                                                                                                        |
+| 811  | Geology Jewel 1                 | Jewel       | rare5  | A decoration that enhances the Geologist skill.                                                                                                       |
+| 812  | Mighty Jewel 2                  | Jewel       | rare7  | A decoration that enhances the Maximum Might skill.                                                                                                   |
+| 813  | Stonethrower Jewel 1            | Jewel       | rare6  | A decoration that enhances the Slinger Capacity skill.                                                                                                |
+| 814  | Tip Toe Jewel 1                 | Jewel       | rare5  | A decoration that enhances the Stealth skill.                                                                                                         |
+| 815  | Brace Jewel 3                   | Jewel       | rare6  | A decoration that enhances the Flinch Free skill.                                                                                                     |
+| 816  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 817  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 818  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 819  | Smoke Jewel 1                   | Jewel       | rare5  | A decoration that enhances the Sporepuff Expert skill.                                                                                                |
+| 820  | Mirewalker Jewel 1              | Jewel       | rare5  | A decoration that enhances the Aquatic Expert skill.                                                                                                  |
+| 821  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 822  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 823  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 824  | Specimen Jewel 1                | Jewel       | rare5  | A decoration that enhances the Entomologist skill.                                                                                                    |
+| 825  | Miasma Jewel 1                  | Jewel       | rare5  | A decoration that enhances the Effluvia Resistance skill.                                                                                             |
+| 826  | Scent Jewel 1                   | Jewel       | rare5  | A decoration that enhances the Scenthound skill.                                                                                                      |
+| 827  | Unavailable                     | Jewel       | rare6  | Unavailable                                                                                                                                           |
+| 828  | Intimidator Jewel 1             | Jewel       | rare5  | A decoration that enhances the Intimidator skill.                                                                                                     |
+| 829  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 830  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 831  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 832  | Slider Jewel 2                  | Jewel       | rare6  | A decoration that enhances the Affinity Sliding skill.                                                                                                |
+| 833  | Medicine Jewel 1                | Jewel       | rare6  | A decoration that enhances the Recovery Up skill.                                                                                                     |
+| 834  | Forceshot Jewel 3               | Jewel       | rare7  | A decoration that enhances the Normal Shots skill.                                                                                                    |
+| 835  | Pierce Jewel 3                  | Jewel       | rare8  | A decoration that enhances the Piercing Shots skill.                                                                                                  |
+| 836  | Spread Jewel 3                  | Jewel       | rare8  | A decoration that enhances the Spread/Power Shots skill.                                                                                              |
+| 837  | Enhancer Jewel 2                | Jewel       | rare7  | A decoration that enhances the Power Prolonger skill.                                                                                                 |
+| 838  | Crisis Jewel 1                  | Jewel       | rare5  | A decoration that enhances the Resuscitate skill.                                                                                                     |
+| 839  | Dragonseal Jewel 3              | Jewel       | rare7  | A decoration that enhances the Elderseal Boost skill.                                                                                                 |
+| 840  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 841  | Unavailable                     | Jewel       | rare5  | Unavailable                                                                                                                                           |
+| 842  | Maintenance Jewel 1             | Jewel       | rare5  | A decoration that enhances the Tool Specialist skill.                                                                                                 |
+| 843  | Vigorwasp Delivery              | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 844  | Vigorwasp Station               | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 845  | Flashfly Cage                   | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 846  | Thunderbug Cage                 | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 847  | Shieldspire Taunt               | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 848  | Shieldspire Bash                | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 849  | Coral Cheerhorn                 | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 850  | Coral Cheerbongo                | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 851  | Plunderblade                    | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 852  | Palarang                        | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 853  | Meowlotov Assault               | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 854  | Rath-of-Meow                    | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 855  | Unavailable                     | Normal      | rare1  | Unavailable                                                                                                                                           |
+| 856  | Unavailable                     | Normal      | rare1  | Unavailable                                                                                                                                           |
+| 857  | Unavailable                     | Normal      | rare1  | Unavailable                                                                                                                                           |
+| 858  | Unavailable                     | Normal      | rare1  | Unavailable                                                                                                                                           |
+| 859  | Stone                           | Normal      | rare1  | Slinger ammo that can be used to hit faraway plant life and bombs.                                                                                    |
+| 860  | Redpit                          | Normal      | rare1  | Slinger ammo that can be used to hit faraway plant life and bombs.                                                                                    |
+| 861  | Brightmoss                      | Normal      | rare1  | Slinger ammo that illuminates an area upon impact. Can also blind flying   wyverns.                                                                   |
+| 862  | Scatternut                      | Normal      | rare1  | Slinger ammo that explodes on impact. Use it to stagger a monster when   you're in a pinch.                                                           |
+| 863  | Torch Pod                       | Normal      | rare1  | Slinger ammo that can be used to scare away small monsters or to   illuminate dark areas.                                                             |
+| 864  | Bomb Pod                        | Normal      | rare1  | Slinger ammo that explodes on impact.                                                                                                                 |
+| 865  | Thorn Pod                       | Normal      | rare1  | Slinger ammo with a thorny husk that sticks to monster hide. Attack it to   produce a shock.                                                          |
+| 866  | Piercing Pod                    | Normal      | rare1  | Slinger ammo that deals piercing damage on impact.                                                                                                    |
+| 867  | Dragon Pod                      | Normal      | rare1  | Slinger ammo that deals dragon element damage.                                                                                                        |
+| 868  | Crystalburst                    | Normal      | rare1  | Slinger ammo that explodes on impact. Use it to stagger a monster when   you're in a pinch.                                                           |
+| 869  | Puddle Pod                      | Normal      | rare1  | Slinger ammo imbued with the water element. It can also wash monsters   clean of stuck-on mud.                                                        |
+| 870  | Chillshroom                     | Normal      | rare3  | This mushroom is a primary ingredient in cool drinks.                                                                                                 |
+| 871  | Tailraider Voucher              | Material    | rare4  | Proof of friendship with the Lynians of the new continent. Show it to the   Smithy and see what happens!                                              |
+| 872  | Emerald Shell                   | Material    | rare4  | An emerald Helmcrab carapace, every bit as lovely as its gem namesake.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                             |
+| 873  | Gajalaka Sketch                 | Material    | rare4  | Proof of friendship with the Gajalaka tribes of the new continent. Show   it to the Smithy and see what happens!                                      |
+| 874  | Mighty Bow Jewel 2              | Jewel       | rare8  | A decoration that enhances the Bow Charge Plus skill.                                                                                                 |
+| 875  | Mind's Eye Jewel 2              | Jewel       | rare8  | A decoration that enhances the Mind's Eye/Ballistics skill.                                                                                           |
+| 876  | Shield Jewel 2                  | Jewel       | rare7  | A decoration that enhances the Guard Up skill.                                                                                                        |
+| 877  | Sharp Jewel 2                   | Jewel       | rare7  | A decoration that enhances the Protective Polish skill.                                                                                               |
+| 878  | Elementless Jewel 2             | Jewel       | rare6  | A decoration that enhances the Non-elemental Boost skill.                                                                                             |
+| 879  | Deviljho Scale                  | Material    | rare6  | Rare Deviljho material. Mostly obtained by carving. Broadly used for many   purposes.                                                                 |
+| 880  | Deviljho Hide                   | Material    | rare6  | Rare Deviljho material. Mostly obtained as a reward. Supple, used to   craft gear.                                                                    |
+| 881  | Deviljho Tallfang               | Material    | rare6  | Rare Deviljho material. Obtained by breaking its head. Stout, used in   many weapons.                                                                 |
+| 882  | Deviljho Talon                  | Material    | rare6  | Rare Deviljho material. Mostly obtained by carving. Compatible with   dragon element.                                                                 |
+| 883  | Deviljho Scalp                  | Material    | rare6  | Rare Deviljho material. Obtained by breaking its head. Unusual, used in   select gear.                                                                |
+| 884  | Deviljho Tail                   | Material    | rare6  | Rare Deviljho material. Obtained by carving its severed tail. Stiff, used   to craft gear.                                                            |
+| 885  | Deviljho Saliva                 | Material    | rare6  | Rare Deviljho material. Obtained by collecting rare drops. Unusual and   difficult to handle.                                                         |
+| 886  | Deviljho Gem                    | Material    | rare7  | A rare gem said to have formed within Deviljho tissue. Used to   dramatically improve gear.                                                           |
+| 887  | Kulve Taroth Golden Scale       | Material    | rare7  | Rare Kulve Taroth material. Mostly obtained as a reward. Many have fallen   trying to obtain just one of these.                                       |
+| 888  | Kulve Taroth Golden Shell       | Material    | rare7  | Rare Kulve Taroth material. Mostly obtained as a reward. Its value is   tied to its brilliant gold shine.                                             |
+| 889  | Kulve Taroth Golden Nugget      | Material    | rare7  | Rare Kulve Taroth material. Obtained by collecting rare drops. Emits an   exotic light towards those that look at it.                                 |
+| 890  | Kulve Taroth Golden Spiralhorn  | Material    | rare7  | Rare Kulve Taroth material. Obtained by breaking its head. It defiantly   glows despite its age and weight.                                           |
+| 891  | Kulve Taroth Golden Tailshell   | Material    | rare7  | Rare Kulve Taroth material. Obtained by breaking its tail. It shimmers a   lustrous gold.                                                             |
+| 892  | Kulve Taroth Golden Glimstone   | Material    | rare8  | A rare gem said to have formed within Kulve Taroth tissue. Within it lies   unimaginable power.                                                       |
+| 893  | Golden Fragment                 | Material    | rare4  | A fragment of pure gold. It fetches a high price despite its size.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                                 |
+| 894  | Golden Chunk                    | Material    | rare4  | A precious lump of gold. Its brilliance can bewitch the purest of hearts.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                          |
+| 895  | Lunastra Scale+                 | Material    | rare7  | Rare Lunastra material. Mostly obtained by carving. Broadly used for many   purposes.                                                                 |
+| 896  | Lunastra Wing                   | Material    | rare7  | Rare Lunastra material. Obtained by breaking its wings. Supple, used to   craft gear.                                                                 |
+| 897  | Lunastra Gem                    | Material    | rare8  | A rare gem said to have formed within Lunastra tissue. Within it lies   unimaginable power.                                                           |
+| 898  | Lunastra Carapace               | Material    | rare7  | Rare Lunastra material. Mostly obtained as a reward. Solid, used to craft   gear.                                                                     |
+| 899  | Lunastra Mane                   | Material    | rare7  | Rare Lunastra material. Obtained by collecting rare drops. Valuable, fire   resistant material.                                                       |
+| 900  | Lunastra Tail                   | Material    | rare7  | Rare Lunastra material. Obtained by carving its severed tail. Stiff, used   to craft gear.                                                            |
+| 901  | Lunastra Horn                   | Material    | rare7  | Rare Lunastra material. Obtained by breaking its head. Stout, used in   many weapons.                                                                 |
+| 902  | Behemoth Mane                   | Material    | rare7  | Rare Behemoth material. Tinged with magical power that can summon meteors   from the heavens.                                                         |
+| 903  | Behemoth Bone                   | Material    | rare7  | Rare Behemoth material. Bone so absurdly strong that it can even knock   out legendary heroes.                                                        |
+| 904  | Behemoth Great Horn             | Material    | rare8  | Rare Behemoth material. The ominous light that this horn emits leaves   even the Warriors of Light shaken.                                            |
+| 905  | Behemoth Shearclaw              | Material    | rare8  | Rare Behemoth material. These claws cut down weaker prey in a single   blow.                                                                          |
+| 906  | Behemoth Tail                   | Material    | rare8  | Rare Behemoth material. A thick, muscular tail that sweeps away all   threats.                                                                        |
+| 907  | Aetheryte Shard                 | Material    | rare7  | A fragment of a glittering crystal. Contains an unknown, otherworldly   energy called "aether."                                                       |
+| 908  | Spring Blossom Ticket           | Material    | rare4  | A ticket you receive for attending the Spring Blossom Fest. Can be   exchanged for special equipment or fireworks.                                    |
+| 909  | Summer Twilight Ticket          | Material    | rare4  | A ticket you receive for attending the Summer Twilight Fest. Can be   exchanged for special equipment or fireworks.                                   |
+| 910  | Autumn Harvest Ticket           | Material    | rare4  | A ticket you receive for attending the Autumn Harvest Fest. Can be   exchanged for special equipment or fireworks.                                    |
+| 911  | Winter Star Ticket              | Material    | rare4  | A ticket you receive for attending the Winter Star Fest. Can be exchanged   for special equipment or fireworks.                                       |
+| 912  | Appreciation Ticket             | Material    | rare4  | A ticket you receive for attending the Appreciation Fest. Can be   exchanged for special equipment or fireworks.                                      |
+| 913  | Spring Insect Field Guide       | Material    | rare4  | A field guide containing must-know info about Great Hornflies. Show it to   the Smithy for a...novel armor set.                                       |
+| 914  | Summer Insect Field Guide       | Material    | rare4  | A field guide containing new info about Great Hornflies. Show it to the   smithy for a...novel armor set.                                             |
+| 915  | Vaal Hazak Ticket               | Material    | rare8  | A ticket bearing Vaal Hazak, engulfed in eternal darkness. Redeem at the   Smithy to make novel equipment.                                            |
+| 916  | Kirin Ticket                    | Material    | rare8  | A ticket bearing Kirin, caressed by lightning. Redeem at the Smithy to   make novel equipment.                                                        |
+| 917  | Teostra Ticket                  | Material    | rare8  | A ticket bearing Teostra, ruling over purgatory. Redeem at the Smithy to   make novel equipment.                                                      |
+| 918  | Kushala Daora Ticket            | Material    | rare8  | A ticket bearing Kushala Daora, commanding the winds. Redeem at the   Smithy to make novel equipment.                                                 |
+| 919  | Nergigante Ticket               | Material    | rare8  | A ticket bearing Nergigante, utter destruction incarnate. Redeem at the   Smithy to make novel equipment.                                             |
+| 920  | Zorah Magdaros Ticket           | Material    | rare8  | A ticket bearing Zorah, trampling over the New World. Redeem at the   Smithy to make novel equipment.                                                 |
+| 921  | Xeno'jiiva Ticket               | Material    | rare8  | A ticket bearing Xeno'jiiva, elder dragon transcended. Redeem at the   Smithy to make novel equipment.                                                |
+| 922  | Black Bandage                   | Material    | rare6  | Cloth made from the glossy black hide of a monster. Not obtainable by   normal means.                                                                 |
+| 923  | Black Crystal Ticket            | Material    | rare6  | A ticket you can trade for a crystal that emits a darkness-sucking light.   Not obtainable by normal means.                                           |
+| 924  | Kulu-Ya-Ku Ticket               | Material    | rare6  | A ticket given to those who help with Kulu-Ya-Ku research. Includes a   very accurate sketch.                                                         |
+| 925  | Wiggler Ticket                  | Material    | rare6  | A ticket given to those who help with Wiggler research. Comes with a   rough sketch from a researcher.                                                |
+| 926  | HARDUMMY                        | Material    | rare4  | HARDUMMY                                                                                                                                              |
+| 927  | HARDUMMY                        | Material    | rare6  | HARDUMMY                                                                                                                                              |
+| 928  | Mega Man Ticket                 | Material    | rare6  | A ticket for a special Mega Man tie-in. Gives you access to special 8-bit   retro Palico equipment.                                                   |
+| 929  | HARDUMMY                        | Material    | rare4  | HARDUMMY                                                                                                                                              |
+| 930  | HARDUMMY                        | Material    | rare6  | HARDUMMY                                                                                                                                              |
+| 931  | HARDUMMY                        | Material    | rare6  | HARDUMMY                                                                                                                                              |
+| 932  | Azure Star Shard                | Material    | rare4  | Special material given to those who complete USJ's challenge. Glows a   beautiful, transparent blue.                                                  |
+| 933  | Azure Stargem                   | Material    | rare6  | Special material for those who overcome the USJ challenge. Shines a   miraculous blue.                                                                |
+| 934  | Red Orb                         | Material    | rare8  | Blood of demonic beings condensed into stone. Can be used to craft   stylish devil hunter equipment.                                                  |
+| 935  | Master Craftsman's Blueprint    | Material    | rare6  | A blueprint for a revolutionary Great Sword, designed by a famed   craftsman.                                                                         |
+| 936  | Dissolved Weapon                | Material    | rare4  | A weapon carved from Kulve Taroth. Must be repaired before it can be   used. <STYL MOJI_YELLOW_DEFAULT>(Appraised after   investigation)</STYL>       |
+| 937  | Melded Weapon                   | Material    | rare5  | A weapon carved from Kulve Taroth. Some parts have been infused with   gold. <STYL MOJI_YELLOW_DEFAULT>(Appraised after   investigation)</STYL>       |
+| 938  | Sublimated Weapon               | Material    | rare6  | A weapon carved from Kulve Taroth Strengthened by being infused with   gold. <STYL MOJI_YELLOW_DEFAULT>(Appraised after   investigation)</STYL>       |
+| 939  | Bushi Ticket                    | Material    | rare4  | A voucher given to those who assisted in the special investigation. Be   sure to show it to the Resource Center!                                      |
+| 940  | Blossom Fireworks               | Normal      | rare3  | Fireworks you receive for attending the Spring Blossom Fest. Light up the   sky and enjoy the festivities!                                            |
+| 941  | Twilight Fireworks              | Normal      | rare3  | Fireworks you receive for attending the Summer Twilight Fest. Enjoy the   summer heat with a bang!                                                    |
+| 942  | Harvest Fireworks               | Normal      | rare3  | Fireworks you receive for attending the Autumn Harvest Fest. Dance till   the ground lights up in a blaze!                                            |
+| 943  | Star Fireworks                  | Normal      | rare3  | Fireworks you receive for attending the Winter Star Fest. Enjoy the   festivities with a bang!                                                        |
+| 944  | Appreciation Fireworks          | Normal      | rare3  | Fireworks you receive for attending the Appreciation Fest. Show your   thanks by lighting these fireworks!                                            |
+| 945  | Gold Scalebat                   | AccountItem | rare2  | A relative of the Scalebat, this nocturnal hunter developed a shiny coat   as a result of inhabiting the golden underground.                          |
+| 946  | Gold Helmcrab                   | AccountItem | rare3  | A creature that hoards Dragon Pods. It has gained the attention of those   studying the flow of the Everstream.                                       |
+| 947  | Shiny Gold Helmcrab             | AccountItem | rare4  | A creature that has hoarded a vast amount of Dragon Pods. The key to the   Kulve Taroth mystery?                                                      |
+| 948  | Copper Calappa                  | AccountItem | rare3  | A creature that feeds on gold frag- ments dropped by Taroth. Its shell   becomes more golden by the year.                                             |
+| 949  | Gold Calappa                    | AccountItem | rare4  | A Calappa whose shine matches its old age. These creatures are often   called living gold nuggets.                                                    |
+| 950  | Tsuchinoko                      | AccountItem | rare4  | A creature that exists only in eye- witness reports. To catch one is to   become rich beyond imagination.                                             |
+| 951  | Cactuar Cutting                 | AccountItem | rare4  | A mysterious creature from Eorzea that looks like a cactus but is not.   Very fast when it needs to escape.                                           |
+| 952  | Gold Chip Fragment              | Material    | rare4  | A fragment that a Copper Calappa harvested from a Kulve Taroth track.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                              |
+| 953  | Gold Nugget Fragment            | Material    | rare4  | A fragment that can only be harvested from a very heavy Taroth track.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                              |
+| 954  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 955  | Senu's Feather                  | Material    | rare4  | A feather from Senu, loyal to an assassin who stands against injustice   and oppression. Show it to the Smithy.                                       |
+| 956  | Igni Sign                       | Normal      | rare4  | A type of magic used by witchers. Sprays fire at enemies in front of you.                                                                             |
+| 957  | Hunter Runestone                | Normal      | rare4  | To the Hunter of Astera. An otherworldly stone gifted by Geralt. Depicts   a magic sign for controlling fire.                                         |
+| 958  | Nekker                          | AccountItem | rare4  | A creature from another world. A lone nekker is harmless, but five are   dangerous... Or so they say.                                                 |
+| 959  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 960  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 961  | Downy Crake Ticket              | Material    | rare4  | A ticket with a pair of Downy Crakes drawn on it. Redeem at the Smithy   for something nice!?                                                         |
+| 962  | Bristly Crake Ticket            | Material    | rare4  | A ticket with a large Bristly Crake drawn on it. Redeem at the Smithy for   something nice!?                                                          |
+| 963  | First Fleet Ticket              | Material    | rare4  | A ticket with the First Fleet's flag and emblem. Redeem at the Smithy for   something nice!?                                                          |
+| 964  | Fifth Fleet Ticket              | Material    | rare4  | A ticket with the Fifth Fleet's flag and emblem. Redeem at the Smithy for   something nice!?                                                          |
+| 965  | Lunastra Ticket                 | Material    | rare8  | A ticket with Lunastra and Teostra, roaring in unison. Redeem at the   Smithy for special equipment.                                                  |
+| 966  | Transparent Stone               | AccountItem | rare5  | A mysterious stone filled with an odd, transparent radiance. <STYL   MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                                        |
+| 967  | Flowering Cactuar Cutting       | AccountItem | rare4  | A mysterious creature from Eorzea that looks like a cactus but is not.   Sprouts only once in a few decades.                                          |
+| 968  | Cactuar                         | AccountItem | rare4  | A mysterious creature from Eorzea that looks like a cactus but is not.   Releases 1000 needles when struck.                                           |
+| 969  | Faux Ticket                     | Material    | rare4  | A ticket with a Mosswine and Felyne drawn on it. Redeem at the Resource   Center for something nice!?                                                 |
+| 970  | Faux Ticket II                  | Material    | rare4  | A ticket with a Wiggler and eyepatch drawn on it. Redeem at the Resource   Center for something nice!?                                                |
+| 971  | Faux Ticket III                 | Material    | rare4  | A ticket with a Kulu-Ya-Ku drawn on it. Redeem at the Resource Center for   something nice!?                                                          |
+| 972  | Beetle Ticket                   | Material    | rare4  | A ticket with the heroic black ruler drawn on it. Redeem at the Resource   Center for something nice!?                                                |
+| 973  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 974  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 975  | Glamour Prism                   | Material    | rare8  | A strange stone that projects illusions. Show this to the Resource Center   and...!?                                                                  |
+| 976  | HARDUMMY                        | Material    | rare8  | HARDUMMY                                                                                                                                              |
+| 977  | Incandescent Weapon             | Material    | rare7  | A weapon carved from Kulve Taroth. Born from the fusion of rare metals.   <STYL MOJI_YELLOW_DEFAULT>(Appraised after investigation)</STYL>            |
+| 978  | Kulve Taroth Emperor Nugget     | Material    | rare8  | A glittering white gold nugget from Kulve Taroth. Bring it to the Smithy   to craft new equipment!                                                    |
+| 979  | Leshen Claw                     | Material    | rare6  | A rare sharp leshen claw. One hit is enough to leave a deep gash on its   victim.                                                                     |
+| 980  | Ancient Leshen Claw             | Material    | rare7  | Rare material. The claw of an ancient leshen, worshipped as an indigenous   god in another world.                                                     |
+| 981  | Leshen Skull                    | Material    | rare7  | Proof of defeating a leshen. In another world, hunters hang this from   their horse saddle to show off.                                               |
+| 982  | Ancient Leshen Skull            | Material    | rare8  | Rare ancient leshen material. Embued with powerful magic and harboring   unfathomable darkness.                                                       |
+| 983  | Cursed Bone                     | Material    | rare6  | Rare material. The bone of a creature that fell prey to a leshen's   cunning cruelty.                                                                 |
+| 984  | Ancient Cursed Bone             | Material    | rare7  | Rare ancient leshen material. A bone entangled in countless magical   branches.                                                                       |
+| 985  | Leshen Antlers                  | Material    | rare6  | Rare material. The horrifying antlers of a leshen, nourished by the   innate powers of primeval woods.                                                |
+| 986  | Ancient Leshen Antlers          | Material    | rare7  | Rare ancient leshen material. Huge, solemn antlers that inspire fear in   other creatures.                                                            |
+| 987  | Leshen Resin                    | Material    | rare6  | A lump of resin excreted by a leshen. Contains arcane components that   should be handled with care.                                                  |
+| 988  | Mutagen                         | Material    | rare8  | A substance used to augment a witcher's abilities. Redeem at the Resource   Center for something nice!?                                               |
+| 989  | Nekker Card (Weapon)            | Material    | rare8  | A gift from Geralt to the Endemic Life Researcher. Redeem at the Smithy   for a Palico weapon.                                                        |
+| 990  | Nekker Card (Armor)             | Material    | rare8  | A gift from Geralt to the Endemic Life Researcher. Redeem at the Smithy   for Palico armor.                                                           |
+| 991  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 992  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 993  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 994  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 995  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 996  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 997  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 998  | Unavailable                     | Material    | rare4  | Unavailable                                                                                                                                           |
+| 999  | Assassin's Hood                 | Normal      | rare4  | Increases movement speed and allows you to hide quicker. Lets you deal   big damage to monsters caught unaware.                                       |
+| 1000 | Hot Drink                       | Normal      | rare1  | Provides temporary relief from extreme cold.                                                                                                          |
+| 1001 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1002 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1003 | Gourmet Voucher                 | Material    | rare5  | The ultimate ticket, granting you a free meal using only the freshest of   ingredients.                                                               |
+| 1004 | Surveyor Set                    | Normal      | rare4  | Document a scene with this item. Add this to your custom radial menu to   use it even in base.                                                        |
+| 1005 | Raider Ride                     | Normal      | rare4  | Call a mountable Tailraider monster.                                                                                                                  |
+| 1006 | Hot Pepper                      | Normal      | rare1  | A plant used for making hot drinks.                                                                                                                   |
+| 1007 | Gloamgrass Bud                  | Normal      | rare4  | A plant with healing properties. Combine it with a Godbug to bring out   its full potency.                                                            |
+| 1008 | Dust of Life                    | Normal      | rare6  | Produces a cloud in the area around the user with strong healing   properties.                                                                        |
+| 1009 | Crystalized Bone Shard          | AccountItem | rare9  | An unusual bone fragment found in the geological strata of the Guiding   Lands. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                       |
+| 1010 | Crystalized Monster Bone        | AccountItem | rare10 | An unusual monster bone from the Guiding Lands. Has a different glow in   each region. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                |
+| 1011 | Crystalized Elder Dragon Bone   | AccountItem | rare11 | An elder dragon bone found in the Guiding Lands. Older than human   comprehension. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                    |
+| 1012 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1013 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1014 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1015 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1016 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1017 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1018 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1019 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1020 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1021 | Unavailable                     | Normal      | rare1  | Unavailable                                                                                                                                           |
+| 1022 | Vigorwasp Revival               | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 1023 | Boombug Cage                    | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 1024 | Shieldspire Stooge              | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 1025 | Coral Sonicgong                 | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 1026 | Mount & Plunder                 | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 1027 | Meowcano                        | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 1028 | zenny                           | Normal      | rare1  | Unavailable                                                                                                                                           |
+| 1029 | Research Points                 | Normal      | rare1  | Unavailable                                                                                                                                           |
+| 1030 | Eltalite Ore                    | Material    | rare9  | Ore obtained from mining outcrops. This transcendent ore refines into   metal even stronger than carbalite.                                           |
+| 1031 | Meldspar Ore                    | Material    | rare9  | Ore often found in the Rotten Vale. Malleable but strong, it is broadly   used in creating alloys for crafting.                                       |
+| 1032 | Spiritvein Crystal              | Material    | rare9  | Mined from master rank areas. Little is known about these crystals save   the complexity of their brilliance.                                         |
+| 1033 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1034 | Purecrystal                     | Material    | rare10 | Very rare lightcrystal. Used by the forge workers to craft their tools   due to its incredible hardness.                                              |
+| 1035 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1036 | Bathycite Ore                   | Material    | rare9  | Ore from the Coral Highlands. Formed by millennia of pressure acting upon   the bones of ancient organisms.                                           |
+| 1037 | Gracium                         | Material    | rare9  | Ore from the Hoarfrost Reach. When the light catches this rare and useful   metal it takes on a pale blue shine.                                      |
+| 1038 | Phantomcore Ore                 | Material    | rare10 | A valuable mineral used to create charms. Its otherworldly shimmering   speaks to the power it contains.                                              |
+| 1039 | Shadowcore Ore                  | Material    | rare11 | A valuable mineral used to create charms. Its shine somehow saps the   light away from its surroundings.                                              |
+| 1040 | King Armor Sphere               | Material    | rare9  | Reacts uniquely to heat. Fuse this to armor to vastly improve it.                                                                                     |
+| 1041 | True Armor Sphere               | Material    | rare10 | Reacts uniquely to heat. Fuse this to armor to extremely improve it.                                                                                  |
+| 1042 | Thick Bone                      | Material    | rare9  | Very rare bone used as crafting material. While laborious to work, it   yields results like no other.                                                 |
+| 1043 | Frozen Bone                     | Material    | rare9  | A bone found in bonepiles in the Hoarfrost Reach. Tempered by years of   the tundra's unrelenting cold.                                               |
+| 1044 | Dragonbone Artifact             | Material    | rare10 | A very rare bone found in bonepiles. Evidence of an unknown elder dragon   that once ruled the land.                                                  |
+| 1045 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1046 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1047 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1048 | Ancient Fragment                | Material    | rare9  | A metal scrap the Tailraider Safari found on a master rank outing. Hard   enough to be useful for...something?                                        |
+| 1049 | Monster Toughbone               | Material    | rare9  | Bone obtained from large master rank monsters. It emits a potent aura of   near-limitless potential.                                                  |
+| 1050 | Monster Slogbone                | Material    | rare10 | Bone obtained from large master rank monsters. Far heavier than its   outward appearance would suggest.                                               |
+| 1051 | Monster Solidbone               | Material    | rare10 | Bone obtained from large master rank monsters. Sturdy enough to withstand   even the most ferocious of impacts.                                       |
+| 1052 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1053 | Large Elder Dragon Bone         | Material    | rare12 | Material from master rank elder dragons. Equal parts austere and wild, it   seems untouched by time.                                                  |
+| 1054 | Tough Claw                      | Material    | rare9  | Material from master rank small fanged wyverns. So sharp and sturdy that   it could be used as a weapon.                                              |
+| 1055 | Monster Essence                 | Material    | rare9  | Material obtained from master rank small insects. The densest, most   viscous fluids available. Very icky.                                            |
+| 1056 | Deadly Poison Sac               | Material    | rare9  | A monster organ that contains an extremely virulent toxin. Handle with   extreme care.                                                                |
+| 1057 | Ultraplegia Sac                 | Material    | rare9  | A monster organ filled with highly concentrated neurotoxins. Handle with   extreme care.                                                              |
+| 1058 | Torpor Sac                      | Material    | rare9  | A monster organ that contains a sleeping agent capable of instantly   knocking out even a raging monster.                                             |
+| 1059 | Conflagrant Sac                 | Material    | rare9  | A monster organ that contains highly volatile and extremely explosive   powder. Exquisitely dangerous.                                                |
+| 1060 | Flood Sac                       | Material    | rare9  | A monster organ designed to hold and preserve tremendous amounts of   water.                                                                          |
+| 1061 | Cryo Sac                        | Material    | rare9  | A monster organ that contains a potent freezing agent. Able to cover a   broad area in ice instantaneously.                                           |
+| 1062 | Lightning Sac                   | Material    | rare9  | A monster organ that can store electricity as strong as lightning. It   rumbles like thunder.                                                         |
+| 1063 | Fey Wyvern Gem                  | Material    | rare9  | An exceptionally pure gem taken from a bird wyvern. Its fragility makes   it difficult to carve.                                                      |
+| 1064 | Large Wyvern Gem                | Material    | rare9  | A wyvern gem that has grown further over the ages. Emits a mesmerizing   shimmer.                                                                     |
+| 1065 | Pure Dragon Blood               | Material    | rare11 | Elder dragon blood that contains a more potent mix of its mysterious   ingredient.                                                                    |
+| 1066 | Large Elder Dragon Gem          | Material    | rare12 | A giant, ultra-rare stone that forms inside an Elder Dragon once in a   millennium.                                                                   |
+| 1067 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1068 | Prized Pelt                     | Material    | rare9  | Very rare small monster material. Obtained by carving. Warm and durable,   used to craft gear.                                                        |
+| 1069 | Anteka Antler                   | Material    | rare9  | Very rare Anteka material. Obtained by carving. Used for many purposes.                                                                               |
+| 1070 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1071 | Vespoid Razorwing               | Material    | rare9  | Very rare Vespoid material. Obtained by carving. Light and sharp, used in   many weapons.                                                             |
+| 1072 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1073 | Hornetaur Razorwing             | Material    | rare9  | Very rare Hornetaur material. Obtained by carving. Light and sharp, used   in many weapons.                                                           |
+| 1074 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1075 | Gajau Thickhide                 | Material    | rare9  | Very rare Gajau material. Obtained by carving. Water- resistant, used to   craft gear.                                                                |
+| 1076 | Steel Gajau Whisker             | Material    | rare9  | Very rare Gajau material. Obtained by carving. Hardy, used to craft gear.                                                                             |
+| 1077 | Wingdrake Finehide              | Material    | rare9  | A very rare material carved from wingdrakes. Lightweight, used to craft   gear.                                                                       |
+| 1078 | Barnos Hardclaw                 | Material    | rare9  | Very rare Barnos material. Obtained by carving. Unusual, used in select   gear.                                                                       |
+| 1079 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1080 | Cortos Hardclaw                 | Material    | rare9  | Very rare Cortos material. Obtained by carving. Unusual, used in select   gear.                                                                       |
+| 1081 | Kestodon Husk                   | Material    | rare9  | Very rare Kestodon material. Obtained by carving. Sturdy, used to craft   gear.                                                                       |
+| 1082 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1083 | Gastodon Husk                   | Material    | rare9  | Very rare Gastodon material. Obtained by carving. Sturdy, used to craft   gear.                                                                       |
+| 1084 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1085 | Jagras Shard                    | Material    | rare9  | Very rare Jagras material. Obtained by carving. Used for many purposes.                                                                               |
+| 1086 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1087 | Shamos Shard                    | Material    | rare9  | Very rare Shamos material. Obtained by carving. Used for many purposes.                                                                               |
+| 1088 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1089 | Girros Shard                    | Material    | rare9  | Very rare Girros material. Obtained by carving. Used for many purposes.                                                                               |
+| 1090 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1091 | Wulg Thickfur                   | Material    | rare9  | Very rare Wulg material. Obtained by carving. Used for many purposes.                                                                                 |
+| 1092 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1093 | Great Jagras Shard              | Material    | rare9  | Very rare Great Jagras material. Mostly obtained by carving. Broadly used   for many purposes.                                                        |
+| 1094 | Great Jagras Thickhide          | Material    | rare9  | Very rare Great Jagras material. Mostly obtained as a reward. Supple,   used to craft gear.                                                           |
+| 1095 | Great Jagras Hardclaw           | Material    | rare9  | Very rare Great Jagras material. Obtained by breaking its forelegs.   Sharp, used in many weapons.                                                    |
+| 1096 | Great Jagras Mane+              | Material    | rare9  | Very rare Great Jagras material. Obtained by breaking its head. Used for   many purposes.                                                             |
+| 1097 | Kulu-Ya-Ku Shard                | Material    | rare9  | Very rare Kulu-Ya-Ku material. Mostly obtained by carving. Broadly used   for many purposes.                                                          |
+| 1098 | Kulu-Ya-Ku Thickhide            | Material    | rare9  | Very rare Kulu-Ya-Ku material. Mostly obtained as a reward. Supple, used   to craft gear.                                                             |
+| 1099 | Large Kulu-Ya-Ku Plume          | Material    | rare9  | Very rare Kulu-Ya-Ku material. Obtained by breaking its forelimbs. Used   for many purposes.                                                          |
+| 1100 | Large Kulu-Ya-Ku Beak           | Material    | rare9  | Very rare Kulu-Ya-Ku material. Obtained by breaking its head. Hard, used   in many weapons.                                                           |
+| 1101 | Pukei-Pukei Shard               | Material    | rare9  | Very rare Pukei-Pukei material. Mostly obtained by carving. Broadly used   for many purposes.                                                         |
+| 1102 | Pukei-Pukei Cortex              | Material    | rare9  | Very rare Pukei-Pukei material. Mostly obtained as a reward. Solid, used   to craft gear.                                                             |
+| 1103 | Pukei-Pukei Fellwing            | Material    | rare9  | Very rare Pukei-Pukei material. Obtained by breaking its wings. Used for   many purposes.                                                             |
+| 1104 | Large Pukei-Pukei Sac           | Material    | rare9  | Very rare Pukei-Pukei material. Obtained by breaking its head. Grants   poisonous properties.                                                         |
+| 1105 | Pukei-Pukei Lash                | Material    | rare9  | Very rare Pukei-Pukei material. Obtained by carving its severed tail.   Unusual, used to craft gear.                                                  |
+| 1106 | Coral Pukei-Pukei Shard         | Material    | rare9  | Very rare Coral Pukei-Pukei material. Mostly obtained by carving. Broadly   used for many purposes.                                                   |
+| 1107 | Coral Pukei-Pukei Cortex        | Material    | rare9  | Very rare Coral Pukei-Pukei material. Mostly obtained as a reward. Solid,   used to craft gear.                                                       |
+| 1108 | Coral Pukei-Pukei Fellwing      | Material    | rare9  | Very rare Coral Pukei-Pukei material. Obtained by breaking its wings.   Used for many purposes.                                                       |
+| 1109 | Large Coral Pukei-Pukei Sac     | Material    | rare9  | Very rare Coral Pukei-Pukei material. Obtained by breaking its head.   Grants water element properties.                                               |
+| 1110 | Coral Pukei-Pukei Lash          | Material    | rare9  | Very rare Coral Pukei-Pukei material. Obtained by carving its severed   tail. Unusual, used to craft gear.                                            |
+| 1111 | Barroth Cortex                  | Material    | rare9  | Very rare Barroth material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 1112 | Barroth Chine                   | Material    | rare9  | Very rare Barroth material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 1113 | Barroth Hardclaw                | Material    | rare9  | Very rare Barroth material. Obtained by breaking its forelimbs. Hardy,   used in many weapons.                                                        |
+| 1114 | Barroth Crown                   | Material    | rare9  | Very rare Barroth material. Obtained by breaking its scalp. Tough, used   in many weapons.                                                            |
+| 1115 | Barroth Lash                    | Material    | rare9  | Very rare Barroth material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                        |
+| 1116 | Rich Mud                        | Material    | rare9  | Very rare Barroth material. Obtained by breaking its mud covering.   Unusual, used in select gear.                                                    |
+| 1117 | Jyuratodus Shard                | Material    | rare9  | Very rare Jyuratodus material. Mostly obtained by carving. Used for many   purposes.                                                                  |
+| 1118 | Jyuratodus Cortex               | Material    | rare9  | Very rare Jyuratodus material. Mostly obtained as a reward. Hardy, used   to craft gear.                                                              |
+| 1119 | Jyuratodus Hardfang             | Material    | rare9  | Very rare Jyuratodus material. Obtained by breaking its head. Sharp, used   in many weapons.                                                          |
+| 1120 | Jyuratodus Grandfin             | Material    | rare9  | Very rare Jyuratodus material. Obtained by breaking its back. Used for   many purposes.                                                               |
+| 1121 | Beotodus Shard                  | Material    | rare9  | Very rare Beotodus material. Mostly obtained by carving. Used for many   purposes.                                                                    |
+| 1122 | Beotodus Cortex                 | Material    | rare9  | Very rare Beotodus material. Mostly obtained as a reward. Hardy, used to   craft gear.                                                                |
+| 1123 | Beotodus Hardhorn               | Material    | rare9  | Very rare Beotodus material. Obtained by breaking its head. Sharp, used   in many weapons.                                                            |
+| 1124 | Beotodus Grandfin               | Material    | rare9  | Very rare Beotodus material. Obtained by breaking its back. Used for many   purposes.                                                                 |
+| 1125 | Tobi-Kadachi Shard              | Material    | rare9  | Very rare Tobi-Kadachi material. Mostly obtained by carving. Broadly used   for many purposes.                                                        |
+| 1126 | Tobi-Kadachi Thickfur           | Material    | rare9  | Very rare Tobi-Kadachi material. Mostly obtained as a reward. Highly   thunder-resistant, used to craft gear.                                         |
+| 1127 | Tobi-Kadachi Membrane+          | Material    | rare9  | Very rare Tobi-Kadachi material. Mostly obtained by carving. Supple, used   to craft gear.                                                            |
+| 1128 | Tobi-Kadachi Hardclaw           | Material    | rare9  | Very rare Tobi-Kadachi material. Obtained by breaking its forelimbs.   Sharp, used in many weapons.                                                   |
+| 1129 | Tobi-Kadachi Cathode            | Material    | rare9  | Very rare Tobi-Kadachi material. Obtained by breaking its head. Grants   thunder element properties.                                                  |
+| 1130 | Viper Tobi-Kadachi Shard        | Material    | rare9  | Very rare Viper Tobi-Kadachi material. Mostly obtained by carving.   Broadly used for many purposes.                                                  |
+| 1131 | Viper Tobi-Kadachi Thickfur     | Material    | rare9  | Very rare Viper Tobi-Kadachi material. Mostly obtained as a reward.   Highly water-resistant, used to craft gear.                                     |
+| 1132 | Viper Tobi-Kadachi Membrane+    | Material    | rare9  | Very rare Viper Tobi-Kadachi material. Mostly obtained by carving.   Supple, used to craft gear.                                                      |
+| 1133 | Viper Tobi-Kadachi Hardclaw     | Material    | rare9  | Very rare Viper Tobi-Kadachi material. Obtained by breaking its   forelimbs. Sharp, used in many weapons.                                             |
+| 1134 | Viper Tobi-Kadachi Thorn        | Material    | rare9  | Very rare Viper Tobi-Kadachi material. Obtained by breaking its head.   Grants poisonous properties.                                                  |
+| 1135 | Banbaro Cortex                  | Material    | rare9  | Very rare Banbaro material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 1136 | Banbaro Chine                   | Material    | rare9  | Very rare Banbaro material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 1137 | Banbaro Great Horn              | Material    | rare9  | Very rare Banbaro material. Obtained by breaking its horns. Stout, used   in many weapons.                                                            |
+| 1138 | Banbaro Lash                    | Material    | rare9  | Very rare Banbaro material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                        |
+| 1139 | Anjanath Shard                  | Material    | rare9  | Very rare Anjanath material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 1140 | Anjanath Fur                    | Material    | rare9  | Very rare Anjanath material. Mostly obtained as a reward. Highly   heat-resistant, used to craft gear.                                                |
+| 1141 | Anjanath Hardfang               | Material    | rare9  | Very rare Anjanath material. Obtained by breaking its head. Sharp, used   in many weapons.                                                            |
+| 1142 | Heavy Anjanath Nosebone         | Material    | rare9  | Very rare Anjanath material. Obtained by breaking its head. Used in   select gear.                                                                    |
+| 1143 | Anjanath Lash                   | Material    | rare9  | Very rare Anjanath material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                       |
+| 1144 | Anjanath Mantle                 | Material    | rare11 | Very rare Anjanath material. Used to craft weapons powerful enough to   take over the world.                                                          |
+| 1145 | Fulgur Anjanath Shard           | Material    | rare10 | Very rare Fulgur Anjanath material. Mostly obtained by carving. Broadly   used for many purposes.                                                     |
+| 1146 | Fulgur Anjanath Thickfur        | Material    | rare10 | Very rare Fulgur Anjanath material. Mostly obtained as a reward. Used to   craft gear.                                                                |
+| 1147 | Fulgur Anjanath Hardfang        | Material    | rare10 | Very rare Fulgur Anjanath material. Obtained by breaking its head. Used   in many weapons.                                                            |
+| 1148 | Heavy Fulgur Anjanath Nosebone  | Material    | rare10 | Very rare Fulgur Anjanath material. Obtained by breaking its head. Has a   unique composition.                                                        |
+| 1149 | Fulgur Anjanath Lash            | Material    | rare10 | Very rare Fulgur Anjanath material. Obtained by carving its severed tail.   Used to craft gear.                                                       |
+| 1150 | Fulgur Anjanath Mantle          | Material    | rare11 | Very rare Fulgur Anjanath material. Used to craft weapons powerful enough   to take over the world.                                                   |
+| 1151 | Rathian Shard                   | Material    | rare9  | Very rare Rathian material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 1152 | Rathian Cortex                  | Material    | rare9  | Very rare Rathian material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 1153 | Rathian Weave                   | Material    | rare9  | Very rare Rathian material. Obtained by breaking its wings. Supple, used   to craft gear.                                                             |
+| 1154 | Rathian Surspike                | Material    | rare9  | Very rare Rathian material. Obtained by carving its severed tail. Grants   poisonous properties.                                                      |
+| 1155 | Rathian Mantle                  | Material    | rare11 | Very rare Rathian material. Used to craft weapons powerful enough to take   over the world.                                                           |
+| 1156 | Pink Rathian Shard              | Material    | rare9  | Very rare Pink Rathian material. Mostly obtained by carving. Broadly used   for many purposes.                                                        |
+| 1157 | Pink Rathian Cortex             | Material    | rare9  | Very rare Pink Rathian material. Mostly obtained as a reward. Solid, used   to craft gear.                                                            |
+| 1158 | Gold Rathian Shard              | Material    | rare11 | Very rare Gold Rathian material. Mostly obtained by carving. Broadly used   for many purposes.                                                        |
+| 1159 | Gold Rathian Cortex             | Material    | rare11 | Very rare Gold Rathian material. Mostly obtained as a reward. Solid, used   to craft gear.                                                            |
+| 1160 | Gold Rathian Surspike           | Material    | rare11 | Very rare Gold Rathian material. Obtained by carving its severed tail.   Compatible with poison.                                                      |
+| 1161 | Tzitzi-Ya-Ku Shard              | Material    | rare9  | Very rare Tzitzi-Ya-Ku material. Mostly obtained by carving. Broadly used   for many purposes.                                                        |
+| 1162 | Tzitzi-Ya-Ku Thickhide          | Material    | rare9  | Very rare Tzitzi-Ya-Ku material. Mostly obtained as a reward. Supple,   used to craft gear.                                                           |
+| 1163 | Tzitzi-Ya-Ku Hardclaw           | Material    | rare9  | Very rare Tzitzi-Ya-Ku material. Mostly obtained by carving. Sharp, used   in many weapons.                                                           |
+| 1164 | Tzitzi-Ya-Ku Photomembrane      | Material    | rare9  | Very rare Tzitzi-Ya-Ku material obtained by breaking its pulse organs.   Used for many purposes.                                                      |
+| 1165 | Paolumu Thickfur                | Material    | rare9  | Very rare Paolumu material. Mostly obtained as a reward. Broadly used for   many purposes.                                                            |
+| 1166 | Paolumu Shard                   | Material    | rare9  | Very rare Paolumu material. Mostly obtained by carving. Solid, used to   craft gear.                                                                  |
+| 1167 | Paolumu Cortex                  | Material    | rare9  | Very rare material from Paolumu and its subspecies. Obtained by breaking   its tail.                                                                  |
+| 1168 | Paolumu Fellwing                | Material    | rare9  | Very rare Paolumu material. Obtained by breaking its wings. Lightweight,   used to craft gear.                                                        |
+| 1169 | Nightshade Paolumu Thickfur     | Material    | rare9  | Very rare Nightshade Paolumu material. Mostly obtained as a reward.   Broadly used for many purposes.                                                 |
+| 1170 | Nightshade Paolumu Shard        | Material    | rare9  | Very rare Nightshade Paolumu material. Mostly obtained by carving. Solid,   used to craft gear.                                                       |
+| 1171 | Nightshade Paolumu Fellwing     | Material    | rare9  | Very rare Nightshade Paolumu material. Obtained by breaking its wings.   Lightweight, used to craft gear.                                             |
+| 1172 | Great Girros Shard              | Material    | rare9  | Very rare Great Girros material. Mostly obtained by carving. Broadly used   for many purposes.                                                        |
+| 1173 | Great Girros Thickhide          | Material    | rare9  | Very rare Great Girros material. Mostly obtained as a reward. Supple,   used to craft gear.                                                           |
+| 1174 | Great Girros Hardhood           | Material    | rare9  | Very rare Great Girros material. Obtained by breaking its head. Unusual,   used in select gear.                                                       |
+| 1175 | Great Girros Hardfang           | Material    | rare9  | Very rare Great Girros material. Obtained by breaking its head. Grants   paralytic properties.                                                        |
+| 1176 | Great Girros Lash               | Material    | rare9  | Very rare Great Girros material. Obtained by carving its severed tail.   Stiff, used to craft gear.                                                   |
+| 1177 | Radobaan Shard                  | Material    | rare9  | Very rare Radobaan material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 1178 | Radobaan Cortex                 | Material    | rare9  | Very rare Radobaan material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                |
+| 1179 | Radobaan Oilshell+              | Material    | rare9  | Very rare Radobaan material. Obtained by carving its severed tail.   Impact-resistant, used to craft gear.                                            |
+| 1180 | Large Wyvern Bonemass           | Material    | rare9  | Very rare Radobaan material. Obtained by collecting rare drops. Highly   dense, used for many purposes.                                               |
+| 1181 | Legiana Shard                   | Material    | rare10 | Very rare Legiana material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 1182 | Legiana Thickhide               | Material    | rare10 | Very rare Legiana material. Mostly obtained as a reward. Lightweight,   used to craft gear.                                                           |
+| 1183 | Legiana Hardclaw                | Material    | rare10 | Very rare Legiana material. Mostly obtained by carving. Grants ice   element properties.                                                              |
+| 1184 | Legiana Fellwing                | Material    | rare10 | Very rare Legiana material. Obtained by breaking its wings. Supple, used   to craft gear.                                                             |
+| 1185 | Legiana Tail Webbing+           | Material    | rare10 | Very rare Legiana material. Obtained by breaking its tail. Supple, used   to craft gear.                                                              |
+| 1186 | Legiana Mantle                  | Material    | rare11 | Very rare Legiana material. Used to craft weapons powerful enough to take   over the world.                                                           |
+| 1187 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1188 | Rimed Hide                      | Material    | rare10 | Very rare Shrieking Legiana material. Mostly obtained as a reward.   Lightweight, used to craft gear.                                                 |
+| 1189 | Obsidian Icetalon               | Material    | rare10 | Very rare Shrieking Legiana material. Mostly obtained by carving. Grants   ice element properties.                                                    |
+| 1190 | Stark Wing                      | Material    | rare10 | Very rare Shrieking Legiana material. Obtained by breaking its wings.   Supple, used to craft gear.                                                   |
+| 1191 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1192 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1193 | Odogaron Shard                  | Material    | rare10 | Very rare Odogaron material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 1194 | Hard Odogaron Sinew             | Material    | rare10 | Very rare Odogaron material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                |
+| 1195 | Odogaron Hardclaw               | Material    | rare10 | Very rare Odogaron material. Obtained by breaking its forelegs. Sharp,   used in many weapons.                                                        |
+| 1196 | Odogaron Hardfang               | Material    | rare10 | Very rare Odogaron material. Obtained by breaking its head. Sharp, used   in many weapons.                                                            |
+| 1197 | Odogaron Lash                   | Material    | rare10 | Very rare Odogaron material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                       |
+| 1198 | Odogaron Mantle                 | Material    | rare11 | Very rare Odogaron material. Used to craft weapons powerful enough to   take over the world.                                                          |
+| 1199 | Ebony Odogaron Shard            | Material    | rare10 | Very rare Ebony Odogaron material. Mostly obtained by carving. Broadly   used for many purposes.                                                      |
+| 1200 | Hard Ebony Odogaron Sinew       | Material    | rare10 | Very rare Ebony Odogaron material. Mostly obtained as a reward. Solid,   used to craft gear.                                                          |
+| 1201 | Ebony Odogaron Hardclaw         | Material    | rare10 | Very rare Ebony Odogaron material. Obtained by breaking its forelegs.   Sharp, used in many weapons.                                                  |
+| 1202 | Ebony Odogaron Hardfang         | Material    | rare10 | Very rare Ebony Odogaron material. Obtained by breaking its head. Sharp,   used in many weapons.                                                      |
+| 1203 | Ebony Odogaron Lash             | Material    | rare10 | Very rare Ebony Odogaron material. Obtained by carving its severed tail.   Stiff, used to craft gear.                                                 |
+| 1204 | Ebony Odogaron Mantle           | Material    | rare11 | Very rare Ebony Odogaron material. Used to craft weapons powerful enough   to take over the world.                                                    |
+| 1205 | Rathalos Shard                  | Material    | rare10 | Very rare Rathalos material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 1206 | Rathalos Cortex                 | Material    | rare10 | Very rare Rathalos material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                |
+| 1207 | Rathalos Fellwing               | Material    | rare10 | Very rare Rathalos material. Obtained by breaking its wings. Supple, used   to craft gear.                                                            |
+| 1208 | Rathalos Lash                   | Material    | rare10 | Very rare Rathalos material. Obtained by carving its severed tail.   Compatible with fire element.                                                    |
+| 1209 | Rath Wingtalon+                 | Material    | rare10 | Very rare material from Rathian and Rathalos. Obtained by breaking its   wings.                                                                       |
+| 1210 | Rathalos Mantle                 | Material    | rare11 | Very rare Rathalos material. Used to craft weapons powerful enough to   take over the world.                                                          |
+| 1211 | Azure Rathalos Shard            | Material    | rare10 | Very rare Azure Rathalos material. Mostly obtained by carving. Broadly   used for many purposes.                                                      |
+| 1212 | Azure Rathalos Cortex           | Material    | rare10 | Very rare Azure Rathalos material. Mostly obtained as a reward. Solid,   used to craft gear.                                                          |
+| 1213 | Azure Rathalos Lash             | Material    | rare10 | Very rare Azure Rathalos material. Obtained by carving its severed tail.   Compatible with fire element.                                              |
+| 1214 | Azure Rathalos Fellwing         | Material    | rare10 | Very rare Azure Rathalos material. Obtained by breaking its wings.   Supple, used to craft gear.                                                      |
+| 1215 | Silver Rathalos Shard           | Material    | rare11 | Very rare Silver Rathalos material. Mostly obtained by carving. Broadly   used for many purposes.                                                     |
+| 1216 | Silver Rathalos Cortex          | Material    | rare11 | Very rare Silver Rathalos material. Mostly obtained as a reward. Solid,   used to craft gear.                                                         |
+| 1217 | Silver Rathalos Fellwing        | Material    | rare11 | Very rare Silver Rathalos material. Obtained by breaking its wings.   Supple, used to craft gear.                                                     |
+| 1218 | Silver Rathalos Lash            | Material    | rare11 | Very rare Silver Rathalos material. Obtained by carving its severed tail.   Compatible with fire element.                                             |
+| 1219 | Rath Gleam                      | Material    | rare11 | Very rare material from Rathian or Rathalos. Obtained by breaking the   head.                                                                         |
+| 1220 | Diablos Cortex                  | Material    | rare10 | Very rare Diablos material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 1221 | Diablos Chine                   | Material    | rare10 | Very rare Diablos material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 1222 | Diablos Tailcase+               | Material    | rare10 | Very rare Diablos material. Obtained by carving its severed tail. Sturdy,   but difficult to handle.                                                  |
+| 1223 | Twisted Stouthorn               | Material    | rare10 | Very rare Diablos material. Obtained by breaking its horns. Stout, used   in many weapons.                                                            |
+| 1224 | Diablos Hardhorn                | Material    | rare11 | Very rare material from Diablos and its subspecies. Obtained by breaking   its horns.                                                                 |
+| 1225 | Black Diablos Cortex            | Material    | rare10 | Very rare Black Diablos material. Mostly obtained by carving. Broadly   used for many purposes.                                                       |
+| 1226 | Black Diablos Chine             | Material    | rare10 | Very rare Black Diablos material. Mostly obtained as a reward. Solid,   used to craft gear.                                                           |
+| 1227 | Blackcurl Stouthorn             | Material    | rare10 | Very rare Black Diablos material. Obtained by breaking its horns. Stout,   used in many weapons.                                                      |
+| 1228 | Dodogama Shard                  | Material    | rare9  | Very rare Dodogama material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 1229 | Dodogama Thickhide              | Material    | rare9  | Very rare Dodogama material. Mostly obtained as a reward. Supple, used to   craft gear.                                                               |
+| 1230 | Dodogama Mandible               | Material    | rare9  | Very rare Dodogama material. Obtained by breaking its head. Unusual and   difficult to handle.                                                        |
+| 1231 | Dodogama Hardclaw               | Material    | rare9  | Very rare Dodogama material. Obtained by breaking its forelegs. Heavy,   used in many weapons.                                                        |
+| 1232 | Dodogama Lash                   | Material    | rare9  | Very rare Dodogama material. Obtained by carving its severed tail. Tough,   used in many weapons.                                                     |
+| 1233 | Lavasioth Shard                 | Material    | rare10 | Very rare Lavasioth material. Mostly obtained by carving. Broadly used   for many purposes.                                                           |
+| 1234 | Lavasioth Cortex                | Material    | rare10 | Very rare Lavasioth material. Mostly obtained as a reward. Solid, used to   craft gear.                                                               |
+| 1235 | Lavasioth Hardfang              | Material    | rare10 | Very rare Lavasioth material. Obtained by breaking its head. Sharp, used   in many weapons.                                                           |
+| 1236 | Lavasioth Grandfin              | Material    | rare10 | Very rare Lavasioth material. Obtained by breaking its dorsal fin. Used   for many purposes.                                                          |
+| 1237 | Uragaan Shard                   | Material    | rare10 | Very rare Uragaan material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 1238 | Uragaan Cortex                  | Material    | rare10 | Very rare Uragaan material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 1239 | Uragaan Jaw+                    | Material    | rare10 | Very rare Uragaan material. Obtained from breaking its jaw. Unusual, used   in select gear.                                                           |
+| 1240 | Uragaan Scute+                  | Material    | rare10 | Very rare Uragaan material. Obtained by carving its severed tail. Highly   heat-resistant, used to craft gear.                                        |
+| 1241 | Uragaan Pallium                 | Material    | rare11 | Very rare Uragaan material. Used to craft weapons powerful enough to take   over the world.                                                           |
+| 1242 | Barioth Cortex                  | Material    | rare10 | Very rare Barioth material. Mostly obtained by carving. Solid, used to   craft gear.                                                                  |
+| 1243 | Barioth Thickfur                | Material    | rare10 | Very rare Barioth material. Mostly obtained as a reward. Broadly used for   many purposes.                                                            |
+| 1244 | Barioth Hardclaw                | Material    | rare10 | Very rare Barioth material. Obtained as a reward and by carving. Sharp,   used in many weapons.                                                       |
+| 1245 | Barioth Greatspike              | Material    | rare10 | Very rare Barioth material. Obtained by breaking its wings. Tough, used   in many weapons.                                                            |
+| 1246 | Barioth Lash                    | Material    | rare10 | Very rare Barioth material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                        |
+| 1247 | Amber Hardfang                  | Material    | rare10 | Very rare Barioth material. Obtained by breaking its head. Sharp, used in   many weapons.                                                             |
+| 1248 | Nargacuga Shard                 | Material    | rare10 | Very rare Nargacuga material. Mostly obtained by carving. Solid, used to   craft gear.                                                                |
+| 1249 | Nargacuga Blackfur+             | Material    | rare10 | Very rare Nargacuga material. Mostly obtained as a reward. Solid, used to   craft gear.                                                               |
+| 1250 | Nargacuga Lash                  | Material    | rare10 | Very rare Nargacuga material. Obtained by carving its severed tail.   Stiff, used to craft gear.                                                      |
+| 1251 | Nargacuga Tailspear             | Material    | rare10 | Very rare Nargacuga material. Obtained by collecting rare drops. Broadly   used for many purposes.                                                    |
+| 1252 | Nargacuga Cutwing+              | Material    | rare10 | Very rare Nargacuga material. Obtained by breaking its wings. Sharp, used   in many weapons.                                                          |
+| 1253 | Nargacuga Hardfang              | Material    | rare10 | Very rare Nargacuga material. Obtained by breaking its head. Tough, used   in many weapons.                                                           |
+| 1254 | Nargacuga Mantle                | Material    | rare11 | Very rare Nargacuga material. Used to craft weapons powerful enough to   take over the world.                                                         |
+| 1255 | Tigrex Shard                    | Material    | rare10 | Very rare Tigrex material. Mostly obtained by carving. Broadly used for   many purposes.                                                              |
+| 1256 | Tigrex Cortex                   | Material    | rare10 | Very rare Tigrex material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                  |
+| 1257 | Tigrex Lash                     | Material    | rare10 | Very rare Tigrex material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                         |
+| 1258 | Tigrex Hardclaw                 | Material    | rare10 | Very rare Tigrex material. Obtained by breaking its forelegs. Sharp, used   in many weapons.                                                          |
+| 1259 | Tigrex Hardfang                 | Material    | rare10 | Very rare Tigrex material. Obtained by breaking its head. Sharp, used in   many weapons.                                                              |
+| 1260 | Tigrex Mantle                   | Material    | rare11 | Very rare Tigrex material. Used to craft weapons powerful enough to take   over the world.                                                            |
+| 1261 | Brute Tigrex Shard              | Material    | rare10 | Very rare Brute Tigrex material. Mostly obtained by carving. Broadly used   for many purposes.                                                        |
+| 1262 | Brute Tigrex Cortex             | Material    | rare10 | Very rare Brute Tigrex material. Mostly obtained as a reward. Solid, used   to craft gear.                                                            |
+| 1263 | Brute Tigrex Hardclaw           | Material    | rare10 | Very rare Brute Tigrex material. Obtained by breaking its forelegs. Used   in many weapons.                                                           |
+| 1264 | Brute Tigrex Hardfang           | Material    | rare10 | Very rare Brute Tigrex material. Obtained by breaking its head. Used in   many weapons.                                                               |
+| 1265 | Glavenus Shard                  | Material    | rare10 | Very rare Glavenus material. Mostly obtained by carving. Solid, used to   craft gear.                                                                 |
+| 1266 | Glavenus Cortex                 | Material    | rare10 | Very rare Glavenus material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                |
+| 1267 | Glavenus Hardfang               | Material    | rare10 | Very rare Glavenus material. Obtained by breaking its head. Sharp, used   in many weapons.                                                            |
+| 1268 | Glavenus Hellshell              | Material    | rare10 | Very rare Glavenus material. Obtained by breaking its back. Highly   heat-resistant, used to craft gear.                                              |
+| 1269 | Glavenus Tailedge               | Material    | rare10 | Very rare Glavenus material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                       |
+| 1270 | Molten Bursa                    | Material    | rare10 | Very rare Glavenus material. Obtained by collecting rare drops. Unusual,   used to craft gear.                                                        |
+| 1271 | Glavenus Mantle                 | Material    | rare11 | Very rare Glavenus material. Used to craft weapons powerful enough to   take over the world.                                                          |
+| 1272 | Acidic Glavenus Shard           | Material    | rare10 | Very rare Acidic Glavenus material. Mostly obtained by carving. Solid,   used to craft gear.                                                          |
+| 1273 | Acidic Glavenus Cortex          | Material    | rare10 | Very rare Acidic Glavenus material. Mostly obtained as a reward. Solid,   used to craft gear.                                                         |
+| 1274 | Acidic Glavenus Hardfang        | Material    | rare10 | Very rare Acidic Glavenus material. Obtained by breaking its head. Used   in many weapons.                                                            |
+| 1275 | Acidic Glavenus Spineshell      | Material    | rare10 | Very rare Acidic Glavenus material. Obtained by breaking its back. Often   used to craft gear.                                                        |
+| 1276 | Acidic Glavenus Tailedge        | Material    | rare10 | Very rare Acidic Glavenus material. Obtained by carving its severed tail.   Used to craft gear.                                                       |
+| 1277 | Honed Acidcryst                 | Material    | rare10 | Very rare Acidic Glavenus material. Obtained by collecting rare drops.   Unusual, used to craft gear.                                                 |
+| 1278 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1279 | Brachydios Cortex               | Material    | rare10 | Very rare Brachydios material. Mostly obtained by carving. Broadly used   for many purposes.                                                          |
+| 1280 | Fine Brachydios Ebonshell       | Material    | rare10 | Very rare Brachydios material. Mostly obtained as a reward. Solid, used   to craft gear.                                                              |
+| 1281 | Brachydios Crown                | Material    | rare10 | Very rare Brachydios material. Obtained by breaking its head. Tough, used   in many weapons.                                                          |
+| 1282 | Glowing Slime                   | Material    | rare10 | Very rare Brachydios material. Obtained by collecting rare drops. Highly   dense, used for many purposes.                                             |
+| 1283 | Brachydios Pounder+             | Material    | rare10 | Very rare Brachydios material. Obtained by breaking its forelimbs. Tough,   used to craft gear.                                                       |
+| 1284 | Brachydios Lash                 | Material    | rare10 | Very rare Brachydios material. Obtained by carving its severed tail.   Stiff, used to craft gear.                                                     |
+| 1285 | Brachydios Pallium              | Material    | rare11 | Very rare Brachydios material. Used to craft weapons powerful enough to   take over the world.                                                        |
+| 1286 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1287 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1288 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1289 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1290 | Garuga Shard                    | Material    | rare10 | Very rare Yian Garuga material. Mostly obtained by carving. Broadly used   for many purposes.                                                         |
+| 1291 | Garuga Cortex                   | Material    | rare10 | Very rare Yian Garuga material. Mostly obtained as a reward. Solid, used   to craft gear.                                                             |
+| 1292 | Garuga Auricle                  | Material    | rare10 | Very rare Yian Garuga material. Obtained by breaking its head. Supple,   used to craft gear.                                                          |
+| 1293 | Fancy Beak                      | Material    | rare10 | Very rare Yian Garuga material. Obtained by breaking its head. Stout,   used in many weapons.                                                         |
+| 1294 | Garuga Fellwing                 | Material    | rare10 | Very rare Yian Garuga material. Obtained by breaking its wings. Supple,   used to craft gear.                                                         |
+| 1295 | Garuga Lash                     | Material    | rare10 | Very rare Yian Garuga material. Obtained by carving its severed tail.   Stiff, used to craft gear.                                                    |
+| 1296 | Garuga Silverpelt               | Material    | rare10 | Very rare Yian Garuga material. Obtained by breaking its back. Used for   many purposes.                                                              |
+| 1297 | Zinogre Cortex                  | Material    | rare9  | Very rare Zinogre material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 1298 | Zinogre Electrofur+             | Material    | rare9  | Very rare Zinogre material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 1299 | Zinogre Hardhorn                | Material    | rare9  | Very rare Zinogre material. Obtained by breaking its head. Stout, used in   many weapons.                                                             |
+| 1300 | Zinogre Hardclaw                | Material    | rare9  | Very rare Zinogre material. Obtained by breaking its forelegs. Sharp,   used in many weapons.                                                         |
+| 1301 | Zinogre Lash                    | Material    | rare9  | Very rare Zinogre material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                        |
+| 1302 | Zinogre Deathly Shocker         | Material    | rare9  | Very rare Zinogre material. Mostly obtained by carving. Compatible with   thunder element.                                                            |
+| 1303 | Fulgurbug                       | Material    | rare10 | Very rare Zinogre material, obtained with capture net while it's toppled.   Compatible with thunder element.                                          |
+| 1304 | Zinogre Skymerald               | Material    | rare11 | Very rare Zinogre material. Used to craft weapons powerful enough to take   over the world.                                                           |
+| 1305 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1306 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1307 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1308 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1309 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1310 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1311 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1312 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1313 | Bazelgeuse Shard                | Material    | rare11 | Very rare Seething Bazelgeuse material. Mostly obtained by carving. Used   for many purposes.                                                         |
+| 1314 | Flickering Silvershell          | Material    | rare11 | Very rare Seething Bazelgeuse material. Mostly obtained as a reward.   Solid, used to craft gear.                                                     |
+| 1315 | Bazelgeuse Flail                | Material    | rare11 | Very rare Seething Bazelgeuse material. Obtained by carving its severed   tail. Used to craft gear.                                                   |
+| 1316 | Distilled Blast Fluid           | Material    | rare11 | Very rare Seething Bazelgeuse material. Obtained by breaking its head.   Compatible with blast element.                                               |
+| 1317 | Bazelgeuse Hardclaw             | Material    | rare11 | Very rare Seething Bazelgeuse material. Mostly obtained by carving.   Compatible with blast element.                                                  |
+| 1318 | Scorching Silverwing            | Material    | rare11 | Very rare Seething Bazelgeuse material. Obtained by breaking its wings.   Used in many weapons.                                                       |
+| 1319 | Bazelgeuse Mantle               | Material    | rare11 | Very rare Seething Bazelgeuse material. Used to craft weapons powerful   enough to take over the world.                                               |
+| 1320 | Deviljho Shard                  | Material    | rare11 | Very rare Savage Deviljho material. Mostly obtained by carving. Broadly   used for many purposes.                                                     |
+| 1321 | Deviljho Blackpiel              | Material    | rare11 | Very rare Savage Deviljho material. Mostly obtained as a reward. Tough,   used to craft gear.                                                         |
+| 1322 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1323 | Vile Fang                       | Material    | rare11 | Very rare Savage Deviljho material. Obtained by breaking its head. Used   in many weapons.                                                            |
+| 1324 | Deviljho Ripper                 | Material    | rare11 | Very rare Savage Deviljho material. Mostly obtained by carving.   Compatible with dragon element.                                                     |
+| 1325 | Deviljho Flail                  | Material    | rare11 | Very rare Savage Deviljho material. Obtained by carving its severed tail.   Used to craft gear.                                                       |
+| 1326 | Black Blood                     | Material    | rare11 | Very rare Savage Deviljho material. Obtained by collecting rare drops.   Unusual and difficult to handle.                                             |
+| 1327 | Deviljho Crook                  | Material    | rare11 | Very rare Savage Deviljho material. Used to craft weapons powerful enough   to take over the world.                                                   |
+| 1328 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1329 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1330 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1331 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1332 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1333 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1334 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1335 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1336 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1337 | Kirin Finehide                  | Material    | rare11 | Very rare Kirin material. Mostly obtained by carving. Broadly used for   many purposes.                                                               |
+| 1338 | Kirin Thundertail+              | Material    | rare11 | Very rare Kirin material. Mostly obtained as a reward. Compatible with   thunder element.                                                             |
+| 1339 | Kirin Silvermane                | Material    | rare11 | Very rare Kirin material. Mostly obtained by carving. Highly   thunder-resistant, used to craft gear.                                                 |
+| 1340 | Kirin Azure Horn+               | Material    | rare11 | Very rare Kirin material. Obtained by breaking its horn. Grants thunder   element properties.                                                         |
+| 1341 | Immortal Shard                  | Material    | rare11 | Very rare Ruiner Nergigante material. Mostly obtained by carving. Broadly   used for many purposes.                                                   |
+| 1342 | Nergigante Cortex               | Material    | rare11 | Very rare Ruiner Nergigante material. Mostly obtained as a reward. Solid,   used to craft gear.                                                       |
+| 1343 | Nergigante Flail                | Material    | rare11 | Very rare Ruiner Nergigante material. Obtained by carving its severed   tail. Stiff, used to craft gear.                                              |
+| 1344 | Annihilating Greathorn          | Material    | rare11 | Very rare Ruiner Nergigante material. Obtained by breaking its horns.   Stout, used in many weapons.                                                  |
+| 1345 | Nergigante Hardclaw             | Material    | rare11 | Very rare Ruiner Nergigante material. Mostly obtained by carving. Sharp,   used in many weapons.                                                      |
+| 1346 | Eternal Regrowth Plate          | Material    | rare11 | Very rare Ruiner Nergigante material. Obtained by collecting rare drops.   Unusual, used to craft gear.                                               |
+| 1347 | Crystal Shard                   | Material    | rare11 | Very rare Velkhana material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 1348 | Velkhana Cortex                 | Material    | rare11 | Very rare Velkhana material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                |
+| 1349 | Velkhana Fellwing               | Material    | rare11 | Very rare Velkhana material. Obtained by breaking its wings. Supple, used   to craft gear.                                                            |
+| 1350 | Velkhana Crownhorn              | Material    | rare11 | Very rare Velkhana material. Obtained by breaking its head. Stout, used   in many weapons.                                                            |
+| 1351 | Velkhana Lash                   | Material    | rare11 | Very rare Velkhana material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                       |
+| 1352 | Velkhana Hardclaw               | Material    | rare11 | Very rare Velkhana material. Obtained by collecting rare drops. Sharp,   used in many weapons.                                                        |
+| 1353 | Velkhana Crystal                | Material    | rare12 | Very rare Velkhana material. Used to craft weapons powerful enough to   take over the world.                                                          |
+| 1354 | Teostra Cortex                  | Material    | rare11 | Very rare Teostra material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                 |
+| 1355 | Teostra Mane+                   | Material    | rare11 | Very rare Teostra material. Obtained by breaking its head. Highly   fire-resistant.                                                                   |
+| 1356 | Teostra Lash                    | Material    | rare11 | Very rare Teostra material. Obtained by carving its severed tail. Used to   craft gear.                                                               |
+| 1357 | Teostra Hardhorn                | Material    | rare11 | Very rare Teostra material. Obtained by breaking its head. Used in many   weapons.                                                                    |
+| 1358 | Hellfire Shard                  | Material    | rare11 | Very rare Teostra material. Mostly obtained by carving. Broadly used for   many purposes.                                                             |
+| 1359 | Fire Dragon Hardclaw            | Material    | rare11 | Very rare Teostra material. Mostly obtained by carving. Sharp, used in   many weapons.                                                                |
+| 1360 | Teostra Fellwing                | Material    | rare11 | Very rare Teostra material. Obtained by breaking its wings. Used to craft   gear.                                                                     |
+| 1361 | Lunastra Cortex                 | Material    | rare11 | Very rare Lunastra material. Mostly obtained as a reward. Solid, used to   craft gear.                                                                |
+| 1362 | Lunastra Mane+                  | Material    | rare11 | Very rare Lunastra material. Obtained by collecting rare drops. Valuable,   fire resistant material.                                                  |
+| 1363 | Lunastra Lash                   | Material    | rare11 | Very rare Lunastra material. Obtained by carving its severed tail. Used   to craft gear.                                                              |
+| 1364 | Lunastra Hardhorn               | Material    | rare11 | Very rare Lunastra material. Obtained by breaking its head. Used in many   weapons.                                                                   |
+| 1365 | Lunastra Shard                  | Material    | rare11 | Very rare Lunastra material. Mostly obtained by carving. Used for many   purposes.                                                                    |
+| 1366 | Lunastra Fellwing               | Material    | rare11 | Very rare Lunastra material. Obtained by breaking its wings. Used to   craft gear.                                                                    |
+| 1367 | Daora Cortex                    | Material    | rare11 | Very rare Kushala Daora material. Mostly obtained as a reward. Solid,   used to craft gear.                                                           |
+| 1368 | Daora Shard                     | Material    | rare11 | Very rare Kushala Daora material. Mostly obtained by carving. Broadly   used for many purposes.                                                       |
+| 1369 | Daora Fellwing                  | Material    | rare11 | Very rare Kushala Daora material. Obtained by breaking its wings.   Lightweight, used to craft gear.                                                  |
+| 1370 | Daora Hardhorn                  | Material    | rare11 | Very rare Kushala Daora material. Obtained by breaking its head. Stout,   used in many weapons.                                                       |
+| 1371 | Daora Lash                      | Material    | rare11 | Very rare Kushala Daora material. Obtained by carving its severed tail.   Stiff, used to craft gear.                                                  |
+| 1372 | Daora Hardclaw                  | Material    | rare11 | Very rare Kushala Daora material. Mostly obtained by carving. Imbued with   potent ice element.                                                       |
+| 1373 | Deceased Shard                  | Material    | rare11 | Very rare Blackveil Vaal Hazak material. Mostly obtained by carving. Used   for many purposes.                                                        |
+| 1374 | Vaal Hazak Cortex               | Material    | rare11 | Very rare Blackveil Vaal Hazak material. Mostly obtained as a reward.   Solid, used to craft gear.                                                    |
+| 1375 | Deathweaver Membrane            | Material    | rare11 | Very rare Blackveil Vaal Hazak material. Obtained from rare drops. Grants   dragon element properties.                                                |
+| 1376 | Vaal Hazak Flail                | Material    | rare11 | Very rare Blackveil Vaal Hazak material. Obtained by carving its severed   tail. Used to craft gear.                                                  |
+| 1377 | Shadowpierce Fang               | Material    | rare11 | Very rare Blackveil Vaal Hazak material. Obtained by breaking its head.   Used in many weapons.                                                       |
+| 1378 | Vaal Hazak Hardclaw             | Material    | rare11 | Very rare Blackveil Vaal Hazak material. Obtained by breaking its   forelegs. Used in many weapons.                                                   |
+| 1379 | Vaal Hazak Fellwing             | Material    | rare11 | Very rare Blackveil Vaal Hazak material. Obtained by breaking its torso.   Used to craft gear.                                                        |
+| 1380 | Namielle Finehide               | Material    | rare11 | Very rare Namielle material. Mostly obtained by carving. Broadly used for   many purposes.                                                            |
+| 1381 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1382 | Namielle Fellwing               | Material    | rare11 | Very rare Namielle material. Obtained by breaking its wings. Supple, used   to craft gear.                                                            |
+| 1383 | Namielle Whisker                | Material    | rare11 | Very rare Namielle material. Obtained by breaking its head. Grants   thunder element properties.                                                      |
+| 1384 | Namielle Lash                   | Material    | rare11 | Very rare Namielle material. Obtained by carving its severed tail. Stiff,   used to craft gear.                                                       |
+| 1385 | Namielle Hardclaw               | Material    | rare11 | Very rare Namielle material. Obtained by breaking its forelegs. Sharp,   used in many weapons.                                                        |
+| 1386 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1387 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1388 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1389 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1390 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1391 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1392 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1393 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1394 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1395 | Shara Ishvalda Tenderscale      | Material    | rare11 | Very rare Shara Ishvalda material. Mostly obtained by carving. Broadly   used for its extreme versatility.                                            |
+| 1396 | Shara Ishvalda Boulderplate     | Material    | rare11 | Very rare Shara Ishvalda material. Mostly obtained as a reward. Solid,   used to craft gear.                                                          |
+| 1397 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1398 | Shara Ishvalda Tenderplate      | Material    | rare11 | Very rare Shara Ishvalda material. Obtained by breaking its head. Used in   many weapons.                                                             |
+| 1399 | Shara Ishvalda Petalstone       | Material    | rare11 | Very rare Shara Ishvalda material. Obtained by collecting rare drops.   Used to craft gear.                                                           |
+| 1400 | Shara Ishvalda Tenderclaw       | Material    | rare11 | Very rare Shara Ishvalda material. Obtained by breaking its wingarms.   Used in many weapons.                                                         |
+| 1401 | Shara Ishvalda Gem              | Material    | rare12 | Very rare Shara Ishvalda material. Used to craft weapons powerful enough   to take over the world.                                                    |
+| 1402 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1403 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1404 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1405 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1406 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1407 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1408 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1409 | Ancient Feystone                | Material    | rare9  | A jewel that conceals an ancient power within it. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                                 |
+| 1410 | Carved Feystone                 | Material    | rare10 | A jewel that conceals immense power within it. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                                    |
+| 1411 | Sealed Feystone                 | Material    | rare11 | A jewel that conceals overwhelming power within it. <STYL   MOJI_YELLOW_DEFAULT>(Appraisal Item)</STYL>                                               |
+| 1412 | Decayed Scale                   | AccountItem | rare4  | A dragon scale ravaged by time. <STYL MOJI_YELLOW_DEFAULT>(Account   Item)</STYL>                                                                     |
+| 1413 | Luminous Scale                  | AccountItem | rare4  | A dragon scale that glows bright, despite the years it has weathered.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                               |
+| 1414 | Old Dragon Treasure             | AccountItem | rare9  | Stones hoarded by elder dragons. The older they are, the brighter they   glow. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                        |
+| 1415 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1416 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1417 | ??? Shard                       | Material    | rare11 | A part from an unknown monster. You sense overwhelming power within it.                                                                               |
+| 1418 | ??? Boulderplate                | Material    | rare11 | A part from an unknown monster. You sense overwhelming power within it.                                                                               |
+| 1419 | ??? Cortex                      | Material    | rare11 | A part from an unknown monster. You sense overwhelming power within it.                                                                               |
+| 1420 | ??? Rock                        | Material    | rare11 | A part from an unknown monster. You sense overwhelming power within it.                                                                               |
+| 1421 | ??? Hardclaw                    | Material    | rare11 | A part from an unknown monster. You sense overwhelming power within it.                                                                               |
+| 1422 | Large ??? Gem                   | Material    | rare12 | A part from an unknown monster. You sense overwhelming power within it.                                                                               |
+| 1423 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1424 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1425 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1426 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1427 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1428 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1429 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1430 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1431 | Celestial Wyverian Print        | Material    | rare9  | A ticket with a handprint, used by the First Wyverians. Exchange it for   very rare materials at the Melding Pot.                                     |
+| 1432 | Conqueror's Seal                | Material    | rare9  | A prize claimed only by those who have overcome myriad trials. Proves the   bearer's valor beyond question.                                           |
+| 1433 | Research Commission Ticket+     | Material    | rare11 | A ticket issued by the commander to those who greatly aid the Research   Commission. Show it to the Smithy!                                           |
+| 1434 | Banbaro Coin                    | Material    | rare9  | A coin given to those who have bested a Banbaro in the master rank Arena.                                                                             |
+| 1435 | Paolumu Coin                    | Material    | rare9  | A coin given to those who have bested a Paolumu in the master rank Arena.                                                                             |
+| 1436 | Nargacuga Coin                  | Material    | rare9  | A coin given to those who have bested a Nargacuga in the master rank   Arena.                                                                         |
+| 1437 | Glavenus Coin                   | Material    | rare9  | A coin given to those who have bested a Glavenus in the master rank   Arena.                                                                          |
+| 1438 | Odogaron Coin                   | Material    | rare9  | A coin given to those who have bested a Odogaron in the master rank   Arena.                                                                          |
+| 1439 | Zinogre Coin                    | Material    | rare9  | A coin given to those who have bested a Zinogre in the master rank Arena.                                                                             |
+| 1440 | Black Belt Coin                 | Material    | rare9  | A black coin with an abyssal gleam awarded to those who complete master   rank Arena quests.                                                          |
+| 1441 | Hero King Coin                  | Material    | rare10 | A gleaming golden coin awarded to those who complete especially tough   master rank Arena quests.                                                     |
+| 1442 | Tigrex Coin                     | Material    | rare11 | A coin given to those who have bested a Tigrex in the master rank Arena.                                                                              |
+| 1443 | Giant Scale                     | Material    | rare9  | Acquired by using the Bandit Mantle. Its size consistently amazes   collectors. <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                      |
+| 1444 | Magnificent Scale               | Material    | rare10 | Acquired by using the Bandit Mantle. Makes any collector's mouth water.   <STYL MOJI_YELLOW_DEFAULT>(Trade-in Item)</STYL>                            |
+| 1445 | Boaboa Ticket                   | Material    | rare9  | Proof of friendship with the Lynians of the Hoarfrost Reach. Show it to   the Smithy and see what happens!                                            |
+| 1446 | Young Butterbur                 | AccountItem | rare2  | A vegetable from the Hoarfrost Reach. A precious source of nutrients for   tundra wildlife. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>           |
+| 1447 | Exquisite Butterbur             | AccountItem | rare3  | Rare vegetable from the Hoarfrost Reach. Contains enough nutrients to   warm the body to its core. <STYL MOJI_YELLOW_DEFAULT>(Account   Item)</STYL>  |
+| 1448 | Millennium Butterbur            | AccountItem | rare4  | Rare vegetable from the Hoarfrost Reach. Miraculously bloomed after   centuries of patient waiting. <STYL MOJI_YELLOW_DEFAULT>(Account   Item)</STYL> |
+| 1449 | Icebloom                        | AccountItem | rare2  | A flower from the Hoarfrost Reach. Its petals are translucent as ice.   <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                               |
+| 1450 | Moonlight Icebloom              | AccountItem | rare3  | Rare flower from the Hoarfrost Reach. It shimmers in the snowfields by   moonlight. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                   |
+| 1451 | Snowpeak Icebloom               | AccountItem | rare4  | Rare flower from the Hoarfrost Reach. Said to bloom after the fiercest of   blizzards. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>                |
+| 1452 | Snow White                      | AccountItem | rare4  | Rare vegetable from the Hoarfrost Reach. This shoot was protected by the   pure white snow. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>           |
+| 1453 | Petalcryst                      | AccountItem | rare4  | Rare flower from the Hoarfrost Reach. Beautiful as any jewel, evanescent   as a flake of snow. <STYL MOJI_YELLOW_DEFAULT>(Account   Item)</STYL>      |
+| 1454 | EZ Dust of Life                 | Normal      | rare2  | Releases a cloud around you that restores a large amount of health.   <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                  |
+| 1455 | Pearlspring Macaque             | AccountItem | rare3  | A species of monkey native to Hoarfrost Reach. Often seen keeping warm by   luxuriating in hot springs.                                               |
+| 1456 | Goldspring Macaque              | AccountItem | rare4  | A Pearlspring Macaque variant seen very rarely in the Reach. The cause of   its coloration is under research.                                         |
+| 1457 | Unavailable                     | AccountItem | rare4  | Unavailable                                                                                                                                           |
+| 1458 | Crowned Prawn                   | AccountItem | rare3  | A bioluminescent bug found in dark caves. Its diet consists of algae and   protozoans living in icemelt.                                              |
+| 1459 | Moon Slug                       | AccountItem | rare3  | Found floating in caves by day, this species goes out foraging for food   by night, which explains its name.                                          |
+| 1460 | Duffel Penguin                  | AccountItem | rare3  | These birds live in large flocks to defend against predators. Named for   their extra-fluffy winter plumage.                                          |
+| 1461 | Arrowhead Gekko                 | AccountItem | rare4  | These lizards feed on the bugs that flock to fruit-bearing trees. Follow   where their triangular heads point!                                        |
+| 1462 | Blue Diva                       | AccountItem | rare4  | It's easy to get lost in this bird's beautiful melodies, but it's   actually a mating call to the males.                                              |
+| 1463 | Sealord's Crestfish             | AccountItem | rare4  | These fish dwell in the deeps, save by night, when they surface to feed.   Their fins glow to lure insects in.                                        |
+| 1464 | Glass Parexus                   | AccountItem | rare3  | A transparent fish native to the Reach. It's believed its see-through   body is natural camouflage.                                                   |
+| 1465 | Wintermoon Nettle               | AccountItem | rare4  | Extremely few of this species have been seen, and only on nights where   large Moon Slug populations appear.                                          |
+| 1466 | Moly                            | AccountItem | rare4  | These critters seem slow and sleepy, but their burrowing skills are   second to none.                                                                 |
+| 1467 | Mossy Moly                      | AccountItem | rare4  | A part of the Moly family, encrusted with greenery thought to be a close   relative of watermoss.                                                     |
+| 1468 | Rocky Moly                      | AccountItem | rare4  | A Moly variant protected by a tough helmet. It boasts the fastest digging   speeds of its kind.                                                       |
+| 1469 | Fluffy Moly                     | AccountItem | rare4  | A fluffy coat and rounded claws on its forepaws distinguish these Moly   variants from their cousins.                                                 |
+| 1470 | Spiny Moly                      | AccountItem | rare4  | Its eyes are adapted to life amid the noxious effluvium. Its claws are   the sharpest among its kind.                                                 |
+| 1471 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1472 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1473 | Great Glass Parexus             | AccountItem | rare4  | A Glass Parexus of unusual size. Its transparent body makes it hard to   discern just how huge it is.                                                 |
+| 1474 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1475 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1476 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1477 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1478 | Dragonvein Shard                | Material    | rare4  | The leavings of special coal that contains the earth's energy within.   Even these scraps make fine fuel.                                             |
+| 1479 | Dragonvein Coal                 | Material    | rare5  | Special coal that contains the earth's energy within. Prized as fuel at   the Commission's new base.                                                  |
+| 1480 | Dragonvein Coal Chunk           | Material    | rare6  | Special coal that contains the earth's energy within. A deposit this size   can fuel a base for days.                                                 |
+| 1481 | Cloth Curtain (Small)           | Special     | rare4  | A tasteful cloth curtain.                                                                                                                             |
+| 1482 | Pelt Curtain (Small)            | Special     | rare4  | Fur curtain with a feral flavor.                                                                                                                      |
+| 1483 | Elegant Curtain (Small)         | Special     | rare4  | A delicate, elevated curtain.                                                                                                                         |
+| 1484 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1485 | Cloth Curtain (Large)           | Special     | rare4  | A tasteful cloth curtain.                                                                                                                             |
+| 1486 | Pelt Curtain (Large)            | Special     | rare4  | Fur curtain with a feral flavor.                                                                                                                      |
+| 1487 | Elegant Curtain (Large)         | Special     | rare4  | A delicate, elevated curtain.                                                                                                                         |
+| 1488 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1489 | Familiar Sofa                   | Special     | rare4  | A sofa in the classic style.                                                                                                                          |
+| 1490 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1491 | Luxury Sofa                     | Special     | rare4  | A high-end, vibrant leather sofa.                                                                                                                     |
+| 1492 | Elegant Sofa                    | Special     | rare4  | A fine sofa, pleasing to the touch.                                                                                                                   |
+| 1493 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1494 | Rustic Bed                      | Special     | rare4  | A sturdy, rustic bed.                                                                                                                                 |
+| 1495 | Familiar Bed                    | Special     | rare4  | Your average standard-issue bed.                                                                                                                      |
+| 1496 | Luxury Bed                      | Special     | rare4  | The pinnacle of decadent sleeping.                                                                                                                    |
+| 1497 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1498 | Familiar Table                  | Special     | rare4  | A very conventional table.                                                                                                                            |
+| 1499 | Luxury Table                    | Special     | rare4  | A finely crafted table. Quite heavy.                                                                                                                  |
+| 1500 | Elegant Table                   | Special     | rare4  | A table with a refined design.                                                                                                                        |
+| 1501 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1502 | Rustic Chairs                   | Special     | rare4  | Stark, primitive chairs.                                                                                                                              |
+| 1503 | Familiar Chairs                 | Special     | rare4  | Your everyday chairs. No surprises.                                                                                                                   |
+| 1504 | Luxury Chairs                   | Special     | rare4  | Expensive antique chairs.                                                                                                                             |
+| 1505 | Elegant Chairs                  | Special     | rare4  | Chairs with an understated design.                                                                                                                    |
+| 1506 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1507 | Carnivore Carnival              | Special     | rare4  | The perfect meal to make GAINS.                                                                                                                       |
+| 1508 | Party Platter                   | Special     | rare4  | A meal to serve when cutting loose.                                                                                                                   |
+| 1509 | Tropical Lunch                  | Special     | rare4  | You can practically taste the sand.                                                                                                                   |
+| 1510 | Sumptuous Stew                  | Special     | rare4  | The perfect cold day belly warmer.                                                                                                                    |
+| 1511 | Hunter's Brunch                 | Special     | rare4  | A meal to enjoy after sleeping in.                                                                                                                    |
+| 1512 | Familiar Chest                  | Special     | rare4  | A practical chest with no frills.                                                                                                                     |
+| 1513 | Luxury Chest                    | Special     | rare4  | A reliable, up-market chest.                                                                                                                          |
+| 1514 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1515 | Hoarfrost Reach Plant 1         | Special     | rare4  | A plant native to the Hoarfrost Reach.                                                                                                                |
+| 1516 | Hoarfrost Reach Plant 2         | Special     | rare4  | A plant native to the Hoarfrost Reach.                                                                                                                |
+| 1517 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1518 | Hoarfrost Reach Plant 3         | Special     | rare4  | A plant native to the Hoarfrost Reach.                                                                                                                |
+| 1519 | Ancient Forest Plant 1          | Special     | rare4  | A plant native to the Ancient Forest.                                                                                                                 |
+| 1520 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1521 | Ancient Forest Plant 4          | Special     | rare4  | A plant native to the Ancient Forest.                                                                                                                 |
+| 1522 | Ancient Forest Plant 5          | Special     | rare4  | A plant native to the Ancient Forest.                                                                                                                 |
+| 1523 | Ancient Forest Plant 3          | Special     | rare4  | A plant native to the Ancient Forest.                                                                                                                 |
+| 1524 | Wildspire Wastes Plant 2        | Special     | rare4  | A plant native to the Wildspire Wastes.                                                                                                               |
+| 1525 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1526 | Wildspire Wastes Plant 1        | Special     | rare4  | A plant native to the Wildspire Wastes.                                                                                                               |
+| 1527 | Ancient Forest Plant 2          | Special     | rare4  | A plant native to the Ancient Forest and Wildspire Wastes.                                                                                            |
+| 1528 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1529 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1530 | Simple Urn                      | Special     | rare4  | A simple, no-frills urn.                                                                                                                              |
+| 1531 | Grimalkyne Doll                 | Special     | rare4  | A plush Grimalkyne with pointy ears.                                                                                                                  |
+| 1532 | Gajalaka Doll                   | Special     | rare4  | A plush Gajalaka with a bright red mask.                                                                                                              |
+| 1533 | Boaboa Doll                     | Special     | rare4  | A plush Boaboa with a great big horn.                                                                                                                 |
+| 1534 | Felyne Doll                     | Special     | rare4  | A simple but cute plush Felyne. Your new best friend.                                                                                                 |
+| 1535 | Grimalkyne Doll (Black)         | Special     | rare4  | A plush Grimalkyne with pointy ears.                                                                                                                  |
+| 1536 | Grimalkyne Doll (Navy)          | Special     | rare4  | A plush Grimalkyne with pointy ears.                                                                                                                  |
+| 1537 | Grimalkyne Doll (Blue)          | Special     | rare4  | A plush Grimalkyne with pointy ears.                                                                                                                  |
+| 1538 | Poogie Doll (Memorial Stripes)  | Special     | rare4  | A striped Poogie plush.                                                                                                                               |
+| 1539 | Poogie Doll (Emperor's Duds)    | Special     | rare4  | A crowned Poogie plush.                                                                                                                               |
+| 1540 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1541 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1542 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1543 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1544 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1545 | Simple Urn Set                  | Special     | rare4  | A variety of unassuming urns.                                                                                                                         |
+| 1546 | Burlap Sacks                    | Special     | rare4  | Extremely versatile burlap sacks.                                                                                                                     |
+| 1547 | Bottled Spirit                  | Special     | rare4  | It's not an especially fancy vintage.                                                                                                                 |
+| 1548 | Assorted Bottle Set             | Special     | rare4  | A collection of bottled spirits.                                                                                                                      |
+| 1549 | Crafting Tools                  | Special     | rare4  | Tools needed to craft compounds.                                                                                                                      |
+| 1550 | Dyed Silk Rolls                 | Special     | rare4  | Samples of beautifully dyed cloth.                                                                                                                    |
+| 1551 | Ornamental Horn                 | Special     | rare4  | A horn plucked from something's head.                                                                                                                 |
+| 1552 | Display Fossil                  | Special     | rare4  | A small group of petrified bones.                                                                                                                     |
+| 1553 | Simple Pottery                  | Special     | rare4  | A simple pot, paw-made by Felynes.                                                                                                                    |
+| 1554 | Pottery Set                     | Special     | rare4  | A collection of assorted urns.                                                                                                                        |
+| 1555 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1556 | Ornamental Plate (Large)        | Special     | rare4  | A colorful ornamental plate.                                                                                                                          |
+| 1557 | Basket of Ore                   | Special     | rare4  | A basket piled high with chunks of ore.                                                                                                               |
+| 1558 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1559 | First Aid Kit                   | Special     | rare4  | A first aid kit adds peace-of-mind to any home.                                                                                                       |
+| 1560 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1561 | Potted Plant                    | Special     | rare4  | An understated potted plant.                                                                                                                          |
+| 1562 | Research Tomes                  | Special     | rare4  | A well-ordered set of writings.                                                                                                                       |
+| 1563 | Scholarly Tomes                 | Special     | rare4  | A set of writings piled high.                                                                                                                         |
+| 1564 | Refined Vase (Large)            | Special     | rare4  | A classy vase of refined design.                                                                                                                      |
+| 1565 | Potted Cactus                   | Special     | rare4  | A potted cactus. Great if you're bad at remembering to water plants.                                                                                  |
+| 1566 | Colorful Planting               | Special     | rare4  | A pot planted with colorful flowers.                                                                                                                  |
+| 1567 | Basket of Mushrooms             | Special     | rare4  | A basket stuffed with a mix of mushrooms.                                                                                                             |
+| 1568 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1569 | Vegetable Display               | Special     | rare4  | A collection of freshly harvested veggies.                                                                                                            |
+| 1570 | Fierce Gajalaka Mask            | Special     | rare4  | A mask thought to have been used by the Gajalaka.                                                                                                     |
+| 1571 | Grimacing Gajalaka Mask         | Special     | rare4  | A mask thought to have been used by the Gajalaka.                                                                                                     |
+| 1572 | Surprised Gajalaka Mask         | Special     | rare4  | A mask thought to have been used by the Gajalaka.                                                                                                     |
+| 1573 | Amber                           | Special     | rare4  | Amber the color of the setting sun.                                                                                                                   |
+| 1574 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1575 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1576 | Seashell                        | Special     | rare4  | A little piece of the beach for your home.                                                                                                            |
+| 1577 | Symbol of Assistance            | Special     | rare4  | An ornament given to hunters to acknowledge their help with quests.                                                                                   |
+| 1578 | Symbol of Contribution          | Special     | rare4  | An ornament given to hunters to acknowledge their considerable help with   quests.                                                                    |
+| 1579 | Symbol of Dedication            | Special     | rare4  | An ornament given to hunters to acknowledge their wide-ranging help with   quests.                                                                    |
+| 1580 | Symbol of Valor                 | Special     | rare4  | An ornament given to hunters to acknowledge their extremely wide-ranging   help with quests.                                                          |
+| 1581 | Goldenfry Mobile                | Special     | rare4  | A hanging decoration resembling a school of Goldenfry.                                                                                                |
+| 1582 | Whetfish Mobile                 | Special     | rare4  | A hanging decoration resembling a school of Whetfish.                                                                                                 |
+| 1583 | Marlin Mobile                   | Special     | rare4  | A hanging decoration resembling a school of Marlins.                                                                                                  |
+| 1584 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1585 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1586 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1587 | Barrel Ornament                 | Special     | rare4  | A simple hanging decoration featuring a barrel.                                                                                                       |
+| 1588 | Catch-of-the-Day Ornament       | Special     | rare4  | A hanging decoration combining an assortment of fish.                                                                                                 |
+| 1589 | Fish Ornament                   | Special     | rare4  | A hanging decoration featuring a tasty-looking red fish.                                                                                              |
+| 1590 | Marlin Ornament                 | Special     | rare4  | A dynamic hanging decoration featuring a Marlin.                                                                                                      |
+| 1591 | Elegant Flag                    | Special     | rare4  | A decorative flag of refined design.                                                                                                                  |
+| 1592 | Nargacuga Painting              | Special     | rare4  | A large painting depicting a fierce Nargacuga.                                                                                                        |
+| 1593 | Research Base Painting          | Special     | rare4  | A small painting depicting the Research Base.                                                                                                         |
+| 1594 | Handler Portrait                | Special     | rare4  | A small painting depicting the Handler in all her glory.                                                                                              |
+| 1595 | Elegant Ornamental Plate        | Special     | rare4  | A beautifully crafted ornamental plate.                                                                                                               |
+| 1596 | Gajalaka Painting 1             | Special     | rare4  | A painting depicting Lynians. Artist unknown.                                                                                                         |
+| 1597 | Boaboa Painting 1               | Special     | rare4  | A painting depicting Lynians. Artist unknown.                                                                                                         |
+| 1598 | Grimalkyne Painting 1           | Special     | rare4  | A painting depicting Lynians. Artist unknown.                                                                                                         |
+| 1599 | Poogie Painting                 | Special     | rare4  | An adorable painting of Poogie, just kind of sitting there.                                                                                           |
+| 1600 | Palico Portraits                | Special     | rare4  | Paintings depicting Palicoes. They exude a unique sort of "fang   shui," if you will.                                                                 |
+| 1601 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1602 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1603 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1604 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1605 | Familiar Desk                   | Special     | rare4  | A basic, reliable desk.                                                                                                                               |
+| 1606 | Luxury Desk                     | Special     | rare4  | A high-end, elegant desk.                                                                                                                             |
+| 1607 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1608 | Familiar Shelves                | Special     | rare4  | A simple, well-loved set of shelves.                                                                                                                  |
+| 1609 | Intellectual Shelves            | Special     | rare4  | A set of shelves lined with large, impressive books.                                                                                                  |
+| 1610 | Cluttered Shelves               | Special     | rare4  | A set of shelves just bursting with books, baubles, and assorted   bric-a-brac.                                                                       |
+| 1611 | Luxury Shelves                  | Special     | rare4  | An expensive-looking set of shelves treated with a luxurious finish.                                                                                  |
+| 1612 | Elegant Shelves                 | Special     | rare4  | A set of elegant and refined shelves.                                                                                                                 |
+| 1613 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1614 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1615 | Familiar Lights                 | Special     | rare4  | A standard-issue wooden set of lights.                                                                                                                |
+| 1616 | Sturdy Lights                   | Special     | rare4  | Lights made of solid metal.                                                                                                                           |
+| 1617 | Luxury Lights                   | Special     | rare4  | Lights crafted from glimmering gold.                                                                                                                  |
+| 1618 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1619 | Simple Lights                   | Special     | rare4  | A wooden light of pared-down design.                                                                                                                  |
+| 1620 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1621 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1622 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1623 | Familiar Rack                   | Special     | rare4  | A practical and unassuming rack.                                                                                                                      |
+| 1624 | Luxury Rack                     | Special     | rare4  | A gorgeous, high-end rack.                                                                                                                            |
+| 1625 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1626 | Simple Wall Shelf (Large)       | Special     | rare4  | An understated basic hanging shelf.                                                                                                                   |
+| 1627 | Luxury Wall Shelf (Large)       | Special     | rare4  | A fine hanging shelf that adds gravitas to a room.                                                                                                    |
+| 1628 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1629 | Simple Wall Shelf (Small)       | Special     | rare4  | An understated basic hanging shelf.                                                                                                                   |
+| 1630 | Luxury Wall Shelf (Small)       | Special     | rare4  | A fine hanging shelf that adds gravitas to a room.                                                                                                    |
+| 1631 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1632 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1633 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1634 | Zorah Magdaros Painting         | Special     | rare4  | A large painting depicting a majestic Zorah Magdaros.                                                                                                 |
+| 1635 | Cloth Wall-Hanging              | Special     | rare4  | A common cloth tapestry.                                                                                                                              |
+| 1636 | Fur Wall-Hanging                | Special     | rare4  | A rugged pelt wall-hanging.                                                                                                                           |
+| 1637 | Ship's Wheel Wall-Hanging       | Special     | rare4  | A decoration taken from a ship that can only sail in a straight line now.                                                                             |
+| 1638 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1639 | Gajalaka Painting 2             | Special     | rare4  | Three Gajalaka pictures, painted with vivid colors.                                                                                                   |
+| 1640 | Boaboa Painting 2               | Special     | rare4  | Three Boaboa pictures, painted with dynamic strokes.                                                                                                  |
+| 1641 | Grimalkyne Painting 2           | Special     | rare4  | Three Grimalkyne pictures, painted with masterful control.                                                                                            |
+| 1642 | Ancient Forest Painting         | Special     | rare4  | A painting of the Ancient Forest landscape.                                                                                                           |
+| 1643 | Wildspire Wastes Painting       | Special     | rare4  | A painting of the Wildspire Wastes landscape.                                                                                                         |
+| 1644 | Coral Highlands Painting        | Special     | rare4  | A painting of the Coral Highlands landscape.                                                                                                          |
+| 1645 | Rotten Vale Painting            | Special     | rare4  | A painting of the Rotten Vale landscape.                                                                                                              |
+| 1646 | Elder's Recess Painting         | Special     | rare4  | A painting of the Elder's Recess landscape.                                                                                                           |
+| 1647 | Hoarfrost Reach Painting        | Special     | rare4  | A painting of the Hoarfrost Reach landscape.                                                                                                          |
+| 1648 | Books and Documents             | Special     | rare4  | A set of important papers set out atop the desk.                                                                                                      |
+| 1649 | Healthy Refreshments            | Special     | rare4  | An assortment of fresh fruit and other delicious goodies.                                                                                             |
+| 1650 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1651 | Maps                            | Special     | rare4  | Maps that beckon the viewer to go exploring.                                                                                                          |
+| 1652 | Crafting Set                    | Special     | rare4  | Tools used to craft concoctions.                                                                                                                      |
+| 1653 | Baking Set                      | Special     | rare4  | Tools used to bake fresh bread.                                                                                                                       |
+| 1654 | Tool Set                        | Special     | rare4  | You could build just about anything with this versatile set of tools.                                                                                 |
+| 1655 | Familiar Rugs (1F)              | Special     | rare4  | The classic rugs of choice.                                                                                                                           |
+| 1656 | Luxury Rugs (1F)                | Special     | rare4  | Decadent high-end rugs.                                                                                                                               |
+| 1657 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1658 | Fur Rugs (1F)                   | Special     | rare4  | Rugs that are positively primal.                                                                                                                      |
+| 1659 | Familiar Rugs (2F)              | Special     | rare4  | The classic rugs of choice.                                                                                                                           |
+| 1660 | Luxury Rugs (2F)                | Special     | rare4  | Decadent high-end rugs.                                                                                                                               |
+| 1661 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1662 | Fur Rugs (2F)                   | Special     | rare4  | Rugs that are positively primal.                                                                                                                      |
+| 1663 | Lantern                         | Special     | rare4  | A simple, easy-to-use lantern.                                                                                                                        |
+| 1664 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1665 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1666 | Candle                          | Special     | rare4  | A candle provides quick, convenient lighting for a room.                                                                                              |
+| 1667 | Candlestick                     | Special     | rare4  | A luxurious candlestick, polished to a mirror shine.                                                                                                  |
+| 1668 | Songbird Lamp                   | Special     | rare4  | A cute lamp crafted in the shape of a bird. It provides your bedside with   a gentle glow.                                                            |
+| 1669 | Jellyfish Lamp                  | Special     | rare4  | A lamp crafted in the likeness of a jellyfish. It's adorned with tassels   that resemble tentacles.                                                   |
+| 1670 | Angler Fish Lamp                | Special     | rare4  | A lamp made in the shape of a gaping angler fish. Its antenna serves as a   spotlight.                                                                |
+| 1671 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1672 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1673 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1674 | Botanical Pattern               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1675 | Elegant Pattern                 | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1676 | Patchwork                       | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1677 | Patchwork (Brown)               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1678 | Patchwork (Gray)                | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1679 | Check (Red)                     | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1680 | Check (White)                   | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1681 | Check (Blue)                    | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1682 | Trap and Beast (Brown)          | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1683 | Trap and Beast (Navy)           | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1684 | Trap and Beast (Aqua)           | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1685 | Trap and Beast (Yellow)         | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1686 | Wild Nature (Vibrant)           | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1687 | Wild Nature (Red)               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1688 | Wild Nature (Green)             | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1689 | Nature Check (Green)            | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1690 | Nature Check (Blue)             | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1691 | Traditional Pattern (Black)     | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1692 | Traditional Pattern (Vibrant)   | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1693 | Traditional Pattern (Brown)     | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1694 | Traditional Pattern (Pink)      | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1695 | Traditional Pattern (Aqua)      | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1696 | Traditional Pattern (Warm)      | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1697 | Traditional Pattern (Red)       | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1698 | Hunter Pattern (Brown)          | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1699 | Hunter Pattern (White)          | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1700 | Hunter Pattern (Gold)           | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1701 | Hunter Pattern (Red)            | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1702 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1703 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1704 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1705 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1706 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1707 | Palico Print (Pink)             | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1708 | Palico Print (Brown)            | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1709 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1710 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1711 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1712 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1713 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1714 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1715 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1716 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1717 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1718 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1719 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1720 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1721 | Light Wood                      | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1722 | Dark Wood                       | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1723 | Light Iron                      | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1724 | Dark Iron                       | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1725 | Silver                          | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1726 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1727 | Stone                           | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1728 | Home Sweet Home                 | Special     | rare4  | A quaint, comfy room.                                                                                                                                 |
+| 1729 | Traditional Room                | Special     | rare4  | A modest, but tasteful room.                                                                                                                          |
+| 1730 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1731 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1732 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1733 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1734 | Wooden Floor                    | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1735 | Chic Wooden Floor               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1736 | Simple Stone Floor              | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1737 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1738 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1739 | Marble Tile Floor               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1740 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1741 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1742 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1743 | Chic Stone Floor                | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1744 | Wooden Wall                     | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1745 | Chic Wooden Wall                | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1746 | Simple Stone Wall               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1747 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1748 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1749 | Simple Stucco Wall              | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1750 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1751 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1752 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1753 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1754 | Elegant Stucco Wall             | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1755 | Wooden Floor (White)            | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1756 | Wooden Floor (Green)            | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1757 | Wooden Floor (Blue)             | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1758 | Wooden Floor (Red)              | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1759 | Wooden Floor (Yellow)           | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1760 | Light Wooden Floor              | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1761 | Wooden Wall (White)             | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1762 | Wooden Wall (Green)             | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1763 | Wooden Wall (Blue)              | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1764 | Wooden Wall (Red)               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1765 | Wooden Wall (Yellow)            | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1766 | Stucco Wall (Orange)            | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1767 | Stucco Wall (Green)             | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1768 | Stucco Wall (Red)               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1769 | Stucco Wall (Blue)              | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1770 | Traditional Bench               | Special     | rare4  | A simple but tasteful bench.                                                                                                                          |
+| 1771 | Traditional Bed                 | Special     | rare4  | A simple but tasteful bed.                                                                                                                            |
+| 1772 | Traditional Table               | Special     | rare4  | A simple but tasteful table.                                                                                                                          |
+| 1773 | Traditional Meal                | Special     | rare4  | A dish best enjoyed while appreciating the traditions of old.                                                                                         |
+| 1774 | Traditional Chest               | Special     | rare4  | A simple but tasteful chest.                                                                                                                          |
+| 1775 | Traditional Rugs (1F)           | Special     | rare4  | Simple but tasteful rugs.                                                                                                                             |
+| 1776 | Traditional Rugs (2F)           | Special     | rare4  | Simple but tasteful rugs.                                                                                                                             |
+| 1777 | Traditional Wall                | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1778 | Traditional Floor               | Special     | rare4  | Unavailable                                                                                                                                           |
+| 1779 | Traditional Lights              | Special     | rare4  | Simple but tasteful lights.                                                                                                                           |
+| 1780 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1781 | Dragonrazer Fuel Cell           | Normal      | rare4  | Fuel for the Dragonrazer. Firing a single shot requires two cells.   <STYL MOJI_YELLOW_DEFAULT>(Supply Item)</STYL>                                   |
+| 1782 | Tailraider Signal               | Normal      | rare4  | Signal to your Palico to use their Palico Gadget.                                                                                                     |
+| 1783 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1784 | Bugtrappers: Fried Dragonfly    | Normal      | rare5  | A tasty treat acquired via pawswap. Recovers a bit of health when eaten.   Try giving it to other Lynians too!                                        |
+| 1785 | Protectors: Dried Goldenfish    | Normal      | rare5  | A tasty treat acquired via pawswap. Recovers a bit of health when eaten.   Try giving it to other Lynians too!                                        |
+| 1786 | Troupers: Horned Urchin         | Normal      | rare5  | A tasty treat acquired via pawswap. Recovers a bit of health when eaten.   Try giving it to other Lynians too!                                        |
+| 1787 | Plunderers: Steamed Cricket     | Normal      | rare5  | A tasty treat acquired via pawswap. Recovers a bit of health when eaten.   Try giving it to other Lynians too!                                        |
+| 1788 | Grimalkyne: Pot-au-magma        | Normal      | rare5  | A tasty treat acquired via pawswap. Recovers a bit of health when eaten.   Try giving it to other Lynians too!                                        |
+| 1789 | Boaboa: Boaboa Bread            | Normal      | rare5  | A tasty treat acquired via pawswap. Recovers a bit of health when eaten.   Try giving it to other Lynians too!                                        |
+| 1790 | Thermae Ticket                  | Material    | rare9  | A ticket issued to the most fervent of hot springs fanatics. Bring it to   the Smithy for a nice surprise!                                            |
+| 1791 | Scratched Shell                 | Material    | rare10 | Very rare Scarred Yian Garuga material. Mostly obtained as a reward.   Special, hardened material.                                                    |
+| 1792 | Stonebill                       | AccountItem | rare3  | These birds shriek at large monsters who enter their territory in order   to scare them away.                                                         |
+| 1793 | Rime Beetle                     | AccountItem | rare3  | A species known to roll balls of snow, collecting the crystals into a   large crystalburst deposit.                                                   |
+| 1794 | Hot Spring Stone                | AccountItem | rare4  | A stone infused with a hot spring's healing powers. Affects an area. Turn   in at camp. <STYL MOJI_YELLOW_DEFAULT>(Account Item)</STYL>               |
+| 1795 | Decayed Crystal                 | Material    | rare9  | Ore obtained in the Guiding Lands' forest region. Subterranean energy has   caused the ore to crystallize.                                            |
+| 1796 | Forest Crystal                  | Material    | rare9  | Ore obtained in the Guiding Lands' forest region. Greater underground   energy has yielded larger crystals.                                           |
+| 1797 | Prosperous Crystal              | Material    | rare10 | Ore obtained in the Guiding Lands' forest region. The energy it holds is   palpable to the touch.                                                     |
+| 1798 | Guiding Forest Crystal          | Material    | rare11 | Ore obtained in the Guiding Lands' forest region. A massive crystal   formed by miraculous earthen energy.                                            |
+| 1799 | Cracked Crystal                 | Material    | rare9  | Ore obtained in the Guiding Lands' wildspire region. Subterranean energy   has caused the ore to crystallize.                                         |
+| 1800 | Wasteland Crystal               | Material    | rare9  | Ore obtained in the Guiding Lands' wildspire region. Greater underground   energy has yielded larger crystals.                                        |
+| 1801 | Serene Crystal                  | Material    | rare10 | Ore obtained in the Guiding Lands' wildspire region. The energy it holds   is palpable to the touch.                                                  |
+| 1802 | Guiding Wasteland Crystal       | Material    | rare11 | Ore obtained in the Guiding Lands' wildspire region. A massive crystal   formed by miraculous earthen energy.                                         |
+| 1803 | Pale Crystal                    | Material    | rare9  | Ore obtained in the Guiding Lands' coral region. Subterranean energy has   caused the ore to crystallize.                                             |
+| 1804 | Coral Crystal                   | Material    | rare9  | Ore obtained in the Guiding Lands' coral region. Greater underground   energy has yielded larger crystals.                                            |
+| 1805 | Deepsea Crystal                 | Material    | rare10 | Ore obtained in the Guiding Lands' coral region. The energy it holds is   palpable to the touch.                                                      |
+| 1806 | Guiding Coral Crystal           | Material    | rare11 | Ore obtained in the Guiding Lands' coral region. A massive crystal formed   by miraculous earthen energy.                                             |
+| 1807 | Distorted Crystal               | Material    | rare9  | Ore obtained in the Guiding Lands' rotted region. Subterranean energy has   caused the ore to crystallize.                                            |
+| 1808 | Effluvial Crystal               | Material    | rare9  | Ore obtained in the Guiding Lands' rotted region. Greater underground   energy has yielded larger crystals.                                           |
+| 1809 | Twilight Crystal                | Material    | rare10 | Ore obtained in the Guiding Lands' rotted region. The energy it holds is   palpable to the touch.                                                     |
+| 1810 | Guiding Effluvial Crystal       | Material    | rare11 | Ore obtained in the Guiding Lands' rotted region. A massive crystal   formed by miraculous earthen energy.                                            |
+| 1811 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1812 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1813 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1814 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1815 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1816 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1817 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1818 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1819 | Mossy Greatbone                 | Material    | rare9  | Bone obtained in the Guiding Lands' forest region. Subterranean energy   has altered its material properties.                                         |
+| 1820 | Woodland Greatbone              | Material    | rare9  | Bone obtained in the Guiding Lands' forest region. Weathered as it is,   its weight attests to its power.                                             |
+| 1821 | Slumbering Greatbone            | Material    | rare10 | Bone obtained in the Guiding Lands' forest region. Its curious form   suggests untold potential.                                                      |
+| 1822 | Guiding Forest Dragonbone       | Material    | rare11 | Bone obtained in the Guiding Lands' forest region. Traces of a bygone   overlord, drawn by an unknown force.                                          |
+| 1823 | Weathered Cragbone              | Material    | rare9  | Bone obtained in the Guiding Lands' wildspire region. Subterranean energy   has altered its material properties.                                      |
+| 1824 | Wasteland Cragbone              | Material    | rare9  | Bone obtained in the Guiding Lands' wildspire region. Weathered as it is,   its weight attests to its power.                                          |
+| 1825 | Tempered Cragbone               | Material    | rare10 | Bone obtained in the Guiding Lands' wildspire region. Its curious form   suggests untold potential.                                                   |
+| 1826 | Guiding Wasteland Dragonbone    | Material    | rare11 | Bone obtained in the Guiding Lands' wildspire region. Traces of a bygone   overlord, drawn by an unknown force.                                       |
+| 1827 | Vivid Crimsonbone               | Material    | rare9  | Bone obtained in the Guiding Lands' coral region. Subterranean energy has   altered its material properties.                                          |
+| 1828 | Coral Crimsonbone               | Material    | rare9  | Bone obtained in the Guiding Lands' coral region. Weathered as it is, its   weight attests to its power.                                              |
+| 1829 | Vibrant Crimsonbone             | Material    | rare10 | Bone obtained in the Guiding Lands' coral region. Its curious form   suggests untold potential.                                                       |
+| 1830 | Guiding Coral Dragonbone        | Material    | rare11 | Bone obtained in the Guiding Lands' coral region. Traces of a bygone   overlord, drawn by an unknown force.                                           |
+| 1831 | Malformed Frenzybone            | Material    | rare9  | Bone obtained in the Guiding Lands' rotted region. Subterranean energy   has altered its material properties.                                         |
+| 1832 | Effluvial Frenzybone            | Material    | rare9  | Bone obtained in the Guiding Lands' rotted region. Weathered as it is,   its weight attests to its power.                                             |
+| 1833 | Afflicted Frenzybone            | Material    | rare10 | Bone obtained in the Guiding Lands' rotted region. Its curious form   suggests untold potential.                                                      |
+| 1834 | Guiding Rotted Dragonbone       | Material    | rare11 | Bone obtained in the Guiding Lands' rotted region. Traces of a bygone   overlord, drawn by an unknown force.                                          |
+| 1835 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1836 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1837 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1838 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1839 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1840 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1841 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1842 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1843 | Fierce Dragonvein Bone          | Material    | rare9  | Bone obtained from large monsters in the Guiding Lands. Visibly stronger   for having absorbed earthen energy.                                        |
+| 1844 | Heavy Dragonvein Bone           | Material    | rare9  | Bone obtained from large monsters in the Guiding Lands. Notably heavier   for having absorbed earthen energy.                                         |
+| 1845 | Dragonvein Solidbone            | Material    | rare10 | Bone obtained from large monsters in the Guiding Lands. Strong as steel   after absorbing earthen energy.                                             |
+| 1846 | Elder Dragonvein Bone           | Material    | rare11 | Bone obtained from elder dragons in the Guiding Lands. More imposing for   having absorbed earthen energy.                                            |
+| 1847 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1848 | Spiritvein Slogbone             | Material    | rare9  | Bone obtained from tempered monsters in the Guiding Lands. Imbued with   the same power as a streamstone.                                             |
+| 1849 | Spiritvein Solidbone            | Material    | rare10 | Bone obtained from tempered monsters in the Guiding Lands. Drew in   earthen energy to slake its endless thirst.                                      |
+| 1850 | Elder Spiritvein Bone           | Material    | rare11 | Bone obtained from tempered monsters in the Guiding Lands. Proof of their   status as true masters of the land.                                       |
+| 1851 | Spiritvein Gem Shard            | Material    | rare10 | Gem obtained from tempered monsters in the Guiding Lands. Even a tiny   sliver holds miraculous potential.                                            |
+| 1852 | Spiritvein Gem                  | Material    | rare11 | Gem obtained from tempered monsters in the Guiding Lands. Raw   subterranean power given form.                                                        |
+| 1853 | Great Spiritvein Gem            | Material    | rare11 | Gem obtained from tempered monsters in the Guiding Lands. Rife with power   from the dawn of creation.                                                |
+| 1854 | Rugged Mane                     | Material    | rare9  | Very rare Great Jagras material. The Guiding Lands' energy fortifies the   monsters living there.                                                     |
+| 1855 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1856 | Colorful Plume                  | Material    | rare9  | Very rare Kulu-Ya-Ku material. The Guiding Lands' energy fortifies the   monsters living there.                                                       |
+| 1857 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1858 | Fragrant Poison Sac             | Material    | rare9  | Very rare Pukei-Pukei material. The Guiding Lands' energy fortifies the   monsters living there.                                                      |
+| 1859 | Tempered Poison Sac             | Material    | rare9  | Very rare Tempered Pukei-Pukei material. A product of the brutal power   struggle in the Guiding Lands.                                               |
+| 1860 | Hydrated Sac                    | Material    | rare9  | Very rare Coral Pukei-Pukei material. The Guiding Lands' energy fortifies   the monsters living there.                                                |
+| 1861 | Tempered Torrent Sac            | Material    | rare9  | Very rare Tempered Coral Pukei-Pukei material. A product of the brutal   power struggle in the Guiding Lands.                                         |
+| 1862 | Muddy Crown                     | Material    | rare9  | Very rare Barroth material. The Guiding Lands' energy fortifies the   monsters living there.                                                          |
+| 1863 | Tempered Crown                  | Material    | rare9  | Very rare Tempered Barroth material. A product of the brutal power   struggle in the Guiding Lands.                                                   |
+| 1864 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1865 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1866 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1867 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1868 | Blinding Cathode                | Material    | rare9  | Very rare Tobi-Kadachi material. The Guiding Lands' energy fortifies the   monsters living there.                                                     |
+| 1869 | Tempered Cathode                | Material    | rare9  | Very rare Tempered Tobi-Kadachi material. A product of the brutal power   struggle in the Guiding Lands.                                              |
+| 1870 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1871 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1872 | Ancient Great Horn              | Material    | rare9  | Very rare Banbaro material. The Guiding Lands' energy fortifies the   monsters living there.                                                          |
+| 1873 | Tempered Great Horn             | Material    | rare9  | Very rare Tempered Banbaro material. A product of the brutal power   struggle in the Guiding Lands.                                                   |
+| 1874 | Flickering Flamepelt            | Material    | rare9  | Very rare Anjanath material. The Guiding Lands' energy fortifies the   monsters living there.                                                         |
+| 1875 | Tempered Flamepelt              | Material    | rare9  | Very rare Tempered Anjanath material. A product of the brutal power   struggle in the Guiding Lands.                                                  |
+| 1876 | Crackling Thunderpelt           | Material    | rare10 | Very rare Fulgur Anjanath material. The Guiding Lands' energy fortifies   the monsters living there.                                                  |
+| 1877 | Tempered Thunderpelt            | Material    | rare10 | Very rare Tempered Fulgur Anjanath material. A product of the brutal   power struggle in the Guiding Lands.                                           |
+| 1878 | Queen's Scale                   | Material    | rare9  | Very rare Rathian material. The Guiding Lands' energy fortifies the   monsters living there.                                                          |
+| 1879 | Tempered Green Scale            | Material    | rare9  | Very rare Tempered Rathian material. A product of the brutal power   struggle in the Guiding Lands.                                                   |
+| 1880 | Pink Scale                      | Material    | rare9  | Very rare Pink Rathian material. The Guiding Lands' energy fortifies the   monsters living there.                                                     |
+| 1881 | Tempered Pink Scale             | Material    | rare9  | Very rare Tempered Pink Rathian material. A product of the brutal power   struggle in the Guiding Lands.                                              |
+| 1882 | Dazzling Photophore+            | Material    | rare9  | Very rare Tzitzi-Ya-Ku material. The Guiding Lands' energy fortifies the   monsters living there.                                                     |
+| 1883 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1884 | Rubbery Shell                   | Material    | rare9  | Very rare Paolumu material. The Guiding Lands' energy fortifies the   monsters living there.                                                          |
+| 1885 | Tempered Rubbery Shell          | Material    | rare9  | Very rare Tempered Paolumu material. A product of the brutal power   struggle in the Guiding Lands.                                                   |
+| 1886 | Obsidian Fur                    | Material    | rare9  | Very rare Nightshade Paolumu material. The Guiding Lands' energy   fortifies the monsters living there.                                               |
+| 1887 | Tempered Hide                   | Material    | rare9  | Very rare Tempered Nightshade Paolumu material. A product of the brutal   power struggle in the Guiding Lands.                                        |
+| 1888 | Night Hood                      | Material    | rare9  | Very rare Great Girros material. The Guiding Lands' energy fortifies the   monsters living there.                                                     |
+| 1889 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1890 | Inkstained Oilshell+            | Material    | rare9  | Very rare Radobaan material. The Guiding Lands' energy fortifies the   monsters living there.                                                         |
+| 1891 | Tempered Oilshell+              | Material    | rare9  | Very rare Tempered Radobaan material. A product of the brutal power   struggle in the Guiding Lands.                                                  |
+| 1892 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1893 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1894 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1895 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1896 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1897 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1898 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1899 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1900 | Sinister Silverpelt             | Material    | rare10 | Very rare Yian Garuga material. The Guiding Lands' energy fortifies the   monsters living there.                                                      |
+| 1901 | Tempered Silverpelt             | Material    | rare10 | Very rare Scarred Yian Garuga material. A product of the brutal power   struggle in the Guiding Lands.                                                |
+| 1902 | Smooth Icehide                  | Material    | rare10 | Very rare Legiana material. The Guiding Lands' energy fortifies the   monsters living there.                                                          |
+| 1903 | Tempered Icehide                | Material    | rare10 | Very rare Tempered Legiana material. A product of the brutal power   struggle in the Guiding Lands.                                                   |
+| 1904 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1905 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1906 | Fatal Rendclaw                  | Material    | rare10 | Very rare Odogaron material. The Guiding Lands' energy fortifies the   monsters living there.                                                         |
+| 1907 | Tempered Rendclaw               | Material    | rare10 | Very rare Tempered Odogaron material. A product of the brutal power   struggle in the Guiding Lands.                                                  |
+| 1908 | Soulrender Talon                | Material    | rare10 | Very rare Ebony Odogaron material. The Guiding Lands' energy fortifies   the monsters living there.                                                   |
+| 1909 | Tempered Talon                  | Material    | rare10 | Very rare Tempered Ebony Odogaron material. A product of the brutal power   struggle in the Guiding Lands.                                            |
+| 1910 | King's Scale                    | Material    | rare10 | Very rare Rathalos material. The Guiding Lands' energy fortifies the   monsters living there.                                                         |
+| 1911 | Tempered Red Scale              | Material    | rare10 | Very rare Tempered Rathalos material. A product of the brutal power   struggle in the Guiding Lands.                                                  |
+| 1912 | Azure Scale                     | Material    | rare10 | Very rare Azure Rathalos material. The Guiding Lands' energy fortifies   the monsters living there.                                                   |
+| 1913 | Tempered Azure Scale            | Material    | rare10 | Very rare Tempered Azure Rathalos material. A product of the brutal power   struggle in the Guiding Lands.                                            |
+| 1914 | Twisted Bravehorn               | Material    | rare10 | Very rare Diablos material. The Guiding Lands' energy fortifies the   monsters living there.                                                          |
+| 1915 | Twisted Temperhorn              | Material    | rare10 | Very rare Tempered Diablos material. A product of the brutal power   struggle in the Guiding Lands.                                                   |
+| 1916 | Blackcurl Tyranthorn            | Material    | rare10 | Very rare Black Diablos material. The Guiding Lands' energy fortifies the   monsters living there.                                                    |
+| 1917 | Blackcurl Temperhorn            | Material    | rare10 | Very rare Tempered Black Diablos material. A product of the brutal power   struggle in the Guiding Lands.                                             |
+| 1918 | Assassin Cutwing                | Material    | rare10 | Very rare Nargacuga material. The Guiding Lands' energy fortifies the   monsters living there.                                                        |
+| 1919 | Tempered Cutwing                | Material    | rare10 | Very rare Tempered Nargacuga material. A product of the brutal power   struggle in the Guiding Lands.                                                 |
+| 1920 | Smoldering Tailedge             | Material    | rare10 | Very rare Glavenus material. The Guiding Lands' energy fortifies the   monsters living there.                                                         |
+| 1921 | Tempered Tailedge               | Material    | rare10 | Very rare Tempered Glavenus material. A product of the brutal power   struggle in the Guiding Lands.                                                  |
+| 1922 | Honed Tailblade                 | Material    | rare10 | Very rare Acidic Glavenus material. The Guiding Lands' energy fortifies   the monsters living there.                                                  |
+| 1923 | Tempered Tailblade              | Material    | rare10 | Very rare Tempered Acidic Glavenus material. A product of the brutal   power struggle in the Guiding Lands.                                           |
+| 1924 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1925 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1926 | Strongman's Jaw                 | Material    | rare10 | Very rare Tigrex material. The Guiding Lands' energy fortifies the   monsters living there.                                                           |
+| 1927 | Tempered Jaw                    | Material    | rare10 | Very rare Tempered Tigrex material. A product of the brutal power   struggle in the Guiding Lands.                                                    |
+| 1928 | Shuddering Darkjaw              | Material    | rare10 | Very rare Brute Tigrex material. The Guiding Lands' energy fortifies the   monsters living there.                                                     |
+| 1929 | Tempered Ebonjaw                | Material    | rare10 | Very rare Tempered Brute Tigrex material. A product of the brutal power   struggle in the Guiding Lands.                                              |
+| 1930 | Charged Deathly Shocker         | Material    | rare10 | Very rare Zinogre material. The Guiding Lands' energy fortifies the   monsters living there.                                                          |
+| 1931 | Tempered Shocker                | Material    | rare10 | Very rare Tempered Zinogre material. A product of the brutal power   struggle in the Guiding Lands.                                                   |
+| 1932 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1933 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1934 | Bloodstained Ebonhide           | Material    | rare11 | Very rare Savage Deviljho material. The Guiding Lands' energy fortifies   the monsters living there.                                                  |
+| 1935 | Spattered Hide                  | Material    | rare11 | Very rare Tempered Savage Deviljho material. A product of the brutal   power struggle in the Guiding Lands.                                           |
+| 1936 | Solemn Azure Horn               | Material    | rare11 | Very rare Kirin material. The Guiding Lands' energy fortifies the   monsters living there.                                                            |
+| 1937 | Tempered Azure Horn             | Material    | rare11 | Very rare Tempered Kirin material. A product of the brutal power struggle   in the Guiding Lands.                                                     |
+| 1938 | Hellfire Mane                   | Material    | rare11 | Very rare Teostra material. The Guiding Lands' energy fortifies the   monsters living there.                                                          |
+| 1939 | Tempered Crimson Mane           | Material    | rare11 | Very rare Tempered Teostra material. A product of the brutal power   struggle in the Guiding Lands.                                                   |
+| 1940 | Stormcall Steelwing             | Material    | rare11 | Very rare Kushala Daora material. The Guiding Lands' energy fortifies the   monsters living there.                                                    |
+| 1941 | Tempered Steelwing              | Material    | rare11 | Very rare Tempered Kushala Daora material. A product of the brutal power   struggle in the Guiding Lands.                                             |
+| 1942 | Azure Mane                      | Material    | rare11 | Very rare Lunastra material. The Guiding Lands' energy fortifies the   monsters living there.                                                         |
+| 1943 | Tempered Azure Mane             | Material    | rare11 | Very rare Tempered Lunastra material. A product of the brutal power   struggle in the Guiding Lands.                                                  |
+| 1944 | Aurora Crownhorn                | Material    | rare11 | Very rare Velkhana material. The Guiding Lands' energy fortifies the   monsters living there.                                                         |
+| 1945 | Tempered Crownhorn              | Material    | rare11 | Very rare Tempered Velkhana material. A product of the brutal power   struggle in the Guiding Lands.                                                  |
+| 1946 | Twilight Fang                   | Material    | rare11 | Very rare Blackveil Vaal Hazak material. The Guiding Lands' energy   fortifies the monsters living there.                                             |
+| 1947 | Tempered Twilight Fang          | Material    | rare11 | Very rare Tempered Blackveil Vaal Hazak material. A product of the brutal   power struggle in the Guiding Lands.                                      |
+| 1948 | Enchanting Finehide             | Material    | rare11 | Very rare Namielle material. The Guiding Lands' energy fortifies the   monsters living there.                                                         |
+| 1949 | Tempered Trancehide             | Material    | rare11 | Very rare Tempered Namielle material. A product of the brutal power   struggle in the Guiding Lands.                                                  |
+| 1950 | Extinction Greathorn            | Material    | rare11 | Very rare Ruiner Nergigante material. The Guiding Lands' energy fortifies   the monsters living there.                                                |
+| 1951 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1952 | Moonlight Scale                 | Material    | rare11 | Very rare Gold Rathian material. The Guiding Lands' energy fortifies the   monsters living there.                                                     |
+| 1953 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1954 | Scorching Scale                 | Material    | rare11 | Very rare Silver Rathalos material. The Guiding Lands' energy fortifies   the monsters living there.                                                  |
+| 1955 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1956 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1957 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1958 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1959 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1960 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1961 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1962 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1963 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 1964 | Special Scope                   | Normal      | rare1  | Enable more precise aiming by attaching a scope to your heavy bowgun.                                                                                 |
+| 1965 | Sublime First Wyverian Print    | Material    | rare6  | A ticket with a handprint, used by the First Wyverians. Exchange it for   useful items at the Melding Pot.                                            |
+| 1966 | Steam Ticket                    | Material    | rare11 | A ticket issued by the Tech Chief to those who support the Steamworks.   Show it to the Smithy!                                                       |
+| 1967 | Giant Dragonvein Coal           | Material    | rare7  | Special coal that contains the earth's energy within. Quite huge. It's   the ideal fuel for easy living!                                              |
+| 1968 | Phoenix Jewel 3                 | Jewel       | rare11 | A decoration that enhances the Coalescence skill.                                                                                                     |
+| 1969 | Guardian Jewel 2                | Jewel       | rare10 | A decoration that enhances the Offensive Guard skill.                                                                                                 |
+| 1970 | Cooling Jewel 2                 | Jewel       | rare9  | A decoration that enhances the Heat Guard skill.                                                                                                      |
+| 1971 | Fire Res Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Fire Resistance skill.                                                                                                 |
+| 1972 | Water Res Jewel+ 4              | Jewel       | rare9  | A decoration that enhances the Water Resistance skill.                                                                                                |
+| 1973 | Ice Res Jewel+ 4                | Jewel       | rare9  | A decoration that enhances the Ice Resistance skill.                                                                                                  |
+| 1974 | Thunder Res Jewel+ 4            | Jewel       | rare9  | A decoration that enhances the Thunder Resistance skill.                                                                                              |
+| 1975 | Dragon Res Jewel+ 4             | Jewel       | rare9  | A decoration that enhances the Dragon Resistance skill.                                                                                               |
+| 1976 | Blaze Jewel+ 4                  | Jewel       | rare11 | A decoration that enhances the Fire Attack skill.                                                                                                     |
+| 1977 | Stream Jewel+ 4                 | Jewel       | rare11 | A decoration that enhances the Water Attack skill.                                                                                                    |
+| 1978 | Frost Jewel+ 4                  | Jewel       | rare11 | A decoration that enhances the Ice Attack skill.                                                                                                      |
+| 1979 | Bolt Jewel+ 4                   | Jewel       | rare11 | A decoration that enhances the Thunder Attack skill.                                                                                                  |
+| 1980 | Dragon Jewel+ 4                 | Jewel       | rare11 | A decoration that enhances the Dragon Attack skill.                                                                                                   |
+| 1981 | Venom Jewel+ 4                  | Jewel       | rare11 | A decoration that enhances the Poison Attack skill.                                                                                                   |
+| 1982 | Paralyzer Jewel+ 4              | Jewel       | rare11 | A decoration that enhances the Paralysis Attack skill.                                                                                                |
+| 1983 | Sleep Jewel+ 4                  | Jewel       | rare11 | A decoration that enhances the Sleep Attack skill.                                                                                                    |
+| 1984 | Blast Jewel+ 4                  | Jewel       | rare11 | A decoration that enhances the Blast Attack skill.                                                                                                    |
+| 1985 | Hard Fire Res Jewel 4           | Jewel       | rare11 | A decoration that enhances the Fire Resistance skill.                                                                                                 |
+| 1986 | Hard Water Res Jewel 4          | Jewel       | rare11 | A decoration that enhances the Water Resistance skill.                                                                                                |
+| 1987 | Hard Ice Res Jewel 4            | Jewel       | rare11 | A decoration that enhances the Ice Resistance skill.                                                                                                  |
+| 1988 | Hard Thunder Res Jewel 4        | Jewel       | rare11 | A decoration that enhances the Thunder Resistance skill.                                                                                              |
+| 1989 | Hard Dragon Res Jewel 4         | Jewel       | rare11 | A decoration that enhances the Dragon Resistance skill.                                                                                               |
+| 1990 | Antidote Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Poison Resistance skill.                                                                                               |
+| 1991 | Antipara Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Paralysis Resistance skill.                                                                                            |
+| 1992 | Pep Jewel+ 4                    | Jewel       | rare9  | A decoration that enhances the Sleep Resistance skill.                                                                                                |
+| 1993 | Steadfast Jewel+ 4              | Jewel       | rare9  | A decoration that enhances the Stun Resistance skill.                                                                                                 |
+| 1994 | Antiblast Jewel+ 4              | Jewel       | rare9  | A decoration that enhances the Blast Resistance skill.                                                                                                |
+| 1995 | Suture Jewel+ 4                 | Jewel       | rare9  | A decoration that enhances the Bleeding Resistance skill.                                                                                             |
+| 1996 | Def Lock Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Iron Skin skill.                                                                                                       |
+| 1997 | Miasma Jewel+ 4                 | Jewel       | rare9  | A decoration that enhances the Effluvia Resistance skill.                                                                                             |
+| 1998 | Hungerless Jewel+ 4             | Jewel       | rare9  | A decoration that enhances the Hunger Resistance skill.                                                                                               |
+| 1999 | Recovery Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Recovery Speed skill.                                                                                                  |
+| 2000 | Tip Toe Jewel+ 4                | Jewel       | rare9  | A decoration that enhances the Stealth skill.                                                                                                         |
+| 2001 | Intimidator Jewel+ 4            | Jewel       | rare9  | A decoration that enhances the Intimidator skill.                                                                                                     |
+| 2002 | Meowster Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Palico Rally skill.                                                                                                    |
+| 2003 | Hard Tip Toe Jewel 4            | Jewel       | rare9  | A decoration that enhances the Stealth skill.                                                                                                         |
+| 2004 | Hard Intimidator Jewel 4        | Jewel       | rare9  | A decoration that enhances the Intimidator skill.                                                                                                     |
+| 2005 | Hard Meowster Jewel 4           | Jewel       | rare9  | A decoration that enhances the Palico Rally skill.                                                                                                    |
+| 2006 | Trueshot Jewel+ 4               | Jewel       | rare12 | A decoration that enhances the Special Ammo Boost skill.                                                                                              |
+| 2007 | Heavy Artillery Jewel+ 4        | Jewel       | rare9  | A decoration that enhances the Heavy Artillery skill.                                                                                                 |
+| 2008 | Botany Jewel+ 4                 | Jewel       | rare9  | A decoration that enhances the Botanist skill.                                                                                                        |
+| 2009 | Geology Jewel+ 4                | Jewel       | rare9  | A decoration that enhances the Geologist skill.                                                                                                       |
+| 2010 | Survival Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Survival Expert skill.                                                                                                 |
+| 2011 | Mirewalker Jewel+ 4             | Jewel       | rare9  | A decoration that enhances the Aquatic/Polar Mobility skill.                                                                                          |
+| 2012 | Specimen Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Entomologist skill.                                                                                                    |
+| 2013 | Sonorous Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Horn Maestro skill.                                                                                                    |
+| 2014 | Hard Botany Jewel+ 4            | Jewel       | rare11 | A decoration that enhances the Botanist skill.                                                                                                        |
+| 2015 | Hard Geology Jewel 4            | Jewel       | rare11 | A decoration that enhances the Geologist skill.                                                                                                       |
+| 2016 | Hard Survival Jewel 4           | Jewel       | rare11 | A decoration that enhances the Survival Expert skill.                                                                                                 |
+| 2017 | Hard Specimen Jewel 4           | Jewel       | rare11 | A decoration that enhances the Entomologist skill.                                                                                                    |
+| 2018 | Enduring Jewel+ 4               | Jewel       | rare9  | A decoration that enhances the Item Prolonger skill.                                                                                                  |
+| 2019 | Defense Jewel+ 4                | Jewel       | rare9  | A decoration that enhances the Defense Boost skill.                                                                                                   |
+| 2020 | Hard Enduring Jewel 4           | Jewel       | rare11 | A decoration that enhances the Item Prolonger skill.                                                                                                  |
+| 2021 | Hard Defense Jewel 4            | Jewel       | rare10 | A decoration that enhances the Defense Boost skill.                                                                                                   |
+| 2022 | Artillery Jewel+ 4              | Jewel       | rare9  | A decoration that enhances the Artillery skill.                                                                                                       |
+| 2023 | Earplug Jewel+ 4                | Jewel       | rare12 | A decoration that enhances the Earplugs skill.                                                                                                        |
+| 2024 | Wind Resist Jewel+ 4            | Jewel       | rare12 | A decoration that enhances the Windproof skill.                                                                                                       |
+| 2025 | Attack Jewel+ 4                 | Jewel       | rare12 | A decoration that enhances the Attack Boost skill.                                                                                                    |
+| 2026 | Expert Jewel+ 4                 | Jewel       | rare12 | A decoration that enhances the Critical Eye skill.                                                                                                    |
+| 2027 | Handicraft Jewel+ 4             | Jewel       | rare12 | A decoration that enhances the Handicraft skill.                                                                                                      |
+| 2028 | Throttle Jewel+ 4               | Jewel       | rare11 | A decoration that enhances the Latent Power skill.                                                                                                    |
+| 2029 | Challenger Jewel+ 4             | Jewel       | rare11 | A decoration that enhances the Agitator skill.                                                                                                        |
+| 2030 | Potential Jewel+ 4              | Jewel       | rare11 | A decoration that enhances the Heroics skill.                                                                                                         |
+| 2031 | Furor Jewel+ 4                  | Jewel       | rare11 | A decoration that enhances the Resentment skill.                                                                                                      |
+| 2032 | Physique Jewel+ 4               | Jewel       | rare10 | A decoration that enhances the Constitution skill.                                                                                                    |
+| 2033 | Evasion Jewel+ 4                | Jewel       | rare11 | A decoration that enhances the Evade Window skill.                                                                                                    |
+| 2034 | Ironwall Jewel+ 4               | Jewel       | rare10 | A decoration that enhances the Guard skill.                                                                                                           |
+| 2035 | Friendship Jewel+ 4             | Jewel       | rare10 | A decoration that enhances the Wide-Range skill.                                                                                                      |
+| 2036 | Drain/Physique Jewel 4          | Jewel       | rare10 | A decoration that enhances the Stamina Thief and Constitution skills.                                                                                 |
+| 2037 | Fortitude/Physique Jewel 4      | Jewel       | rare9  | A decoration that enhances the Fortify and Constitution skills.                                                                                       |
+| 2038 | Crisis/Physique Jewel 4         | Jewel       | rare9  | A decoration that enhances the Resuscitate and Constitution skills.                                                                                   |
+| 2039 | Ironwall/Physique Jewel 4       | Jewel       | rare10 | A decoration that enhances the Guard and Constitution skills.                                                                                         |
+| 2040 | Friendship/Physique Jewel 4     | Jewel       | rare10 | A decoration that enhances the Wide-Range and Constitution skills.                                                                                    |
+| 2041 | Satiated/Physique Jewel 4       | Jewel       | rare9  | A decoration that enhances the Free Meal and Constitution skills.                                                                                     |
+| 2042 | Stonethrower/Physique Jewel 4   | Jewel       | rare9  | A decoration that enhances the Slinger Capacity and Constitution skills.                                                                              |
+| 2043 | Resistor/Physique Jewel 4       | Jewel       | rare10 | A decoration that enhances the Blight Resistance and Constitution skills.                                                                             |
+| 2044 | Flight/Physique Jewel 4         | Jewel       | rare10 | A decoration that enhances the Airborne and Constitution skills.                                                                                      |
+| 2045 | Sprinter/Physique Jewel 4       | Jewel       | rare10 | A decoration that enhances the Marathon Runner and Constitution skills.                                                                               |
+| 2046 | Refresh/Physique Jewel 4        | Jewel       | rare10 | A decoration that enhances the Stamina Surge and Constitution skills.                                                                                 |
+| 2047 | Jumping/Physique Jewel 4        | Jewel       | rare10 | A decoration that enhances the Evade Extender and Constitution skills.                                                                                |
+| 2048 | Sheath/Physique Jewel 4         | Jewel       | rare10 | A decoration that enhances the Quick Sheath and Constitution skills.                                                                                  |
+| 2049 | Gobbler/Physique Jewel 4        | Jewel       | rare10 | A decoration that enhances the Speed Eating and Constitution skills.                                                                                  |
+| 2050 | Grinder/Physique Jewel 4        | Jewel       | rare10 | A decoration that enhances the Speed Sharpening and Constitution skills.                                                                              |
+| 2051 | Bomber/Physique Jewel 4         | Jewel       | rare10 | A decoration that enhances the Bombardier and Constitution skills.                                                                                    |
+| 2052 | Fungiform/Physique Jewel 4      | Jewel       | rare10 | A decoration that enhances the Mushroomancer and Constitution skills.                                                                                 |
+| 2053 | Slider/Physique Jewel 4         | Jewel       | rare9  | A decoration that enhances the Affinity Sliding and Constitution skills.                                                                              |
+| 2054 | Guardian/Physique Jewel 4       | Jewel       | rare9  | A decoration that enhances the Offensive Guard and Constitution skills.                                                                               |
+| 2055 | Drain/Evasion Jewel 4           | Jewel       | rare10 | A decoration that enhances the Stamina Thief and Evade Window skills.                                                                                 |
+| 2056 | Fortitude/Evasion Jewel 4       | Jewel       | rare9  | A decoration that enhances the Fortify and Evade Window skills.                                                                                       |
+| 2057 | Crisis/Evasion Jewel 4          | Jewel       | rare9  | A decoration that enhances the Resuscitate and Evade Window skills.                                                                                   |
+| 2058 | Ironwall/Evasion Jewel 4        | Jewel       | rare10 | A decoration that enhances the Guard and Evade Window skills.                                                                                         |
+| 2059 | Friendship/Evasion Jewel 4      | Jewel       | rare10 | A decoration that enhances the Wide-Range and Evade Window skills.                                                                                    |
+| 2060 | Satiated/Evasion Jewel 4        | Jewel       | rare9  | A decoration that enhances the Free Meal and Evade Window skills.                                                                                     |
+| 2061 | Stonethrower/Evasion Jewel 4    | Jewel       | rare9  | A decoration that enhances the Slinger Capacity and Evade Window skills.                                                                              |
+| 2062 | Resistor/Evasion Jewel 4        | Jewel       | rare10 | A decoration that enhances the Blight Resistance and Evade Window skills.                                                                             |
+| 2063 | Flight/Evasion Jewel 4          | Jewel       | rare10 | A decoration that enhances the Airborne and Evade Window skills.                                                                                      |
+| 2064 | Sprinter/Evasion Jewel 4        | Jewel       | rare10 | A decoration that enhances the Marathon Runner and Evade Window skills.                                                                               |
+| 2065 | Refresh/Evasion Jewel 4         | Jewel       | rare10 | A decoration that enhances the Stamina Surge and Evade Window skills.                                                                                 |
+| 2066 | Jumping/Evasion Jewel 4         | Jewel       | rare10 | A decoration that enhances the Evade Extender and Evade Window skills.                                                                                |
+| 2067 | Sheath/Evasion Jewel 4          | Jewel       | rare10 | A decoration that enhances the Quick Sheath and Evade Window skills.                                                                                  |
+| 2068 | Gobbler/Evasion Jewel 4         | Jewel       | rare10 | A decoration that enhances the Speed Eating and Evade Window skills.                                                                                  |
+| 2069 | Grinder/Evasion Jewel 4         | Jewel       | rare10 | A decoration that enhances the Speed Sharpening and Evade Window skills.                                                                              |
+| 2070 | Bomber/Evasion Jewel 4          | Jewel       | rare10 | A decoration that enhances the Bombardier and Evade Window skills.                                                                                    |
+| 2071 | Fungiform/Evasion Jewel 4       | Jewel       | rare10 | A decoration that enhances the Mushroomancer and Evade Window skills.                                                                                 |
+| 2072 | Slider/Evasion Jewel 4          | Jewel       | rare9  | A decoration that enhances the Affinity Sliding and Evade Window skills.                                                                              |
+| 2073 | Guardian/Evasion Jewel 4        | Jewel       | rare9  | A decoration that enhances the Offensive Guard and Evade Window skills.                                                                               |
+| 2074 | Drain/Attack Jewel 4            | Jewel       | rare10 | A decoration that enhances the Stamina Thief and Attack Boost skills.                                                                                 |
+| 2075 | Fortitude/Attack Jewel 4        | Jewel       | rare9  | A decoration that enhances the Fortify and Attack Boost skills.                                                                                       |
+| 2076 | Crisis/Attack Jewel 4           | Jewel       | rare9  | A decoration that enhances the Resuscitate and Attack Boost skills.                                                                                   |
+| 2077 | Ironwall/Attack Jewel 4         | Jewel       | rare10 | A decoration that enhances the Guard and Attack Boost skills.                                                                                         |
+| 2078 | Friendship/Attack Jewel 4       | Jewel       | rare10 | A decoration that enhances the Wide-Range and Attack Boost skills.                                                                                    |
+| 2079 | Satiated/Attack Jewel 4         | Jewel       | rare9  | A decoration that enhances the Free Meal and Attack Boost skills.                                                                                     |
+| 2080 | Stonethrower/Attack Jewel 4     | Jewel       | rare9  | A decoration that enhances the Slinger Capacity and Attack Boost skills.                                                                              |
+| 2081 | Resistor/Attack Jewel 4         | Jewel       | rare10 | A decoration that enhances the Blight Resistance and Attack Boost skills.                                                                             |
+| 2082 | Flight/Attack Jewel 4           | Jewel       | rare10 | A decoration that enhances the Airborne and Attack Boost skills.                                                                                      |
+| 2083 | Sprinter/Attack Jewel 4         | Jewel       | rare10 | A decoration that enhances the Marathon Runner and Attack Boost skills.                                                                               |
+| 2084 | Refresh/Attack Jewel 4          | Jewel       | rare10 | A decoration that enhances the Stamina Surge and Attack Boost skills.                                                                                 |
+| 2085 | Jumping/Attack Jewel 4          | Jewel       | rare10 | A decoration that enhances the Evade Extender and Attack Boost skills.                                                                                |
+| 2086 | Sheath/Attack Jewel 4           | Jewel       | rare10 | A decoration that enhances the Quick Sheath and Attack Boost skills.                                                                                  |
+| 2087 | Gobbler/Attack Jewel 4          | Jewel       | rare10 | A decoration that enhances the Speed Eating and Attack Boost skills.                                                                                  |
+| 2088 | Grinder/Attack Jewel 4          | Jewel       | rare10 | A decoration that enhances the Speed Sharpening and Attack Boost skills.                                                                              |
+| 2089 | Bomber/Attack Jewel 4           | Jewel       | rare10 | A decoration that enhances the Bombardier and Attack Boost skills.                                                                                    |
+| 2090 | Fungiform/Attack Jewel 4        | Jewel       | rare10 | A decoration that enhances the Mushroomancer and Attack Boost skills.                                                                                 |
+| 2091 | Slider/Attack Jewel 4           | Jewel       | rare9  | A decoration that enhances the Affinity Sliding and Attack Boost skills.                                                                              |
+| 2092 | Guardian/Attack Jewel 4         | Jewel       | rare9  | A decoration that enhances the Offensive Guard and Attack Boost skills.                                                                               |
+| 2093 | Drain/Expert Jewel 4            | Jewel       | rare10 | A decoration that enhances the Stamina Thief and Critical Eye skills.                                                                                 |
+| 2094 | Fortitude/Expert Jewel 4        | Jewel       | rare9  | A decoration that enhances the Fortify and Critical Eye skills.                                                                                       |
+| 2095 | Crisis/Expert Jewel 4           | Jewel       | rare9  | A decoration that enhances the Resuscitate and Critical Eye skills.                                                                                   |
+| 2096 | Ironwall/Expert Jewel 4         | Jewel       | rare10 | A decoration that enhances the Guard and Critical Eye skills.                                                                                         |
+| 2097 | Friendship/Expert Jewel 4       | Jewel       | rare10 | A decoration that enhances the Wide-Range and Critical Eye skills.                                                                                    |
+| 2098 | Satiated/Expert Jewel 4         | Jewel       | rare9  | A decoration that enhances the Free Meal and Critical Eye skills.                                                                                     |
+| 2099 | Stonethrower/Expert Jewel 4     | Jewel       | rare9  | A decoration that enhances the Slinger Capacity and Critical Eye skills.                                                                              |
+| 2100 | Resistor/Expert Jewel 4         | Jewel       | rare10 | A decoration that enhances the Blight Resistance and Critical Eye skills.                                                                             |
+| 2101 | Flight/Expert Jewel 4           | Jewel       | rare10 | A decoration that enhances the Airborne and Critical Eye skills.                                                                                      |
+| 2102 | Sprinter/Expert Jewel 4         | Jewel       | rare10 | A decoration that enhances the Marathon Runner and Critical Eye skills.                                                                               |
+| 2103 | Refresh/Expert Jewel 4          | Jewel       | rare10 | A decoration that enhances the Stamina Surge and Critical Eye skills.                                                                                 |
+| 2104 | Jumping/Expert Jewel 4          | Jewel       | rare10 | A decoration that enhances the Evade Extender and Critical Eye skills.                                                                                |
+| 2105 | Sheath/Expert Jewel 4           | Jewel       | rare10 | A decoration that enhances the Quick Sheath and Critical Eye skills.                                                                                  |
+| 2106 | Gobbler/Expert Jewel 4          | Jewel       | rare10 | A decoration that enhances the Speed Eating and Critical Eye skills.                                                                                  |
+| 2107 | Grinder/Expert Jewel 4          | Jewel       | rare10 | A decoration that enhances the Speed Sharpening and Critical Eye skills.                                                                              |
+| 2108 | Bomber/Expert Jewel 4           | Jewel       | rare10 | A decoration that enhances the Bombardier and Critical Eye skills.                                                                                    |
+| 2109 | Fungiform/Expert Jewel 4        | Jewel       | rare10 | A decoration that enhances the Mushroomancer and Critical Eye skills.                                                                                 |
+| 2110 | Slider/Expert Jewel 4           | Jewel       | rare9  | A decoration that enhances the Affinity Sliding and Critical Eye skills.                                                                              |
+| 2111 | Guardian/Expert Jewel 4         | Jewel       | rare9  | A decoration that enhances the Offensive Guard and Critical Eye skills.                                                                               |
+| 2112 | Drain/Release Jewel 4           | Jewel       | rare11 | A decoration that enhances the Stamina Thief and Free Element/Ammo Up   skills.                                                                       |
+| 2113 | Fortitude/Release Jewel 4       | Jewel       | rare10 | A decoration that enhances the Fortify and Free Element/Ammo Up skills.                                                                               |
+| 2114 | Crisis/Release Jewel 4          | Jewel       | rare10 | A decoration that enhances the Resuscitate and Free Element/Ammo Up   skills.                                                                         |
+| 2115 | Ironwall/Release Jewel 4        | Jewel       | rare11 | A decoration that enhances the Guard and Free Element/Ammo Up skills.                                                                                 |
+| 2116 | Friendship/Release Jewel 4      | Jewel       | rare11 | A decoration that enhances the Wide-Range and Free Element/Ammo Up   skills.                                                                          |
+| 2117 | Satiated/Release Jewel 4        | Jewel       | rare10 | A decoration that enhances the Free Meal and Free Element/Ammo Up skills.                                                                             |
+| 2118 | Stonethrower/Release Jewel 4    | Jewel       | rare10 | A decoration that enhances the Slinger Capacity and Free Element/Ammo Up   skills.                                                                    |
+| 2119 | Resistor/Release Jewel 4        | Jewel       | rare11 | A decoration that enhances the Blight Resistance and Free Element/Ammo Up   skills.                                                                   |
+| 2120 | Flight/Release Jewel 4          | Jewel       | rare11 | A decoration that enhances the Airborne and Free Element/Ammo Up skills.                                                                              |
+| 2121 | Sprinter/Release Jewel 4        | Jewel       | rare11 | A decoration that enhances the Marathon Runner and Free Element/Ammo Up   skills.                                                                     |
+| 2122 | Refresh/Release Jewel 4         | Jewel       | rare11 | A decoration that enhances the Stamina Surge and Free Element/Ammo Up   skills.                                                                       |
+| 2123 | Jumping/Release Jewel 4         | Jewel       | rare11 | A decoration that enhances the Evade Extender and Free Element/Ammo Up   skills.                                                                      |
+| 2124 | Sheath/Release Jewel 4          | Jewel       | rare11 | A decoration that enhances the Quick Sheath and Free Element/Ammo Up   skills.                                                                        |
+| 2125 | Gobbler/Release Jewel 4         | Jewel       | rare11 | A decoration that enhances the Speed Eating and Free Element/Ammo Up   skills.                                                                        |
+| 2126 | Grinder/Release Jewel 4         | Jewel       | rare11 | A decoration that enhances the Speed Sharpening and Free Element/Ammo Up   skills.                                                                    |
+| 2127 | Bomber/Release Jewel 4          | Jewel       | rare11 | A decoration that enhances the Bombardier and Free Element/Ammo Up   skills.                                                                          |
+| 2128 | Fungiform/Release Jewel 4       | Jewel       | rare11 | A decoration that enhances the Mushroomancer and Free Element/Ammo Up   skills.                                                                       |
+| 2129 | Slider/Release Jewel 4          | Jewel       | rare10 | A decoration that enhances the Affinity Sliding and Free Element/Ammo Up   skills.                                                                    |
+| 2130 | Guardian/Release Jewel 4        | Jewel       | rare10 | A decoration that enhances the Offensive Guard and Free Element/Ammo Up   skills.                                                                     |
+| 2131 | Drain/Handicraft Jewel 4        | Jewel       | rare11 | A decoration that enhances the Stamina Thief and Handicraft skills.                                                                                   |
+| 2132 | Fortitude/Handicraft Jewel 4    | Jewel       | rare10 | A decoration that enhances the Fortify and Handicraft skills.                                                                                         |
+| 2133 | Crisis/Handicraft Jewel 4       | Jewel       | rare10 | A decoration that enhances the Resuscitate and Handicraft skills.                                                                                     |
+| 2134 | Ironwall/Handicraft Jewel 4     | Jewel       | rare11 | A decoration that enhances the Guard and Handicraft skills.                                                                                           |
+| 2135 | Friendship/Handicraft Jewel 4   | Jewel       | rare11 | A decoration that enhances the Wide-Range and Handicraft skills.                                                                                      |
+| 2136 | Satiated/Handicraft Jewel 4     | Jewel       | rare10 | A decoration that enhances the Free Meal and Handicraft skills.                                                                                       |
+| 2137 | Stonethrower/Handicraft Jewel 4 | Jewel       | rare10 | A decoration that enhances the Slinger Capacity and Handicraft skills.                                                                                |
+| 2138 | Resistor/Handicraft Jewel 4     | Jewel       | rare11 | A decoration that enhances the Blight Resistance and Handicraft skills.                                                                               |
+| 2139 | Flight/Handicraft Jewel 4       | Jewel       | rare11 | A decoration that enhances the Airborne and Handicraft skills.                                                                                        |
+| 2140 | Sprinter/Handicraft Jewel 4     | Jewel       | rare11 | A decoration that enhances the Marathon Runner and Handicraft skills.                                                                                 |
+| 2141 | Refresh/Handicraft Jewel 4      | Jewel       | rare11 | A decoration that enhances the Stamina Surge and Handicraft skills.                                                                                   |
+| 2142 | Jumping/Handicraft Jewel 4      | Jewel       | rare11 | A decoration that enhances the Evade Extender and Handicraft skills.                                                                                  |
+| 2143 | Sheath/Handicraft Jewel 4       | Jewel       | rare11 | A decoration that enhances the Quick Sheath and Handicraft skills.                                                                                    |
+| 2144 | Gobbler/Handicraft Jewel 4      | Jewel       | rare11 | A decoration that enhances the Speed Eating and Handicraft skills.                                                                                    |
+| 2145 | Grinder/Handicraft Jewel 4      | Jewel       | rare11 | A decoration that enhances the Speed Sharpening and Handicraft skills.                                                                                |
+| 2146 | Bomber/Handicraft Jewel 4       | Jewel       | rare11 | A decoration that enhances the Bombardier and Handicraft skills.                                                                                      |
+| 2147 | Fungiform/Handicraft Jewel 4    | Jewel       | rare11 | A decoration that enhances the Mushroomancer and Handicraft skills.                                                                                   |
+| 2148 | Slider/Handicraft Jewel 4       | Jewel       | rare10 | A decoration that enhances the Affinity Sliding and Handicraft skills.                                                                                |
+| 2149 | Guardian/Handicraft Jewel 4     | Jewel       | rare10 | A decoration that enhances the Offensive Guard and Handicraft skills.                                                                                 |
+| 2150 | Footing/Protection Jewel 4      | Jewel       | rare10 | A decoration that enhances the Tremor Resistance and Divine Blessing   skills.                                                                        |
+| 2151 | Charger/Protection Jewel 4      | Jewel       | rare10 | A decoration that enhances the Focus and Divine Blessing skills.                                                                                      |
+| 2152 | Enhancer/Protection Jewel 4     | Jewel       | rare10 | A decoration that enhances the Power Prolonger and Divine Blessing   skills.                                                                          |
+| 2153 | Destroyer/Protection Jewel 4    | Jewel       | rare10 | A decoration that enhances the Partbreaker and Divine Blessing skills.                                                                                |
+| 2154 | KO/Protection Jewel 4           | Jewel       | rare10 | A decoration that enhances the Slugger and Divine Blessing skills.                                                                                    |
+| 2155 | Potential/Protection Jewel 4    | Jewel       | rare10 | A decoration that enhances the Heroics and Divine Blessing skills.                                                                                    |
+| 2156 | Wind Resist/Protection Jewel 4  | Jewel       | rare10 | A decoration that enhances the Windproof and Divine Blessing skills.                                                                                  |
+| 2157 | Draw/Protection Jewel 4         | Jewel       | rare10 | A decoration that enhances the Critical Draw and Divine Blessing skills.                                                                              |
+| 2158 | Throttle/Protection Jewel 4     | Jewel       | rare10 | A decoration that enhances the Latent Power and Divine Blessing skills.                                                                               |
+| 2159 | Challenger/Protection Jewel 4   | Jewel       | rare10 | A decoration that enhances the Agitator and Divine Blessing skills.                                                                                   |
+| 2160 | Flawless/Protection Jewel 4     | Jewel       | rare10 | A decoration that enhances the Peak Performance and Divine Blessing   skills.                                                                         |
+| 2161 | Furor/Protection Jewel 4        | Jewel       | rare10 | A decoration that enhances the Resentment and Divine Blessing skills.                                                                                 |
+| 2162 | Mighty/Protection Jewel 4       | Jewel       | rare10 | A decoration that enhances the Maximum Might and Divine Blessing skills.                                                                              |
+| 2163 | Brace/Protection Jewel 4        | Jewel       | rare10 | A decoration that enhances the Flinch Free and Divine Blessing skills.                                                                                |
+| 2164 | Phoenix/Protection Jewel 4      | Jewel       | rare11 | A decoration that enhances the Coalescence and Divine Blessing skills.                                                                                |
+| 2165 | Earplug/Protection Jewel 4      | Jewel       | rare11 | A decoration that enhances the Earplugs and Divine Blessing skills.                                                                                   |
+| 2166 | Critical/Protection Jewel 4     | Jewel       | rare11 | A decoration that enhances the Critical Boost and Divine Blessing skills.                                                                             |
+| 2167 | Tenderizer/Protection Jewel 4   | Jewel       | rare11 | A decoration that enhances the Weakness Exploit and Divine Blessing   skills.                                                                         |
+| 2168 | Handicraft/Protection Jewel 4   | Jewel       | rare11 | A decoration that enhances the Handicraft and Divine Blessing skills.                                                                                 |
+| 2169 | Release/Protection Jewel 4      | Jewel       | rare10 | A decoration that enhances the Free Element/Ammo Up and Divine Blessing   skills.                                                                     |
+| 2170 | Footing/Medicine Jewel 4        | Jewel       | rare10 | A decoration that enhances the Tremor Resistance and Recovery Up skills.                                                                              |
+| 2171 | Charger/Medicine Jewel 4        | Jewel       | rare10 | A decoration that enhances the Focus and Recovery Up skills.                                                                                          |
+| 2172 | Enhancer/Medicine Jewel 4       | Jewel       | rare10 | A decoration that enhances the Power Prolonger and Recovery Up skills.                                                                                |
+| 2173 | Destroyer/Medicine Jewel 4      | Jewel       | rare10 | A decoration that enhances the Partbreaker and Recovery Up skills.                                                                                    |
+| 2174 | KO/Medicine Jewel 4             | Jewel       | rare10 | A decoration that enhances the Slugger and Recovery Up skills.                                                                                        |
+| 2175 | Potential/Medicine Jewel 4      | Jewel       | rare10 | A decoration that enhances the Heroics and Recovery Up skills.                                                                                        |
+| 2176 | Wind Resist/Medicine Jewel 4    | Jewel       | rare10 | A decoration that enhances the Windproof and Recovery Up skills.                                                                                      |
+| 2177 | Draw/Medicine Jewel 4           | Jewel       | rare10 | A decoration that enhances the Critical Draw and Recovery Up skills.                                                                                  |
+| 2178 | Throttle/Medicine Jewel 4       | Jewel       | rare10 | A decoration that enhances the Latent Power and Recovery Up skills.                                                                                   |
+| 2179 | Challenger/Medicine Jewel 4     | Jewel       | rare10 | A decoration that enhances the Agitator and Recovery Up skills.                                                                                       |
+| 2180 | Flawless/Medicine Jewel 4       | Jewel       | rare10 | A decoration that enhances the Peak Performance and Recovery Up skills.                                                                               |
+| 2181 | Furor/Medicine Jewel 4          | Jewel       | rare10 | A decoration that enhances the Resentment and Recovery Up skills.                                                                                     |
+| 2182 | Mighty/Medicine Jewel 4         | Jewel       | rare10 | A decoration that enhances the Maximum Might and Recovery Up skills.                                                                                  |
+| 2183 | Brace/Medicine Jewel 4          | Jewel       | rare10 | A decoration that enhances the Flinch Free and Recovery Up skills.                                                                                    |
+| 2184 | Phoenix/Medicine Jewel 4        | Jewel       | rare11 | A decoration that enhances the Coalescence and Recovery Up skills.                                                                                    |
+| 2185 | Earplug/Medicine Jewel 4        | Jewel       | rare11 | A decoration that enhances the Earplugs and Recovery Up skills.                                                                                       |
+| 2186 | Critical/Medicine Jewel 4       | Jewel       | rare11 | A decoration that enhances the Critical Boost and Recovery Up skills.                                                                                 |
+| 2187 | Tenderizer/Medicine Jewel 4     | Jewel       | rare11 | A decoration that enhances the Weakness Exploit and Recovery Up skills.                                                                               |
+| 2188 | Handicraft/Medicine Jewel 4     | Jewel       | rare11 | A decoration that enhances the Handicraft and Recovery Up skills.                                                                                     |
+| 2189 | Release/Medicine Jewel 4        | Jewel       | rare11 | A decoration that enhances the Free Element/Ammo Up and Recovery Up   skills.                                                                         |
+| 2190 | Footing/Vitality Jewel 4        | Jewel       | rare10 | A decoration that enhances the Tremor Resistance and Health Boost skills.                                                                             |
+| 2191 | Charger/Vitality Jewel 4        | Jewel       | rare10 | A decoration that enhances the Focus and Health Boost skills.                                                                                         |
+| 2192 | Enhancer/Vitality Jewel 4       | Jewel       | rare10 | A decoration that enhances the Power Prolonger and Health Boost skills.                                                                               |
+| 2193 | Destroyer/Vitality Jewel 4      | Jewel       | rare10 | A decoration that enhances the Partbreaker and Health Boost skills.                                                                                   |
+| 2194 | KO/Vitality Jewel 4             | Jewel       | rare10 | A decoration that enhances the Slugger and Health Boost skills.                                                                                       |
+| 2195 | Potential/Vitality Jewel 4      | Jewel       | rare10 | A decoration that enhances the Heroics and Health Boost skills.                                                                                       |
+| 2196 | Wind Resist/Vitality Jewel 4    | Jewel       | rare10 | A decoration that enhances the Windproof and Health Boost skills.                                                                                     |
+| 2197 | Draw/Vitality Jewel 4           | Jewel       | rare10 | A decoration that enhances the Critical Draw and Health Boost skills.                                                                                 |
+| 2198 | Throttle/Vitality Jewel 4       | Jewel       | rare10 | A decoration that enhances the Latent Power and Health Boost skills.                                                                                  |
+| 2199 | Challenger/Vitality Jewel 4     | Jewel       | rare10 | A decoration that enhances the Agitator and Health Boost skills.                                                                                      |
+| 2200 | Flawless/Vitality Jewel 4       | Jewel       | rare10 | A decoration that enhances the Peak Performance and Health Boost skills.                                                                              |
+| 2201 | Furor/Vitality Jewel 4          | Jewel       | rare10 | A decoration that enhances the Resentment and Health Boost skills.                                                                                    |
+| 2202 | Mighty/Vitality Jewel 4         | Jewel       | rare10 | A decoration that enhances the Maximum Might and Health Boost skills.                                                                                 |
+| 2203 | Brace/Vitality Jewel 4          | Jewel       | rare10 | A decoration that enhances the Flinch Free and Health Boost skills.                                                                                   |
+| 2204 | Phoenix/Vitality Jewel 4        | Jewel       | rare11 | A decoration that enhances the Coalescence and Health Boost skills.                                                                                   |
+| 2205 | Earplug/Vitality Jewel 4        | Jewel       | rare11 | A decoration that enhances the Earplugs and Health Boost skills.                                                                                      |
+| 2206 | Critical/Vitality Jewel 4       | Jewel       | rare11 | A decoration that enhances the Critical Boost and Health Boost skills.                                                                                |
+| 2207 | Tenderizer/Vitality Jewel 4     | Jewel       | rare11 | A decoration that enhances the Weakness Exploit and Health Boost skills.                                                                              |
+| 2208 | Handicraft/Vitality Jewel 4     | Jewel       | rare11 | A decoration that enhances the Handicraft and Health Boost skills.                                                                                    |
+| 2209 | Release/Vitality Jewel 4        | Jewel       | rare11 | A decoration that enhances the Free Element/Ammo Up and Health Boost   skills.                                                                        |
+| 2210 | Footing/Maintenance Jewel 4     | Jewel       | rare10 | A decoration that enhances the Tremor Resistance and Tool Specialist   skills.                                                                        |
+| 2211 | Charger/Maintenance Jewel 4     | Jewel       | rare10 | A decoration that enhances the Focus and Tool Specialist skills.                                                                                      |
+| 2212 | Enhancer/Maintenance Jewel 4    | Jewel       | rare10 | A decoration that enhances the Power Prolonger and Tool Specialist   skills.                                                                          |
+| 2213 | Destroyer/Maintenance Jewel 4   | Jewel       | rare10 | A decoration that enhances the Partbreaker and Tool Specialist skills.                                                                                |
+| 2214 | KO/Maintenance Jewel 4          | Jewel       | rare10 | A decoration that enhances the Slugger and Tool Specialist skills.                                                                                    |
+| 2215 | Potential/Maintenance Jewel 4   | Jewel       | rare10 | A decoration that enhances the Heroics and Tool Specialist skills.                                                                                    |
+| 2216 | Wind Resist/Maintenance Jewel 4 | Jewel       | rare10 | A decoration that enhances the Windproof and Tool Specialist skills.                                                                                  |
+| 2217 | Draw/Maintenance Jewel 4        | Jewel       | rare10 | A decoration that enhances the Critical Draw and Tool Specialist skills.                                                                              |
+| 2218 | Throttle/Maintenance Jewel 4    | Jewel       | rare10 | A decoration that enhances the Latent Power and Tool Specialist skills.                                                                               |
+| 2219 | Challenger/Maintenance Jewel 4  | Jewel       | rare10 | A decoration that enhances the Agitator and Tool Specialist skills.                                                                                   |
+| 2220 | Flawless/Maintenance Jewel 4    | Jewel       | rare10 | A decoration that enhances the Peak Performance and Tool Specialist   skills.                                                                         |
+| 2221 | Furor/Maintenance Jewel 4       | Jewel       | rare10 | A decoration that enhances the Resentment and Tool Specialist skills.                                                                                 |
+| 2222 | Mighty/Maintenance Jewel 4      | Jewel       | rare10 | A decoration that enhances the Maximum Might and Tool Specialist skills.                                                                              |
+| 2223 | Brace/Maintenance Jewel 4       | Jewel       | rare10 | A decoration that enhances the Flinch Free and Tool Specialist skills.                                                                                |
+| 2224 | Phoenix/Maintenance Jewel 4     | Jewel       | rare11 | A decoration that enhances the Coalescence and Tool Specialist skills.                                                                                |
+| 2225 | Earplug/Maintenance Jewel 4     | Jewel       | rare11 | A decoration that enhances the Earplugs and Tool Specialist skills.                                                                                   |
+| 2226 | Critical/Maintenance Jewel 4    | Jewel       | rare11 | A decoration that enhances the Critical Boost and Tool Specialist skills.                                                                             |
+| 2227 | Tenderizer/Maintenance Jewel 4  | Jewel       | rare11 | A decoration that enhances the Weakness Exploit and Tool Specialist   skills.                                                                         |
+| 2228 | Handicraft/Maintenance Jewel 4  | Jewel       | rare11 | A decoration that enhances the Handicraft and Tool Specialist skills.                                                                                 |
+| 2229 | Release/Maintenance Jewel 4     | Jewel       | rare11 | A decoration that enhances the Free Element/Ammo Up and Tool Specialist   skills.                                                                     |
+| 2230 | Footing/Physique Jewel 4        | Jewel       | rare11 | A decoration that enhances the Tremor Resistance and Constitution skills.                                                                             |
+| 2231 | Charger/Physique Jewel 4        | Jewel       | rare11 | A decoration that enhances the Focus and Constitution skills.                                                                                         |
+| 2232 | Enhancer/Physique Jewel 4       | Jewel       | rare11 | A decoration that enhances the Power Prolonger and Constitution skills.                                                                               |
+| 2233 | Destroyer/Physique Jewel 4      | Jewel       | rare11 | A decoration that enhances the Partbreaker and Constitution skills.                                                                                   |
+| 2234 | KO/Physique Jewel 4             | Jewel       | rare11 | A decoration that enhances the Slugger and Constitution skills.                                                                                       |
+| 2235 | Potential/Physique Jewel 4      | Jewel       | rare11 | A decoration that enhances the Heroics and Constitution skills.                                                                                       |
+| 2236 | Wind Resist/Physique Jewel 4    | Jewel       | rare11 | A decoration that enhances the Windproof and Constitution skills.                                                                                     |
+| 2237 | Draw/Physique Jewel 4           | Jewel       | rare11 | A decoration that enhances the Critical Draw and Constitution skills.                                                                                 |
+| 2238 | Throttle/Physique Jewel 4       | Jewel       | rare11 | A decoration that enhances the Latent Power and Constitution skills.                                                                                  |
+| 2239 | Challenger/Physique Jewel 4     | Jewel       | rare11 | A decoration that enhances the Agitator and Constitution skills.                                                                                      |
+| 2240 | Flawless/Physique Jewel 4       | Jewel       | rare11 | A decoration that enhances the Peak Performance and Constitution skills.                                                                              |
+| 2241 | Furor/Physique Jewel 4          | Jewel       | rare11 | A decoration that enhances the Resentment and Constitution skills.                                                                                    |
+| 2242 | Mighty/Physique Jewel 4         | Jewel       | rare11 | A decoration that enhances the Maximum Might and Constitution skills.                                                                                 |
+| 2243 | Brace/Physique Jewel 4          | Jewel       | rare11 | A decoration that enhances the Flinch Free and Constitution skills.                                                                                   |
+| 2244 | Phoenix/Physique Jewel 4        | Jewel       | rare12 | A decoration that enhances the Coalescence and Constitution skills.                                                                                   |
+| 2245 | Earplug/Physique Jewel 4        | Jewel       | rare12 | A decoration that enhances the Earplugs and Constitution skills.                                                                                      |
+| 2246 | Critical/Physique Jewel 4       | Jewel       | rare12 | A decoration that enhances the Critical Boost and Constitution skills.                                                                                |
+| 2247 | Tenderizer/Physique Jewel 4     | Jewel       | rare12 | A decoration that enhances the Weakness Exploit and Constitution skills.                                                                              |
+| 2248 | Handicraft/Physique Jewel 4     | Jewel       | rare12 | A decoration that enhances the Handicraft and Constitution skills.                                                                                    |
+| 2249 | Release/Physique Jewel 4        | Jewel       | rare12 | A decoration that enhances the Free Element/Ammo Up and Constitution   skills.                                                                        |
+| 2250 | Footing/Evasion Jewel 4         | Jewel       | rare11 | A decoration that enhances the Tremor Resistance and Evade Window skills.                                                                             |
+| 2251 | Charger/Evasion Jewel 4         | Jewel       | rare11 | A decoration that enhances the Focus and Evade Window skills.                                                                                         |
+| 2252 | Enhancer/Evasion Jewel 4        | Jewel       | rare11 | A decoration that enhances the Power Prolonger and Evade Window skills.                                                                               |
+| 2253 | Destroyer/Evasion Jewel 4       | Jewel       | rare11 | A decoration that enhances the Partbreaker and Evade Window skills.                                                                                   |
+| 2254 | KO/Evasion Jewel 4              | Jewel       | rare11 | A decoration that enhances the Slugger and Evade Window skills.                                                                                       |
+| 2255 | Potential/Evasion Jewel 4       | Jewel       | rare11 | A decoration that enhances the Heroics and Evade Window skills.                                                                                       |
+| 2256 | Wind Resist/Evasion Jewel 4     | Jewel       | rare11 | A decoration that enhances the Windproof and Evade Window skills.                                                                                     |
+| 2257 | Draw/Evasion Jewel 4            | Jewel       | rare11 | A decoration that enhances the Critical Draw and Evade Window skills.                                                                                 |
+| 2258 | Throttle/Evasion Jewel 4        | Jewel       | rare11 | A decoration that enhances the Latent Power and Evade Window skills.                                                                                  |
+| 2259 | Challenger/Evasion Jewel 4      | Jewel       | rare11 | A decoration that enhances the Agitator and Evade Window skills.                                                                                      |
+| 2260 | Flawless/Evasion Jewel 4        | Jewel       | rare11 | A decoration that enhances the Peak Performance and Evade Window skills.                                                                              |
+| 2261 | Furor/Evasion Jewel 4           | Jewel       | rare11 | A decoration that enhances the Resentment and Evade Window skills.                                                                                    |
+| 2262 | Mighty/Evasion Jewel 4          | Jewel       | rare11 | A decoration that enhances the Maximum Might and Evade Window skills.                                                                                 |
+| 2263 | Brace/Evasion Jewel 4           | Jewel       | rare11 | A decoration that enhances the Flinch Free and Evade Window skills.                                                                                   |
+| 2264 | Phoenix/Evasion Jewel 4         | Jewel       | rare12 | A decoration that enhances the Coalescence and Evade Window skills.                                                                                   |
+| 2265 | Earplug/Evasion Jewel 4         | Jewel       | rare12 | A decoration that enhances the Earplugs and Evade Window skills.                                                                                      |
+| 2266 | Critical/Evasion Jewel 4        | Jewel       | rare12 | A decoration that enhances the Critical Boost and Evade Window skills.                                                                                |
+| 2267 | Tenderizer/Evasion Jewel 4      | Jewel       | rare12 | A decoration that enhances the Weakness Exploit and Evade Window skills.                                                                              |
+| 2268 | Handicraft/Evasion Jewel 4      | Jewel       | rare12 | A decoration that enhances the Handicraft and Evade Window skills.                                                                                    |
+| 2269 | Release/Evasion Jewel 4         | Jewel       | rare12 | A decoration that enhances the Free Element/Ammo Up and Evade Window   skills.                                                                        |
+| 2270 | Survival Jewel 1                | Jewel       | rare9  | A decoration that enhances the Survival Expert skill.                                                                                                 |
+| 2271 | Unavailable                     | Jewel       | rare9  | A decoration that enhances the Aquatic/Polar Mobility skill.                                                                                          |
+| 2272 | Warming Jewel 2                 | Jewel       | rare9  | A decoration that enhances the Coldproof skill.                                                                                                       |
+| 2273 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2274 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2275 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2276 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2277 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2278 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2279 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2280 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2281 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2282 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2283 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2284 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2285 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2286 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2287 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2288 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2289 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2290 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2291 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2292 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2293 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2294 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2295 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2296 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2297 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2298 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2299 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2300 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2301 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2302 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2303 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2304 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2305 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2306 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2307 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2308 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2309 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2310 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2311 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2312 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2313 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2314 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2315 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2316 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2317 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2318 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2319 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2320 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2321 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2322 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2323 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2324 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2325 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2326 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2327 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2328 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2329 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2330 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2331 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2332 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2333 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2334 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2335 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2336 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2337 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2338 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2339 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2340 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2341 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2342 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2343 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2344 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2345 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2346 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2347 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2348 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2349 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2350 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2351 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2352 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2353 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2354 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2355 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2356 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2357 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2358 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2359 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2360 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2361 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2362 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2363 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2364 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2365 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2366 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2367 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2368 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2369 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2370 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2371 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2372 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2373 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2374 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2375 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2376 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2377 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2378 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2379 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2380 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2381 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2382 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2383 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2384 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2385 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2386 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2387 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2388 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2389 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2390 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2391 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2392 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2393 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2394 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2395 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2396 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2397 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2398 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2399 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2400 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2401 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2402 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2403 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2404 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2405 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2406 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2407 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2408 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2409 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2410 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2411 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2412 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2413 | Plum Flower Pot                 | Special     | rare4  | A vivid plum blossom that's a bit fickle about where it's planted.   (Holiday Joy decor)                                                              |
+| 2414 | Decorative Tree                 | Special     | rare4  | Decorative branches that have an energy and cuteness about them. (Holiday   Joy decor)                                                                |
+| 2415 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2416 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2417 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2418 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2419 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2420 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2421 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2422 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2423 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2424 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2425 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2426 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2427 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2428 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2429 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2430 | Felyne Balloon                  | Special     | rare4  | A cute hanging balloon that looks like a Felyne. (Grand Appreciation   decor)                                                                         |
+| 2431 | Grimalkyne Balloon (White)      | Special     | rare4  | A cute hanging balloon that looks like a Grimalkyne. (Grand Appreciation   decor)                                                                     |
+| 2432 | Grimalkyne Balloon (Black)      | Special     | rare4  | A cute hanging balloon that looks like a Grimalkyne. (Grand Appreciation   decor)                                                                     |
+| 2433 | Gajalaka Balloon                | Special     | rare4  | A cute hanging balloon that looks like a Gajalaka. (Grand Appreciation   decor)                                                                       |
+| 2434 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2435 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2436 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2437 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2438 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2439 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2440 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2441 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2442 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2443 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2444 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2445 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2446 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2447 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2448 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2449 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2450 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2451 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2452 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2453 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2454 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2455 | Joyful Lanterns                 | Special     | rare4  | Large lanterns that fill a room with a red glow. (Holiday Joy decor)                                                                                  |
+| 2456 | Sky Lantern Lights              | Special     | rare4  | Numerous sky lanterns float in the sky and light up the room.                                                                                         |
+| 2457 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2458 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2459 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2460 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2461 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2462 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2463 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2464 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2465 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2466 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2467 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2468 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2469 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2470 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2471 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2472 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2473 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2474 | Paper Lantern                   | Special     | rare4  | A paper lantern that dimly shines with a close warmth. (Holiday Joy   decor)                                                                          |
+| 2475 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2476 | Round Paper Lanterns            | Special     | rare4  | A simple, but fashionable lamp. (Grand Appreciation decor)                                                                                            |
+| 2477 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2478 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2479 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2480 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2481 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2482 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2483 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2484 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2485 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2486 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2487 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2488 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2489 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2490 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2491 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2492 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2493 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2494 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2495 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2496 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2497 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2498 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2499 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2500 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2501 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2502 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2503 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2504 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2505 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2506 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2507 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2508 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2509 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2510 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2511 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2512 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2513 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2514 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2515 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2516 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2517 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2518 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2519 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2520 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2521 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2522 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2523 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2524 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2525 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2526 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2527 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2528 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2529 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2530 | Joyful Platter                  | Special     | rare4  | A special plate of food, cooked with hot fire and lots of oil. (Holiday   Joy Fest Special Platter)                                                   |
+| 2531 | Luxury Platter                  | Special     | rare4  | An exquisite platter of food, using only the highest quality ingredients.   (Grand Appreciation Special Platter)                                      |
+| 2532 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2533 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2534 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2535 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2536 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2537 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2538 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2539 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2540 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2541 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2542 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2543 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2544 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2545 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2546 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2547 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2548 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2549 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2550 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2551 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2552 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2553 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2554 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2555 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2556 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2557 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2558 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2559 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2560 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2561 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2562 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2563 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2564 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2565 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2566 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2567 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2568 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2569 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2570 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2571 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2572 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2573 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2574 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2575 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2576 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2577 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2578 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2579 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2580 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2581 | Joyful Snowman                  | Special     | rare4  | An illuminated snowman that looks a bit normal, but...? (Holiday Joy   decor)                                                                         |
+| 2582 | Appreciative Snowman            | Special     | rare4  | A curious blue snowman with a mysterious disc attached to it. (Grand   Appreciation decor)                                                            |
+| 2583 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2584 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2585 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2586 | Sky Lanterns                    | Special     | rare4  | Skylights that float curiously in the air. (Grand Appreciation decor)                                                                                 |
+| 2587 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2588 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2589 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2590 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2591 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2592 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2593 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2594 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2595 | Masterpiece Sketches            | Special     | rare4  | Peerless drawings from two storied creators. Official works! (Grand   Appreciation decor)                                                             |
+| 2596 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2597 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2598 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2599 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2600 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2601 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2602 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2603 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2604 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2605 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2606 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2607 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2608 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2609 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2610 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2611 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2612 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2613 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2614 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2615 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2616 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2617 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2618 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2619 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2620 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2621 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2622 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2623 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2624 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2625 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2626 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2627 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2628 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2629 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2630 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2631 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2632 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2633 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2634 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2635 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2636 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2637 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2638 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2639 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2640 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2641 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2642 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2643 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2644 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2645 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2646 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2647 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2648 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2649 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2650 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2651 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2652 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2653 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2654 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2655 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2656 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2657 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2658 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2659 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2660 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2661 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2662 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2663 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2664 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2665 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2666 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2667 | Unavailable                     | Material    | rare1  | A voucher given to those who assisted in the special investigation. Bring   it to the Smithy for a nice surprise!                                     |
+| 2668 | Unavailable                     | Material    | rare1  | A ticket with a Mosswine and Felyne drawn on it. Bring it to the Smithy   for a nice surprise!                                                        |
+| 2669 | Unavailable                     | Material    | rare1  | A ticket with a Wiggler and eyepatch drawn on it. Bring it to the Smithy   for a nice surprise!                                                       |
+| 2670 | Unavailable                     | Material    | rare1  | A ticket with a Kulu-Ya-Ku drawn on it. Bring it to the Smithy for a nice   surprise!                                                                 |
+| 2671 | Unavailable                     | Material    | rare1  | A ticket with the heroic black ruler drawn on it. Bring it to the Smithy   for a nice surprise!                                                       |
+| 2672 | Unavailable                     | Material    | rare1  | A strange stone that projects illusions. Bring it to the Smithy for a   nice surprise!                                                                |
+| 2673 | Unavailable                     | Material    | rare1  | A substance used to augment a witcher's abilities. Bring it to the Smithy   for a nice surprise!                                                      |
+| 2674 | Unavailable                     | Material    | rare1  | Reduces ice element damage. Also nullifies iceblight, cold effects, and   mobility reduction from deep snow.                                          |
+| 2675 | Freezer Ticket                  | Material    | rare9  | Named for the new Hoarfrost Reach invention that keeps food cold! Bring   it to the Smithy for a nice surprise!                                       |
+| 2676 | Pearlspring Ticket              | Material    | rare9  | A ticket featuring a Pearlspring Macaque bathing in a spring. Bring it to   the Smithy for a nice surprise!                                           |
+| 2677 | Snowball                        | Normal      | rare4  | Throw these and have snowball fights with friends! If you hit someone   multiple times...!? <STYL MOJI_YELLOW_DEFAULT>(Quest Only)</STYL>             |
+| 2678 | Snowman                         | Normal      | rare4  | A giant snowman which you can use to create snowballs. Given to you when   you join the Seliana Fest.                                                 |
+| 2679 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2680 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2681 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2682 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2683 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2684 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2685 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2686 | Steel Melding Ticket            | Material    | rare6  | A ticket with a peculiar melding recipe printed on it. Give it to the   Seliana Melder and...!?                                                       |
+| 2687 | Silver Melding Ticket           | Material    | rare7  | A ticket with a special melding recipe printed on it. Give it to the   Seliana Melder and...!?                                                        |
+| 2688 | Steel Melding Feystone          | Material    | rare6  | Unavailable                                                                                                                                           |
+| 2689 | Silver Melding Feystone         | Material    | rare7  | Unavailable                                                                                                                                           |
+| 2690 | Gold Melding Ticket             | Material    | rare10 | A ticket with a surprising melding recipe printed on it. Give it to the   Seliana Melder and...!?                                                     |
+| 2691 | Astral Melding Ticket           | Material    | rare11 | A ticket with a miraculous melding recipe printed on it. Give it to the   Seliana Melder and...!?                                                     |
+| 2692 | Gold Melding Feystone           | Material    | rare10 | Unavailable                                                                                                                                           |
+| 2693 | Astral Melding Feystone         | Material    | rare11 | Unavailable                                                                                                                                           |
+| 2694 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2695 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2696 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2697 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2698 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2699 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2700 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2701 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2702 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2703 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2704 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2705 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2706 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2707 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2708 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2709 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2710 | Joyful Ticket                   | Material    | rare9  | A ticket you receive for attending the Holiday Joy Fest. Exchange it for   special equipment or items.                                                |
+| 2711 | Penguin Ticket                  | Material    | rare10 | A pair of Duffel Penguins adorn this ticket. Their expression is   unreadable. Show it to the Smithy!                                                 |
+| 2712 | Sealed Dragon Cloth             | Material    | rare10 | A cloth used to seal the corpse of a dreaded elder dragon. Truth or lie,   the ominousness is palatable.                                              |
+| 2713 | Buff Ticket                     | Material    | rare10 | The product of you defining those muscles and getting pumped up! Show it   to the Smithy!                                                             |
+| 2714 | Pickaxe Ticket                  | Material    | rare10 | Blueprints for hunters who need a handy companion when searching for rare   ores. Show it to the Smithy!                                              |
+| 2715 | Gratitude Ticket                | Material    | rare9  | A ticket you receive for attending the Grand Appreciation Fest. Exchange   it for special equipment or items.                                         |
+| 2716 | Wyverian Ticket                 | Material    | rare10 | Proof of your friendly relations with the Wyverians. A mysterious seal is   printed on it. Show it to the Smithy!                                     |
+| 2717 | Fest Ticket                     | Material    | rare10 | A gold foil leaf ticket, used as decoration for the guild's festivals.   Bring it to the Smithy and...!?                                              |
+| 2718 | Meaty Canteen Ticket            | Material    | rare10 | The chef's cooked up a juicy and beefy meal, just for you! Show this   order to the Smithy!                                                           |
+| 2719 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2720 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2721 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2722 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2723 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2724 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2725 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2726 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2727 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2728 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2729 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2730 | Unity Symbol                    | Material    | rare10 | Recent good tidings from friends the world over. They speak of unreal   tales! Show it to the Smithy!                                                 |
+| 2731 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2732 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2733 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2734 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2735 | VIP Joyful Ticket               | Material    | rare12 | A rare ticket obtained during the Holiday Joy Fest. Can be used to craft   layered armor and charms.                                                  |
+| 2736 | VIP Gratitude Ticket            | Material    | rare12 | A rare ticket obtained during the Grand Appreciation Fest. Can be used to   craft layered armor and charms.                                           |
+| 2737 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2738 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2739 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2740 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2741 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2742 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2743 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2744 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2745 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2746 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2747 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2748 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2749 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2750 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2751 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2752 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2753 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2754 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2755 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2756 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2757 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2758 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2759 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2760 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2761 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2762 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2763 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2764 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2765 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2766 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2767 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2768 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2769 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2770 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2771 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2772 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2773 | Unavailable                     | Normal      | rare4  | Unavailable                                                                                                                                           |
+| 2774 | Unavailable                     | Normal      | rare4  | Unavailable
 
 _Credit to Jodo, Dallagen, Ezekial and lsp_
