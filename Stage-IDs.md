@@ -10,12 +10,15 @@ st104 | Rotten Vale
 st105 | Elder Recess
 st106 | Great Ravine
 st107 | Great Ravine (Story Map to Coral Highlands)
+st108 | Hoarfrost Reach
 st200 | _Infinity of Nothing_
 st201 | Special Arena
 st202 | Arena (Challenge)
 st301 | Astera
-st302 | Gathering Hub
+st302 | Gathering Hub (Astera)
 st303 | Research Base
+st305 | Seliana
+st306 | Gathering Hub (Seliana)
 st400 | _Crashes game_
 st401 | Ancient Forest (Flooded / Intro)
 st403 | Everstream
