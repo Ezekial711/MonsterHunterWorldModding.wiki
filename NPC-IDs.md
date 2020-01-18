@@ -77,13 +77,13 @@
 | npc131 | Shy Scholar | |
 | npc132 | ??? | |
 | npc133 | ??? | |
-| npc134 | Squad Manager | |
+| npc134 | Event Manager | |
 | npc135 | ??? | |
 | npc136 | ??? | |
 | npc137 | ??? | |
 | npc138 | ??? | |
 | npc139 | ??? | |
-| npc140 | ??? | |
+| npc140 | Moogle | |
 | npc151 | ??? | |
 | npc152 | ??? | |
 | npc153 | ??? | |
@@ -103,6 +103,7 @@
 | npc167 | ??? | |
 | npc168 | ??? | |
 | npc169 | ??? | |
+| npc170 | Geralt of Rivia | |
 | npc201 | ??? | |
 | npc202 | ??? | |
 | npc203 | ??? | |
@@ -120,7 +121,7 @@
 | npc256 | Busy Fiver | |
 | npc257 | Commission Member | |
 | npc258 | Commission Member | |
-| npc259 | ??? | |
+| npc259 | Third Fleet Felyne | |
 | npc260 | ??? | |
 | npc261 | ??? | |
 | npc262 | ??? | |
@@ -130,7 +131,7 @@
 | npc301 | Hub Lass | |
 | npc302 | Arena Lass | |
 | npc303 | Hub Provisions | |
-| npc304 | Squad Manager | |
+| npc304 | Event Manager | |
 | npc305 | Hopeful Felyne | |
 | npc306 | ??? | |
 | npc307 | Feeder Felyne | |
@@ -152,6 +153,48 @@
 | npc607 | ??? | |
 | npc608 | ??? | |
 | npc609 | ??? | |
+| npc610 | Smithy Apprentice | |
+| npc611 | Chief Botanist | |
+| npc612 | Endemic Life Researcher | |
+| npc613 | Lynian Researcher | |
+| npc701 | Grammeowster Chef | |
+| npc702 | Seliana Stockpiler | |
+| npc703 | Seliana Melder | |
+| npc704 | Seliana Sailor | |
+| npc705 | ??? | |
+| npc706 | Seliana Armory | |
+| npc707 | Housekeeper | |
+| npc708 | Pub Event Manager | |
+| npc709 | Pub Arena Manager | |
+| npc710 | Pub Lass | |
+| npc711 | Pub Stockpiler | |
+| npc712 | Tundra Wyverian | |
+| npc713 | Pub Resource Manager | |
+| npc714 | Pub Sailor | |
+| npc730 | Helpful Felyne | |
+| npc731 | Busybody Felyne | |
+| npc732 | Busybody Fiver | |
+| npc741 | Ambitious Fourth | |
+| npc743 | Reliable Fiver | |
+| npc749 | Studious Biologist | |
+| npc754 | Dual-blading Hunter | |
+| npc755 | Felyne Server | |
+| npc756 | Felyne Waiter | |
+| npc757 | Bowgunner Hunter | |
+| npc758 | Commission Member | |
+| npc759 | Foot Soaking Fiver | |
+| npc760 | Soaker Dude | |
+| npc761 | Bathing Bambina | |
+| npc762 | Lone Soaker | |
+| npc763 | Sauna Dude | |
+| npc764 | Motivated Fourth | |
+| npc765 | Curious Fiver | |
+| npc766 | Fussy Fourth | |
+| npc767 | Overzealous Fifth | |
+| npc781 | Young Smithy | |
+| npc782 | Vice Chief Ecologist | |
+| npc792 | Smithy Vendor | |
+| npc793 | Third Fleet Resources | |
 | npc801 | ??? | |
 | npc802 | ??? | |
 | npc803 | ??? | |
