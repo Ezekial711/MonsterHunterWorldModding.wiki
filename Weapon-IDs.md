@@ -17,8 +17,6 @@
   * [Slinger](#slinger)
 <!-- toc -->
 
-* [Weapon ID and Model Path Sheet](https://docs.google.com/spreadsheets/d/1deWVNE0_Lvm6uk7_xft--K3IAeZG1LKNXbZMBoITXVY/edit?usp=sharing)
-
 ## List of Weapons
 
 **wp = weapons folder**
