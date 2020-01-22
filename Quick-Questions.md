@@ -1,6 +1,8 @@
 **1. WHERE DO I DROP MODS?**
 
-Usually mods come in zip folders, you extract them using programs like 7zip https://www.7-zip.org/download.html and dropping the nativePC folder inside into the monster hunter world directory: 
+In an attempt to block mods, it is required to use [Stracker's Loader](https://www.nexusmods.com/monsterhunterworld/mods/1982) post Iceborne update. Extract the files inside the Loader archive to the directory where the game executable (MonsterHunterWorld.exe) is located and you are ready to use mods.
+
+Usually mods themselves come in zip folders, you extract them using programs like [7-Zip](https://www.7-zip.org/download.html ) and drop them into the "nativePC" folder inside the Monster Hunter World directory: 
 
 ![](https://i.imgur.com/uimaCme.png) 
 
