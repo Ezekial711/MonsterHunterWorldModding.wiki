@@ -5,9 +5,9 @@
 [https://www.nexusmods.com/monsterhunterworld/mods/411](https://www.nexusmods.com/monsterhunterworld/mods/411) 
 
  1. This is a program made by MHVuze, which dumps the entire chunk file:
-[https://www.nexusmods.com/monsterhunterworld/mods/6 ](https://www.nexusmods.com/monsterhunterworld/mods/6 )
+[https://www.nexusmods.com/monsterhunterworld/mods/6 ](https://www.nexusmods.com/monsterhunterworld/mods/6)
 
-**2.** For both of these programs you will need to copy a file for it to function. 
+**2.** For both of these programs you will need to copy a file for it to function. Capcom has stopped distributing the required file post Iceborne update, so you will need to get "oo2core_8_win64.dll" from another game such as [Warframe](https://store.steampowered.com/app/230410/Warframe/) (F2P) or [STAR WARS Jedi: Fallen Order](https://store.steampowered.com/app/1172380/STAR_WARS_Jedi_Fallen_Order/).
 
  ![](https://cdn.discordapp.com/attachments/504364778630807562/526805866481975307/unknown.png)
 
@@ -15,11 +15,11 @@
  
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526805916629073937/unknown.png)
  
-**4.** For the World Chunk Tool all you need to do is drag the chunk folder onto the program and it will begin extracting in a CMD window. 
+**4.** For WorldChunkTool all you need to do is drag the chunk folder onto the program and it will begin extracting in a CMD window. The extracted files will be written to the same folder where your chunk is located. Be aware of the estimated disk space required for extraction. Because of intricate technicalities, this estimate can vary by a couple hundred MB to a couple GB. Safe to say, make sure there is more than enough space on your drive before extracting the chunk.
  
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526805953388216322/unknown.png)
 
-**5.** A dialogue will appear, you will need to hit enter. 
+**5.** The application will continuously inform you which file it is currently extracting, so you will know it's still working. It will take a while, just be patient. 
 
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526805983717228555/unknown.png)
  
