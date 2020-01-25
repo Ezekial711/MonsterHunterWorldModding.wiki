@@ -46,6 +46,14 @@ ot041 | Aloha
 ot042 | Ghost
 ot043 | Snow
 ot044 | Gala
+ot046 | Barioth
+ot047 | Nargacuga?
+ot048 | Glavenus
+ot049 | Brachydios
+ot050 | Tigrex
+ot054 | Namielle?
+ot062 | Boaboa
+ot200 | Gajalaka
 
 # Detailed Information On Armors
 
