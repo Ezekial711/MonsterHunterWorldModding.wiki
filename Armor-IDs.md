@@ -121,17 +121,17 @@
 | 134 | Guild Cro ß  ß | pl048_0000 | Chunk G0 | 
 | 137 | Zorah  α | pl038_0000 | Chunk G0 | 
 | 138 | Zorah  ß | pl038_0010 | Chunk G0 | 
-| 145 | Blo ßom Layered  | pl074_0000 | Chunk G0 | 
+| 145 | Blossom Layered  | pl074_0000 | Chunk G0 | 
 | 146 | Diver Layered  | pl075_0000 | Chunk G0 | 
 | 147 | Chainmail  α | pl014_0000 | Chunk G0 | 
 | 148 | Chainmail  ß | pl014_0000 | Chunk G0 | 
 | 149 | Skull Mask α | pl054_0000 | Chunk G0 | 
-| 151 | Commi ßion Gorget α | pl053_0000 | Chunk G0 | 
-| 152 | Commi ßion Gorget ß | pl053_0000 | Chunk G0 | 
+| 151 | Commission Gorget α | pl053_0000 | Chunk G0 | 
+| 152 | Commission Gorget ß | pl053_0000 | Chunk G0 | 
 | 153 | Faux Felyne α | pl055_0000 | Chunk G0 | 
-| 154 | Mo ßwine Mask α | pl056_0000 | Chunk G0 | 
+| 154 | Mosswine Mask α | pl056_0000 | Chunk G0 | 
 | 155 | Brigade Layered  | pl036_0000 | Chunk G0 | 
-| 156 | Guild Cro ß Layered  | pl048_0000 | Chunk G0 | 
+| 156 | Guild Cross Layered  | pl048_0000 | Chunk G0 | 
 | 157 | Harvest Layered  | pl076_0000 | Chunk G0 | 
 | 158 | Orion Layered Cap | pl077_0000 | Chunk G0 | 
 | 159 | Gala Suit Layered  | pl078_0000 | Chunk G0 | 
@@ -149,7 +149,7 @@
 | 185 | Dragonking Eyepatch α | pl061_0000 | Chunk G0 | 
 | 191 | Kulve Taroth's Fury α | pl049_0000 | Chunk G0 | 
 | 192 | Kulve Taroth's Fury ß | pl049_0010 | Chunk G0 | 
-| 193 | Blo ßom  | pl074_0000 | Chunk G0 | 
+| 193 | Blossom  | pl074_0000 | Chunk G0 | 
 | 194 | Diver's Mask | pl075_0000 | Chunk G0 | 
 | 195 | Harvest Flor | pl076_0000 | Chunk G0 | 
 | 196 | Orion Cap | pl077_0000 | Chunk G0 | 
@@ -160,7 +160,7 @@
 | 204 | Bushi Kabuto "Sabi" | pl066_0000 | Chunk G0 | 
 | 205 | Bushi Kabuto "Homare" | pl066_0010 | Chunk G0 | 
 | 206 | Drachen Armet α | pl073_0000 | Chunk G0 | 
-| 207 | Blo ßom  α | pl074_0000 | Chunk G0 | 
+| 207 | Blossom  α | pl074_0000 | Chunk G0 | 
 | 208 | Diver's Mask α | pl075_0000 | Chunk G0 | 
 | 209 | Harvest Flor α | pl076_0000 | Chunk G0 | 
 | 210 | Orion Cap α | pl077_0000 | Chunk G0 | 
@@ -184,8 +184,8 @@
 | 228 | HARDUMMY | pl070_0000 | Chunk G0 | 
 | 229 | Azure Starlord  α | pl072_0000 | Chunk G0 | 
 | 230 | Dante's Hair α | pl071_0000 | Chunk G0 | 
-| 231 | Empre ß  α | pl051_0000 | Chunk G0 | 
-| 232 | Empre ß  ß | pl051_0010 | Chunk G0 | 
+| 231 | Empress  α | pl051_0000 | Chunk G0 | 
+| 232 | Empress  ß | pl051_0010 | Chunk G0 | 
 | 233 | Sealed Eyepatch α | pl063_0000 | Chunk G0 | 
 | 234 | Shadow Shades α | pl062_0000 | Chunk G0 | 
 | 235 | Kulu-Ya-Ku  α | pl065_0000 | Chunk G0 | 
@@ -194,19 +194,19 @@
 | 238 | Death Stench Layered  | pl026_0000 | Chunk G0 | 
 | 239 | Dante Layered  | pl071_0000 | Chunk G0 | 
 | 240 | Drachen Layered Armet | pl073_0000 | Chunk G0 | 
-| 241 | Commi ßion Layered  | pl053_0000 | Chunk G0 | 
+| 241 | Commission Layered  | pl053_0000 | Chunk G0 | 
 | 242 | Origin Layered  | pl018_0000 | Chunk G0 | 
 | 243 | Beetle Layered  | pl116_0000 | Chunk G0 | 
 | 244 | dummy013 | pl001_0000 | Chunk G0 | 
 | 245 | Shadow Shades Layered  | pl062_0000 | Chunk G0 | 
-| 246 | Mo ßwine Mask Layered  | pl056_0000 | Chunk G0 | 
+| 246 | Mosswine Mask Layered  | pl056_0000 | Chunk G0 | 
 | 247 | Faux Felyne Layered  | pl055_0000 | Chunk G0 | 
 | 248 | Sealed Eyepatch Layered Armor | pl063_0000 | Chunk G0 | 
 | 249 | Wiggler  Layered Armor | pl064_0000 | Chunk G0 | 
 | 250 | Skull Mask Layered  | pl054_0000 | Chunk G0 | 
 | 251 | Kulu-Ya-Ku Layered  | pl065_0000 | Chunk G0 | 
-| 253 | Empre ß <ICON GAMMA> | pl051_0020 | Chunk G0 | 
-| 258 | Kulve Taroth's Fury<ICON GAMMA> | pl049_0020 | Chunk G0 | 
+| 253 | Empress <ICON GAMMA> | pl051_0020 | Chunk G0 | 
+| 258 | Kulve Taroth's Fury <ICON GAMMA> | pl049_0020 | Chunk G0 | 
 | 259 | Defender α | pl121_0000 | Chunk G0 | 
 | 291 | HARDUMMY | pl069_0000 | Chunk G0 | 
 | 292 | HARDUMMY | pl070_0000 | Chunk G0 | 
@@ -361,8 +361,8 @@
 | 488 | Sealed Dragon Cloth α+ | pl100_0000 | Chunk G0 | 
 | 489 | Wyverian Ears α+ | pl101_0000 | Chunk G0 | 
 | 491 | Duffel Penguin Mask α+ | pl098_0000 | Chunk G0 | 
-| 492 | Empre ß  α+ | pl051_0001 | Chunk G0 | 
-| 493 | Empre ß  ß+ | pl051_0011 | Chunk G0 | 
+| 492 | Empress  α+ | pl051_0001 | Chunk G0 | 
+| 493 | Empress  ß+ | pl051_0011 | Chunk G0 | 
 | 502 | Oolong  α+ | pl127_0000 | Chunk G0 | 
 | 504 | Astral  α+ | pl128_0000 | Chunk G0 | 
 | 509 | Oolong Layered | pl127_0000 | Chunk G0 | 
