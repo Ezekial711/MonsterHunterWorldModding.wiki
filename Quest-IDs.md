@@ -304,6 +304,40 @@
 | 67608    | SDF: Silent, Deadly, and Fierce         | Hunt all target monsters      |
 | 67610    | Contract: Woodland Spirit               | Slay the Ancient Leshen       |
 
+# Quest IDs (Iceborne)
+| Quest ID | Name                                    | Target                        |
+|----------|-----------------------------------------|-------------------------------|
+| 61801    | Pearl Snatchers | Deliver 6 Pearlspring Macaques |
+| 61805    | Duffel Duty | Deliver 8 Duffel Penguins |
+| 61806    | Scores of Ores | Hunt a Brachydios |
+| 61807    | A Chilling Entrance | Slay all target monsters |
+| 61808    | Muscle Monkey Madness | Hunt 2 Rajang |
+| 61811    | Flora Frostbite | Deliver 10 Iceblooms |
+| 61812    | Beef is Never a Mi-steak | Hunt all target monsters |
+| 61813    | 50 Shades of White | Hunt a Barioth |
+| 61814    | A Shocking Climax | Hunt all target monsters |
+| 63071    | Challenge Quest 1: MR Intermediate | Slay all target monsters |
+| 63073    | Challenge Quest 1: MR Expert | Slay a Yian Garuga |
+| 64801    | Balloon Fight | Hunt all target monsters |
+| 64802    | Talk About a Party Foul... | Hunt a Seething Bazelgeuse |
+| 66801    | Trophy Fishin' | Hunt all target monsters |
+| 66802    | The Lord of the Underworld Beckons | Deliver 20 Underground Fruit |
+| 66803    | A Bunch of Sticks in the Mud | Hunt all target monsters |
+| 66804    | Desert Desserts | Deliver 20 Hardfruit |
+| 66805    | A New Troublemaker in Town | Hunt all target monsters |
+| 66806    | Colorful Carnival | Hunt all target monsters |
+| 66807    | Hunter-Blunderer | Hunt all target monsters |
+| 66808    | A Sky & Sea of Fire | Hunt all target monsters |
+| 66809    | A Curious Experiment | Hunt all target monsters |
+| 66810    | Soaked and Shivering | Hunt all target monsters |
+| 66811    | Fired-Up Bruisers | Hunt all target monsters |
+| 66812    | The Desert Dash | Hunt all target monsters |
+| 66813    | In the Depths of the Forest | Hunt all target monsters |
+| 66814    | Servants of the Vale | Hunt all target monsters |
+| 66815    | We Three Kings | Slay all target monsters |
+| 66816    | The Winter Blues | Slay all target monsters |
+| 66817    | A Reason Behind The Hunger | Hunt a Savage Deviljho |
+
 # Mission IDs
 
 | Mission ID | Title                                      | Target                                                                               |
