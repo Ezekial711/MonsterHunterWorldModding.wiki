@@ -117,8 +117,8 @@
 | 130 | Kushala  ß | pl047_0010 | Chunk G0 | 
 | 131 | Death Stench  α | pl026_0000 | Chunk G0 | 
 | 132 | Death Stench  ß | pl026_0000 | Chunk G0 | 
-| 133 | Guild Cro ß  α | pl048_0000 | Chunk G0 | 
-| 134 | Guild Cro ß  ß | pl048_0000 | Chunk G0 | 
+| 133 | Guild Cross  α | pl048_0000 | Chunk G0 | 
+| 134 | Guild Cross  ß | pl048_0000 | Chunk G0 | 
 | 137 | Zorah  α | pl038_0000 | Chunk G0 | 
 | 138 | Zorah  ß | pl038_0010 | Chunk G0 | 
 | 145 | Blossom Layered  | pl074_0000 | Chunk G0 | 
