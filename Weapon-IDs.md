@@ -692,6 +692,7 @@ op_rod024 |  | Brute Tigrex |   Chunkg0 |
 | Weapon ID | Weapon Name | Monster/Material | Weapon Names Sharing Model | Chunk |
 | ------------- | ----------------- | ------------------- | ----------------------- | ---------- |
 mus001 | Culldrone  
+mus002 | Elscarad  
 mus003 | Alucanid  
 mus004 | Monarch Alucanid  
 mus005 | Empresswing  
@@ -701,7 +702,8 @@ mus008 | Fiddlebrix
 mus009 | Windchopper  
 mus010 | Grancathar  
 mus011 | Pseudocath  
-mus012 | Mauldrone  
+mus012 | Mauldrone 
+mus013 | Arginesse 
 mus014 | Foebeetle  
 mus015 | Carnage Beetle  
 mus016 | Bonnetfille  
@@ -712,6 +714,12 @@ mus020 | Gullshad
 mus021 | Bullshroud  
 mus022 | Whispervesp  
 mus023 | Dragon Soul
+mus024 | vezirstag
+mus025 | bilbobrix
+mus026 | folicath
+mus027 | gleambeatle
+mus028 | ladytower
+mus029 | valorwing
 
 ### Sword and Shield
 ![](https://cdn.discordapp.com/attachments/500939877551177730/507385423249670144/unknown.png)
