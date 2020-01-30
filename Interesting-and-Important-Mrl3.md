@@ -260,7 +260,7 @@ Shader Hash: 36701f3d:b15e316b
  </details>
  
    ## VFX_DistDisp_Mt__3
- Displacement wave with colour cycling.  
+ Displacement wave with colour cycling. Also useful to get glass like effects since it's glass-like see through (thanks to Silvris for this observation).
  vfx\mod\cm\md_etc\md_cm_awa000\md_cm_awa000
  <details>  
  <summary>
