@@ -9,7 +9,7 @@ It's recommended you follow the Starting Up guide first to be able to access the
 You can find more in-depth topics by looking through the side bar.
 
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437035158011904/Start_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
-[<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437033623027713/Modelling_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Guide-to-Importing-Custom-Models-(Blender-2.80))
+[<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437033623027713/Modelling_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Guide-to-Importing-Custom-Models-(Blender2.79))
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437037175603249/Texture_Editing.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646443173551407134/Audio_Header.fw.png" width="233"/>](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437040753213481/Effects_Editing.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Effect-Editing)
