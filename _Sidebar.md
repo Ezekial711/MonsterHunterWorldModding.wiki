@@ -28,6 +28,7 @@
   * [Endemic Critter IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Endemic-Critter-IDs)
   * [Gimmick IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Gimmick-IDs)
   * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
+  * [Material IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Material-Previews)
   * [Medal IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Medal-IDs)
   * [Model Bone Function IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/3d-Model-Bone-Function-Tables)
   * [Monster IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
