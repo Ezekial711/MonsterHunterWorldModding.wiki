@@ -13,6 +13,7 @@
 | EM007_01 | Black Diablos  | Chunk0 |
 | EM011 | Kirin  | Chunk0 |
 | EM018 | Yian Garuga| Chunk0 |
+| EM023 | Rajang | Chunk0 |
 | EM024 | Kushala Daora  | Chunk0 |
 | EM026 | Lunastra  | Chunk5 |
 | EM027 | Teostra  | Chunk0 |
