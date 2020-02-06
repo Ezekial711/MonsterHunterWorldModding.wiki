@@ -26,6 +26,7 @@
   * [Decorations IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Decorations-IDs)
   * [EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-IDs)
   * [Endemic Critter IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Endemic-Critter-IDs)
+  * [Furniture IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Furniture-IDs)
   * [Gimmick IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Gimmick-IDs)
   * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
   * [Material IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Material-Previews)
