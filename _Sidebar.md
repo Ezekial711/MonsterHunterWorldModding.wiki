@@ -156,6 +156,7 @@
   * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
   * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
   * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
+  * [Editing EVWP Files (placement of pendants, weapon on rack, sheathed weapon, and special effects)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-EVWP-Files)
 </details>
 
 # Outdated Tutorials:
