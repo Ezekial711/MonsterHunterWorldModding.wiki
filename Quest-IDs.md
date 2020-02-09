@@ -337,6 +337,19 @@
 | 66815    | We Three Kings | Slay all target monsters |
 | 66816    | The Winter Blues | Slay all target monsters |
 | 66817    | A Reason Behind The Hunger | Hunt a Savage Deviljho |
+| 61802    | Every Hunter's Dream III | Hunt all target monsters | 
+| 61803    | Every Hunter's Dream II | Capture a Coral Pukei-Pukei | 
+| 61809    | Paolumu Lullabies | Hunt a Nightshade Paolumu | 
+| 63072    | Challenge Quest 2: MR Intermediate | Slay all target monsters | 
+| 63074    | Challenge Quest 2: MR Expert | Slay a Savage Deviljho | 
+| 66818    | Moonlit Howl | Hunt a Zinogre | 
+| 66819    | I Am Tranquil, I Am Sound | Hunt a Yian Garuga | 
+| 66820    | A Roar that Splinters the Sky | Hunt a Brute Tigrex | 
+| 66821    | A Glance of Silver | Hunt a Silver Rathalos | 
+| 66822    | The Moon is a Harsh Queen | Hunt a Gold Rathian | 
+| 66824    | Razzled, Frazzled, and Dazzled | Hunt a Rajang | 
+| 66825    | Scars Tell the Whole Story | Hunt a Scarred Yian Garuga | 
+| 67801    | RE: Return of the Bioweapon | Slay a Blackveil Vaal Hazak | 
 
 # Mission IDs
 
