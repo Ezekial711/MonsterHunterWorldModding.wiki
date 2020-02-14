@@ -1,0 +1,57 @@
+The following is a disjoint collection of blender scripts that might be of use to modellers:
+
+### Lists all unused Bone Function IDs on a scene (Useful for adding physics bones)
+```python
+used = sorted([e["boneFunction"] for e in C.scene.objects if e.type == "EMPTY" and "boneFunction" in e]) 
+unused = set(range(512)) 
+unused.difference(set(used)) 
+print (unused)
+```
+
+### Prints duplicated bone functions
+```python
+import bpy
+boneFunctions = {}
+repeats = set()
+for bone in [obj for obj in bpy.context.scene.objects if obj.type == "EMPTY" and "boneFunction" in obj]:
+    func = bone["boneFunction"]
+    if func in boneFunctions:
+        boneFunctions[func].append(bone.name)
+        repeats.add(func)
+    else:
+        boneFunctions[func] = [bone.name]
+
+for repeated in repeats:
+    print("Bone Function: %d\n"%repeated+'\n'.join(["\t%s"%repeat for repeat in boneFunctions[repeated]]))
+```
+
+### Mark vertices with repeated UVs
+```python
+for mesh in sorted([o.data for o in bpy.context.scene.objects if o.type=="MESH"], key=lambda x: x.name):
+    uvList = []
+    for layer in mesh.uv_layers:
+        uvMap = {}
+        for loop,loopUV in zip(mesh.loops, layer.data): #.uv
+            uvPoint = (loopUV.uv[0],1-loopUV.uv[1])
+            if loop.vertex_index in uvMap and uvMap[loop.vertex_index] != uvPoint:
+                o = bpy.data.objects.new("YAVP", None )
+                bpy.context.scene.objects.link( o )
+                o.location = mesh.vertices[loop.vertex_index].co
+            else:
+                uvMap[loop.vertex_index] = uvPoint
+        uvList.append(uvMap)
+```
+
+### Renames bones to their bone function id (and renames the appropriate vertex groups as well)
+```
+renameTable = {}
+for bone in [o for o in bpy.context.scene.objects if o.type == "EMPTY" and "boneFunction" in o]:
+    newname = "BoneFunction%03d"%o["boneFunction"]
+    renameTable[o.name] = newname 
+    o.name = newname
+for mesh in [o for o in bpy.context.scene.objects if o.type == "MESH"]:
+    for group in mesh.vertex_groups:
+        if group.name in renameTable:
+            group.name = renameTable[group.name]
+```
+
