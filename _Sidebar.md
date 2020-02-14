@@ -55,6 +55,7 @@
   * [Editing LOD in a Mod3 File Through Hex Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-LOD-In-a-Mod3-File-Through-Hex-Editing)
   * [How to Split a Single Mesh Outfit into Player Equippable Parts](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Split-a-Single-Mesh-Outfit-into-Player-Equippable-Parts)
   * [Jigglebone Chains (.ctc) and Colliders (.ccl)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL))
+  * [Useful Blender Scripts](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Useful-Blender-Scripts)
   * [[external page] How to Make All Polygons Into Triangles (Required for MHW models)](https://blender.stackexchange.com/questions/19253/how-to-make-all-polygons-into-triangles)
   * [[external page] How to Convert Triangles Back Into Quads](https://blender.stackexchange.com/questions/5538/how-do-i-convert-a-triangle-mesh-to-a-quads-one)
   * [[external page] How to Change The View-port clipping Parameters For Large Models](https://blender.stackexchange.com/questions/4946/where-can-the-viewport-clipping-parameters-be-changed)
