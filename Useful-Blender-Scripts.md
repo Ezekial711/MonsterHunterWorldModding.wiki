@@ -65,10 +65,18 @@ for obj in [ o for o in bpy.context.selected_objects if o.type == "MESH" and "bl
 		obj.data[property] = active.data[property]
 ```
 
-### Remove Vertex Colors
+### Remove Vertex Colors of all selected meshes
 ```python	
 for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 	colors = list(obj.data.vertex_colors)
 	for c in colors:
 		obj.data.vertex_colors.remove(c)
+```
+
+## Clean Weighting Data of all selected meshes
+```python	
+for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
+	weights = list(obj.vertex_groups)
+	for w in weights:
+		obj.vertex_groups.remove(w)
 ```
