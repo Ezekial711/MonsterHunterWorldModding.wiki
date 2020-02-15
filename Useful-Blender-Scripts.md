@@ -45,10 +45,12 @@ for mesh in sorted([o.data for o in bpy.context.scene.objects if o.type=="MESH"]
 ### Renames bones to their bone function id (and renames the appropriate vertex groups as well)
 ```
 renameTable = {}
+
 for bone in [o for o in bpy.context.scene.objects if o.type == "EMPTY" and "boneFunction" in o]:
     newname = "BoneFunction%03d"%o["boneFunction"]
     renameTable[o.name] = newname 
     o.name = newname
+
 for mesh in [o for o in bpy.context.scene.objects if o.type == "MESH"]:
     for group in mesh.vertex_groups:
         if group.name in renameTable:
