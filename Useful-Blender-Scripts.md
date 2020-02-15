@@ -57,3 +57,18 @@ for mesh in [o for o in bpy.context.scene.objects if o.type == "MESH"]:
             group.name = renameTable[group.name]
 ```
 
+### Copy properties of object to all selected meshes
+```python
+active = bpy.context.active_object
+for obj in [ o for o in bpy.context.selected_objects if o.type == "MESH" and "blockLabel" not in o.data]:
+	for property in active.data.keys():
+		obj.data[property] = active.data[property]
+```
+
+### Remove Vertex Colors
+```python	
+for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
+	colors = list(obj.data.vertex_colors)
+	for c in colors:
+		obj.data.vertex_colors.remove(c)
+```
