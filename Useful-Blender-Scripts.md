@@ -48,8 +48,8 @@ renameTable = {}
 
 for bone in [o for o in bpy.context.scene.objects if o.type == "EMPTY" and "boneFunction" in o]:
     newname = "BoneFunction%03d"%bone["boneFunction"]
-    renameTable[o.name] = newname 
-    bone .name = newname
+    renameTable[bone .name] = newname 
+    bone.name = newname
 
 for mesh in [o for o in bpy.context.scene.objects if o.type == "MESH"]:
     for group in mesh.vertex_groups:
