@@ -168,9 +168,9 @@
 | 212 | Butterfly  | pl057_0000 | Chunk G0 | 
 | 213 | Butterfly  α | pl057_0000 | Chunk G0 | 
 | 214 | Butterfly  ß | pl057_0010 | Chunk G0 | 
-| 215 | Queen Beetle  | 无 | Chunk G0 | 
-| 216 | Queen Beetle  α | 无 | Chunk G0 | 
-| 217 | Queen Beetle  ß | 无 | Chunk G0 | 
+| 215 | Queen Beetle  | pl057_0000 | Chunk G0 | 
+| 216 | Queen Beetle  α | pl057_0000 | Chunk G0 | 
+| 217 | Queen Beetle  ß | pl057_0000  | Chunk G0 | 
 | 218 | Vaal Hazak<ICON GAMMA> | pl032_0020 | Chunk G0 | 
 | 219 | Kirin <ICON GAMMA> | pl035_0020 | Chunk G0 | 
 | 220 | Kaiser <ICON GAMMA> | pl046_0020 | Chunk G0 | 
