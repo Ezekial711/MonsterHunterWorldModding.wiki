@@ -27,16 +27,20 @@ for repeated in repeats:
 
 ### Mark vertices with repeated UVs
 ```python
-for mesh in sorted([o.data for o in bpy.context.scene.objects if o.type=="MESH"], key=lambda x: x.name):
+for meshobj in sorted([o for o in bpy.context.scene.objects if o.type=="MESH"], key=lambda x: x.name):
+    mesh = meshobj.data
     uvList = []
     for layer in mesh.uv_layers:
         uvMap = {}
-        for loop,loopUV in zip(mesh.loops, layer.data): #.uv
+        for loop,loopUV in zip(mesh.loops, layer.data):
             uvPoint = (loopUV.uv[0],1-loopUV.uv[1])
             if loop.vertex_index in uvMap and uvMap[loop.vertex_index] != uvPoint:
-                o = bpy.data.objects.new("YAVP", None )
+                o = bpy.data.objects.new("YAVP-%s"%meshobj.name, None )
                 bpy.context.scene.objects.link( o )
-                o.location = mesh.vertices[loop.vertex_index].co
+                o.location = meshobj.matrix_world * mesh.vertices[loop.vertex_index].co
+                o.show_x_ray = True
+                o.empty_draw_type = "SPHERE"
+                o.empty_draw_size = 5
             else:
                 uvMap[loop.vertex_index] = uvPoint
         uvList.append(uvMap)
