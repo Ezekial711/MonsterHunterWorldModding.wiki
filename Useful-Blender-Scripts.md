@@ -80,3 +80,19 @@ for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 	for w in weights:
 		obj.vertex_groups.remove(w)
 ```
+
+## Set modifier on selection
+```python	
+for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
+	modifiers =obj.modifiers
+	m = modifiers.new("Mod Name","MODIFIER TYPE")
+	#Properties you want to be set are done as m.PropName = Value
+```	
+	
+## Mass weight selection to a single bone
+```python	
+for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
+	weights = obj.vertex_groups
+	group = weights.new("Your Bone Goes Here")
+	group.add([i for i in range(len(obj.data.vertices))],1.0,'REPLACE')
+```	
