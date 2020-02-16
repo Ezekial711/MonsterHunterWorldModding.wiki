@@ -99,3 +99,12 @@ for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 	group = weights.new("Your Bone Goes Here")
 	group.add([i for i in range(len(obj.data.vertices))],1.0,'REPLACE')
 ```	
+
+### Mass Apply modifiers to selection
+```python
+for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
+	modifiers =obj.modifiers
+	for m in modifiers:
+		bpy.context.scene.objects.active = obj
+		bpy.ops.object.modifier_apply(modifier=m.name)
+```
