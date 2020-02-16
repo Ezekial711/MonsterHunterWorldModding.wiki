@@ -76,7 +76,7 @@ for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 		obj.data.vertex_colors.remove(c)
 ```
 
-## Clean Weighting Data of all selected meshes
+### Clean Weighting Data of all selected meshes
 ```python	
 for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 	weights = list(obj.vertex_groups)
@@ -84,7 +84,7 @@ for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 		obj.vertex_groups.remove(w)
 ```
 
-## Set modifier on selection
+### Set modifier on selection
 ```python	
 for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 	modifiers =obj.modifiers
@@ -92,7 +92,7 @@ for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 	#Properties you want to be set are done as m.PropName = Value
 ```	
 	
-## Mass weight selection to a single bone
+### Mass weight selection to a single bone
 ```python	
 for obj in [o for o in bpy.context.selected_objects if o.type == "MESH"]:
 	weights = obj.vertex_groups
