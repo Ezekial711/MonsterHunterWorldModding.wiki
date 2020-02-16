@@ -39,8 +39,7 @@ for meshobj in sorted([o for o in bpy.context.scene.objects if o.type=="MESH"], 
                 bpy.context.scene.objects.link( o )
                 o.location = meshobj.matrix_world * mesh.vertices[loop.vertex_index].co
                 o.show_x_ray = True
-                o.empty_draw_type = "SPHERE"
-                o.empty_draw_size = 5
+                o.empty_draw_size = .5
             else:
                 uvMap[loop.vertex_index] = uvPoint
         uvList.append(uvMap)
