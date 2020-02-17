@@ -53,6 +53,7 @@ ot049 | Brachydios
 ot050 | Tigrex
 ot054 | Namielle?
 ot062 | Boaboa
+ot079 | Space
 ot200 | Gajalaka
 
 # Detailed Information On Armors
