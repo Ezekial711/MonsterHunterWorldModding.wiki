@@ -73,6 +73,13 @@ _The Jellyfish Material_
 6c101d94:b9970a36  
 Animated lights. The normal map controls animated lights. Blue channel is the temporal axis (from blue to black over time), alpha channel for what zones are affected by the sequential lights. The EM produces permanent light.
 
+
+  # Ch_EM105_Mt__wing
+_Xeno'Jiiva Material_
+(Documented by Asterisk)
+2d1715b:e5e0036d
+Displacement map allows simulating pulsating materials. The Displacement map controls it. The alpha allows masking sections. For each channel 75% means no deformation, 0% in a channel means -100% of the distance will be oscillated over, 100% of a channel means +100% of the distance will be oscillated over. Red is the x-axis, Green is the y-axis, Blue is the z-axis. The origin over which the transform is done is set as a point of origin in the constant buffer called fVpivot, which is a 3d vector.
+
  # Landscape_Flow_Mt__4  
 _The Magma Cape_  
 (Discovery and documentation by asdasdasdasdasd)  
