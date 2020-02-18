@@ -43,7 +43,7 @@ Download the .EVWP 010 Editor template here: https://github.com/zStatykz/MHW_EVW
 | Bitflags[0] | 00 | [Describe change here] |
 | Bitflags[1] | 00 | [Describe change here] |
 | Bitflags[2] | 00 | [Describe change here] |
-| Bitflags[3] | 00 | [Describe change here] |
+| Bitflags[3] | 00 | 01 Stops Flipping on Demon Mode |
 
 ### Hammer
 |  | Bitflag Value | Purpose |
