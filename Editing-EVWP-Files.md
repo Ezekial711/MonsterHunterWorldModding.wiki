@@ -121,6 +121,6 @@ Download the .EVWP 010 Editor template here: https://github.com/zStatykz/MHW_EVW
 |  | Bitflag Value | Purpose |
 | ------- | ------------- | ------- |
 | Bitflags[0] | 00 | [Describe change here] |
-| Bitflags[1] | 00 | [Describe change here] |
+| Bitflags[1] | 00 | Unused |
 | Bitflags[2] | 00 | Bow top rotation when sheathed. 3 is Neutral. 5 is last unique one |
-| Bitflags[3] | 00 | [Describe change here] |
+| Bitflags[3] | 00 | Unused |
