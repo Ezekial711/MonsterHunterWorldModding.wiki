@@ -38,6 +38,7 @@
   * [NPC IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NPC-IDs)
   * [NPC Base Model (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NPCBs-IDs)
   * [Palico Equipment IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Palico-Equipment-IDs)
+  * [Pendant IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Pendant-IDs)
   * [Quest IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quest-IDs)
   * [Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skill-IDs)
   * [Stage IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
