@@ -226,21 +226,21 @@
 | 63001    | Challenge Quest 1: Beginner             | Slay all target monsters      |
 | 63002    | Challenge Quest 2: Beginner             | Slay all target monsters      |
 | 63003    | Vespoid Infestation!                    | Slay 30 Vespoid               |
-| 63004    |                                         | Slay a Barroth                |
+| 63004    | Down the Dark, Muddy Path               | Slay a Barroth                |
 | 63005    | USJ Beginners Challenge!                | Slay a Kulu-Ya-Ku             |
 | 63006    | USJ Expert Challenge!                   | Slay a Rathian                |
 | 63007    | USJ Beginners Challenge!                | Slay a Tzitzi-Ya-Ku           |
 | 63008    | USJ Expert Challenge!                   | Slay a Rathalos               |
-| 63009    |                                         | Slay a Barroth                |
+| 63009    | Down the Dark, Muddy Path               | Slay a Barroth                |
 | 63031    | Challenge Quest 1: Intermediate         | Slay all target monsters      |
 | 63032    | Challenge Quest 2: Intermediate         | Slay 2 Odogaron               |
 | 63033    | Gajalaka Outbreak!                      | Defeat 10 Gajalaka            |
-| 63034    |                                         | Slay Nergigante               |
-| 63035    |                                         | Slay Nergigante               |
-| 63036    |                                         | Slay Nergigante               |
-| 63037    |                                         | Slay Pink Rathian             |
-| 63038    |                                         | Slay Pink Rathian             |
-| 63039    |                                         | Slay Pink Rathian             |
+| 63034    | The Awakened Satsui No Hado I           | Slay Nergigante               |
+| 63035    | The Awakened Satsui No Hado II          | Slay Nergigante               |
+| 63036    | The Awakened Satsui No Hado III         | Slay Nergigante               |
+| 63037    | Empress in Full Bloom I                 | Slay Pink Rathian             |
+| 63038    | Empress in Full Bloom II                | Slay Pink Rathian             |
+| 63039    | Empress in Full Bloom III               | Slay Pink Rathian             |
 | 63040    | None                                    | None                          |
 | 63051    | Challenge Quest 1: Expert               | Slay all target monsters      |
 | 63052    | Challenge Quest 2: Expert               | Slay Nergigante               |
@@ -285,8 +285,8 @@
 | 66608    | A Nose for an Eye                       | Hunt all target monsters      |
 | 66609    | No Tomorrow for Usurpers                | Hunt Bazelgeuse               |
 | 66610    | The Thronetaker                         | Slay all target monsters      |
-| 67101    |                                         | Hunt an Anjanath              |
-| 67102    |                                         | Slay 8 Barnos                 |
+| 67101    | The Proving                             | Hunt an Anjanath              |
+| 67102    | Lessons of the Wild                     | Slay 8 Barnos                 |
 | 67103    | A Rush of Blood                         | Hunt 2 Odogaron               |
 | 67104    | None                                    | None                          |
 | 67105    | USJ: Gold Star Treatment                | Hunt 3 Great Jagras           |
@@ -300,7 +300,7 @@
 | 67604    | USJ Blazing Azure Stars!                | Hunt all target monsters      |
 | 67605    | Code: Red                               | Hunt all target monsters      |
 | 67606    | A Visitor from Eorzea (Extreme)         | Slay a Behemoth               |
-| 67607    |                                         |                               |
+| 67607    | The Heart of the Nora                   | Hunt 2 Deviljho               |
 | 67608    | SDF: Silent, Deadly, and Fierce         | Hunt all target monsters      |
 | 67610    | Contract: Woodland Spirit               | Slay the Ancient Leshen       |
 
@@ -350,6 +350,7 @@
 | 66824    | Razzled, Frazzled, and Dazzled | Hunt a Rajang | 
 | 66825    | Scars Tell the Whole Story | Hunt a Scarred Yian Garuga | 
 | 67801    | RE: Return of the Bioweapon | Slay a Blackveil Vaal Hazak | 
+| 63142    | Farewell to the Frozen | Slay a Velkhana |
 
 # Mission IDs
 
