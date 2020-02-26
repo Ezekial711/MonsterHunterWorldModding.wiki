@@ -65,9 +65,9 @@ File with reference weightings can be found [here](https://cdn.discordapp.com/at
 |66|Bone_AttID_66|
 |67|Bone_AttID_67|
 |69|Bone_AttID_69|
-|70|Bone_Shoulder_Tw_L|
+|70|Bone_Pauldron_L|
 |71|Bone_Elbow_L|
-|72|Bone_Shoulder_Tw_R|
+|72|Bone_Pauldron_R|
 |73|Bone_Elbow_R|
 |74|Bone_Butt_L|
 |75|Bone_Knee_L|
