@@ -36,3 +36,35 @@
 | 2-1 | pl\hair\hair101 | Chunk G0 |  |
 | 3-1 | pl\hair\hair102 | Chunk G0 |  |
 | 4-1 | pl\hair\hair103 | Chunk G0 |  |
+| 5-1 | pl\hair\hair104 | Chunk G0 |  |
+| 6-1 | pl\hair\hair105 | Chunk G0 |  |
+| 7-1 | pl\hair\hair106 | Chunk G0 |  |
+| 8-1 | pl\hair\hair107 | Chunk G0 |  |
+| 9-1 | pl\hair\hair108 | Chunk G0 |  |
+| 10-1 | pl\hair\hair109 | Chunk G0 |  |
+| 11-1 | pl\hair\hair110 | Chunk G0 |  |
+| 12-1 | pl\hair\hair111 | Chunk G0 | DLC: Provisions Manager |
+| 13-1 | pl\hair\hair112 | Chunk G0 | DLC: The Handler |
+| 14-1 | pl\hair\hair113 | Chunk G0 |  |
+| 14-2 | pl\hair\hair114 | Chunk G0 |  |
+| 1-2 | pl\hair\hair115 | Chunk G0 |  |
+| 2-2 | pl\hair\hair116 | Chunk G0 |  |
+| 3-2 | pl\hair\hair118 | Chunk G0 |  |
+| 4-2 | pl\hair\hair119 | Chunk G0 |  |
+| 5-2 | pl\hair\hair121 | Chunk G0 |  |
+| 6-2 | pl\hair\hair122 | Chunk G0 |  |
+| 7-2 | pl\hair\hair123 | Chunk G0 |  |
+| 8-2 | pl\hair\hair125 | Chunk G0 |  |
+| 8-3 | pl\hair\hair126 | Chunk G0 |  |
+| 9-2 | pl\hair\hair127 | Chunk G0 |  |
+| 10-2 | pl\hair\hair128 | Chunk G0 |  |
+| 15-1 | pl\hair\hair130 | Chunk G0 |  |
+| NPC | pl\hair\hair200 | Chunk G0 | Unknown NPC |
+| NPC | pl\hair\hair201 | Chunk G0 | Eager Fourth |
+| NPC | pl\hair\hair300 | Chunk G0 | Cool Fiver |
+| NPC | pl\hair\hair301 | Chunk G0 | Unknown NPC |
+| Geralt | pl\hair\hair403 | Chunk G0 |  |
+| Ciri | pl\hair\hair404 | Chunk G0 |  |
+| NPC | pl\hair\hair405 | Chunk G0 | Unknown NPC |
+| Leon | pl\hair\hair406 | Chunk G0 |  |
+| Claire | pl\hair\hair407 | Chunk G0 |  |
