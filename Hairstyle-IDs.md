@@ -61,7 +61,7 @@
 | 15-1 | pl\hair\hair130 | Chunk G0 | DLC: Flowing (Iceborne Deluxe Kit) |
 | NPC | pl\hair\hair200 | Chunk G0 | Unknown NPC |
 | NPC | pl\hair\hair201 | Chunk G0 | Eager Fourth |
-| NPC | pl\hair\hair300 | Chunk G0 | Cool Fiver |
+| NPC | pl\hair\hair300 | Chunk G0 | Cool Fiver / Fish Aficionado |
 | NPC | pl\hair\hair301 | Chunk G0 | Unknown NPC |
 | Geralt | pl\hair\hair403 | Chunk G0 |  |
 | Ciri | pl\hair\hair404 | Chunk G0 |  |
