@@ -58,7 +58,7 @@
 | 8-3 | pl\hair\hair126 | Chunk G0 |  |
 | 9-2 | pl\hair\hair127 | Chunk G0 |  |
 | 10-2 | pl\hair\hair128 | Chunk G0 |  |
-| 15-1 | pl\hair\hair130 | Chunk G0 |  |
+| 15-1 | pl\hair\hair130 | Chunk G0 | DLC: Flowing (Iceborne Deluxe Kit) |
 | NPC | pl\hair\hair200 | Chunk G0 | Unknown NPC |
 | NPC | pl\hair\hair201 | Chunk G0 | Eager Fourth |
 | NPC | pl\hair\hair300 | Chunk G0 | Cool Fiver |
