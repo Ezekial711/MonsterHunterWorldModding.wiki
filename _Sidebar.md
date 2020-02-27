@@ -30,6 +30,7 @@
   * [Endemic Critter IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Endemic-Critter-IDs)
   * [Furniture IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Furniture-IDs)
   * [Gimmick IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Gimmick-IDs)
+  * [Hairstyle IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hairstyle-IDs)
   * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
   * [Material IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Material-Previews)
   * [Medal IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Medal-IDs)
