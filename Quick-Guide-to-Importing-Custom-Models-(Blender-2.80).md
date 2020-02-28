@@ -1,4 +1,4 @@
-Asterisk's .mod3 Importer for Blender 2.79 can be downloaded here: https://github.com/AsteriskAmpersand/Mod3-MHW-Importer
+Asterisk's .mod3 Importer for Blender 2.8 can be downloaded here: https://github.com/AsteriskAmpersand/Mod3-MHW-Importer
 
 For this example, I will be replacing the Azure Rathalos great sword with a custom model in Blender 2.8. Keep in mind that the .mod3 has to be imported first otherwise all visible models currently in the scene will be deleted. 
 (you can toggle something as visible or not by clicking this eye in the top right of blender.)
