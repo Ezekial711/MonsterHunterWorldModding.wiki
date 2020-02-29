@@ -11,6 +11,7 @@
 
 # Download
 Download the .EVWP 010 Editor template here: https://github.com/zStatykz/MHW_EVWP_Template
+Download the Blender 2.79 plugin of this here: https://github.com/AsteriskAmpersand/Evwp-MHW-Importer
 
 # Bitflags
 
