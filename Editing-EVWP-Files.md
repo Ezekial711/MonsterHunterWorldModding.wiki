@@ -1,12 +1,13 @@
-![](https://cdn.discordapp.com/attachments/611262616114823180/675155669892071435/unknown.png)
+![](https://cdn.discordapp.com/attachments/611262616114823180/683226367848087553/unknown.png)
 
 # Summary
 .EVWP can manage a bunch of weapon parameters such as:
 - Personal room weapon rack position, rotation, and scale.
-- Sheathed position and rotation (scaling is done automatically apparently, probably by animation).
+- Smithy conveyor belt position, rotation, and scale (appears at the end of the weapon crafting cutscene).
+- Sheathed position, rotation, and scale.
 - Pendant position, rotation, and scale.
 - Global EFX setting.
-- Various bitflags (like having Ciri's dual blade dash on any dual blades)
+- Various flags (like having Ciri's dual blade dash on any dual blades)
 
 # Download
 Download the .EVWP 010 Editor template here: https://github.com/zStatykz/MHW_EVWP_Template
