@@ -3,7 +3,7 @@
 # Summary
 .EVWP can manage a bunch of weapon parameters such as:
 - Personal room weapon rack position, rotation, and scale.
-- Smithy conveyor belt position, rotation, and scale (appears at the end of the weapon crafting cutscene).
+- Smithy conveyor belt position, rotation, and scale (appears at the end of the crafting cutscene).
 - Sheathed position, rotation, and scale.
 - Pendant position, rotation, and scale.
 - Global EFX setting.
