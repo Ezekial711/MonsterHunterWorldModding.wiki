@@ -22,7 +22,7 @@ st303 | Research Base
 st304 | Leads to a cutscene but freezes
 st305 | Selenia
 st306 | Selenia Gathering Hub
-st307 | 
+st307 | Selenia Gathering Hub (Ending Credits)
 st400 | _Crashes game_
 st401 | Ancient Forest (Flooded / Intro)
 st402 | Nothing
