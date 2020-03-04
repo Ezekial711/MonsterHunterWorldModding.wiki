@@ -133,7 +133,7 @@
 | 155 | Brigade Layered  | pl036_0000 | Chunk G0 | 
 | 156 | Guild Cross Layered  | pl048_0000 | Chunk G0 | 
 | 157 | Harvest Layered  | pl076_0000 | Chunk G0 | 
-| 158 | Orion Layered Cap | pl077_0000 | Chunk G0 | 
+| 158 | Orion Layered | pl077_0000 | Chunk G0 | 
 | 159 | Gala Suit Layered  | pl078_0000 | Chunk G0 | 
 | 166 | Gastodon  α | pl015_0000 | Chunk G0 | 
 | 167 | Gastodon  ß | pl015_0000 | Chunk G0 | 
