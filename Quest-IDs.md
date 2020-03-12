@@ -351,6 +351,24 @@
 | 66825    | Scars Tell the Whole Story | Hunt a Scarred Yian Garuga | 
 | 67801    | RE: Return of the Bioweapon | Slay a Blackveil Vaal Hazak | 
 | 63142    | Farewell to the Frozen | Slay a Velkhana |
+| 63143    | Wearer of the Iceborne Crown | Slay a Velkhana | 
+| 63144    | The True Tyrant | Slay a Tigrex | 
+| 63145    | A Star That Will Never Dim | Slay a Namielle | 
+| 63146    | Aiming for the Light | Slay a Namielle | 
+| 63147    | Fear No Scars | Slay a Scarred Yian Garuga | 
+| 63149    | Power and Technique | Slay all target monsters | 
+| 63150    | Farewell to the Frozen | Slay a Velkhana | 
+| 66826    | Yodeling in the Forest | Hunt all target monsters | 
+| 66827    | Heavy Metal in the Waste | Hunt all target monsters | 
+| 66828    | Symphony of the Coral | Hunt all target monsters | 
+| 66829    | Rotten Canzone | Hunt all target monsters | 
+| 66830    | Alt Rock Recess | Hunt all target monsters | 
+| 66831    | Ballad of the Hoarfrost | Hunt all target monsters | 
+| 66832    | Wolf Out of Hell | Hunt a Stygian Zinogre | 
+| 66834    | When the Swift Meets the Roar | Hunt all target monsters | 
+| 66835    | The Wrath of Thunder Descends | Hunt a Zinogre | 
+| 66836    | Ode to the Destruction | Slay a Ruiner Nergigante | 
+
 
 # Mission IDs
 
