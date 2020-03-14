@@ -1,5 +1,9 @@
 [![Reference Image](https://staticdelivery.nexusmods.com/images/2531/59778081-1584090811.png)](https://staticdelivery.nexusmods.com/images/2531/59778081-1584090811.png)
-Thanks to [iPhoneXS](https://www.nexusmods.com/monsterhunterworld/users/59778081) on Nexus for making this reference sheet!
+
+Thanks to:
+- iPhoneXS on Nexus for making this reference sheet
+- Vuze for getting the DLC IDs for me
+- AsteriskAmpersand for making pre-IB hairstyle renders that helped me write the first half of this list much faster 
 ***
 | Hairstyle ID | Model Path | Chunk Number | Comment |
 | ------------ | ---------- | ------------ | ------- |
