@@ -1,3 +1,6 @@
+[![Reference Image](https://staticdelivery.nexusmods.com/images/2531/59778081-1584090811.png)](https://staticdelivery.nexusmods.com/images/2531/59778081-1584090811.png)
+Thanks to [iPhoneXS](https://www.nexusmods.com/monsterhunterworld/users/59778081) on Nexus for making this reference sheet!
+***
 | Hairstyle ID | Model Path | Chunk Number | Comment |
 | ------------ | ---------- | ------------ | ------- |
 | 16-1 | pl\hair\hair000 | Chunk G0 |  |
@@ -23,15 +26,20 @@
 | 19-2 | pl\hair\hair023 | Chunk G0 |  |
 | 19-3 | pl\hair\hair024 | Chunk G0 |  |
 | 20-2 | pl\hair\hair025 | Chunk G0 |  |
+| 20-3 | pl\hair\hair026 | Chunk G2 | DLC: Semi-long Up |
 | 21-2 | pl\hair\hair027 | Chunk G0 |  |
 | 22-2 | pl\hair\hair028 | Chunk G0 |  |
 | 23-2 | pl\hair\hair029 | Chunk G0 |  |
 | 24-2 | pl\hair\hair031 | Chunk G0 |  |
+| 24-3 | pl\hair\hair032 | Chunk G2 | DLC: Wild Pompadour |
 | 25-2 | pl\hair\hair033 | Chunk G0 |  |
+| 25-3 | pl\hair\hair034 | Chunk G2 | DLC: Great Mohawk |
+| 26-2 | pl\hair\hair035 | Chunk G2 | DLC: Mysterious Samurai |
 | 31-2 | pl\hair\hair037 | Chunk G0 |  |
 | 31-3 | pl\hair\hair038 | Chunk G0 |  |
 | 32-2 | pl\hair\hair039 | Chunk G0 |  |
 | 32-3 | pl\hair\hair040 | Chunk G0 |  |
+| 32-4 | pl\hair\hair041 | Chunk G2 | DLC: Artful Buzz |
 | 1-1 | pl\hair\hair100 | Chunk G0 |  |
 | 2-1 | pl\hair\hair101 | Chunk G0 |  |
 | 3-1 | pl\hair\hair102 | Chunk G0 |  |
@@ -49,16 +57,21 @@
 | 14-2 | pl\hair\hair114 | Chunk G0 |  |
 | 1-2 | pl\hair\hair115 | Chunk G0 |  |
 | 2-2 | pl\hair\hair116 | Chunk G0 |  |
+| 2-3 | pl\hair\hair117 | Chunk G2 | DLC: Pleasant Ponytail |
 | 3-2 | pl\hair\hair118 | Chunk G0 |  |
 | 4-2 | pl\hair\hair119 | Chunk G0 |  |
+| 11-2 | pl\hair\hair120 | Chunk G2 | DLC: Hime Cut |
 | 5-2 | pl\hair\hair121 | Chunk G0 |  |
 | 6-2 | pl\hair\hair122 | Chunk G0 |  |
 | 7-2 | pl\hair\hair123 | Chunk G0 |  |
+| 7-3 | pl\hair\hair124 | Chunk G2 | DLC: Short Bob |
 | 8-2 | pl\hair\hair125 | Chunk G0 |  |
 | 8-3 | pl\hair\hair126 | Chunk G0 |  |
 | 9-2 | pl\hair\hair127 | Chunk G0 |  |
 | 10-2 | pl\hair\hair128 | Chunk G0 |  |
+| 10-3 | pl\hair\hair129 | Chunk G2 | DLC: Long & Wavy |
 | 15-1 | pl\hair\hair130 | Chunk G0 | DLC: Flowing (Iceborne Deluxe Kit) |
+| 3-3 | pl\hair\hair131 | Chunk G2 | DLC: Light & Wavy |
 | NPC | pl\hair\hair200 | Chunk G0 | Unknown NPC |
 | NPC | pl\hair\hair201 | Chunk G0 | Eager Fourth |
 | NPC | pl\hair\hair300 | Chunk G0 | Cool Fiver / Fish Aficionado |
