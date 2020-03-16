@@ -2,6 +2,10 @@ Install Blender to the default location. [Download Blender](https://www.blender.
 
 Download Asterisk's Plugin. [Asterisk's Plugin is Located Here](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer/releases)
 
+A more extensive video tutorial into importing models. [Covers some common issues and most of the workflow and plugin properties.](https://www.youtube.com/watch?v=_jmbTEJFiFA)
+
+It's companion tutorial covering linking materials and textures to it. [Covers basic mrl3 editing.](https://www.youtube.com/watch?v=nw9ePnwuK3c)
+
 For this example, I will be replacing the Kjarr para Insect glaive with a custom model
 ![](https://media.discordapp.net/attachments/521438182311460879/599986208877051917/unknown.png)
 
