@@ -61,10 +61,10 @@ File with reference weightings can be found [here](https://cdn.discordapp.com/at
 |61|Bone_Finger_Pinky_A_R|
 |62|Bone_Finger_Pinky_B_R|
 |63|Bone_Finger_Pinky_C_R|
-|64|Bone_AttID_64|
-|66|Bone_AttID_66|
-|67|Bone_AttID_67|
-|69|Bone_AttID_69|
+|64|Bone_AttID_64 / Bone_Dress_Front_L|
+|66|Bone_AttID_66 / Bone_Dress_Rear_L|
+|67|Bone_AttID_67 / Bone_Dress_Front_R|
+|69|Bone_AttID_69 / Bone_Dress_Rear_R|
 |70|Bone_Pauldron_L|
 |71|Bone_Elbow_L|
 |72|Bone_Pauldron_R|
