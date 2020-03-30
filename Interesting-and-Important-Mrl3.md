@@ -17,22 +17,22 @@ This is an attempt at producing an exhaustive list of useful Mrl3 Materials and 
 
 </details>
 
-##Ditherless Transparency
-(thanks to NackDN)
+ ## Ditherless Transparency
+ (thanks to NackDN)
  * Tested in material b3f9350a:44f2f535 (the general weapon material)
  * Set unknown 3 to "112" and unknown 4 to "1," as well as the Surface Direction to 1101 to achieve ditherless transparency
 <details>
-  <summary>Reference Image on the Editor</summary>  
+  <summary>Reference Images</summary>  
 
 ![](https://i.imgur.com/Tdi83Q6.png)  
 
 Transparency With Dithering
 
-[](https://i.imgur.com/wIoT9EL.png)
+![](https://i.imgur.com/wIoT9EL.png)
 
 Transparency Without Dithering 
 
-[](https://i.imgur.com/YV4Nvi9.png)
+![](https://i.imgur.com/YV4Nvi9.png)
 
 </details>
 
