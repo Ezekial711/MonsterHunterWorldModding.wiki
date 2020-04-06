@@ -40,8 +40,8 @@ If you do not get the seam option, you need to be in line selection mode ![](htt
 
 ![](https://cdn.discordapp.com/attachments/504364778630807562/526820477658726404/unknown.png)
 
-11. Now hover over the 3D viewer and hit “v” then “esc”. This will separate these vertices. 
+11. Hover over the 3d space and hit space, then search for “edge split”.
 
-12. If the rip command (v) didn’t work, hover over the 3d space and hit space, then search for “edge split”.
+12. If the edge split command didn’t work, hover over the 3D viewer and hit “v” then “esc”. This will separate these vertices. 
 
 13. Uvs seams should now be split.
