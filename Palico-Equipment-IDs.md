@@ -47,13 +47,35 @@ ot042 | Ghost
 ot043 | Snow
 ot044 | Gala
 ot046 | Barioth
-ot047 | Nargacuga?
+ot047 | Nargacuga
 ot048 | Glavenus
 ot049 | Brachydios
 ot050 | Tigrex
-ot054 | Namielle?
+ot051 | Beotodus
+ot052 | Banbaro
+ot053 | Velkhana
+ot054 | Namielle
+ot055 | Shara Ishvalda
+ot056 | Shrieking Legiana
+ot057 | Blackveil Vaal Hazak
+ot058 | Ruiner Nergigante
+ot059 | Seething Bazelgeuse
+ot060 | Duffel
+ot061 | Artian
 ot062 | Boaboa
+ot063 | Guild
+ot064 | Yian Garuga
+ot065 | Zinogre
+ot066 | Puppeteer
+ot067 | Safi'jiiva
+ot069 | Savage Deviljho
+ot072 | Huntsman
+ot073 | Nekker
+ot078 | Shishimai
 ot079 | Space
+ot082 | Wiggler
+ot085 | Maestro
+ot086 | Rural
 ot200 | Gajalaka
 
 # Detailed Information On Armors
@@ -287,4 +309,4 @@ ot200 | Gajalaka
 
 Palico Helmet and Body being present in armour is controlled by the body.opst and helm.opst in otomo/common/data. 4 bytes for each armor, goes in the same order as file ID (except one armor is missing?).
 
-_Credit to Dallagen, Jodo, Silvris and Ezekial_
+_Credit to Dallagen, Jodo, Javituchi, Silvris, and Ezekial_
