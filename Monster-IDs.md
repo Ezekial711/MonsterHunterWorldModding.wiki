@@ -4,7 +4,7 @@
 
 | ID        | Monster       | Chunk number  |
 | ------------ |--------------------| -----------------|
-| EM001 | Rathian | Chunkg0 | 
+| EM001 | Rathian | ChunkG0 | 
 | EM001_01 | Pink Rathian  | ChunkG0 |
 | EM001_02 | Gold Rathian  | ChunkG0 |
 | EM001_99 | ??? Rathian  | Chunk0 |
@@ -13,7 +13,7 @@
 | EM002_02 | Silver Rathalos  | ChunkG0 |
 | EM007 | Diablos  | ChunkG0 |
 | EM007_01 | Black Diablos  | ChunkG0 |
-| EM011 | Kirin  | Chunkg0 |
+| EM011 | Kirin  | ChunkG0 |
 | EM018 | Yian Garuga| ChunkG0 |
 | EM018_05 | Scarred Yian Garuga| ChunkG0 |
 | EM023 | Rajang | ChunkG1 |
@@ -105,4 +105,5 @@
 | EMS062_03 | Training Wagon  | ChunkG0 |
 | EMS063 | Wulg  | ChunkG0 |
 | EMS064 | Cortos  | ChunkG0 |
-_Credit to MHVuze, hexhexhex and Ezekial_
+
+_Credit to MHVuze, hexhexhex, Ezekial, and Nekotaga_
