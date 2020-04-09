@@ -36,6 +36,21 @@ Transparency Without Dithering
 
 </details>
 
+ ## Wave Emission
+(Thanks to Statyk, Silvris and NackDN)
+In the XM:
+ * bUseWaveEmit - Swaps the emissive breathing to waving, still uses other emit options.
+ * fAnimEmitWave - Number of waves per UV space. Higher numbers mean more waviness
+ * fAnimEmitMin - Lowest brightness in the darker pert of the blue channels, similar to the breathing
+ * fAnimEmitSpeed - Speed of waves going across
+
+In the MRL3:
+ * fRefractBlend__uiUNorm - Setting for enabling/disabling the panorama. Not too sure about fRefraction but they're right on top of "fPanoramaTile" so I think it might be mislabeled. 
+
+ * Tested on standard weapon materials.
+
+
+
  # SCR_water_fall_Mt
 _The Waterfall Trick_  
 (First discovered by Jodo, used by Fabaji, documentation thanks to Asterisk)  
