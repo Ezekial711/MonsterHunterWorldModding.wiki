@@ -1,9 +1,9 @@
-[![Reference Image](https://staticdelivery.nexusmods.com/images/2531/59778081-1584090811.png)](https://staticdelivery.nexusmods.com/images/2531/59778081-1584090811.png)
+[![Reference Image](https://staticdelivery.nexusmods.com/images/2531/59778081-1586418176.png)](https://staticdelivery.nexusmods.com/images/2531/59778081-1586418176.png)
 
 Thanks to:
-- iPhoneXS on Nexus for making this reference sheet
-- Vuze for getting the DLC IDs for me
-- AsteriskAmpersand for making pre-IB hairstyle renders that helped me write the first half of this list much faster 
+- [iPhoneXS](https://www.nexusmods.com/monsterhunterworld/users/59778081?tab=user+files) on Nexus for making this reference sheet
+- [Vuze](https://www.nexusmods.com/monsterhunterworld/users/3913354?tab=user+files) for getting the DLC IDs for me
+- [AsteriskAmpersand](https://www.nexusmods.com/monsterhunterworld/users/37911820?tab=user+files) for making pre-IB hairstyle renders that helped me write the first half of this list much faster 
 ***
 | Hairstyle ID | Model Path | Chunk Number | Comment |
 | ------------ | ---------- | ------------ | ------- |
@@ -44,6 +44,10 @@ Thanks to:
 | 32-2 | pl\hair\hair039 | Chunk G0 |  |
 | 32-3 | pl\hair\hair040 | Chunk G0 |  |
 | 32-4 | pl\hair\hair041 | Chunk G2 | DLC: Artful Buzz |
+| 50-1 | pl\hair\hair042 | Chunk G3 | DLC: Commander |
+| 51-1 | pl\hair\hair043 | Chunk G3 | DLC: Excitable A-Lister |
+| 52-1 | pl\hair\hair044 | Chunk G3 | DLC: Analytics Director |
+| 53-1 | pl\hair\hair045 | Chunk G3 | DLC: The Seeker |
 | 1-1 | pl\hair\hair100 | Chunk G0 |  |
 | 2-1 | pl\hair\hair101 | Chunk G0 |  |
 | 3-1 | pl\hair\hair102 | Chunk G0 |  |
@@ -76,6 +80,9 @@ Thanks to:
 | 10-3 | pl\hair\hair129 | Chunk G2 | DLC: Long & Wavy |
 | 15-1 | pl\hair\hair130 | Chunk G0 | DLC: Flowing (Iceborne Deluxe Kit) |
 | 3-3 | pl\hair\hair131 | Chunk G2 | DLC: Light & Wavy |
+| 60-1 | pl\hair\hair132 | Chunk G3 | DLC: Serious Handler |
+| 61-1 | pl\hair\hair133 | Chunk G3 | DLC: Third Fleet Master |
+| 62-1 | pl\hair\hair134 | Chunk G3 | DLC: The Tracker |
 | NPC | pl\hair\hair200 | Chunk G0 | Unknown NPC |
 | NPC | pl\hair\hair201 | Chunk G0 | Eager Fourth |
 | NPC | pl\hair\hair300 | Chunk G0 | Cool Fiver / Fish Aficionado |
