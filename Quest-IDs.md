@@ -368,6 +368,9 @@
 | 66834    | When the Swift Meets the Roar | Hunt all target monsters | 
 | 66835    | The Wrath of Thunder Descends | Hunt a Zinogre | 
 | 66836    | Ode to the Destruction | Slay a Ruiner Nergigante | 
+| 61815    | Skyward Snipers | Deliver 5 Grandfather Mantagrells | 
+| 61816    | A Fish to Whet Your Appetite | Deliver 2 Great Whetfish | 
+| 67807    | The Assassin | Hunt a Nargacuga | 
 
 
 # Mission IDs
