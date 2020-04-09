@@ -307,6 +307,367 @@
 # Quest IDs (Iceborne)
 | Quest ID | Name                                    | Target                        |
 |----------|-----------------------------------------|-------------------------------|
+| 00000    | Unavailable | Unavailable | 
+| 00001    | Unavailable | Unavailable | 
+| 00002    | Unavailable | Unavailable | 
+| 00003    | Invalid Message | Invalid Message | 
+| 00004    | Invalid Message | Invalid Message | 
+| 00005    | Invalid Message | Invalid Message | 
+| 00101    | Jagras of the Ancient Forest | Slay 7 Jagras | 
+| 00102    | A Kestodon Kerfuffle | Complete the assignment | 
+| 00103    | The Great Jagras Hunt | Hunt a Great Jagras | 
+| 00151    | Butting Heads with Nature | Slay 12 Kestodon | 
+| 00152    | A Thicket of Thugs | Slay 7 Jagras | 
+| 00153    | Fungal Flexin' in the Ancient Forest | Deliver 20 Gourmet Shroomcaps | 
+| 00201    | Bird-Brained Bandit | Hunt a Kulu-Ya-Ku | 
+| 00205    | Urgent: Pukei-Pukei Hunt | Hunt a Pukei-Pukei | 
+| 00241    | Learning the Clutch | Learn the mechanics of the clutch claw | 
+| 00251    | The Great Glutton | Hunt a Great Jagras | 
+| 00252    | Camp Crasher | Hunt a Kulu-Ya-Ku | 
+| 00261    | Snatch the Snatcher | Capture a Kulu-Ya-Ku | 
+| 00262    | The Pain from Gains | Slay 7 Gajau | 
+| 00263    | Exterminator of the Waste | Slay 14 Vespoid | 
+| 00301    | The Best Kind of Quest | Complete the assignment | 
+| 00302    | Sinister Shadows in the Swamp | Complete the assignment | 
+| 00305    | Flying Sparks: Tobi-Kadachi | Hunt a Tobi-Kadachi | 
+| 00306    | The Encroaching Anjanath | Hunt an Anjanath | 
+| 00331    | Special Arena: Pukei-Pukei | Hunt a Pukei-Pukei | 
+| 00332    | Special Arena: Barroth | Hunt a Barroth | 
+| 00333    | Special Arena: Tobi-Kadachi | Hunt a Tobi-Kadachi | 
+| 00351    | Scatternut Shortage | Hunt a Pukei-Pukei | 
+| 00352    | The Current Situation | Hunt a Tobi-Kadachi | 
+| 00361    | Mired in the Spire | Hunt a Barroth | 
+| 00362    | The Piscine Problem | Hunt a Jyuratodus | 
+| 00363    | Prickly Predicament | Deliver 20 Bauble Cactuses | 
+| 00364    | Gettin' Yolked in the Waste | Deliver 2 Herbivore Eggs | 
+| 00365    | Landing the Landslide Wyvern | Capture a Barroth | 
+| 00401    | One for the History Books | Complete the assignment | 
+| 00405    | Ballooning Problems | Hunt a Paolumu | 
+| 00407    | Radobaan Roadblock | Hunt a Radobaan | 
+| 00408    | Legiana: Embodiment of Elegance | Hunt a Legiana | 
+| 00431    | Special Arena: Anjanath | Hunt an Anjanath | 
+| 00432    | Special Arena: Rathian | Hunt a Rathian | 
+| 00433    | Special Arena: Paolumu | Hunt a Paolumu | 
+| 00434    | Special Arena: Radobaan | Hunt a Radobaan | 
+| 00451    | One Helluva Sinus Infection | Hunt an Anjanath | 
+| 00452    | Gettin' Yolked in the Forest | Deliver 2 Wyvern Eggs | 
+| 00461    | Royal Relocation | Hunt a Rathian | 
+| 00471    | It's a Crying Shamos | Slay 11 Shamos | 
+| 00472    | A Tzitzi for Science | Hunt a Tzitzi-Ya-Ku | 
+| 00473    | Sorry You're Not Invited | Hunt a Paolumu | 
+| 00474    | What a Bunch of Abalone | Deliver 10 Super Abalone | 
+| 00475    | White Monster for a White Coat | Capture a Paolumu | 
+| 00481    | Persistent Pests | Slay 14 Hornetaur | 
+| 00482    | A Rotten Thing To Do | Hunt a Great Girros | 
+| 00483    | A Bone to Pick | Hunt a Radobaan | 
+| 00484    | On Nightmare's Wings | Slay 5 Raphinos | 
+| 00501    | Into the Bowels of the Vale | Complete the assignment | 
+| 00502    | A Fiery Throne Atop the Forest | Hunt a Rathalos | 
+| 00503    | Horned Tyrant Below the Sands | Hunt a Diablos | 
+| 00504    | A Colossal Task | Complete the assignment | 
+| 00531    | Special Arena: Legiana | Hunt a Legiana | 
+| 00532    | Special Arena: Odogaron | Hunt an Odogaron | 
+| 00533    | Special Arena: Rathalos | Hunt a Rathalos | 
+| 00534    | Special Arena: Diablos | Hunt a Diablos | 
+| 00551    | When Desire Becomes an Obsession | Hunt a Rathalos | 
+| 00552    | Redefining the "Power Couple" | Hunt all target monsters | 
+| 00561    | Twin Spires Upon the Sands | Hunt a Diablos | 
+| 00571    | A Humid Headache | Hunt a Legiana | 
+| 00572    | Gone in a Flash | Slay a Kirin | 
+| 00581    | Scratching the Itch | Hunt an Odogaron | 
+| 00582    | Man's Best Fiend | Capture an Odogaron | 
+| 00583    | The Meat of the Matter | Deliver 2 Lumps of Meat | 
+| 00601    | Invader in the Waste | Hunt a Pukei-Pukei | 
+| 00605    | Tickled Pink | Hunt an Anjanath | 
+| 00607    | Old World Monster in the New World | Complete the assignment | 
+| 00631    | Special Arena: HR Pukei-Pukei | Hunt a Pukei-Pukei | 
+| 00632    | Special Arena: HR Barroth | Hunt a Barroth | 
+| 00633    | Special Arena: HR Tobi-Kadachi | Hunt a Tobi-Kadachi | 
+| 00634    | Special Arena: HR Anjanath | Hunt an Anjanath | 
+| 00635    | Special Arena: HR Rathian | Hunt a Rathian | 
+| 00636    | Special Arena: HR Paolumu | Hunt a Paolumu | 
+| 00637    | Special Arena: HR Radobaan | Hunt a Radobaan | 
+| 00641    | Left Quite the Impression | Guide Zorah Magdaros | 
+| 00651    | Hard to Swallow | Hunt a Great Jagras | 
+| 00652    | Googly-eyed Green Monster | Hunt a Pukei-Pukei | 
+| 00653    | A Hair-Raising Experience | Hunt a Tobi-Kadachi | 
+| 00654    | It Can't See You if You Don't Move | Hunt an Anjanath | 
+| 00655    | The Sleeping Sylvan Queen | Hunt a Rathian | 
+| 00656    | Stuck in Their Ways | Capture a Tobi-Kadachi | 
+| 00661    | Keep Your Hands to Yourself! | Hunt a Kulu-Ya-Ku | 
+| 00662    | A Crown of Mud and Anger | Hunt a Barroth | 
+| 00663    | Pukei-Pukei Ambush | Hunt a Pukei-Pukei | 
+| 00665    | Up to Your Waist in the Waste | Hunt a Jyuratodus | 
+| 00666    | Brown Desert, Green Queen | Hunt a Rathian | 
+| 00667    | Trespassing Troublemaker | Hunt an Anjanath | 
+| 00671    | Say Cheese! | Hunt a Tzitzi-Ya-Ku | 
+| 00672    | Loop the Paolumu | Hunt a Paolumu | 
+| 00681    | A Tingling Taste | Hunt a Great Girros | 
+| 00682    | Stuck in a Rut | Hunt a Radobaan | 
+| 00683    | Chef Quest! Pumped to Deliver | Deliver 4 Forgotten Fossils | 
+| 00684    | Chef Quest! A Rotten Request | Slay 10 Girros | 
+| 00691    | A Meow for Help | Slay 13 Gastodon | 
+| 00692    | A Scalding Scoop | Slay 5 Barnos | 
+| 00693    | Dodogama Drama | Hunt a Dodogama | 
+| 00694    | Chef Quest! Gajalaka Lockdown | Defeat 10 Gajalaka | 
+| 00701    | A Wound and a Thirst | Slay Nergigante | 
+| 00731    | Special Arena: HR Pink Rathian | Hunt a Pink Rathian | 
+| 00732    | Special Arena: HR Legiana | Hunt a Legiana | 
+| 00733    | Special Arena: HR Odogaron | Hunt an Odogaron | 
+| 00734    | Special Arena: HR Uragaan | Hunt an Uragaan | 
+| 00735    | Special Arena: HR Rathalos | Hunt a Rathalos | 
+| 00736    | Special Arena: HR Azure Rathalos | Hunt an Azure Rathalos | 
+| 00737    | Special Arena: HR Diablos | Hunt a Diablos | 
+| 00738    | Special Arena: HR Black Diablos | Hunt a Black Diablos | 
+| 00751    | Rathalos Rematch | Hunt a Rathalos | 
+| 00752    | Rathalos in Blue | Hunt an Azure Rathalos | 
+| 00753    | The Red and Blue Crew | Hunt all target monsters | 
+| 00761    | Pretty In Pink | Hunt a Pink Rathian | 
+| 00762    | Well, That Diablos! | Hunt a Diablos | 
+| 00763    | Two-horned Hostility | Hunt a Black Diablos | 
+| 00764    | RRRRRumble in the Waste! | Hunt all target monsters | 
+| 00771    | A Cherry Wind upon the Reefs | Hunt a Pink Rathian | 
+| 00772    | Legiana: Highlands Royalty | Hunt a Legiana | 
+| 00773    | A Sore Site | Hunt an Odogaron | 
+| 00774    | Talons of Ire and Ice | Hunt all target monsters | 
+| 00781    | Odogaron Unleashed | Hunt an Odogaron | 
+| 00791    | Lavasioth, Monster of Magma | Hunt a Lavasioth | 
+| 00792    | Ore-eating Occupier | Hunt an Uragaan | 
+| 00793    | Ruler of the Azure Skies | Hunt an Azure Rathalos | 
+| 00794    | Bazelgeuse in the Field of Fire | Hunt a Bazelgeuse | 
+| 00795    | A Fiery Convergence | Hunt all target monsters | 
+| 00801    | Kushala Daora, Dragon of Steel | Slay Kushala Daora | 
+| 00802    | Teostra the Infernal | Slay Teostra | 
+| 00803    | Hellish Fiend Vaal Hazak | Slay Vaal Hazak | 
+| 00804    | Land of Convergence | Complete the assignment | 
+| 00805    | Beyond the Blasting Scales | Hunt two Bazelgeuse | 
+| 00806    | Thunderous Rumble in the Highlands | Slay a Kirin | 
+| 00851    | A Portent of Disaster | Slay a Kushala Daora | 
+| 00861    | A Blaze on the Sand | Slay a Teostra | 
+| 00871    | Lightning Strikes Twice | Slay a Kirin | 
+| 00881    | Stirrings from the Grave | Slay a Vaal Hazak | 
+| 00891    | The Eater of Elders | Slay Nergigante | 
+| 00892    | Master of the Gale | Slay a Kushala Daora | 
+| 00893    | Hellfire's Stronghold | Slay a Teostra | 
+| 00894    | The Eater of Elders | Slay Nergigante | 
+| 00895    | The Winds of Wrath Bite Deep | Slay a Kushala Daora | 
+| 00896    | The Fires of Hell Bite Deep | Slay a Teostra | 
+| 00961    | Beyond the Blasting Scales | Hunt 2 Bazelgeuse | 
+| 00971    | Thunderous Rumble in the Highlands | Slay a Kirin | 
+| 00991    | A Light Upon the River's Gloom | Slay Xeno'jiiva | 
+| 00992    | The White Winds of the New World | Hunt all target monsters | 
+| 00995    | The Sapphire Star's Guidance | Slay all target monsters | 
+| 00996    | Showdown: the Muck and the Maul | Hunt all target monsters | 
+| 00997    | New World Sky, New World Flower | Hunt all target monsters | 
+| 00998    | A Summons from Below | Hunt all target monsters | 
+| 01101    | Baptism by Ice | Hunt a Beotodus | 
+| 01102    | Banbaro Blockade | Hunt a Banbaro | 
+| 01121    | Deep Snow Diver | Hunt a Beotodus | 
+| 01122    | Taking Charge | Hunt a Banbaro | 
+| 01123    | Ice Catch! | Capture a Beotodus | 
+| 01124    | Call of the Wild | Slay 10 Wulg | 
+| 01125    | Greetings from the Tundra | Deliver 20 Young Butterburs | 
+| 01131    | Special Arena: MR Pukei-Pukei | Hunt a Pukei-Pukei | 
+| 01132    | Special Arena: MR Barroth | Hunt a Barroth | 
+| 01133    | Special Arena: MR Tobi-Kadachi | Hunt a Tobi-Kadachi | 
+| 01134    | Special Arena: MR Banbaro | Hunt a Banbaro | 
+| 01151    | The Great Jagras Returns! | Hunt a Great Jagras | 
+| 01152    | New World Problems | Hunt a Pukei-Pukei | 
+| 01153    | Beating Around the Bush | Hunt a Tobi-Kadachi | 
+| 01154    | Literary Thief | Hunt a Kulu-Ya-Ku | 
+| 01155    | Trapping The Tree Trasher | Capture a Banbaro | 
+| 01161    | Wildspire Treasure Hunt | Hunt a Kulu-Ya-Ku | 
+| 01162    | Dragged Through the Mud | Hunt a Barroth | 
+| 01163    | Jyura In My Way | Hunt a Jyuratodus | 
+| 01164    | Taster's Tour | Hunt a Pukei-Pukei | 
+| 01171    | All the Wrong Signals | Hunt a Tzitzi-Ya-Ku | 
+| 01181    | Grinding my Girros | Hunt a Great Girros | 
+| 01191    | Can't Bring Yourself To It | Hunt a Dodogama | 
+| 01192    | This Here's Big Horn Country! | Hunt a Banbaro | 
+| 01201    | Ready to Strike | Hunt a Viper Tobi-Kadachi | 
+| 01202    | No Time for Naps | Hunt a Nightshade Paolumu | 
+| 01203    | Play Both Ends | Hunt a Coral Pukei-Pukei | 
+| 01221    | Analysis Creates Paralysis | Hunt a Viper Tobi-Kadachi | 
+| 01222    | Poison and Paralysis Pinch | Capture a Viper Tobi-Kadachi | 
+| 01223    | Boaboa Constrictor | Defeat 14 Boaboa | 
+| 01224    | By Our Powers Combined | Hunt a Beotodus | 
+| 01225    | You Scratch Our Backs... | Hunt a Beotodus | 
+| 01231    | Special Arena: MR Anjanath | Hunt an Anjanath | 
+| 01232    | Special Arena: MR Radobaan | Hunt a Radobaan | 
+| 01233    | Special Arena: MR Coral Pukei-Pukei | Hunt a Coral Pukei-Pukei | 
+| 01234    | Special Arena: MR Viper Tobi-Kadachi | Hunt a Viper Tobi-Kadachi | 
+| 01235    | Special Arena: MR Rathian | Hunt a Rathian | 
+| 01236    | Special Arena: MR Pink Rathian | Hunt a Pink Rathian | 
+| 01237    | Special Arena: MR Paolumu | Hunt a Paolumu | 
+| 01238    | Special Arena: MR Nightshade Paolumu | Hunt a Nightshade Paolumu | 
+| 01251    | Anjanath Antics | Hunt an Anjanath | 
+| 01252    | Fool's Mate | Hunt a Rathian | 
+| 01253    | Nighty Night Nightshade | Capture a Nightshade Paolumu | 
+| 01261    | A Queen At Heart | Hunt a Rathian | 
+| 01262    | A Face Nightmares Are Made Of | Hunt a Nightshade Paolumu | 
+| 01263    | Stick Your Nose Somewhere Else | Hunt an Anjanath | 
+| 01264    | Feisty Girl Talk | Hunt all target monsters | 
+| 01271    | The Plight of Paolumu | Hunt a Paolumu | 
+| 01272    | Pink Power Grab | Hunt a Pink Rathian | 
+| 01273    | Protip: Stay Hydrated | Hunt a Coral Pukei-Pukei | 
+| 01274    | Put That Red Cup Away | Hunt a Coral Pukei-Pukei | 
+| 01281    | No Laughing Matter | Hunt a Radobaan | 
+| 01282    | Bugger Off Bugs! | Slay all target monsters | 
+| 01291    | Looking For That Glimmer | Deliver 20 Gaia Ambers | 
+| 01301    | Blizzard Blitz | Hunt a Barioth | 
+| 01302    | Ever-present Shadow | Hunt a Nargacuga | 
+| 01303    | The Scorching Blade | Hunt a Glavenus | 
+| 01304    | Absolute Power | Hunt a Tigrex | 
+| 01305    | A Smashing Cross Counter | Hunt a Brachydios | 
+| 01306    | A Tale of Ice and Fire | Repel Velkhana | 
+| 01321    | Remember That One Time? | Hunt a Barioth | 
+| 01322    | The Purr-fect Room: Stone | Capture a Tigrex | 
+| 01323    | Proud White Knight | Hunt a Barioth | 
+| 01331    | Special Arena: MR Legiana | Hunt a Legiana | 
+| 01332    | Special Arena: MR Odogaron | Hunt an Odogaron | 
+| 01333    | Special Arena: MR Uragaan | Hunt an Uragaan | 
+| 01334    | Special Arena: MR Rathalos | Hunt a Rathalos | 
+| 01335    | Special Arena: MR Diablos | Hunt a Diablos | 
+| 01336    | Special Arena: MR Barioth | Hunt a Barioth | 
+| 01337    | Special Arena: MR Nargacuga | Hunt a Nargacuga | 
+| 01338    | Special Arena: MR Glavenus | Hunt a Glavenus | 
+| 01339    | Special Arena: MR Brachydios | Hunt a Brachydios | 
+| 01340    | Special Arena: MR Tigrex | Hunt a Tigrex | 
+| 01351    | Swoop to a New Low | Hunt a Rathalos | 
+| 01352    | Nargacoulda, Shoulda, Woulda | Hunt a Nargacuga | 
+| 01353    | The Secret to a Good Slice | Hunt a Glavenus | 
+| 01354    | Red and Black Aces | Hunt all target monsters | 
+| 01361    | A Line in the Sand | Hunt a Diablos | 
+| 01362    | A Flash of the Blade | Hunt a Glavenus | 
+| 01363    | Simmer and Slice! | Hunt all target monsters | 
+| 01371    | Legiana Left Behind | Hunt a Legiana | 
+| 01372    | The Black Wind | Hunt a Nargacuga | 
+| 01373    | A Nasty Flesh Wound | Hunt an Odogaron | 
+| 01381    | Don't be a Jerk with the Jerky | Hunt an Odogaron | 
+| 01382    | A Roar that Shook the Vale | Hunt a Tigrex | 
+| 01383    | Runnin', Rollin', and Weepin' | Hunt all target monsters | 
+| 01391    | Blast Warning In Effect! | Hunt a Brachydios | 
+| 01392    | Everyone's a Critic | Hunt a Lavasioth | 
+| 01393    | Begone Uragaan | Hunt an Uragaan | 
+| 01394    | Secret of the Ooze | Capture a Brachydios | 
+| 01395    | Festival of Explosions! | Hunt all target monsters | 
+| 01401    | When the Mist Taketh You | Hunt a Shrieking Legiana | 
+| 01402    | The Disintegrating Blade | Hunt an Acidic Glavenus | 
+| 01403    | Bad Friends, Great Enemies | Hunt an Ebony Odogaron | 
+| 01404    | The Defense of Seliana | Complete the assignment | 
+| 01405    | The Thunderous Troublemaker! | Hunt a Fulgur Anjanath | 
+| 01421    | Noblefrost Hunter | Hunt a Shrieking Legiana | 
+| 01422    | Tundra Troublemaker | Hunt a Fulgur Anjanath | 
+| 01423    | Duet of Rime | Hunt all target monsters | 
+| 01424    | Treasure in the Steam | Deliver 2 Hot Spring Stones | 
+| 01431    | Special Arena: MR Azure Rathalos | Hunt an Azure Rathalos | 
+| 01432    | Special Arena: MR Black Diablos | Hunt a Black Diablos | 
+| 01433    | Special Arena: MR Acidic Glavenus | Hunt an Acidic Glavenus | 
+| 01434    | Special Arena: MR Ebony Odogaron | Hunt an Ebony Odogaron | 
+| 01435    | Special Arena: MR Fulgur Anjanath | Hunt a Fulgur Anjanath | 
+| 01451    | These Azure Eyes See All | Hunt an Azure Rathalos | 
+| 01452    | Misfortune in the Forest | Hunt an Ebony Odogaron | 
+| 01461    | In the Heat of the Moment | Hunt a Black Diablos | 
+| 01462    | Piercing Black | Hunt a Black Diablos | 
+| 01471    | A Shadowy Offender | Hunt an Ebony Odogaron | 
+| 01481    | This Corroded Blade | Hunt an Acidic Glavenus | 
+| 01482    | The Purr-fect Room: Light Iron | Capture an Acidic Glavenus | 
+| 01483    | The Purr-fect Room: Dark Iron | Hunt all target monsters | 
+| 01491    | Blue Rathalos Blues | Hunt an Azure Rathalos | 
+| 01492    | Trap the Thunder Jaw | Capture a Fulgur Anjanath | 
+| 01501    | The Iceborne Wyvern | Slay a Velkhana | 
+| 01502    | The Second Coming | Hunt a Seething Bazelgeuse | 
+| 01503    | Under the Veil of Death | Slay a Blackveil Vaal Hazak | 
+| 01504    | A Light From The Abyss | Slay a Namielle | 
+| 01521    | Clashing Swords Upon The Rime | Slay a Velkhana | 
+| 01551    | The Harbinger of Clear Skies | Slay a Kushala Daora | 
+| 01552    | Here Comes the Deathmaker | Slay a Blackveil Vaal Hazak | 
+| 01561    | Royal Audience on the Sand | Slay a Teostra | 
+| 01562    | The Tyrant's Banquet | Hunt a Savage Deviljho | 
+| 01571    | Lightning Crashes | Slay a Kirin | 
+| 01572    | Memories of the Sea God | Slay a Namielle | 
+| 01581    | It's the Afterlife for Me | Slay a Blackveil Vaal Hazak | 
+| 01591    | Wings of the Wind | Slay a Kushala Daora | 
+| 01592    | Mark of the Sun | Slay a Teostra | 
+| 01593    | Seething with Anger | Hunt a Seething Bazelgeuse | 
+| 01594    | The Purr-fect Room: Silver | Capture a Seething Bazelgeuse | 
+| 01601    | To The Guided, A Paean | Complete the assignment | 
+| 01602    | Paean of Guidance | Complete the assignment | 
+| 01603    | Sleep Now in the Fire | Hunt all target monsters | 
+| 01604    | Big Burly Bash | Hunt all target monsters | 
+| 01605    | To the Very Ends with You | Slay a Ruiner Nergigante | 
+| 01606    | Return of the Crazy One | Hunt a Yian Garuga | 
+| 01631    | We Run This Town | Hunt all target monsters | 
+| 01632    | Special Arena: MR Zinogre | Hunt a Zinogre | 
+| 01633    | Special Arena: MR Yian Garuga | Hunt a Yian Garuga | 
+| 01634    | Special Arena: MR Brute Tigrex | Hunt a Brute Tigrex | 
+| 01635    | Special Arena: MR Gold Rathian | Hunt a Gold Rathian | 
+| 01636    | Special Arena: MR Silver Rathalos | Hunt a Silver Rathalos | 
+| 01641    | Faraway Lorelei | Slay a Shara Ishvalda | 
+| 01642    | Hymn of Moon and Sun | Hunt all target monsters | 
+| 01651    | The Storm Brings the Unexpected | Slay all target monsters | 
+| 01661    | One Hot Night in the Spire | Slay a Lunastra | 
+| 01671    | Divine Surge | Slay all target monsters | 
+| 01691    | Into the Palace of Flame | Slay a Lunastra | 
+| 01692    | Master Hunter of the New World | Slay all target monsters | 
+| 03001    | Arena Quest 02 | Slay a Kulu-Ya-Ku | 
+| 03002    | Arena Quest 03 | Slay a Rathian | 
+| 03031    | Arena Quest 04 | Slay a Tzitzi-Ya-Ku | 
+| 03032    | Arena Quest 05 | Slay a Barroth | 
+| 03033    | Arena Quest 06 | Slay a Dodogama | 
+| 03034    | Arena Quest 07 | Slay an Azure Rathalos | 
+| 03051    | Arena Quest 08 | Slay all target monsters | 
+| 03052    | Arena Quest 09 | Slay all target monsters | 
+| 03071    | Arena Master Quest 02 | Slay a Nightshade Paolumu | 
+| 03072    | Arena Master Quest 03 | Slay a Nargacuga | 
+| 03073    | Arena Master Quest 04 | Slay an Acidic Glavenus | 
+| 03074    | Arena Master Quest 05 | Slay all target monsters | 
+| 03091    | Arena Master Quest 06 | Slay a Zinogre | 
+| 03092    | Arena Master Quest 07 | Slay all target monsters | 
+| 03101    | Arena Quest 01 | Slay a Pukei-Pukei | 
+| 03171    | Arena Master Quest 01 | Slay a Banbaro | 
+| 05003    | Troubled Troupers | Hunt 2 Tzitzi-Ya-Ku | 
+| 30000    | Unavailable | Unavailable | 
+| 30001    | Unavailable | Unavailable | 
+| 30002    | Unavailable | Unavailable | 
+| 30003    | Unavailable | Unavailable | 
+| 30004    | Unavailable | Unavailable | 
+| 30005    | Unavailable | Unavailable | 
+| 30006    | Unavailable | Unavailable | 
+| 30007    | Unavailable | Unavailable | 
+| 30008    | Unavailable | Unavailable | 
+| 30009    | Unavailable | Unavailable | 
+| 50601    | A Visitor from Another World | Complete the assignment | 
+| 50701    | The Food Chain Dominator | Hunt a Deviljho | 
+| 50702    | Invalid Message | Hunt | 
+| 50751    | Today's Special: Hunter Flambé | Hunt a Deviljho | 
+| 50801    | The Blazing Sun | Slay Teostra | 
+| 50802    | Pandora's Arena | Complete the assignment | 
+| 50803    | No Remorse, No Surrender | Slay all target monsters | 
+| 50831    | Unavailable | Unavailable | 
+| 50861    | Infernal Monarchy | Slay all target monsters | 
+| 50891    | Blue Prominence | Slay Lunastra | 
+| 50892    | Blue Prominence | Slay Lunastra | 
+| 50901    | Banquet in the Earthen Hall | Repel Kulve Taroth | 
+| 50902    | The Fury of El Dorado | Repel Kulve Taroth | 
+| 50905    | The Legendary Beast | Complete the assignment | 
+| 50906    | He Taketh It with His Eyes | Slay the Behemoth | 
+| 50910    | Contract: Trouble in the Ancient Forest | Complete the assignment | 
+| 50991    | A Visitor from Eorzea | Slay the Behemoth | 
+| 50992    | Invalid Message | Hunt | 
+| 51603    | Across the Lost Path | Complete the assignment | 
+| 51604    | Point of No Return | Complete the assignment | 
+| 51605    | The Red Dragon | Slay Safi'jiiva | 
+| 51621    | Special Arena: MR Stygian Zinogre | Hunt a Stygian Zinogre | 
+| 51603    | Across the Lost Path | Complete the assignment | 
+| 51604    | Point of No Return | Complete the assignment | 
+| 51605    | The Red Dragon | Slay Safi'jiiva | 
+| 51606    | ...And My Rage for All | Slay a Raging Brachydios | 
+| 51607    | The Fury Remains | Hunt a Furious Rajang | 
+| 51622    | Achy Brachy Heart | Slay a Raging Brachydios | 
+| 51623    | All That Glitters is Furious | Hunt a Furious Rajang | 
+| 51624    | Unavailable | Unavailable | 
+| 51625    | Unavailable | Unavailable | 
 | 61801    | Pearl Snatchers | Deliver 6 Pearlspring Macaques |
 | 61805    | Duffel Duty | Deliver 8 Duffel Penguins |
 | 61806    | Scores of Ores | Hunt a Brachydios |
