@@ -1,16 +1,16 @@
-XM is the specular map. This is an example of a MHW specular map:
+The XM texture is used for mapping several effects, with each one correlating to a channel.
 
-![](https://media.discordapp.net/attachments/521438182311460879/539442066846121994/unknown.png)
+Red Channel: Controls the mapping of the "FilmThickness," "FilmBlend," and "FilmIOR" parameters in the mrl3, with higher values being more affected.
 
-The red channel is a traditional specular map:
+* Raising the "FilmThickness" applies an rainbow-like gleam to the model
 
-![](https://media.discordapp.net/attachments/521438182311460879/539442491292778496/unknown.png)
+* Raising the "FilmIOR" discolors the model
 
-The other two channels are kinda unknown. What I do for some of my mods if I don't have a spec map, and a lot of MHW models do this, is put in a blank XM from another weapon, they are usually tiny and are a black square. 
+* Raising the "FilmBlend" increases the intensity of the "FilmThickness" and "FilmIOR"
 
-Findings by Statyk:
+Green Channel: Controls the mapping of **panorama effects** (enabled with the "PanoramaTile" parameter in the mrl3).
 
-Red Channel - Mask for oily effect (fFilmBlend and other named similarly)  
-Green Channel - Mask for panorama  
-Blue Channel - Tiling mask for wave alpha (I need to look at Namielle's)
+Blue Channel: Controls the mapping and wave direction of **Wave Emission** (Enabled with the "UseWaveEmit" parameter and controlled with the "AnimEmitWave" parameter). Waves will flow from higher values (the areas that are most blue) to lower values (the areas that are least blue), with "AnimEmitWave" controlling the speed of the waves.
+
+(Thanks to Silvris and Statyk)
 
