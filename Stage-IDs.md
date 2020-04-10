@@ -32,7 +32,7 @@ st406 | Ancient Forest (Tutorial)
 st407 | _Infinity of Nothing_
 st408 | Debug Map
 st409 | Caverns of El Dorado 
-st410 |
+st410 | Hoarfrost Reach (Bare Bones)
 st411 | Seliana Supply Cache         |
 st412 | Origin Isle (Negri fight version)
 st413 | Origin Isle (Shara fight version)
