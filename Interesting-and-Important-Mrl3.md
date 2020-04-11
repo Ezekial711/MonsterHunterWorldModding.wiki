@@ -20,7 +20,7 @@ This is an attempt at producing an exhaustive list of useful Mrl3 Materials and 
  ## Ditherless Transparency
  (thanks to NackDN)
  * Tested in material b3f9350a:44f2f535 (the general weapon material)
- * Set unknown 3 to "112" and unknown 4 to "1," as well as the Surface Direction to 1101 to achieve ditherless transparency
+ * Set unknown 2 to "0," unknown 3 to "112," and unknown 4 to "1," as well as the Surface Direction to 1101 to achieve ditherless transparency
 <details>
   <summary>Reference Images</summary>  
 
