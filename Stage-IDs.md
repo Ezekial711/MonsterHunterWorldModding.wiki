@@ -37,8 +37,8 @@ st411 | Seliana Supply Cache         |
 st412 | Origin Isle (Negri fight version)
 st413 | Origin Isle (Shara fight version)
 st414 | Ancient Forest (Legiana Track Quest)
-st415 | Infinite Load Screen
-st416 | Infinite Load Screen
+st415 | Secluded Valley
+st416 | Secluded Valley 
 st417 |
 st500 |
 st501 | Living Quarters
