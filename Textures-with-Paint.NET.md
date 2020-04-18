@@ -37,7 +37,7 @@ Change the type to "BC1 DXT1". If your texture has transparency, change the type
 For the normal map texture, make sure that it is in the standard format.
 ![Screenshot3](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot3.png?raw=true)![Screenshot4](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot4.png?raw=true)
 
-If it does not look like the image on the right, use Normal Map Plus to generate a normal map. You can access Normal Map Plus by going to Effects > Stylise > Normal Map Plus. You can change the settings around but the default settings are usually good enough.
+If it does not look like the image on the bottom, use Normal Map Plus to generate a normal map. You can access Normal Map Plus by going to Effects > Stylise > Normal Map Plus. You can change the settings around but the default settings are usually good enough.
  
 After you have a standard normal map, hit Save As and change the type to "BC5 (Linear, Unsigned)". This removes the blue channel and converts it into a format usable by Monster Hunter. Convert it back into a .tex file using Jodo's Tex Converter.
 
@@ -103,7 +103,7 @@ The CMM file controls how colors will be assigned to a texture. This usually app
 
 Here is a BML and CMM side by side.
 
-![Screenshot10](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot10.png?raw=true)![Screenshot11](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot.png?raw=true)
+![Screenshot10](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot10.png?raw=true)![Screenshot11](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot11.png?raw=true)
 
 This is how the CMM looks in game.
 
