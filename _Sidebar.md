@@ -113,6 +113,7 @@
   <summary>General Texture Tutorials</summary>
 
   * [Obtaining, Converting and Replacing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
+  * [Textures with Paint NET](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Textures-with-Paint.NET)
   * [How To Open DDS Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Open-DDS-Files)
   * [Editing Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-Armor-Textures-(PS---Gimp))
   * [Understanding Alpha Channels](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Understanding-Alpha-Channels)
