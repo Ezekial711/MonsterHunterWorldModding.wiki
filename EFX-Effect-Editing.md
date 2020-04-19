@@ -71,7 +71,7 @@ Such a rainbow effect can be found on: vfx\efx\otomo_TU\ot044\ot044_001.efx
 For Final Fantasy efx the attributes that use models have a second color along with a second brightness that is unique to them as seen below.\
 One thing that is always helpful is to look for "FF". This is a good tell that it could be the right place if you see the 3 previous hex bytes that are close to the color you are looking to edit
 
-## Aura Parts
+## Part Codes
 The body parts cycle every 32\
 The weapon parts cycle every 4\
 *This includes two handed weapons\
