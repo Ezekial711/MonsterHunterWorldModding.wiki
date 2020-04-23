@@ -495,6 +495,10 @@
 | 61815    | Skyward Snipers | Deliver 5 Grandfather Mantagrells | 
 | 61816    | A Fish to Whet Your Appetite | Deliver 2 Great Whetfish | 
 | 67807    | The Assassin | Hunt a Nargacuga | 
+| 66833    | The Eternal Gold Rush | Slay Kulve Taroth | 
+| 66847    | The Distant Dark Tide | Slay a Namielle | 
+| 66859    | Talk About a Party Foul... | Hunt a Seething Bazelgeuse | 
+| 66860    | The Wrath of Thunder Descends | Hunt a Zinogre | 
 
 
 # Mission IDs
