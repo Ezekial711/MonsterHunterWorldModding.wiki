@@ -1,7 +1,7 @@
 [![Reference Image](https://staticdelivery.nexusmods.com/images/2531/59778081-1587620948.png)](https://staticdelivery.nexusmods.com/images/2531/59778081-1587620948.png)
 
 Thanks to:
-- [iPhoneXS](https://www.nexusmods.com/monsterhunterworld/users/59778081?tab=user+files) on Nexus for making this reference sheet
+- [iPhoneXS](https://www.nexusmods.com/monsterhunterworld/users/59778081?tab=user+files) on Nexus for making this reference sheet and getting DLC IDs
 - [Vuze](https://www.nexusmods.com/monsterhunterworld/users/3913354?tab=user+files) for getting the DLC IDs for me
 - [AsteriskAmpersand](https://www.nexusmods.com/monsterhunterworld/users/37911820?tab=user+files) for making pre-IB hairstyle renders that helped me write the first half of this list much faster 
 ***
