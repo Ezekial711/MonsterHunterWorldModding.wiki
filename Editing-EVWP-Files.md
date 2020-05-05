@@ -19,7 +19,7 @@
 |  | Flag Value | Purpose |
 | ------- | ------------- | ------- |
 | Flags[0] | 00 | Moves the pendant from secondary models (LS sheath, Bow quiver) to main weapon models|
-| Flags[1] | 00 | Unknown |
+| Flags[1] | 00 | Unknown, used by Space Lord Hammer |
 | Flags[2] | 00 | Unknown |
 | Flags[3] | 00 | Seemingly has a delay effect for visible conditions, more testing needed |
 | Flags[4] | 00 | Unknown, used by Safi'jiiva LS |
