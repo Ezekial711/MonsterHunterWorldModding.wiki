@@ -14,12 +14,12 @@
 - [Download the .EVWP 010 Editor template here](https://github.com/zStatykz/MHW_EVWP_Template)
 - [Download the Blender 2.79 plugin of this here](https://github.com/AsteriskAmpersand/Evwp-MHW-Importer)
 
-# Bitflags
+# Flag
 
-|  | Bitflag Value | Purpose |
+|  | Flag Value | Purpose |
 | ------- | ------------- | ------- |
-| Bitflags[0] | 00 | Moves the pendant from secondary models (LS sheath, Bow quiver) to main weapon models|
-| Bitflags[1] | 00 | Unknown |
-| Bitflags[2] | 00 | Unknown |
-| Bitflags[3] | 00 | Seemingly has a delay effect for visible conditions, more testing needed |
-| Bitflags[4] | 00 | Unknown, used by Safi'jiiva LS |
+| Flags[0] | 00 | Moves the pendant from secondary models (LS sheath, Bow quiver) to main weapon models|
+| Flags[1] | 00 | Unknown |
+| Flags[2] | 00 | Unknown |
+| Flags[3] | 00 | Seemingly has a delay effect for visible conditions, more testing needed |
+| Flags[4] | 00 | Unknown, used by Safi'jiiva LS |
