@@ -1,5 +1,5 @@
 # Credits and TOC
-Written by Asterisk, Group IDs by Silvris. Research by Asterisk, Crimson, Silvris and NStageRyu.
+Written by Asterisk, Group IDs by Silvris. Research by Asterisk, Crimson, Silvris and StageNRyu.
 
 - [Introduction](#introduction)
 - [Editing](#editing)
