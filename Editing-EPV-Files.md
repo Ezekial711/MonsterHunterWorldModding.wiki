@@ -1,3 +1,5 @@
+Written by Asterisk, Group IDs by Silvris. Research by Asterisk, Crimson and NStageRyu.
+
 - [Introduction](#introduction)
 - [Editing](#editing)
   * [Groups and Group ID](#groups-and-group-id---1-)
