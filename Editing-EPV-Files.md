@@ -1,3 +1,25 @@
+- [Introduction](#introduction)
+- [Editing](#editing)
+  * [Groups and Group ID (#1)](#groups-and-group-id---1-)
+  * [Records and Record ID (#2)](#records-and-record-id---2-)
+    + [Bone ID (#6)](#bone-id---6-)
+    + [EFX Slot (#7)](#efx-slot---7-)
+  * [Convenience Operations](#convenience-operations)
+    + [Copy, Paste, Delete, Duplicate (#E3 - #E6)](#copy--paste--delete--duplicate---e3----e6-)
+    + [Copy and Paste Properties (#E7 and #E8)](#copy-and-paste-properties---e7-and--e8-)
+    + [The Copy Stack (#E9 - #E11)](#the-copy-stack---e9----e11-)
+    + [New Group and New Record (#E12 and #E13)](#new-group-and-new-record---e12-and--e13-)
+- [Searching](#searching)
+  * [Find](#find)
+    + [Result Listings (#1 and #2)](#result-listings---1-and--2-)
+    + [Searchbox (#3)](#searchbox---3-)
+      - [Text Search](#text-search)
+      - [Color Search (#3)](#color-search---3-)
+    + [Find Next and Find All (#5 and #6)](#find-next-and-find-all---5-and--6-)
+  * [Replace](#replace)
+    + [Customizing Replace Results (#2 - #5)](#customizing-replace-results---2----5-)
+  * [Scripting](#scripting)
+
 # Introduction
 EPV files control how different in--game assets trigger efx under certain actions. EPV control of effects is limited, in particular EPV parameters can only affect EFX that have been configured to take EPV parameters. In that sense, customization through EPVs is restricted to the choice of EFX and the trigger for EFX. 
 
