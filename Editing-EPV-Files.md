@@ -37,6 +37,15 @@ Global EPVs are where the EFX for every instance of a weapon are taken from. Edi
 ## Groups and Group ID (#1)
 An EPV is comprised of a list of groups. A group represents an action triggers. The action trigger is mapped through the Group ID property (#3). Group IDs tend to be broadly shared through categories, for example most weapons have the same functions for Group IDs within the 0 to 1000 range. However, IDs can also be unique for a given weapon slot, requiring being in a specific Weapon ID to be triggered.
 
+| ID   | State           | Weapon                                                             |
+|------|-----------------|--------------------------------------------------------------------|
+| 100  | Unsheath        |                                                                    |
+| 110  | Always Active   |                                                                    |
+| 200  | Special State   | Sword Mode (SA), Demon Mode (DB), Axe Mode (CB)                    |
+| 210  | Alternate State | Axe Mode (SA), Sword Mode (CB), Secondary Unsheath (Other Weapons) |
+| 900  | Weapon Preview  |                                                                    |
+| +001 | Off-hand Weapon |                                                                    |
+
 ## Records and Record ID (#2)
 Record IDs (#4) are used for sub-selecting specific EFXs after a trigger happens. For example, for Safi J'iiva weapons, there's a Group ID for the efx that will fire when being unsheathed, but the colour and EFX that stems from that action depends on the element of the weapon, this is controlled through the Record ID. 
 
