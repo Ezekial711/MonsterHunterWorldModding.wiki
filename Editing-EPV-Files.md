@@ -72,4 +72,5 @@ It's possible to customize search results (changes on the replace window can als
 
 ## Scripting
 ![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/EPVScripting.fw.png?raw=true)
+
 It's possible to load python scripts or interact with the files dynamically through a console. There are convenience access and edit methods provided when calling the interactive console and loading scripts directly. All scripting functions invalidate Redo and Undo Stacks because of their ability to perform complex multi-file operations and set invalid values as intermediate states (or final stages).
