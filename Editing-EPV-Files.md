@@ -1,16 +1,7 @@
+# Credits and TOC
 Written by Asterisk, Group IDs by Silvris. Research by Asterisk, Crimson and NStageRyu.
 
-# Introduction
-EPV files control how different in--game assets trigger efx under certain actions. EPV control of effects is limited, in particular EPV parameters can only affect EFX that have been configured to take EPV parameters. In that sense, customization through EPVs is restricted to the choice of EFX and the trigger for EFX. 
-
-For armors, EPVs come in a single variety: Per part basis. It's set on the "epv" folder at the same level as the "mod" folder, both inside the armor part folder (for example: "pl\f_equip\pl124_0000\body"). Some triggers can be based on full set conditions such as the Gala set efxs. 
-
-For weapons, EPVs come in two varieties: Local EPVs and Global EPVs. 
-
-Local EPVs are analogous to those in armors. They reside on the weapon's folder next to the model folder (for example: "wp\ham\ham034\epv"). The triggers on this EPVs are limited, they are restricted to sheathe and unsheathe conditions. Specific unique EPVs (that depend on the ID of the weapon and do not transfer to other IDs) have some more flexibility. 
-
-Global EPVs are where the EFX for every instance of a weapon are taken from. Editing a Global EPV results in most if not all of the weapons in a class being affected. However, it's possible to make unique, non-replacing global EPVs. In reality Global EPVs are mapped through the EVWP. The EVWP determines the Global EPV used for it. The Global EPVs reside in the "epv" folder of the class (for example: "wp\bow\epv").
-
+- [Introduction](#introduction)
 - [Editing](#editing)
   * [Groups and Group ID](#groups-and-group-id---1-)
   * [Records and Record ID](#records-and-record-id---2-)
@@ -32,6 +23,16 @@ Global EPVs are where the EFX for every instance of a weapon are taken from. Edi
     + [Customizing Replace Results](#customizing-replace-results---2----5-)
   * [Scripting](#scripting)
 
+# Introduction
+EPV files control how different in--game assets trigger efx under certain actions. EPV control of effects is limited, in particular EPV parameters can only affect EFX that have been configured to take EPV parameters. In that sense, customization through EPVs is restricted to the choice of EFX and the trigger for EFX. 
+
+For armors, EPVs come in a single variety: Per part basis. It's set on the "epv" folder at the same level as the "mod" folder, both inside the armor part folder (for example: "pl\f_equip\pl124_0000\body"). Some triggers can be based on full set conditions such as the Gala set efxs. 
+
+For weapons, EPVs come in two varieties: Local EPVs and Global EPVs. 
+
+Local EPVs are analogous to those in armors. They reside on the weapon's folder next to the model folder (for example: "wp\ham\ham034\epv"). The triggers on this EPVs are limited, they are restricted to sheathe and unsheathe conditions. Specific unique EPVs (that depend on the ID of the weapon and do not transfer to other IDs) have some more flexibility. 
+
+Global EPVs are where the EFX for every instance of a weapon are taken from. Editing a Global EPV results in most if not all of the weapons in a class being affected. However, it's possible to make unique, non-replacing global EPVs. In reality Global EPVs are mapped through the EVWP. The EVWP determines the Global EPV used for it. The Global EPVs reside in the "epv" folder of the class (for example: "wp\bow\epv").
 
 # Editing
 ![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/EPVMainScreen.fw.png)
