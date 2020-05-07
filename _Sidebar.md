@@ -76,7 +76,8 @@
 <details>
   <summary>EFX Tutorials</summary>  
   
-  * [EFX Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Effect-Editing)  
+  * [EFX Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Effect-Editing)
+  * [EPV Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-EPV-Files)
   * [Weapon EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-IDs)  
   * [Misc EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Listing)  
 </details>
