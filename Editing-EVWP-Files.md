@@ -15,6 +15,7 @@
 - [Download the Blender 2.79 plugin of this here](https://github.com/AsteriskAmpersand/Evwp-MHW-Importer)
 
 #Secondary Bone Functions
+
 | Weapon | Bone Function | Purpose |
 | ------- | ------------- | ------- |
 | Bow | 1 | Changes folding angle of the bow |
