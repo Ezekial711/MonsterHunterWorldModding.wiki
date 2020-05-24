@@ -43,14 +43,15 @@ An EPV is comprised of a list of groups. A group represents an action triggers. 
 | ID   | State           | Weapon                                                             |
 |------|-----------------|--------------------------------------------------------------------|
 | 100  | Unsheath        |                                                                    |
+| 101  | Always Active   | On Armors only                                                     |
 | 110  | Always Active   |                                                                    |
-| 200  | Special State   | Sword Mode (SA), Demon Mode (DB), Axe Mode (CB)                    |
+| 200  | Special State   | Sword Mode (SA), Demon Mode (DB), Axe Mode (CB), Unsheath on Armors|
 | 210  | Alternate State | Axe Mode (SA), Sword Mode (CB), Secondary Unsheath (Other Weapons) |
 | 900  | Weapon Preview  |                                                                    |
 | +001 | Off-hand Weapon |                                                                    |
 
 ## Records and Record ID (#2)
-Record IDs (#4) are used for sub-selecting specific EFXs after a trigger happens. For example, for Safi J'iiva weapons, there's a Group ID for the efx that will fire when being unsheathed, but the colour and EFX that stems from that action depends on the element of the weapon, this is controlled through the Record ID. 
+Record IDs (#4) are used for sub-selecting specific EFXs after a trigger happens. For example, for Safi'jiiva weapons, there's a Group ID for the efx that will fire when being unsheathed, but the colour and EFX that stems from that action depends on the element of the weapon, this is controlled through the Record ID. 
 
 A Record contains the information about the firing of the efx after a trigger happens. EPVs cannot control properties that the EFX being called is not explicitly allowing the EPV to modify. 
 
