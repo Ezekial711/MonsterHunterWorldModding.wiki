@@ -1,4 +1,4 @@
-MHW uses a preset map in specific for some monster details. 
+MHW uses a preset map in specific for some monster Crystal details. 
 
 ![](https://raw.githubusercontent.com/Ezekial711/MonsterHunterWorldModding/master/images/VelkhanaTexScreenshot.png)
 
