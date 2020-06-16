@@ -120,6 +120,7 @@
   * [Understanding Alpha Channels](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Understanding-Alpha-Channels)
   * [Exporting Textures with Transparency](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Exporting-Textures-with-Alpha-(Transparency))
   * [How To Achieve Glass Texture](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-To-Achieve-Glass-Texture)
+  * [How to create Crystal materials with Alpha Textures](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-create-Crystal-materials-with-Alpha-Textures)
   * [Working Around the Mip Map Loading Bug](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Working-around-the-mip-map-loading-bug)
   * [[external page] Extracting a UV Layout](https://blender.stackexchange.com/questions/16384/extracting-a-uv-layout)
 </details>
