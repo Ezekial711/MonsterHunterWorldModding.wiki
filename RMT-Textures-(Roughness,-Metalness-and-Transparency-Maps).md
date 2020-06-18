@@ -44,5 +44,5 @@ We can see an example of this on a Petal:
 
 It's important to point out, without Blue chanel, Alpha chanel will not show any difference. Also, RMT with Alpha chanel must have the same DDS format BML Textures has. 
 
-_Credit to Ezekial, Asterisk and Starflare_
+_Credit to Ezekial, Asterisk, Starflare and Akkokoro_
 
