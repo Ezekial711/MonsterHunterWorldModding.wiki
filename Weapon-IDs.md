@@ -25,7 +25,7 @@
 ![](https://cdn.discordapp.com/attachments/500939877551177730/507390946854436924/unknown.png)
 **bow = Bow folder**
 
-**Base Models**  
+**Unique Models**  
 
 | Weapon ID | Weapon Name |
 | ------------- | ----------------- |
