@@ -34,7 +34,7 @@ An important note to keep in mind is that because roughness is maxed at 0 making
 
 ![](https://raw.githubusercontent.com/Ezekial711/MonsterHunterWorldModding/master/images/Subsurface%203.png)
 
-This is used for setting a gradient limit on the Translucency texture (Blue chanel). We can see it on Velkhana's wings, so if we see them against the sunlight the tips of her wings seem translucent, meanwhile the center and closer parts to her body are less bright.
+This is used for setting a gradient limit on the Translucency texture (Blue channel). We can see it on Velkhana's wings, so if we see them against the sunlight the tips of her wings seem translucent, meanwhile the center and closer parts to her body are less bright.
 
 We can see an example of this on a Petal:
 
@@ -42,7 +42,7 @@ We can see an example of this on a Petal:
 
 ![](https://raw.githubusercontent.com/Ezekial711/MonsterHunterWorldModding/master/images/Subsurface%201.png)
 
-It's important to point out, without Blue chanel, Alpha chanel will not show any difference. Also, RMT with Alpha chanel must have the same DDS format BML Textures has. 
+It's important to point out, without Blue channel, Alpha channel will not show any difference. Also, RMT with Alpha channel must have the same DDS format BML Textures has. 
 
 _Credit to Ezekial, Asterisk, Starflare and Akkokoro_
 
