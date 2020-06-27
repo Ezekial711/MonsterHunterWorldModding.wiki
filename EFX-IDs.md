@@ -1,4 +1,5 @@
 Translated by Aragaki from a chinese forum, original author unknown.
+Updated by Crimson.
 
 ### Greatsword
 wp00/wp00_XXX.efx.
