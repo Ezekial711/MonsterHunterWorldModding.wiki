@@ -155,7 +155,7 @@ wp07/wp07_XXX.efx
 |901| Explosive effects in full air burst (full bomb launch) (all types)|
 |902| Explosive special effects (all-round launch) (full type) of the complete burst of the ride (see the speculation table, because it is not used in the training ground)|
 
-### Charge Blade
+### Switch Axe
 wp08/wp08_XXX.efx
 
 | Animation ID | Animation Name |
@@ -193,7 +193,7 @@ wp08/wp08_XXX.efx
 |400| Not measured (probably the special effect when the knee is broken and climbed up, but I won't press)|
 |500| high output state sword attack special effects|
 
-### Shield Axe
+### Charge Blade
 wp09/wp09_XXX.efx.
 
 | Animation ID | Animation Name |
