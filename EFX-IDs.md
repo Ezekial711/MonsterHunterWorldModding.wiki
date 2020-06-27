@@ -160,38 +160,47 @@ wp08/wp08_XXX.efx
 
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
-|000| The deformation of the axe and the sword and the general shape of the sword (the sniper axe of the bottle)|
-|001| Property liberation sniper special effects (sniper axe with strong bottle)|
-|002| Property liberation 斩 explosion special effects (sniper axe for strong bottle)|
-|003| High-powered blade special effects (sniper axe)|
-|010| Axe change sword deformation and sword form general attack effect (strong attribute bottle of sniper axe)|
-|011| attribute liberation sniper special effects (strong attribute bottle sniper axe)|
-|012| attribute liberation 斩 explosion special effects (strong attribute bottle sniper axe)|
-|013| High-power state blade special effect (strong attribute bottle of sniper axe)|
-|020| The deformation of the axe and the sword form the general effect of the sword (the sniper axe of the dragon bottle)|
-|021| Property liberation sniper special effects (sniper axe of the dragon bottle)|
-|022| attribute liberation 斩 explosion special effects (killer bottle sniper axe)|
-|023| High-power state blade special effects (Sniper Axe of the Dragon Bottle)|
-|030| The deformation of the axe and the sword and the general shape of the sword (the sniper axe of the gas cylinder)|
-|031| attribute liberation sniper special effects (smashing axe of the gas cylinder)|
-|032| Property liberation 斩 explosion special effects (smashing axe of the gas cylinder)|
-|033| High-power state blade special effect (smashing axe of the gas cylinder)|
-|040| The deformation of the axe and the sword and the general shape of the sword (the sniper axe of the paralyzed bottle)|
-|041| Property liberation sniper special effects (sniper axe of paralyzed bottle)|
-|042| Property Liberation 斩 Explosive Effects (Mahjong Bottle Sniper Axe)|
-|043| High-power state blade special effect (sniper axe of paralyzed bottle)|
-|050| The deformation of the axe and the sword and the general shape of the sword (the sniper axe of the poison bottle)|
-|051| Property liberation sniper special effects (smack axe of poison bottle)|
-|052| Property Liberation 斩 Explosive Effects (Spoken Axe of Poison Bottle)|
-|053| High-power state blade special effect (poison axe of poison bottle)|
-|099| Dual morphology and general attack|
-|102| Axe shape swing (right attack) special effects|
-|200| Weapon effects in double form and deformation|
-|201| Filling (filling) effects|
-|202| High output status attribute liberation sniper effect|
-|300| High output status attribute liberation 斩 explosion special effects|
-|400| Not measured (probably the special effect when the knee is broken and climbed up, but I won't press)|
-|500| high output state sword attack special effects|
+|000| Tip glow normal swings (power phial) first call uncharged, second call charged|
+|001| Tip glow discharge buildup (power phial)|
+|002| Discharge explosion (power phial)|
+|003| Sword aura on discharge attack (power phial)|
+|010| Tip glow normal swings (power element phial) first call uncharged, second call charged|
+|011| Tip glow discharge buildup (power element phial)|
+|012| Discharge explosion (power element phial)|
+|013| Sword aura on discharge attack (power element phial)|
+|020| Tip glow normal swings (dragon phial) first call uncharged, second call charged|
+|021| Tip glow discharge buildup (dragon phial)|
+|022| Discharge explosion (dragon phial)|
+|023| Sword aura on discharge attack (dragon phial)|
+|024| Claw weapon attack (axe)|
+|030| Tip glow normal swings (exaust phial) first call uncharged, second call charged|
+|031| Tip glow discharge buildup (exaust phial)|
+|032| Discharge explosion (exaust phial)|
+|033| Sword aura on discharge attack (exaust phial)|
+|040| Tip glow normal swings (paralysis phial) first call uncharged, second call charged|
+|041| Tip glow discharge buildup (paralysis phial)|
+|042| Discharge explosion (paralysis phial)|
+|043| Sword aura on discharge attack (paralysis phial)|
+|050| Tip glow normal swings (poison phial) first call uncharged, second call charged|
+|051| Tip glow discharge buildup (poison phial)|
+|052| Discharge explosion (poison phial)|
+|053| Sword aura on discharge attack (poison phial)|
+|054| Axe heavy slam build up, Axe heavy slam glow (player)|
+|055| Axe wild swing (player)|
+|056| Axe wild swing player aura/particles|
+|057| Axe heavy slam impact (weapon)|
+|058| Axe heavy slam sparks before impact (weapon?)|
+|059| Axe heavy slam impact (player)|
+|060| Claw shot (player)|
+|061| Claw shot (player)|
+|099| Axe wild swing trail (weapon)|
+|102| Axe wild swing dust (player)|
+|200| sparks|
+|201| reload|
+|202| white smoke in elemental discharge explosion|
+|300| Elemental Discharge explosions (power, element, dragon, )|
+|400| Claw zero sum discharge|
+|500| Sword extra explosions when charged (weapon)|
 
 ### Charge Blade
 wp09/wp09_XXX.efx.
