@@ -41,9 +41,19 @@ wp00/wp00_XXX.efx.
 |**009**| **Clutch claw**|
 |   |First epv call - first part of CC|
 |   |Second epv call - second part of CC|
-|**010**| **Uncharged from tackle**|
-|**011**| **Uncharged from tackle**|
-|**012**| **Uncharged from tackle**|
+|**010**| **TCS trail, aura**|
+|   |First epv call - uncharged from tackle|
+|   |Second epv call - early or late|
+|   |Third epv call - full charge|
+|**011**| **TCS pillar**|
+|   |First epv call - uncharged from tackle|
+|   |Second epv call - early or late|
+|   |Third epv call - full charge|
+|**012**| **TCS player particles**|
+|   |First epv call - uncharged from tackle|
+|   |Second epv call - early or late|
+|   |Third epv call - full charged|
+|**190**| **Natural release from ground from any charge**|
 ### Wyvern Ignition
 vfx -> efx ->wp_TU -> two -> two010.efx 
  
