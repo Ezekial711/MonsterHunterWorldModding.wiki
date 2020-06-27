@@ -5,41 +5,44 @@ wp00/wp00_XXX.efx.
 
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
-|**001**| **charge level 1**|
+|**001**| **Charge level 1**|
 |   |First epv call - normal swings/aerial/mount|
 |   |Second epv call - sliding|
-|**002**| **charge level 2**
+|**002**| **Charge level 2**
 |   |First epv call - normal swings/aerial/mount|
 |   |Second epv call - sliding|
-|**003**| **charge level 3**|
+|**003**| **Charge level 3**|
 |   |First epv call - normal swings/aerial/mount|
 |   |Second epv call - sliding|
-|**004**| **max charge sword aura swing (1 2 and 3)**|
-|**005**| **uncharged**|
+|**004**| **Max charge sword aura swing (1 2 and 3)**|
+|**005**| **Uncharged**|
 |   |First epv call - uncharged tackle (1 2 and 3), charged rising slash, plunging thrust, jumping slash|
 |   |Second epv call - uncharged charge slash aura|
 |   |Third epv call - uncharged charge slash|
 |   |Fourth epv call - uncharged TCS|
 |   |Fifth epv call - uncharged jumping wide slash (1 2 and 3)|
-|**006**| **early or late release**
+|**006**| **Early or late release**
 |   |First epv call - charged  tackle, charged rising slash, plunging thrust, jumping slash|
 |   |Second epv call - charged charge slash aura|
 |   |Third epv call - charged strong charge slash aura|
 |   |Fourth epv call - charged TCS aura|
 |   |Fifth epv call - charged jumping wide slash (1 2 and 3)|
-|**007**| **middle trails**|
+|**007**| **Middle trails**|
 |   |First epv call - max charge tackle (1 2 and 3), charged rising slash, plunging thrust, jumping slash|
 |   |Second epv call - max charge charge slash trail|
 |   |Third epv call - max charge strong charge slash trail|
 |   |Fourth epv call - max charge TCS trail|
 |   |Fifth epv call - max charge jumping wide slash (1 2 and 3)|
 |   |Sixth epv call - max charge wide slash (from charged strong charge slam)|
-|**008**| **top trails (strong charge slash and TCS) and body energy (going from charge slash to strong charge slash)**|
+|**008**| **Top trails (strong charge slash and TCS) and body energy (going from charge slash to strong charge slash)**|
 |   |First epv call - energy going up (going from charge slash to strong charge slash)|
 |   |Second epv call - top trails (strong charge slash and TCS)|
-|**009**| **clutch claw**|
+|**009**| **Clutch claw**|
 |   |First epv call - first part of CC|
 |   |Second epv call - second part of CC|
+|**010**| **Uncharged from tackle**|
+|**011**| **Uncharged from tackle**|
+|**012**| **Uncharged from tackle**|
 ### Wyvern Ignition
 vfx -> efx ->wp_TU -> two -> two010.efx 
  
