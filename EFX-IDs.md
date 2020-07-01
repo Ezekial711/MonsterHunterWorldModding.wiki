@@ -69,6 +69,17 @@ Thanks to Moonklu for the research.
 |two010_005 | second charge cutting effect (white glow and rocket) |
 |two010_006 | third charge cutting effect (white glow and rocket) |
 
+### Greatsword Group ID
+wp00/wp00_XXX.efx.
+
+| Group Animation ID | Animation Name |
+| ------------- | ------------------- |
+|**1000**| **Charge and jumping slash**|
+|**1002**| **Jumping Wide Slash**|
+|**1003**| **Plunging thrust**|
+
+Thanks to Crimson for the research.
+
 ### Sword and Shield
 wp01/wp01_0XX.efx
 
