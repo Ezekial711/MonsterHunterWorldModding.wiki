@@ -1,7 +1,8 @@
-###Bowgun EFX
+### Bowgun EFX
+
 Documented by NSACloud2\#5771
 
-**Items marked with an asterisk are overriden by the default epv.*
+**Items marked with an asterisk are overriden by the default epv.**
 
 **wp\hbg\epv\hm_wbc.epv3**
 
