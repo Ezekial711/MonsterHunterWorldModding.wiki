@@ -1,3 +1,96 @@
+###Bowgun EFX
+Documented by NSACloud2\#5771
+
+**Items marked with an asterisk are overriden by the default epv.*
+
+**wp\hbg\epv\hm_wbc.epv3**
+
+|Group ID|Record ID|Function                                                 |EFX Path                               |
+|--------|---------|---------------------------------------------------------|---------------------------------------|
+|2000    |0        |Normal/Pierce/Sticky/Slicing Ammo Muzzle Flash           |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |1        |Spread Ammo Muzzle Flash                                 |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |2        |Flame Ammo Muzzle Flash                                  |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |3        |Water Ammo Muzzle Flash                                  |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |4        |Freeze Ammo Muzzle Flash                                 |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |5        |Thunder Ammo Muzzle Flash                                |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |6        |Dragon Ammo Muzzle Flash                                 |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |7        |Poison Ammo Muzzle Flash                                 |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |8        |Paralysis Ammo Muzzle Flash                              |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |9        |Sleep Ammo Muzzle Flash                                  |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |10       |Exhaust Ammo Muzzle Flash                                |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |11       |Recover Ammo Muzzle Flash                                |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |12       |Demon Ammo Muzzle Flash                                  |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |13       |Armor Ammo Muzzle Flash                                  |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |14       |Tranq Ammo Muzzle Flash                                  |vfx\efx\wp\wbc\wbc_050                 |
+|2000    |100      |Wyvernsnipe Muzzle Flash                                 |vfx\efx\wp\wbc\wbc_050                 |
+|*2001   |0        |Bullet Trail, excluding Pierce/Sticky/Slicing/Spread Ammo|vfx\efx\wp\wbc\wbc_006                 |
+|*2001   |1        |Pierce Ammo Bullet Trail                                 |vfx\efx\wp\wbc\wbc_006                 |
+|*2001   |2        |Sticky/Slicing Ammo Bullet Trail                         |vfx\efx\wp\wbc\wbc_006                 |
+|*2001   |3        |Cluster Bomb Trail                                       |vfx\efx\wp\wbc\wbc_007                 |
+|*2001   |4        |Split Cluster Bomb Trail                                 |vfx\efx\wp\wbc\wbc_008                 |
+|*2001   |5        |Spread Ammo Trail                                        |vfx\efx\wp\wbc\wbc_006                 |
+|*2001   |10       |Slicing/Sticky impact with entity                        |vfx\efx\wp\wbc\wbc_002                 |
+|*2001   |11       |Normal/Pierce Ammo Nearby Bullet Trail                   |vfx\efx\wp\wbc\wbc_011                 |
+|*2001   |12       |Normal/Pierce Ammo Far Away Bullet Trail                 |vfx\efx\wp\wbc\wbc_012                 |
+|*2001   |50       |Normal Ammo Bullet Trail                                 |vfx\efx\wp\wbc\wbc_004                 |
+|*2001   |51       |Pierce Ammo Bullet Trail                                 |vfx\efx\wp\wbc\wbc_004                 |
+|*2001   |55       |Spread Ammo Muzzle Flash                                 |vfx\efx\wp\wbc\wbc_004                 |
+|2002    |0        |Wyvern Ammo Charging                                     |vfx\efx\wp\wbc\wbc_000                 |
+|2002    |1        |Wyvern Ammo Explosion                                    |vfx\efx\wp\wbc\wbc_001                 |
+|2002    |2        |Cluster Bomb Split                                       |vfx\efx\wp\wbc\wbc_003                 |
+|2002    |3        |Sticky Ammo Explosion                                    |vfx\efx\wp\wbc\wbc_005                 |
+|2002    |4        |Slicing Ammo Explosion                                   |vfx\efx\wp\wbc\wbc_010                 |
+|2002    |5        |Exhaust Ammo Explosion                                   |vfx\efx\wp\wbc\wbc_056                 |
+|*2003   |0        |Wyvernheart Bullet Tracers                               |vfx\efx\wp\wbc\wbc_009                 |
+|*2003   |59       |UNKNOWN Bullet Trail                                     |vfx\efx\wp\wbc\wbc_004                 |
+|*2003   |100      |Wyvernsnipe Muzzle Flash                                 |vfx\efx\wp\wbc\wbc_054                 |
+|*2003   |101      |Wyvernsnipe Piercing Impact                              |vfx\efx\wp\wbc\wbc_055                 |
+|*2003   |110      |Wyvvernsnipe Explosion First                             |vfx\efx\wp\wbc\wbc_013                 |
+|*2003   |111      |Wyvvernsnipe Explosion Mid                               |vfx\efx\wp\wbc\wbc_014                 |
+|*2003   |112      |Wyvvernsnipe Explosion Last                              |vfx\efx\wp\wbc\wbc_015                 |
+|1000    |0        |Bowgun Shell Ejection                                    |vfx\efx\wp\wbc\wbc_051                 |
+|1010    |0        |Wyvernheart Muzzle Flash                                 |vfx\efx\wp\wbc\wbc_052                 |
+|1010    |1        |Wyvernheart Stop Firing                                  |vfx\efx\wp\wbc\wbc_061                 |
+|1010    |2        |Wyvernheart Muzzle Flash First Shot                      |vfx\efx\wp\wbc\wbc_053                 |
+|1010    |3        |Wyvernheart Magazine Insertion Spark                     |vfx\efx\wp\wbc\wbc_060                 |
+|1010    |4        |Wyvernheart Magazine                                     |vfx\efx\wp\wbc\wbc_062                 |
+|1010    |5        |UNKNOWN Muzzle Flash                                     |vfx\efx\wp\wbc\wbc_050                 |
+|1010    |6        |Wyvernheart Dropped Magazine                             |vfx\efx\wp\wbc\wbc_063                 |
+|1010    |7        |Wyvernsnipe Magazine                                     |vfx\efx\wp\wbc\wbc_062                 |
+|1010    |8        |Wyvernsnipe Magazine Drop and Split                      |vfx\efx\wp\wbc\wbc_063                 |
+|1011    |5        |UNKNOWN Muzzle Flash                                     |vfx\efx\wp\wbc\wbc_050                 |
+|1020    |0        |Wyvernsnipe Clutch Claw Weapon Attack                    |vfx\efx\wp\wbc\wbc_057                 |
+|1020    |1        |Wyvernheart Clutch Claw Weapon Attack                    |vfx\efx\wp\wbc\wbc_059                 |
+|1020    |2        |Wyvernheart Clutch Claw Weapon Attack                    |vfx\efx\wp\wbc\wbc_057                 |
+|1020    |3        |Wyvernsnipe Clutch Claw Weapon Attack                    |vfx\efx\wp\wbc\wbc_059                 |
+|1020    |4        |Wyvernheart Clutch Claw Weapon Attack Final Shot         |vfx\efx\wp\wbc\wbc_059                 |
+|*1100   |0        |Wyvern Ammo Explosion Ground Impact                      |vfx\efx\wp\wbc\wbc_110                 |
+|2010    |0        |Cluster Bomb Aiming Arc White                            |vfx\efx\wp\wbc\wbc_020                 |
+|2010    |1        |Cluster Bomb Aiming Arc Red                              |vfx\efx\wp\wbc\wbc_020                 |
+|*2020   |0        |Wyvernsnipe + Muzzle Flash                               |vfx\efx\wp\wbc\wbc_050                 |
+|*2020   |1        |UNKNOWN Muzzle Flash                                     |vfx\efx\wp\wbc\wbc_050                 |
+|*2021   |0        |Wyvern Ammo Sparking Flame Jet                           |vfx\efx\wp\wbc\wbc_070                 |
+|*2021   |1        |Wyvern Ammo Sparking Smoke Flash                         |vfx\efx\wp\wbc\wbc_058                 |
+|*2022   |0        |Wyvern Ammo Spark Puff                                   |vfx\efx\wp\wbc\wbc_017                 |
+|*2022   |1        |Wyvern Ammo Large Spark Puff/ Wyvernsnipe + Explosion    |vfx\efx\wp\wbc\wbc_018                 |
+|*2023   |0        |Wyvernsnipe + Bullet Impact Shockwave                    |vfx\efx\wp\wbc\wbc_016                 |
+|*2100   |0        |Bullet Impact Ground                                     |vfx\efx\wp\wbc\wbc_100                 |
+|*2100   |1        |Spread Ammo Bullet Impact Ground                         |vfx\efx\wp\wbc\wbc_101                 |
+|*2100   |2        |Wyvernheart Bullet Impact Ground                         |vfx\efx\wp\wbc\wbc_102                 |
+|*2100   |3        |Wyvernsnipe Bullet Impact Ground                         |vfx\efx\wp\wbc\wbc_103                 |
+|*2100   |100      |Bullet Impact Wall                                       |vfx\efx\wp\wbc\wbc_104                 |
+|*2100   |101      |Spread Ammo Bullet Impact Wall                           |vfx\efx\wp\wbc\wbc_105                 |
+|*2100   |102      |Wyvernheart Bullet Impact Wall                           |vfx\efx\wp\wbc\wbc_106                 |
+|*2100   |103      |Wyvernsnipe Bullet Impact Wall                           |vfx\efx\wp\wbc\wbc_107                 |
+|*1101   |0        |UNKNOWN Large Ground Impact                              |vfx\efx\cm\cm_hm\ground\cm_hm_thump_000|
+|*0      |0        |UNKNOWN Blue Glow with Sparks                            |vfx\efx\wp\wbc\wbc_skill_000           |
+|*0      |1        |UNKNOWN Blue Glow with Sparks                            |vfx\efx\wp\wbc\wbc_skill_000           |
+|*0      |2        |UNKNOWN Blue Glow with Sparks                            |vfx\efx\wp\wbc\wbc_skill_000           |
+|*50     |0        |UNKNOWN No EFX                                           |vfx\efx\cm\cm_hm\ground\cm_hm_drop_001 |
+|*50     |1        |UNKNOWN Falling Dirt                                     |vfx\efx\cm\cm_hm\ground\cm_hm_drop_000 |
+|*1102   |0        |UNKNOWN No EFX                                           |vfx\efx\wp\wbc\wbc_120                 |
+
+
 Translated by Aragaki from a chinese forum, original author unknown.
 Updated by Crimson.
 
