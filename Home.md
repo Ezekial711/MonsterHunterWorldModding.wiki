@@ -1,4 +1,4 @@
-[![](https://cdn.discordapp.com/attachments/521438182311460879/646437032205484042/Modding_Discord.fw.png)](https://discord.gg/gJwMdhK)
+[![](https://cdn.discordapp.com/attachments/521438182311460879/646437032205484042/Modding_Discord.fw.png)](https://discord.gg/ZK7ePx)
 
 This is a wiki written and maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK). We have several help channels to aid with modding endeavors so if you feel lost feel free to hop in and ask away.  
 
