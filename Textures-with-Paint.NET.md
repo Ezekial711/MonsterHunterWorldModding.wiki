@@ -1,5 +1,7 @@
 ## Textures with [Paint.NET](https://www.getpaint.net/download.html)
 
+UPDATE: 7/7/2020 - Added Modify Channels plugin and clarified some wording. I will be cleaning up this article a bit more when I have time.
+
 This is a general guide to textures in Monster Hunter World using [Paint.NET](https://www.getpaint.net/download.html).
 
 Paint.NET is a image editor similar to Photoshop and GIMP. It has no relation to MS Paint. It is free and has native support for editing .dds files which is needed for editing or saving new textures.
@@ -14,6 +16,10 @@ This pack adds many features that are useful for texturing.
 This allows you to import greyscale textures to be used as an alpha mask. The page says the plugin is out of date, you can ignore that, it still works fine.
 ### [Normal Map Plus](https://forums.getpaint.net/topic/111602-normalmapplus-codelab-implementation/)
 This plugin allows you to generate normal maps from an existing texture, very useful if you don't have a normal map or if your normal map is in a non standard format. 
+
+### [Modify Channels](https://forums.getpaint.net/topic/111602-normalmapplus-codelab-implementation/)
+This plugin allows you to manipulate color channels. Can be used to swap color channel assignments.
+https://forums.getpaint.net/topic/110805-modify-channels-v102-2017-02-19/
 
 ### Getting Started
 ___
@@ -31,7 +37,7 @@ There are no special steps required for the color map texture. When you are done
 
 ![Screenshot2](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot2.png?raw=true)
 
-Change the type to "BC1 DXT1". If your texture has transparency, change the type to "BC7 sRGB". Make sure "Generate Mip Maps" is checked. Once you hit OK, your file is saved and you can convert it back into a .tex file using Jodo's Tex Converter.
+Change the type to "BC1 (Linear, DXT1)". If your texture has transparency, change the type to "BC7 (Linear, DX 11+)". Make sure "Generate Mip Maps" is checked. Once you hit OK, your file is saved and you can convert it back into a .tex file using Jodo's Tex Converter.
 #### NM (Normal Map)
 
 For the normal map texture, make sure that it is in the standard format.
@@ -109,7 +115,7 @@ This is how the CMM looks in game.
 
 ![Screenshot12](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot12.png?raw=true)![Screenshot13](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot13.png?raw=true)
 
-When you are done with your CMM, save it as .dds with the type set to "BC7 Linear".
+When you are done with your CMM, save it as .dds with the type set to "BC7 (Linear, DX11+)".
 Convert it back into a .tex file using Jodo's Tex Converter.
 
 ### Other Texture Types
