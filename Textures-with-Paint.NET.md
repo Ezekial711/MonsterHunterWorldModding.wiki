@@ -17,9 +17,9 @@ This allows you to import greyscale textures to be used as an alpha mask. The pa
 ### [Normal Map Plus](https://forums.getpaint.net/topic/111602-normalmapplus-codelab-implementation/)
 This plugin allows you to generate normal maps from an existing texture, very useful if you don't have a normal map or if your normal map is in a non standard format. 
 
-### [Modify Channels](https://forums.getpaint.net/topic/111602-normalmapplus-codelab-implementation/)
+### [Modify Channels](https://forums.getpaint.net/topic/110805-modify-channels-v102-2017-02-19/)
 This plugin allows you to manipulate color channels. Can be used to swap color channel assignments.
-https://forums.getpaint.net/topic/110805-modify-channels-v102-2017-02-19/
+
 
 ### Getting Started
 ___
