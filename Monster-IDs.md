@@ -1,3 +1,5 @@
+NOTE: This page is out of date. See here for an up to date list of monster IDs: https://mhw.poedb.tw/eng/em
+
 ## List of Monsters
 
 **em = enemy folder**
