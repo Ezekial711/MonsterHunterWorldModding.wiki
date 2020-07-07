@@ -1,3 +1,5 @@
+NOTE: This table is out of date. See here for an up to date version of the table: https://mhw.poedb.tw/eng/pl_equip
+
 **pl = player armor folder**
 **Armor ID is what is used for transmog**
 
