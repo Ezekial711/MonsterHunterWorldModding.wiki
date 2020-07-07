@@ -1,3 +1,5 @@
+**NOTE: This page is out of date. See here for an up to date list of all weapon IDs:** https://mhw.poedb.tw/eng/wp_weapon
+
 - [List of Weapon Ids](#list-of-weapons)
   * [Bows](#bow)
   * [Charge Blade](#charge-blade)
