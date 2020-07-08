@@ -20,9 +20,9 @@
 [Intel DDS Plugin for Photoshop](https://software.intel.com/content/www/us/en/develop/articles/intel-texture-works-plugin.html) - Required to edit .dds files in Photoshop. 
 
 [Paint.NET](https://www.getpaint.net/) - Free image editing utility available as an alternative to Photoshop or GIMP. See [guide](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Textures-with-Paint.NET) for usage and recommended plugins.
-
+## EFX Tools
 [Nebula Asterism](https://www.nexusmods.com/monsterhunterworld/mods/3367/) - Tool used to edit .epv3 files. This is used to add efx to weapons.
-
+## Audio Tools
 [WwiseUtil](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W) - Tool used to open various audio files used by Monster Hunter World.
 
 [ww2ogg](https://github.com/hcs64/ww2ogg) - Tool used to convert .wem audio files into .ogg for editing.
