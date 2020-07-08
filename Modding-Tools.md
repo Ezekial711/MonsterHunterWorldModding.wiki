@@ -1,4 +1,5 @@
-ESSENTIAL: MHW No Chunk - Tool used to open and extract chunk.bin files. You need this for practically any modding you want to do with this game. https://www.nexusmods.com/monsterhunterworld/mods/411
+## Essential Tools
+[MHW No Chunk](https://www.nexusmods.com/monsterhunterworld/mods/411) - Tool used to open and extract chunk.bin files. You need this for practically any modding you want to do with this game. 
 ## Modeling Tools
 [MHW MOD3 Importer/Exporter](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer) - You'll need this for everything modeling related you want to do here.
 
@@ -26,21 +27,23 @@ ESSENTIAL: MHW No Chunk - Tool used to open and extract chunk.bin files. You nee
 
 [ww2ogg](https://github.com/hcs64/ww2ogg) - Tool used to convert .wem audio files into .ogg for editing.
 
-##Misc Tools
+## Misc. Tools
+
+[Cirilla GMD Editor](https://www.nexusmods.com/monsterhunterworld/mods/110) - Allows you to edit .gmd (localization) files. 
+
 [010 Editor](https://www.sweetscape.com/010editor/) - General purpose hex editor. You can use other editors, but the community has created various templates to make certain files easier to edit.
 
-010 Templates - Various templates that can be used for editing specific filetypes.
+**010 Templates** - Various templates that can be used for editing specific filetypes.
 
-EFX and EPV3 Template: https://github.com/UNOWEN-OwO/MHW-EFX-Template
+* [EFX and EPV3 Template](https://github.com/UNOWEN-OwO/MHW-EFX-Template)
 
-EVWP Template: https://github.com/zStatykz/MHW_EVWP_Template
+* [EVWP Template](https://github.com/zStatykz/MHW_EVWP_Template) 
 
-CTC Template: https://github.com/zStatykz/MHW_CTC_Template
+* [CTC Template](https://github.com/zStatykz/MHW_CTC_Template)
+* [Audio File Templates](https://github.com/Silvris/MHW-Audio-Research)
 
-Audio File Templates: https://github.com/Silvris/MHW-Audio-Research
+* [CrazyT's Templates](https://github.com/TheCrazyT/MHW-Research/tree/master/010%20Templates) 
 
-CrazyT's Templates: https://github.com/TheCrazyT/MHW-Research/tree/master/010%20Templates
+* [TIML Template (Temporary Link Until Uploaded to Github)](https://discordapp.com/channels/481188092636823552/699234693488443420/726234555480277014)
 
-TIML Template: (Temporary link until uploaded to github) https://discordapp.com/channels/481188092636823552/699234693488443420/726234555480277014
-MISC: Cirilla GMD Editor - Allows you to edit .gmd (localization) files. 
-https://www.nexusmods.com/monsterhunterworld/mods/110
+
