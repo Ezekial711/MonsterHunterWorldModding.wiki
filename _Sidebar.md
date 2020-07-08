@@ -1,7 +1,5 @@
 # [Home](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
 
-## [Link To Up To Date Modding Discord](https://discord.gg/rURpYR7)
-
 # General Tutorials
 <details>
   <summary>General Tutorials</summary>
