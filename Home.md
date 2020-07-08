@@ -1,6 +1,6 @@
-[![](https://cdn.discordapp.com/attachments/521438182311460879/646437032205484042/Modding_Discord.fw.png)](https://discord.gg/rURpYR7)
+[![](https://cdn.discordapp.com/attachments/521438182311460879/646437032205484042/Modding_Discord.fw.png)](https://discord.gg/gJwMdhK)
 
-This is a wiki written and maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/rURpYR7). We have several help channels to aid with modding endeavors so if you feel lost feel free to hop in and ask away.  
+This is a wiki written and maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK). We have several help channels to aid with modding endeavors so if you feel lost feel free to hop in and ask away.  
 
 Here is a list of starting points for the different topics. 
 
