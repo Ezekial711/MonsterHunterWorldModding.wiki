@@ -3,7 +3,6 @@
 # General Tutorials
 <details>
   <summary>General Tutorials</summary> 
-  * [Modding Tools](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Modding-Tools)
   * [Quick Questions](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Questions)
   * [Extracting Game Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
   * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
