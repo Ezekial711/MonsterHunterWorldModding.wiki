@@ -499,6 +499,20 @@
 | 66847    | The Distant Dark Tide | Slay a Namielle | 
 | 66859    | Talk About a Party Foul... | Hunt a Seething Bazelgeuse | 
 | 66860    | The Wrath of Thunder Descends | Hunt a Zinogre | 
+| 63148    | The Conqueror of Hoarfrost | Slay all target monsters | 
+| 66840    | In the Tempest's Wake | Slay a Kushala Daora | 
+| 66841    | Day of Ruin | Slay a Teostra | 
+| 66842    | The Cold Never Bothered Me | Slay a Lunastra | 
+| 66843    | The Evening Star | Slay an Alatreon | 
+| 66844    | Dawn of the Death Star | Slay an Alatreon | 
+| 66846    | The Last White Knight | Hunt a Frostfang Barioth | 
+| 66853    | Fetching Light Pearls | Deliver 8 Light Pearls | 
+| 66854    | Camoflawed | Hunt a Rathian | 
+| 66855    | Seeing is Believing | Hunt a Tigrex | 
+| 66856    | Don't Forget The Earplugs! | Hunt a Yian Garuga | 
+| 66857    | Monkey Business | Hunt a Furious Rajang | 
+| 66858    | The Naked Truth | Slay a Shara Ishvalda | 
+| 66861    | Mew are Number One! | Hunt a Furious Rajang | 
 
 
 # Mission IDs
