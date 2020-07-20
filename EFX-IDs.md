@@ -215,6 +215,25 @@ PS: EX curry stick really can be done (weapon special effects replace jet light 
 ### Hammer
 wp04/wp04_XXX.efx.
 
+Compiled by Asterisk
+
+| Group ID | Action |
+|--------|------------------------------------------------------|
+|Group 2000 | Charge|
+|Group 2001 | Charge Mid-Attack Cues|
+|Group 2002 | Power Charge|
+|Group 2003 | Spin Midpoint Energy|
+|Group 1000 | Overhead Smash (Ground)|
+|Group 1001 | Charge Follow Up (Ground)|
+|Group 1002 | Charged Brutal Upswing (Ground)|
+|Group 1003 | Spinning Follow Up/Strong Upswing (Ground)|
+|Group 1004 | Charged Side Blow (Ground)|
+|Group 1005 | Jumping Charge Smash (Ground)|
+|Group 1006 | Big Bang (Ground)|
+|Group 1009 | Ground Slash (Any attack that scrapes the ground)|
+
+Originally Translated IDs
+
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
 |000| Not detected|
