@@ -513,6 +513,7 @@
 | 66857    | Monkey Business | Hunt a Furious Rajang | 
 | 66858    | The Naked Truth | Slay a Shara Ishvalda | 
 | 66861    | Mew are Number One! | Hunt a Furious Rajang | 
+| 66867    | Old Dog, New Trick | Hunt a Frostfang Barioth | 
 
 
 # Mission IDs
