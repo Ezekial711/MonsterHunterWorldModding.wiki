@@ -251,15 +251,19 @@ PS Because no hammer has been used, the possible test method is incomplete.
 
 ### Hunting Horn
 wp05/wp05_0XX.efx
+Documented by Silvris
 
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
-|00| All general effects|
-|01| Performance of the performance|
-|02| The special effect of the previous one|
-|04| What did you test out?|
-
-PS The one that has not been tested, I guess it is the special effect of other instruments. I only have to take the loofah flute to measure it, so it is not very clear.
+|00| Hunting Horn swings (takes epv color for note trails)|
+|01| Recital song efx|
+|02| Recital air burst|
+|03| Tenderizing Attack efx (slight aura on the horn)|
+|04| also more Recital air bursts|
+|05| outer waves of continuous echo efx|
+|06| Impact/Dragon Echo Wave|
+|07| Extended Health Recovery/Max Stamina Up+Recovery/Speed Boost+Evade Window Up/Elemental Effectiveness Up|
+|08| inner particles of continuous echo efx|
 
 ### Lance
 wp06/wp06_XXX.efx
