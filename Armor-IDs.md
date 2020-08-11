@@ -1,6 +1,3 @@
-**pl = player armor folder**
-**Armor ID is what is used for transmog**
-
 | Equip Series ID / Transmog ID | Equip Name                       | Model Path               |
 | ----------------------------- | -------------------------------- | ------------------------ |
 | 0                             | Unavailable                      | None                     |
