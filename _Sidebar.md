@@ -46,6 +46,11 @@
   * [Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skill-IDs)
   * [Stage IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
   * [Weapon IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
+  * [Weapon ID Dump (GS,SnS,DB)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-ID-Dump-(GS,-SnS,-DB))
+  * [Weapon ID Dump (LS,Ham,HH)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-ID-Dump-(Longsword,-Hammer,-Hunting-Horn))
+  * [Weapon ID Dump (Lan,GL)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-ID-Dump-(Lance,-Gunlance))
+  * [Weapon ID Dump (SA,CB)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-ID-Dump-(SA,-CB))
+  * [Weapon ID Dump (Bow,HBG,LBG)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-ID-Dump-(Bow,-LBG,-HBG))
 </details>
 
 # Model Tutorials:
