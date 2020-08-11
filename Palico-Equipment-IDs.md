@@ -80,230 +80,507 @@ ot200 | Gajalaka
 
 # Detailed Information On Armors
 
-| Part ID  | Part Name  | Equipment ID | Equipment Name                     | Model Path        |
-|----------|------------|--------------|------------------------------------|-------------------|
-| 0        | Helmet     | 1            | Felyne Leather Cap                 | otomo/equip/ot001 |
-| 0        | Helmet     | 28           | Felyne Bone Helm                   | otomo/equip/ot028 |
-| 0        | Helmet     | 29           | Felyne Alloy Helm                  | otomo/equip/ot029 |
-| 0        | Helmet     | 2            | Felyne Jagras Helm                 | otomo/equip/ot002 |
-| 0        | Helmet     | 3            | Felyne Kulu Turban                 | otomo/equip/ot003 |
-| 0        | Helmet     | 4            | Felyne Pukei Hood                  | otomo/equip/ot004 |
-| 0        | Helmet     | 5            | Felyne Barroth Helm                | otomo/equip/ot005 |
-| 0        | Helmet     | 6            | Felyne Jyura Helm                  | otomo/equip/ot006 |
-| 0        | Helmet     | 7            | Felyne Kadachi Hood                | otomo/equip/ot007 |
-| 0        | Helmet     | 8            | Felyne Anja Helm                   | otomo/equip/ot008 |
-| 0        | Helmet     | 11           | Felyne Lumu Hat                    | otomo/equip/ot011 |
-| 0        | Helmet     | 9            | Felyne Rathian Helm                | otomo/equip/ot009 |
-| 0        | Helmet     | 13           | Felyne Baan Helm                   | otomo/equip/ot013 |
-| 0        | Helmet     | 30           | Felyne Ladybug Cap                 | otomo/equip/ot030 |
-| 0        | Helmet     | 12           | Felyne Legiana Helm                | otomo/equip/ot012 |
-| 0        | Helmet     | 14           | Felyne Odogaron Helm               | otomo/equip/ot014 |
-| 0        | Helmet     | 16           | Felyne Rathalos Helm               | otomo/equip/ot016 |
-| 0        | Helmet     | 17           | Felyne Diablos Helm                | otomo/equip/ot017 |
-| 0        | Helmet     | 18           | Felyne Kirin Horn                  | otomo/equip/ot018 |
-| 0        | Helmet     | 27           | Felyne Deathgear Hood              | otomo/equip/ot027 |
-| 0        | Helmet     | 32           | Felyne Leather Cap<ICON ALPHA>     | otomo/equip/ot001 |
-| 0        | Helmet     | 33           | Felyne Bone Helm<ICON ALPHA>       | otomo/equip/ot028 |
-| 0        | Helmet     | 34           | Felyne Alloy Helm<ICON ALPHA>      | otomo/equip/ot029 |
-| 0        | Helmet     | 35           | Felyne Jagras Helm<ICON ALPHA>     | otomo/equip/ot002 |
-| 0        | Helmet     | 36           | Felyne Kulu Turban<ICON ALPHA>     | otomo/equip/ot003 |
-| 0        | Helmet     | 37           | Felyne Pukei Hood<ICON ALPHA>      | otomo/equip/ot004 |
-| 0        | Helmet     | 38           | Felyne Barroth Helm<ICON ALPHA>    | otomo/equip/ot005 |
-| 0        | Helmet     | 39           | Felyne Jyura Helm<ICON ALPHA>      | otomo/equip/ot006 |
-| 0        | Helmet     | 40           | Felyne Kadachi Hood<ICON ALPHA>    | otomo/equip/ot007 |
-| 0        | Helmet     | 19           | Felyne Zorah Crown<ICON ALPHA>     | otomo/equip/ot019 |
-| 0        | Helmet     | 41           | Felyne Anja Helm<ICON ALPHA>       | otomo/equip/ot008 |
-| 0        | Helmet     | 42           | Felyne Lumu Hat<ICON ALPHA>        | otomo/equip/ot011 |
-| 0        | Helmet     | 43           | Felyne Rathian Helm<ICON ALPHA>    | otomo/equip/ot009 |
-| 0        | Helmet     | 44           | Felyne Baan Helm<ICON ALPHA>       | otomo/equip/ot013 |
-| 0        | Helmet     | 45           | Felyne Ladybug Cap<ICON ALPHA>     | otomo/equip/ot030 |
-| 0        | Helmet     | 46           | Felyne Legiana Helm<ICON ALPHA>    | otomo/equip/ot012 |
-| 0        | Helmet     | 47           | Felyne Odogaron Helm<ICON ALPHA>   | otomo/equip/ot014 |
-| 0        | Helmet     | 48           | Felyne Rathalos Helm<ICON ALPHA>   | otomo/equip/ot016 |
-| 0        | Helmet     | 49           | Felyne Diablos Helm<ICON ALPHA>    | otomo/equip/ot017 |
-| 0        | Helmet     | 50           | Felyne Kirin Horn<ICON ALPHA>      | otomo/equip/ot018 |
-| 0        | Helmet     | 20           | Felyne Lavasioth Helm<ICON ALPHA>  | otomo/equip/ot020 |
-| 0        | Helmet     | 21           | Felyne Uragaan Helm<ICON ALPHA>    | otomo/equip/ot021 |
-| 0        | Helmet     | 26           | Felyne Bazel Helm<ICON ALPHA>      | otomo/equip/ot026 |
-| 0        | Helmet     | 51           | Felyne Deathgear Hood<ICON ALPHA>  | otomo/equip/ot027 |
-| 0        | Helmet     | 52           | Felyne Gajalaka Mask<ICON ALPHA>   | otomo/equip/ot031 |
-| 0        | Helmet     | 10           | Felyne Nergigante Helm<ICON ALPHA> | otomo/equip/ot010 |
-| 0        | Helmet     | 15           | Felyne Vaal Skull<ICON ALPHA>      | otomo/equip/ot015 |
-| 0        | Helmet     | 22           | Felyne Kaiser Corona<ICON ALPHA>   | otomo/equip/ot022 |
-| 0        | Helmet     | 23           | Felyne Daora Snarl<ICON ALPHA>     | otomo/equip/ot023 |
-| 0        | Helmet     | 24           | Felyne Xeno Veil<ICON ALPHA>       | otomo/equip/ot024 |
-| 0        | Helmet     | 25           | Unavailable                        | otomo/equip/ot000 |
-| 0        | Helmet     | 100          | Unavailable                        | otomo/equip/ot000 |
-| 0        | Helmet     | 101          | Felyne Butterfly Hat               | otomo/equip/ot040 |
-| 0        | Helmet     | 102          | Felyne Aloha Straw Hat             | otomo/equip/ot041 |
-| 0        | Helmet     | 103          | Felyne Meowloween Mask             | otomo/equip/ot042 |
-| 0        | Helmet     | 104          | Felyne Snowcat Head                | otomo/equip/ot043 |
-| 0        | Helmet     | 105          | Felyne Star Head                   | otomo/equip/ot044 |
-| 0        | Helmet     | 55           | Felyne Kulve Fur<ICON ALPHA>       | otomo/equip/ot025 |
-| 0        | Helmet     | 56           | Felyne Vangis Helm<ICON ALPHA>     | otomo/equip/ot033 |
-| 0        | Helmet     | 57           | Felyne Eliza Headpiece<ICON ALPHA> | otomo/equip/ot034 |
-| 0        | Helmet     | 58           | Mega Man Helmet                    | otomo/equip/ot035 |
-| 0        | Helmet     | 59           |                                    | otomo/equip/ot036 |
-| 0        | Helmet     | 60           | Felyne Azure Star Crown            | otomo/equip/ot037 |
-| 0        | Helmet     | 61           | Moogle Head<ICON ALPHA>            | otomo/equip/ot038 |
-| 0        | Helmet     | 62           | Felyne Samurai Helm<ICON ALPHA>    | otomo/equip/ot039 |
-| 0        | Helmet     | 63           | Felyne Butterfly Hat<ICON ALPHA>   | otomo/equip/ot040 |
-| 0        | Helmet     | 64           | Felyne Aloha Straw Hat<ICON ALPHA> | otomo/equip/ot041 |
-| 0        | Helmet     | 65           | Felyne Meowloween Mask<ICON ALPHA> | otomo/equip/ot042 |
-| 0        | Helmet     | 66           | Felyne Snowcat Head<ICON ALPHA>    | otomo/equip/ot043 |
-| 0        | Helmet     | 67           | Felyne Star Head<ICON ALPHA>       | otomo/equip/ot044 |
-| 1        | Body       | 1            | Felyne Leather Vest                | otomo/equip/ot001 |
-| 1        | Body       | 28           | Felyne Bone Mail                   | otomo/equip/ot028 |
-| 1        | Body       | 29           | Felyne Alloy Mail                  | otomo/equip/ot029 |
-| 1        | Body       | 2            | Felyne Jagras Mail                 | otomo/equip/ot002 |
-| 1        | Body       | 3            | Felyne Kulu Vest                   | otomo/equip/ot003 |
-| 1        | Body       | 4            | Felyne Pukei Mantle                | otomo/equip/ot004 |
-| 1        | Body       | 5            | Felyne Barroth Mail                | otomo/equip/ot005 |
-| 1        | Body       | 6            | Felyne Jyura Mail                  | otomo/equip/ot006 |
-| 1        | Body       | 7            | Felyne Kadachi Suit                | otomo/equip/ot007 |
-| 1        | Body       | 8            | Felyne Anja Mail                   | otomo/equip/ot008 |
-| 1        | Body       | 11           | Felyne Lumu Cape                   | otomo/equip/ot011 |
-| 1        | Body       | 9            | Felyne Rathian Mail                | otomo/equip/ot009 |
-| 1        | Body       | 13           | Felyne Baan Suit                   | otomo/equip/ot013 |
-| 1        | Body       | 30           | Felyne Ladybug Wings               | otomo/equip/ot030 |
-| 1        | Body       | 12           | Felyne Legiana Mail                | otomo/equip/ot012 |
-| 1        | Body       | 14           | Felyne Odogaron Mail               | otomo/equip/ot014 |
-| 1        | Body       | 16           | Felyne Rathalos Mail               | otomo/equip/ot016 |
-| 1        | Body       | 17           | Felyne Diablos Mail                | otomo/equip/ot017 |
-| 1        | Body       | 18           | Felyne Kirin Vest                  | otomo/equip/ot018 |
-| 1        | Body       | 27           | Felyne Deathgear Cowl              | otomo/equip/ot027 |
-| 1        | Body       | 32           | Felyne Leather Vest<ICON ALPHA>    | otomo/equip/ot001 |
-| 1        | Body       | 33           | Felyne Bone Mail<ICON ALPHA>       | otomo/equip/ot028 |
-| 1        | Body       | 34           | Felyne Alloy Mail<ICON ALPHA>      | otomo/equip/ot029 |
-| 1        | Body       | 35           | Felyne Jagras Mail<ICON ALPHA>     | otomo/equip/ot002 |
-| 1        | Body       | 36           | Felyne Kulu Vest<ICON ALPHA>       | otomo/equip/ot003 |
-| 1        | Body       | 37           | Felyne Pukei Mantle<ICON ALPHA>    | otomo/equip/ot004 |
-| 1        | Body       | 38           | Felyne Barroth Mail<ICON ALPHA>    | otomo/equip/ot005 |
-| 1        | Body       | 39           | Felyne Jyura Mail<ICON ALPHA>      | otomo/equip/ot006 |
-| 1        | Body       | 40           | Felyne Kadachi Suit<ICON ALPHA>    | otomo/equip/ot007 |
-| 1        | Body       | 19           | Felyne Zorah Suit<ICON ALPHA>      | otomo/equip/ot019 |
-| 1        | Body       | 41           | Felyne Anja Mail<ICON ALPHA>       | otomo/equip/ot008 |
-| 1        | Body       | 42           | Felyne Lumu Cape<ICON ALPHA>       | otomo/equip/ot011 |
-| 1        | Body       | 43           | Felyne Rathian Mail<ICON ALPHA>    | otomo/equip/ot009 |
-| 1        | Body       | 44           | Felyne Baan Suit<ICON ALPHA>       | otomo/equip/ot013 |
-| 1        | Body       | 45           | Felyne Ladybug Wings<ICON ALPHA>   | otomo/equip/ot030 |
-| 1        | Body       | 46           | Felyne Legiana Mail<ICON ALPHA>    | otomo/equip/ot012 |
-| 1        | Body       | 47           | Felyne Odogaron Mail<ICON ALPHA>   | otomo/equip/ot014 |
-| 1        | Body       | 48           | Felyne Rathalos Mail<ICON ALPHA>   | otomo/equip/ot016 |
-| 1        | Body       | 49           | Felyne Diablos Mail<ICON ALPHA>    | otomo/equip/ot017 |
-| 1        | Body       | 50           | Felyne Kirin Vest<ICON ALPHA>      | otomo/equip/ot018 |
-| 1        | Body       | 20           | Felyne Lavasioth Cowl<ICON ALPHA>  | otomo/equip/ot020 |
-| 1        | Body       | 21           | Felyne Uragaan Mail<ICON ALPHA>    | otomo/equip/ot021 |
-| 1        | Body       | 26           | Felyne Bazel Mail<ICON ALPHA>      | otomo/equip/ot026 |
-| 1        | Body       | 51           | Felyne Deathgear Cowl<ICON ALPHA>  | otomo/equip/ot027 |
-| 1        | Body       | 52           | Felyne Gajalaka Cloak<ICON ALPHA>  | otomo/equip/ot031 |
-| 1        | Body       | 10           | Felyne Nergigante Mail<ICON ALPHA> | otomo/equip/ot010 |
-| 1        | Body       | 15           | Felyne Vaal Bones<ICON ALPHA>      | otomo/equip/ot015 |
-| 1        | Body       | 22           | Felyne Kaiser Robe<ICON ALPHA>     | otomo/equip/ot022 |
-| 1        | Body       | 23           | Felyne Daora Vise<ICON ALPHA>      | otomo/equip/ot023 |
-| 1        | Body       | 24           | Felyne Xeno Dress<ICON ALPHA>      | otomo/equip/ot024 |
-| 1        | Body       | 25           | Unavailable                        | otomo/equip/ot000 |
-| 1        | Body       | 53           | Invalid Message                    | otomo/equip/ot032 |
-| 1        | Body       | 100          | Unavailable                        | otomo/equip/ot000 |
-| 1        | Body       | 101          | Felyne Butterfly Vest              | otomo/equip/ot040 |
-| 1        | Body       | 102          | Felyne Aloha Shirt                 | otomo/equip/ot041 |
-| 1        | Body       | 103          | Felyne Ghost Garb                  | otomo/equip/ot042 |
-| 1        | Body       | 104          | Felyne Snowcat Suit                | otomo/equip/ot043 |
-| 1        | Body       | 105          | Felyne Starstruck Suit             | otomo/equip/ot044 |
-| 1        | Body       | 55           | Felyne Kulve Suit<ICON ALPHA>      | otomo/equip/ot025 |
-| 1        | Body       | 56           | Felyne Vangis Mail<ICON ALPHA>     | otomo/equip/ot033 |
-| 1        | Body       | 57           | Felyne Eliza Ruffle<ICON ALPHA>    | otomo/equip/ot034 |
-| 1        | Body       | 58           | Mega Man Suit                      | otomo/equip/ot035 |
-| 1        | Body       | 59           |                                    | otomo/equip/ot036 |
-| 1        | Body       | 60           | Felyne Azure Star Armor            | otomo/equip/ot037 |
-| 1        | Body       | 61           | Moogle Body<ICON ALPHA>            | otomo/equip/ot038 |
-| 1        | Body       | 62           | Felyne Samurai Armor<ICON ALPHA>   | otomo/equip/ot039 |
-| 1        | Body       | 63           | Felyne Butterfly Vest<ICON ALPHA>  | otomo/equip/ot040 |
-| 1        | Body       | 64           | Felyne Aloha Shirt<ICON ALPHA>     | otomo/equip/ot041 |
-| 1        | Body       | 65           | Felyne Ghost Garb<ICON ALPHA>      | otomo/equip/ot042 |
-| 1        | Body       | 66           | Felyne Snowcat Suit<ICON ALPHA>    | otomo/equip/ot043 |
-| 1        | Body       | 67           | Felyne Starstruck Suit<ICON ALPHA> | otomo/equip/ot044 |
+| Equip Type ID | Equip Type | Equip ID | Equip Name                            | File Path              |
+| ------------- | ---------- | -------- | ------------------------------------- | ---------------------- |
+| 0             | Helmet     | 1        | Felyne Leather Cap                    | otomo/equip/ot001/helm |
+| 0             | Helmet     | 28       | Felyne Bone Helm                      | otomo/equip/ot028/helm |
+| 0             | Helmet     | 29       | Felyne Alloy Helm                     | otomo/equip/ot029/helm |
+| 0             | Helmet     | 2        | Felyne Jagras Helm                    | otomo/equip/ot002/helm |
+| 0             | Helmet     | 3        | Felyne Kulu Turban                    | otomo/equip/ot003/helm |
+| 0             | Helmet     | 4        | Felyne Pukei Hood                     | otomo/equip/ot004/helm |
+| 0             | Helmet     | 5        | Felyne Barroth Helm                   | otomo/equip/ot005/helm |
+| 0             | Helmet     | 6        | Felyne Jyura Helm                     | otomo/equip/ot006/helm |
+| 0             | Helmet     | 7        | Felyne Kadachi Hood                   | otomo/equip/ot007/helm |
+| 0             | Helmet     | 8        | Felyne Anja Helm                      | otomo/equip/ot008/helm |
+| 0             | Helmet     | 11       | Felyne Lumu Hat                       | otomo/equip/ot011/helm |
+| 0             | Helmet     | 9        | Felyne Rathian Helm                   | otomo/equip/ot009/helm |
+| 0             | Helmet     | 13       | Felyne Baan Helm                      | otomo/equip/ot013/helm |
+| 0             | Helmet     | 30       | Felyne Ladybug Cap                    | otomo/equip/ot030/helm |
+| 0             | Helmet     | 12       | Felyne Legiana Helm                   | otomo/equip/ot012/helm |
+| 0             | Helmet     | 14       | Felyne Odogaron Helm                  | otomo/equip/ot014/helm |
+| 0             | Helmet     | 16       | Felyne Rathalos Helm                  | otomo/equip/ot016/helm |
+| 0             | Helmet     | 17       | Felyne Diablos Helm                   | otomo/equip/ot017/helm |
+| 0             | Helmet     | 18       | Felyne Kirin Horn                     | otomo/equip/ot018/helm |
+| 0             | Helmet     | 27       | Felyne Deathgear Hood                 | otomo/equip/ot027/helm |
+| 0             | Helmet     | 32       | Felyne Leather Cap<ICON ALPHA>        | otomo/equip/ot001/helm |
+| 0             | Helmet     | 33       | Felyne Bone Helm<ICON ALPHA>          | otomo/equip/ot028/helm |
+| 0             | Helmet     | 34       | Felyne Alloy Helm<ICON ALPHA>         | otomo/equip/ot029/helm |
+| 0             | Helmet     | 35       | Felyne Jagras Helm<ICON ALPHA>        | otomo/equip/ot002/helm |
+| 0             | Helmet     | 36       | Felyne Kulu Turban<ICON ALPHA>        | otomo/equip/ot003/helm |
+| 0             | Helmet     | 37       | Felyne Pukei Hood<ICON ALPHA>         | otomo/equip/ot004/helm |
+| 0             | Helmet     | 38       | Felyne Barroth Helm<ICON ALPHA>       | otomo/equip/ot005/helm |
+| 0             | Helmet     | 39       | Felyne Jyura Helm<ICON ALPHA>         | otomo/equip/ot006/helm |
+| 0             | Helmet     | 40       | Felyne Kadachi Hood<ICON ALPHA>       | otomo/equip/ot007/helm |
+| 0             | Helmet     | 19       | Felyne Zorah Crown<ICON ALPHA>        | otomo/equip/ot019/helm |
+| 0             | Helmet     | 41       | Felyne Anja Helm<ICON ALPHA>          | otomo/equip/ot008/helm |
+| 0             | Helmet     | 42       | Felyne Lumu Hat<ICON ALPHA>           | otomo/equip/ot011/helm |
+| 0             | Helmet     | 43       | Felyne Rathian Helm<ICON ALPHA>       | otomo/equip/ot009/helm |
+| 0             | Helmet     | 44       | Felyne Baan Helm<ICON ALPHA>          | otomo/equip/ot013/helm |
+| 0             | Helmet     | 45       | Felyne Ladybug Cap<ICON ALPHA>        | otomo/equip/ot030/helm |
+| 0             | Helmet     | 46       | Felyne Legiana Helm<ICON ALPHA>       | otomo/equip/ot012/helm |
+| 0             | Helmet     | 47       | Felyne Odogaron Helm<ICON ALPHA>      | otomo/equip/ot014/helm |
+| 0             | Helmet     | 48       | Felyne Rathalos Helm<ICON ALPHA>      | otomo/equip/ot016/helm |
+| 0             | Helmet     | 49       | Felyne Diablos Helm<ICON ALPHA>       | otomo/equip/ot017/helm |
+| 0             | Helmet     | 50       | Felyne Kirin Horn<ICON ALPHA>         | otomo/equip/ot018/helm |
+| 0             | Helmet     | 20       | Felyne Lavasioth Helm<ICON ALPHA>     | otomo/equip/ot020/helm |
+| 0             | Helmet     | 21       | Felyne Uragaan Helm<ICON ALPHA>       | otomo/equip/ot021/helm |
+| 0             | Helmet     | 26       | Felyne Bazel Helm<ICON ALPHA>         | otomo/equip/ot026/helm |
+| 0             | Helmet     | 51       | Felyne Deathgear Hood<ICON ALPHA>     | otomo/equip/ot027/helm |
+| 0             | Helmet     | 52       | Felyne Gajalaka Mask<ICON ALPHA>      | otomo/equip/ot031/helm |
+| 0             | Helmet     | 10       | Felyne Nergigante Helm<ICON ALPHA>    | otomo/equip/ot010/helm |
+| 0             | Helmet     | 15       | Felyne Vaal Skull<ICON ALPHA>         | otomo/equip/ot015/helm |
+| 0             | Helmet     | 22       | Felyne Kaiser Corona<ICON ALPHA>      | otomo/equip/ot022/helm |
+| 0             | Helmet     | 23       | Felyne Daora Snarl<ICON ALPHA>        | otomo/equip/ot023/helm |
+| 0             | Helmet     | 24       | Felyne Xeno Veil<ICON ALPHA>          | otomo/equip/ot024/helm |
+| 0             | Helmet     | 25       | Nekker Head<ICON ALPHA>               | otomo/equip/ot073/helm |
+| 0             | Helmet     | 100      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 101      | Felyne Butterfly Hat                  | otomo/equip/ot040/helm |
+| 0             | Helmet     | 102      | Felyne Aloha Straw Hat                | otomo/equip/ot041/helm |
+| 0             | Helmet     | 103      | Felyne Meowloween Mask                | otomo/equip/ot042/helm |
+| 0             | Helmet     | 104      | Felyne Snowcat Head                   | otomo/equip/ot043/helm |
+| 0             | Helmet     | 105      | Felyne Star Head                      | otomo/equip/ot044/helm |
+| 0             | Helmet     | 55       | Felyne Kulve Fur<ICON ALPHA>          | otomo/equip/ot025/helm |
+| 0             | Helmet     | 56       | Felyne Vangis Helm<ICON ALPHA>        | otomo/equip/ot033/helm |
+| 0             | Helmet     | 57       | Felyne Eliza Headpiece<ICON ALPHA>    | otomo/equip/ot034/helm |
+| 0             | Helmet     | 58       | Mega Man Helmet                       | otomo/equip/ot035/helm |
+| 0             | Helmet     | 59       | HARDUMMY                              | otomo/equip/ot036/helm |
+| 0             | Helmet     | 60       | Felyne Azure Star Crown               | otomo/equip/ot037/helm |
+| 0             | Helmet     | 61       | Moogle Head<ICON ALPHA>               | otomo/equip/ot038/helm |
+| 0             | Helmet     | 62       | Felyne Samurai Helm<ICON ALPHA>       | otomo/equip/ot039/helm |
+| 0             | Helmet     | 63       | Felyne Butterfly Hat<ICON ALPHA>      | otomo/equip/ot040/helm |
+| 0             | Helmet     | 64       | Felyne Aloha Straw Hat<ICON ALPHA>    | otomo/equip/ot041/helm |
+| 0             | Helmet     | 65       | Felyne Meowloween Mask<ICON ALPHA>    | otomo/equip/ot042/helm |
+| 0             | Helmet     | 66       | Felyne Snowcat Head<ICON ALPHA>       | otomo/equip/ot043/helm |
+| 0             | Helmet     | 67       | Felyne Star Head<ICON ALPHA>          | otomo/equip/ot044/helm |
+| 0             | Helmet     | 110      | Felyne Duffel Hood<ICON ALPHA>+       | otomo/equip/ot060/helm |
+| 0             | Helmet     | 111      | Felyne Bone Helm<ICON ALPHA>+         | otomo/equip/ot028/helm |
+| 0             | Helmet     | 112      | Felyne Alloy Helm<ICON ALPHA>+        | otomo/equip/ot029/helm |
+| 0             | Helmet     | 113      | Felyne Jagras Helm<ICON ALPHA>+       | otomo/equip/ot002/helm |
+| 0             | Helmet     | 114      | Felyne Kulu Turban<ICON ALPHA>+       | otomo/equip/ot003/helm |
+| 0             | Helmet     | 115      | Felyne Pukei Hood<ICON ALPHA>+        | otomo/equip/ot004/helm |
+| 0             | Helmet     | 116      | Felyne Barroth Helm<ICON ALPHA>+      | otomo/equip/ot005/helm |
+| 0             | Helmet     | 117      | Felyne Jyura Helm<ICON ALPHA>+        | otomo/equip/ot006/helm |
+| 0             | Helmet     | 118      | Felyne Beo Goggles<ICON ALPHA>+       | otomo/equip/ot051/helm |
+| 0             | Helmet     | 119      | Felyne Kadachi Hood<ICON ALPHA>+      | otomo/equip/ot007/helm |
+| 0             | Helmet     | 120      | Felyne Banbaro Hood<ICON ALPHA>+      | otomo/equip/ot052/helm |
+| 0             | Helmet     | 121      | Felyne Anja Helm<ICON ALPHA>+         | otomo/equip/ot008/helm |
+| 0             | Helmet     | 122      | Felyne Rathian Helm<ICON ALPHA>+      | otomo/equip/ot009/helm |
+| 0             | Helmet     | 123      | Felyne Lumu Hat<ICON ALPHA>+          | otomo/equip/ot011/helm |
+| 0             | Helmet     | 124      | Felyne Baan Helm<ICON ALPHA>+         | otomo/equip/ot013/helm |
+| 0             | Helmet     | 125      | Felyne Ladybug Cap<ICON ALPHA>+       | otomo/equip/ot030/helm |
+| 0             | Helmet     | 126      | Felyne Deathgear Hood<ICON ALPHA>+    | otomo/equip/ot027/helm |
+| 0             | Helmet     | 127      | Felyne Barioth Helm<ICON ALPHA>+      | otomo/equip/ot046/helm |
+| 0             | Helmet     | 128      | Felyne Rathalos Helm<ICON ALPHA>+     | otomo/equip/ot016/helm |
+| 0             | Helmet     | 129      | Felyne Diablos Helm<ICON ALPHA>+      | otomo/equip/ot017/helm |
+| 0             | Helmet     | 130      | Felyne Legiana Helm<ICON ALPHA>+      | otomo/equip/ot012/helm |
+| 0             | Helmet     | 131      | Felyne Odogaron Helm<ICON ALPHA>+     | otomo/equip/ot014/helm |
+| 0             | Helmet     | 132      | Felyne Lavasioth Helm<ICON ALPHA>+    | otomo/equip/ot020/helm |
+| 0             | Helmet     | 133      | Felyne Uragaan Helm<ICON ALPHA>+      | otomo/equip/ot021/helm |
+| 0             | Helmet     | 134      | Felyne Narga Helm<ICON ALPHA>+        | otomo/equip/ot047/helm |
+| 0             | Helmet     | 135      | F Glavenus Helm<ICON ALPHA>+          | otomo/equip/ot048/helm |
+| 0             | Helmet     | 136      | Felyne Brachy Headgear<ICON ALPHA>+   | otomo/equip/ot049/helm |
+| 0             | Helmet     | 137      | Felyne Tigrex Helm<ICON ALPHA>+       | otomo/equip/ot050/helm |
+| 0             | Helmet     | 138      | Felyne Hoarcry Helm<ICON ALPHA>+      | otomo/equip/ot056/helm |
+| 0             | Helmet     | 139      | Felyne Artian Core<ICON ALPHA>+       | otomo/equip/ot061/helm |
+| 0             | Helmet     | 140      | Felyne Gajalaka Mask<ICON ALPHA>+     | otomo/equip/ot031/helm |
+| 0             | Helmet     | 141      | Felyne Boaboa Mask<ICON ALPHA>+       | otomo/equip/ot062/helm |
+| 0             | Helmet     | 142      | Felyne Rimeguard Helm<ICON ALPHA>+    | otomo/equip/ot053/helm |
+| 0             | Helmet     | 143      | Felyne Pride Helm<ICON ALPHA>+        | otomo/equip/ot059/helm |
+| 0             | Helmet     | 144      | Felyne Specter Skull<ICON ALPHA>+     | otomo/equip/ot057/helm |
+| 0             | Helmet     | 145      | Felyne Nami Hood<ICON ALPHA>+         | otomo/equip/ot054/helm |
+| 0             | Helmet     | 146      | Felyne Kaiser Corona<ICON ALPHA>+     | otomo/equip/ot022/helm |
+| 0             | Helmet     | 147      | Felyne Daora Snarl<ICON ALPHA>+       | otomo/equip/ot023/helm |
+| 0             | Helmet     | 148      | Felyne Kirin Horn<ICON ALPHA>+        | otomo/equip/ot018/helm |
+| 0             | Helmet     | 149      | Felyne Ishvalda Crown<ICON ALPHA>+    | otomo/equip/ot055/helm |
+| 0             | Helmet     | 150      | Felyne Ruinous Helm<ICON ALPHA>+      | otomo/equip/ot058/helm |
+| 0             | Helmet     | 151      | Felyne Esurient Mask<ICON ALPHA>+     | otomo/equip/ot069/helm |
+| 0             | Helmet     | 152      | F Huntsman Helm<ICON ALPHA>+          | otomo/equip/ot072/helm |
+| 0             | Helmet     | 153      | Felyne Garuga Hood<ICON ALPHA>+       | otomo/equip/ot064/helm |
+| 0             | Helmet     | 154      | Felyne Zinogre Helm<ICON ALPHA>+      | otomo/equip/ot065/helm |
+| 0             | Helmet     | 155      | Felyne Zorah Crown<ICON ALPHA>+       | otomo/equip/ot019/helm |
+| 0             | Helmet     | 156      | F Puppeteer Mask<ICON ALPHA>+         | otomo/equip/ot066/helm |
+| 0             | Helmet     | 157      | F Grand God's Peer Band<ICON ALPHA>+  | otomo/equip/ot071/helm |
+| 0             | Helmet     | 158      | Felyne Crusher Helm<ICON ALPHA>+      | otomo/equip/ot070/helm |
+| 0             | Helmet     | 159      | Felyne Safi Crown<ICON ALPHA>+        | otomo/equip/ot067/helm |
+| 0             | Helmet     | 160      | Felyne Escadora Wisdom<ICON ALPHA>+   | otomo/equip/ot068/helm |
+| 0             | Helmet     | 161      | Felyne Eliza Corona<ICON ALPHA>+      | otomo/equip/ot034/helm |
+| 0             | Helmet     | 162      | Felyne Kulve Fur<ICON ALPHA>+         | otomo/equip/ot025/helm |
+| 0             | Helmet     | 163      | Mega Man Helmet<ICON ALPHA>+          | otomo/equip/ot035/helm |
+| 0             | Helmet     | 164      | Moogle Head<ICON ALPHA>+              | otomo/equip/ot038/helm |
+| 0             | Helmet     | 165      | HARDUMMY                              | otomo/equip/ot037/helm |
+| 0             | Helmet     | 166      | HARDUMMY                              | otomo/equip/ot036/helm |
+| 0             | Helmet     | 167      | Felyne Samurai Helm<ICON ALPHA>+      | otomo/equip/ot039/helm |
+| 0             | Helmet     | 168      | Felyne Butterfly Hat<ICON ALPHA>+     | otomo/equip/ot040/helm |
+| 0             | Helmet     | 169      | Felyne Aloha Straw Hat<ICON ALPHA>+   | otomo/equip/ot041/helm |
+| 0             | Helmet     | 170      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 171      | Felyne Snowcat Head<ICON ALPHA>+      | otomo/equip/ot043/helm |
+| 0             | Helmet     | 172      | Felyne Star Head<ICON ALPHA>+         | otomo/equip/ot044/helm |
+| 0             | Helmet     | 173      | Felyne Leather Cap<ICON ALPHA>+       | otomo/equip/ot001/helm |
+| 0             | Helmet     | 174      | Felyne Bazel Helm<ICON ALPHA>+        | otomo/equip/ot026/helm |
+| 0             | Helmet     | 175      | Felyne Vangis Helm<ICON ALPHA>+       | otomo/equip/ot033/helm |
+| 0             | Helmet     | 176      | Felyne Nergigante Helm<ICON ALPHA>+   | otomo/equip/ot010/helm |
+| 0             | Helmet     | 177      | Felyne Vaal Skull<ICON ALPHA>+        | otomo/equip/ot015/helm |
+| 0             | Helmet     | 178      | Felyne Xeno Veil<ICON ALPHA>+         | otomo/equip/ot024/helm |
+| 0             | Helmet     | 179      | Felyne Guild Cap<ICON ALPHA>+         | otomo/equip/ot063/helm |
+| 0             | Helmet     | 180      | Felyne Rose Headgear<ICON ALPHA>+     | otomo/equip/ot075/helm |
+| 0             | Helmet     | 181      | Felyne Pukei Head<ICON ALPHA>+        | otomo/equip/ot076/helm |
+| 0             | Helmet     | 182      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 183      | Felyne Shishi-mai Head<ICON ALPHA>+   | otomo/equip/ot078/helm |
+| 0             | Helmet     | 184      | Felyne Space Helmet<ICON ALPHA>+      | otomo/equip/ot079/helm |
+| 0             | Helmet     | 185      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 186      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 187      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 188      | HARDUMMY                              | otomo/equip/ot080/helm |
+| 0             | Helmet     | 189      | HARDUMMY                              | otomo/equip/ot081/helm |
+| 0             | Helmet     | 190      | Felyne Wiggler Head<ICON ALPHA>+      | otomo/equip/ot082/helm |
+| 0             | Helmet     | 191      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 192      | Felyne Frostfang Wig<ICON ALPHA>+     | otomo/equip/ot083/helm |
+| 0             | Helmet     | 193      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 194      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 195      | Felyne Maestro Hair<ICON ALPHA>+      | otomo/equip/ot085/helm |
+| 0             | Helmet     | 196      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 197      | Nekker Head<ICON ALPHA>+              | otomo/equip/ot073/helm |
+| 0             | Helmet     | 198      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 199      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+| 0             | Helmet     | 200      | Felyne Leather Cap                    | otomo/equip/ot000/helm |
+
+
+| Equip Type ID | Equip Type | Equip ID | Equip Name                            | File Path              |
+| ------------- | ---------- | -------- | ------------------------------------- | ---------------------- |
+| 1             | Armor      | 1        | Felyne Leather Vest                   | otomo/equip/ot001/body |
+| 1             | Armor      | 28       | Felyne Bone Mail                      | otomo/equip/ot028/body |
+| 1             | Armor      | 29       | Felyne Alloy Mail                     | otomo/equip/ot029/body |
+| 1             | Armor      | 2        | Felyne Jagras Mail                    | otomo/equip/ot002/body |
+| 1             | Armor      | 3        | Felyne Kulu Vest                      | otomo/equip/ot003/body |
+| 1             | Armor      | 4        | Felyne Pukei Mantle                   | otomo/equip/ot004/body |
+| 1             | Armor      | 5        | Felyne Barroth Mail                   | otomo/equip/ot005/body |
+| 1             | Armor      | 6        | Felyne Jyura Mail                     | otomo/equip/ot006/body |
+| 1             | Armor      | 7        | Felyne Kadachi Suit                   | otomo/equip/ot007/body |
+| 1             | Armor      | 8        | Felyne Anja Mail                      | otomo/equip/ot008/body |
+| 1             | Armor      | 11       | Felyne Lumu Cape                      | otomo/equip/ot011/body |
+| 1             | Armor      | 9        | Felyne Rathian Mail                   | otomo/equip/ot009/body |
+| 1             | Armor      | 13       | Felyne Baan Suit                      | otomo/equip/ot013/body |
+| 1             | Armor      | 30       | Felyne Ladybug Wings                  | otomo/equip/ot030/body |
+| 1             | Armor      | 12       | Felyne Legiana Mail                   | otomo/equip/ot012/body |
+| 1             | Armor      | 14       | Felyne Odogaron Mail                  | otomo/equip/ot014/body |
+| 1             | Armor      | 16       | Felyne Rathalos Mail                  | otomo/equip/ot016/body |
+| 1             | Armor      | 17       | Felyne Diablos Mail                   | otomo/equip/ot017/body |
+| 1             | Armor      | 18       | Felyne Kirin Vest                     | otomo/equip/ot018/body |
+| 1             | Armor      | 27       | Felyne Deathgear Cowl                 | otomo/equip/ot027/body |
+| 1             | Armor      | 32       | Felyne Leather Vest<ICON ALPHA>       | otomo/equip/ot001/body |
+| 1             | Armor      | 33       | Felyne Bone Mail<ICON ALPHA>          | otomo/equip/ot028/body |
+| 1             | Armor      | 34       | Felyne Alloy Mail<ICON ALPHA>         | otomo/equip/ot029/body |
+| 1             | Armor      | 35       | Felyne Jagras Mail<ICON ALPHA>        | otomo/equip/ot002/body |
+| 1             | Armor      | 36       | Felyne Kulu Vest<ICON ALPHA>          | otomo/equip/ot003/body |
+| 1             | Armor      | 37       | Felyne Pukei Mantle<ICON ALPHA>       | otomo/equip/ot004/body |
+| 1             | Armor      | 38       | Felyne Barroth Mail<ICON ALPHA>       | otomo/equip/ot005/body |
+| 1             | Armor      | 39       | Felyne Jyura Mail<ICON ALPHA>         | otomo/equip/ot006/body |
+| 1             | Armor      | 40       | Felyne Kadachi Suit<ICON ALPHA>       | otomo/equip/ot007/body |
+| 1             | Armor      | 19       | Felyne Zorah Suit<ICON ALPHA>         | otomo/equip/ot019/body |
+| 1             | Armor      | 41       | Felyne Anja Mail<ICON ALPHA>          | otomo/equip/ot008/body |
+| 1             | Armor      | 42       | Felyne Lumu Cape<ICON ALPHA>          | otomo/equip/ot011/body |
+| 1             | Armor      | 43       | Felyne Rathian Mail<ICON ALPHA>       | otomo/equip/ot009/body |
+| 1             | Armor      | 44       | Felyne Baan Suit<ICON ALPHA>          | otomo/equip/ot013/body |
+| 1             | Armor      | 45       | Felyne Ladybug Wings<ICON ALPHA>      | otomo/equip/ot030/body |
+| 1             | Armor      | 46       | Felyne Legiana Mail<ICON ALPHA>       | otomo/equip/ot012/body |
+| 1             | Armor      | 47       | Felyne Odogaron Mail<ICON ALPHA>      | otomo/equip/ot014/body |
+| 1             | Armor      | 48       | Felyne Rathalos Mail<ICON ALPHA>      | otomo/equip/ot016/body |
+| 1             | Armor      | 49       | Felyne Diablos Mail<ICON ALPHA>       | otomo/equip/ot017/body |
+| 1             | Armor      | 50       | Felyne Kirin Vest<ICON ALPHA>         | otomo/equip/ot018/body |
+| 1             | Armor      | 20       | Felyne Lavasioth Cowl<ICON ALPHA>     | otomo/equip/ot020/body |
+| 1             | Armor      | 21       | Felyne Uragaan Mail<ICON ALPHA>       | otomo/equip/ot021/body |
+| 1             | Armor      | 26       | Felyne Bazel Mail<ICON ALPHA>         | otomo/equip/ot026/body |
+| 1             | Armor      | 51       | Felyne Deathgear Cowl<ICON ALPHA>     | otomo/equip/ot027/body |
+| 1             | Armor      | 52       | Felyne Gajalaka Cloak<ICON ALPHA>     | otomo/equip/ot031/body |
+| 1             | Armor      | 10       | Felyne Nergigante Mail<ICON ALPHA>    | otomo/equip/ot010/body |
+| 1             | Armor      | 15       | Felyne Vaal Bones<ICON ALPHA>         | otomo/equip/ot015/body |
+| 1             | Armor      | 22       | Felyne Kaiser Robe<ICON ALPHA>        | otomo/equip/ot022/body |
+| 1             | Armor      | 23       | Felyne Daora Vise<ICON ALPHA>         | otomo/equip/ot023/body |
+| 1             | Armor      | 24       | Felyne Xeno Dress<ICON ALPHA>         | otomo/equip/ot024/body |
+| 1             | Armor      | 25       | Nekker Body<ICON ALPHA>               | otomo/equip/ot073/body |
+| 1             | Armor      | 53       | Unavailable                           | otomo/equip/ot032/body |
+| 1             | Armor      | 100      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 101      | Felyne Butterfly Vest                 | otomo/equip/ot040/body |
+| 1             | Armor      | 102      | Felyne Aloha Shirt                    | otomo/equip/ot041/body |
+| 1             | Armor      | 103      | Felyne Ghost Garb                     | otomo/equip/ot042/body |
+| 1             | Armor      | 104      | Felyne Snowcat Suit                   | otomo/equip/ot043/body |
+| 1             | Armor      | 105      | Felyne Starstruck Suit                | otomo/equip/ot044/body |
+| 1             | Armor      | 55       | Felyne Kulve Suit<ICON ALPHA>         | otomo/equip/ot025/body |
+| 1             | Armor      | 56       | Felyne Vangis Mail<ICON ALPHA>        | otomo/equip/ot033/body |
+| 1             | Armor      | 57       | Felyne Eliza Ruffle<ICON ALPHA>       | otomo/equip/ot034/body |
+| 1             | Armor      | 58       | Mega Man Suit                         | otomo/equip/ot035/body |
+| 1             | Armor      | 59       | HARDUMMY                              | otomo/equip/ot036/body |
+| 1             | Armor      | 60       | Felyne Azure Star Armor               | otomo/equip/ot037/body |
+| 1             | Armor      | 61       | Moogle Body<ICON ALPHA>               | otomo/equip/ot038/body |
+| 1             | Armor      | 62       | Felyne Samurai Armor<ICON ALPHA>      | otomo/equip/ot039/body |
+| 1             | Armor      | 63       | Felyne Butterfly Vest<ICON ALPHA>     | otomo/equip/ot040/body |
+| 1             | Armor      | 64       | Felyne Aloha Shirt<ICON ALPHA>        | otomo/equip/ot041/body |
+| 1             | Armor      | 65       | Felyne Ghost Garb<ICON ALPHA>         | otomo/equip/ot042/body |
+| 1             | Armor      | 66       | Felyne Snowcat Suit<ICON ALPHA>       | otomo/equip/ot043/body |
+| 1             | Armor      | 67       | Felyne Starstruck Suit<ICON ALPHA>    | otomo/equip/ot044/body |
+| 1             | Armor      | 110      | Felyne Duffel Coat<ICON ALPHA>+       | otomo/equip/ot060/body |
+| 1             | Armor      | 111      | Felyne Bone Mail<ICON ALPHA>+         | otomo/equip/ot028/body |
+| 1             | Armor      | 112      | Felyne Alloy Mail<ICON ALPHA>+        | otomo/equip/ot029/body |
+| 1             | Armor      | 113      | Felyne Jagras Mail<ICON ALPHA>+       | otomo/equip/ot002/body |
+| 1             | Armor      | 114      | Felyne Kulu Vest<ICON ALPHA>+         | otomo/equip/ot003/body |
+| 1             | Armor      | 115      | Felyne Pukei Mantle<ICON ALPHA>+      | otomo/equip/ot004/body |
+| 1             | Armor      | 116      | Felyne Barroth Mail<ICON ALPHA>+      | otomo/equip/ot005/body |
+| 1             | Armor      | 117      | Felyne Jyura Mail<ICON ALPHA>+        | otomo/equip/ot006/body |
+| 1             | Armor      | 118      | Felyne Beo Gear<ICON ALPHA>+          | otomo/equip/ot051/body |
+| 1             | Armor      | 119      | Felyne Kadachi Suit<ICON ALPHA>+      | otomo/equip/ot007/body |
+| 1             | Armor      | 120      | Felyne Banbaro Suit<ICON ALPHA>+      | otomo/equip/ot052/body |
+| 1             | Armor      | 121      | Felyne Anja Mail<ICON ALPHA>+         | otomo/equip/ot008/body |
+| 1             | Armor      | 122      | Felyne Rathian Mail<ICON ALPHA>+      | otomo/equip/ot009/body |
+| 1             | Armor      | 123      | Felyne Lumu Cape<ICON ALPHA>+         | otomo/equip/ot011/body |
+| 1             | Armor      | 124      | Felyne Baan Suit<ICON ALPHA>+         | otomo/equip/ot013/body |
+| 1             | Armor      | 125      | Felyne Ladybug Wings<ICON ALPHA>+     | otomo/equip/ot030/body |
+| 1             | Armor      | 126      | Felyne Deathgear Cowl<ICON ALPHA>+    | otomo/equip/ot027/body |
+| 1             | Armor      | 127      | Felyne Barioth Mail<ICON ALPHA>+      | otomo/equip/ot046/body |
+| 1             | Armor      | 128      | Felyne Rathalos Mail<ICON ALPHA>+     | otomo/equip/ot016/body |
+| 1             | Armor      | 129      | Felyne Diablos Mail<ICON ALPHA>+      | otomo/equip/ot017/body |
+| 1             | Armor      | 130      | Felyne Legiana Mail<ICON ALPHA>+      | otomo/equip/ot012/body |
+| 1             | Armor      | 131      | Felyne Odogaron Mail<ICON ALPHA>+     | otomo/equip/ot014/body |
+| 1             | Armor      | 132      | Felyne Lavasioth Cowl<ICON ALPHA>+    | otomo/equip/ot020/body |
+| 1             | Armor      | 133      | Felyne Uragaan Mail<ICON ALPHA>+      | otomo/equip/ot021/body |
+| 1             | Armor      | 134      | Felyne Narga Mail<ICON ALPHA>+        | otomo/equip/ot047/body |
+| 1             | Armor      | 135      | F Glavenus Mail<ICON ALPHA>+          | otomo/equip/ot048/body |
+| 1             | Armor      | 136      | Felyne Brachy Gloves<ICON ALPHA>+     | otomo/equip/ot049/body |
+| 1             | Armor      | 137      | Felyne Tigrex Mail<ICON ALPHA>+       | otomo/equip/ot050/body |
+| 1             | Armor      | 138      | Felyne Hoarcry Mail<ICON ALPHA>+      | otomo/equip/ot056/body |
+| 1             | Armor      | 139      | Felyne Artian Gear<ICON ALPHA>+       | otomo/equip/ot061/body |
+| 1             | Armor      | 140      | Felyne Gajalaka Cloak<ICON ALPHA>+    | otomo/equip/ot031/body |
+| 1             | Armor      | 141      | Felyne Boaboa Coat<ICON ALPHA>+       | otomo/equip/ot062/body |
+| 1             | Armor      | 142      | Felyne Rimeguard Mail<ICON ALPHA>+    | otomo/equip/ot053/body |
+| 1             | Armor      | 143      | Felyne Pride Mail<ICON ALPHA>+        | otomo/equip/ot059/body |
+| 1             | Armor      | 144      | Felyne Specter Coat<ICON ALPHA>+      | otomo/equip/ot057/body |
+| 1             | Armor      | 145      | Felyne Nami Suit<ICON ALPHA>+         | otomo/equip/ot054/body |
+| 1             | Armor      | 146      | Felyne Kaiser Robe<ICON ALPHA>+       | otomo/equip/ot022/body |
+| 1             | Armor      | 147      | Felyne Daora Vise<ICON ALPHA>+        | otomo/equip/ot023/body |
+| 1             | Armor      | 148      | Felyne Kirin Vest<ICON ALPHA>+        | otomo/equip/ot018/body |
+| 1             | Armor      | 149      | Felyne Ishvalda Raiment<ICON ALPHA>+  | otomo/equip/ot055/body |
+| 1             | Armor      | 150      | Felyne Ruinous Mail<ICON ALPHA>+      | otomo/equip/ot058/body |
+| 1             | Armor      | 151      | Felyne Esurient Suit<ICON ALPHA>+     | otomo/equip/ot069/body |
+| 1             | Armor      | 152      | F Huntsman Mail<ICON ALPHA>+          | otomo/equip/ot072/body |
+| 1             | Armor      | 153      | Felyne Garuga Robe<ICON ALPHA>+       | otomo/equip/ot064/body |
+| 1             | Armor      | 154      | Felyne Zinogre Mail<ICON ALPHA>+      | otomo/equip/ot065/body |
+| 1             | Armor      | 155      | Felyne Zorah Suit<ICON ALPHA>+        | otomo/equip/ot019/body |
+| 1             | Armor      | 156      | F Puppeteer Garb<ICON ALPHA>+         | otomo/equip/ot066/body |
+| 1             | Armor      | 157      | F Grand God's Peer Armor<ICON ALPHA>+ | otomo/equip/ot071/body |
+| 1             | Armor      | 158      | Felyne Crusher Gloves<ICON ALPHA>+    | otomo/equip/ot070/body |
+| 1             | Armor      | 159      | Felyne Safi Armor<ICON ALPHA>+        | otomo/equip/ot067/body |
+| 1             | Armor      | 160      | Felyne Escador Soul<ICON ALPHA>+      | otomo/equip/ot068/body |
+| 1             | Armor      | 161      | Felyne Eliza Ruffle<ICON ALPHA>+      | otomo/equip/ot034/body |
+| 1             | Armor      | 162      | Felyne Kulve Suit<ICON ALPHA>+        | otomo/equip/ot025/body |
+| 1             | Armor      | 163      | Mega Man Suit<ICON ALPHA>+            | otomo/equip/ot035/body |
+| 1             | Armor      | 164      | Moogle Body<ICON ALPHA>+              | otomo/equip/ot038/body |
+| 1             | Armor      | 165      | HARDUMMY                              | otomo/equip/ot037/body |
+| 1             | Armor      | 166      | HARDUMMY                              | otomo/equip/ot036/body |
+| 1             | Armor      | 167      | Felyne Samurai Armor<ICON ALPHA>+     | otomo/equip/ot039/body |
+| 1             | Armor      | 168      | Felyne Butterfly Vest<ICON ALPHA>+    | otomo/equip/ot040/body |
+| 1             | Armor      | 169      | Felyne Aloha Shirt<ICON ALPHA>+       | otomo/equip/ot041/body |
+| 1             | Armor      | 170      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 171      | Felyne Snowcat Suit<ICON ALPHA>+      | otomo/equip/ot043/body |
+| 1             | Armor      | 172      | Felyne Starstruck Suit<ICON ALPHA>+   | otomo/equip/ot044/body |
+| 1             | Armor      | 173      | Felyne Leather Vest<ICON ALPHA>+      | otomo/equip/ot001/body |
+| 1             | Armor      | 174      | Felyne Bazel Mail<ICON ALPHA>+        | otomo/equip/ot026/body |
+| 1             | Armor      | 175      | Felyne Vangis Mail<ICON ALPHA>+       | otomo/equip/ot033/body |
+| 1             | Armor      | 176      | Felyne Nergigante Mail<ICON ALPHA>+   | otomo/equip/ot010/body |
+| 1             | Armor      | 177      | Felyne Vaal Bones<ICON ALPHA>+        | otomo/equip/ot015/body |
+| 1             | Armor      | 178      | Felyne Xeno Dress<ICON ALPHA>+        | otomo/equip/ot024/body |
+| 1             | Armor      | 179      | Felyne Guild Coat<ICON ALPHA>+        | otomo/equip/ot063/body |
+| 1             | Armor      | 180      | Felyne Rose Dress<ICON ALPHA>+        | otomo/equip/ot075/body |
+| 1             | Armor      | 181      | Felyne Pukei Body<ICON ALPHA>+        | otomo/equip/ot076/body |
+| 1             | Armor      | 182      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 183      | Felyne Shishi-mai Body<ICON ALPHA>+   | otomo/equip/ot078/body |
+| 1             | Armor      | 184      | Felyne Space Suit<ICON ALPHA>+        | otomo/equip/ot079/body |
+| 1             | Armor      | 185      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 186      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 187      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 188      | HARDUMMY                              | otomo/equip/ot080/body |
+| 1             | Armor      | 189      | HARDUMMY                              | otomo/equip/ot081/body |
+| 1             | Armor      | 190      | Felyne Wiggler Pot<ICON ALPHA>+       | otomo/equip/ot082/body |
+| 1             | Armor      | 191      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 192      | Felyne Frostfang Uniform<ICON ALPHA>+ | otomo/equip/ot083/body |
+| 1             | Armor      | 193      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 194      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 195      | Felyne Maestro Suit<ICON ALPHA>+      | otomo/equip/ot085/body |
+| 1             | Armor      | 196      | Felyne Acorn Mail<ICON ALPHA>+        | otomo/equip/ot086/body |
+| 1             | Armor      | 197      | Nekker Body<ICON ALPHA>+              | otomo/equip/ot073/body |
+| 1             | Armor      | 198      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 199      | Felyne Leather Cap                    | otomo/equip/ot000/body |
+| 1             | Armor      | 200      | Felyne Leather Cap                    | otomo/equip/ot000/body |
 
 
 # Palico Weapons
 **Palico Weapon Folder = otomo/wp/**
 
-| ID  | Name                                 | Chunk       |
-|-----|--------------------------------------|-------------------|
-| ot_we001  | Felyne Acorn Spade                   | chunk0 |
-| ot_we002  | Felyne Jag Gunhammer                 | chunk0 |
-| ot_we003  | Felyne Kulu Lute                     | chunk0 |
-| ot_we004  | Felyne Pukei Bow                     | chunk0 |
-| ot_we005  | Felyne Barroth Mace                  | chunk0 |
-| ot_we006  | Felyne Jyura Sword                   | chunk0 |
-| ot_we007  | Felyne Kadachi Fork                  | chunk0 |
-| ot_we008  | Felyne Anja Bonehammer               | chunk0 |
-| ot_we009  | Felyne Rathian Rapier                | chunk0 |
-| ot_we010  | Felyne Nergigante Hammer<ICON ALPHA> | chunk0 |
-| ot_we011  | Felyne Lumu Pawpads                  | chunk0 |
-| ot_we012  | Felyne Legiana Sword                 | chunk0 |
-| ot_we013  | Felyne Baan Ball                     | chunk0 |
-| ot_we014  | Felyne Garon Chainblade              | chunk0 |
-| ot_we015  | Felyne Hazak Sword<ICON ALPHA>       | chunk0 |
-| ot_we016  | Felyne Rathalos Blade                | chunk0 |
-| ot_we017  | Felyne Diablos Hammer                | chunk0 |
-| ot_we018  | Felyne Godsblade Zapurr              | chunk0 |
-| ot_we019  | Felyne Zorah Puppet<ICON ALPHA>      | chunk0 |
-| ot_we020  | Felyne Lava Mace<ICON ALPHA>         | chunk0 |
-| ot_we021  | Felyne Uragaan Ironslab<ICON ALPHA>  | chunk0 |
-| ot_we022  | Felyne Kaiser Mace<ICON ALPHA>       | chunk0 |
-| ot_we023  | Felyne Daora's Wand<ICON ALPHA>      | chunk0 |
-| ot_we024  | Felyne Xeno Bouquet<ICON ALPHA>      | chunk0 |
-| ot_we025  | Invalid Message                      | chunk0 |
-| ot_we026  | Felyne Bazel Mace<ICON ALPHA>        | chunk0 |
-| ot_we027  | Felyne Deathgear Scythe              | chunk0 |
-| ot_we028  | Felyne Bone Hammer                   | chunk0 |
-| ot_we029  | Felyne Iron Sword                    | chunk0 |
-| ot_we030  | Kitty-of-the-Valley Rod              | chunk0 |
-| ot_we032  | Felyne Acorn Spade<ICON ALPHA>       | chunk0 |
-| ot_we033  | Felyne Bone Hammer<ICON ALPHA>       | chunk0 |
-| ot_we034  | Felyne Iron Sword<ICON ALPHA>        | chunk0 |
-| ot_we035  | Felyne Jag Gunhammer<ICON ALPHA>     | chunk0 |
-| ot_we036  | Felyne Kulu Lute<ICON ALPHA>         | chunk0 |
-| ot_we037  | Felyne Pukei Bow<ICON ALPHA>         | chunk0 |
-| ot_we038  | Felyne Barroth Mace<ICON ALPHA>      | chunk0 |
-| ot_we039  | Felyne Jyura Sword<ICON ALPHA>       | chunk0 |
-| ot_we040  | Felyne Kadachi Fork<ICON ALPHA>      | chunk0 |
-| ot_we041  | Felyne Anja Bonehammer<ICON ALPHA>   | chunk0 |
-| ot_we042  | Felyne Lumu Pawpads<ICON ALPHA>      | chunk0 |
-| ot_we043  | Felyne Rathian Rapier<ICON ALPHA>    | chunk0 |
-| ot_we044  | Felyne Baan Ball<ICON ALPHA>         | chunk0 |
-| ot_we045  | Kitty-of-the-Valley Rod<ICON ALPHA>  | chunk0 |
-| ot_we046  | Felyne Legiana Sword<ICON ALPHA>     | chunk0 |
-| ot_we047  | Felyne Garon Chainblade<ICON ALPHA>  | chunk0 |
-| ot_we048  | Felyne Rathalos Blade<ICON ALPHA>    | chunk0 |
-| ot_we049  | Felyne Diablos Hammer<ICON ALPHA>    | chunk0 |
-| ot_we050  | Felyne Godsblade Zapurr<ICON ALPHA>  | chunk0 |
-| ot_we051  | Felyne Deathgear Scythe<ICON ALPHA>  | chunk0 |
-| ot_we052  | Felyne Gajalaka Sword<ICON ALPHA>    | chunk0 |
-| ot_we053  | Felyne Gajalaka Sword                | chunk0 |
-| ot_we054  | Grimalkyne Pickaxe                   | chunk0 |
-| ot_we055  | Felyne Kulve Fan<ICON ALPHA>         | chunk0 |
-| ot_we056  | Felyne Vangis Mace<ICON ALPHA>       | chunk0 |
-| ot_we057  | Felyne Eliza Parasol<ICON ALPHA>     | chunk0 |
-| ot_we058  | Mega Buster<ICON ALPHA>              | chunk0 |
-| ot_we059  |                                      | chunk0 |
-| ot_we060  | Felyne Azure Star Baton              | chunk0 |
-| ot_we061  | Gold Chocobo Rod<ICON ALPHA>         | chunk0 |
-| ot_we062  | Felyne Samurai Sword<ICON ALPHA>     | chunk0 |
-| ot_we063  | Felyne Butterfly Wand                | chunk0 |
-| ot_we064  | Felyne Aloha Ukulele                 | chunk0 |
-| ot_we065  | Felyne Jack-o'-Lantern               | chunk0 |
-| ot_we066  | Felyne Snowcat Bell                  | chunk0 |
-| ot_we067  | Felyne Star Mic Stand                | chunk0 |
-| ot_we068  | Felyne Butterfly Wand<ICON ALPHA>    | chunk0 |
-| ot_we069  | Felyne Aloha Ukulele<ICON ALPHA>     | chunk0 |
-| ot_we070  | Felyne Jack-o'-Lantern<ICON ALPHA>   | chunk0 |
-| ot_we071  | Felyne Snowcat Bell<ICON ALPHA>      | chunk0 |
-| ot_we072  | Felyne Star Mic Stand<ICON ALPHA>    | chunk0 |
-| ot_we100  | Unavailable                          | chunk0 |
-| ot_we101  | Unavailable                          | chunk0 |
-| ot_we102  | Felyne Forest Arrow                  | chunk0 |
+| Weapon ID | Weapon Name                           | File Path         |
+| --------- | ------------------------------------- | ----------------- |
+| 1         | Felyne Acorn Spade                    | otomo/wp/ot_we001 |
+| 28        | Felyne Bone Hammer                    | otomo/wp/ot_we028 |
+| 29        | Felyne Iron Sword                     | otomo/wp/ot_we029 |
+| 2         | Felyne Jag Gunhammer                  | otomo/wp/ot_we002 |
+| 3         | Felyne Kulu Lute                      | otomo/wp/ot_we003 |
+| 4         | Felyne Pukei Bow                      | otomo/wp/ot_we004 |
+| 5         | Felyne Barroth Mace                   | otomo/wp/ot_we005 |
+| 6         | Felyne Jyura Sword                    | otomo/wp/ot_we006 |
+| 7         | Felyne Kadachi Fork                   | otomo/wp/ot_we007 |
+| 8         | Felyne Anja Bonehammer                | otomo/wp/ot_we008 |
+| 11        | Felyne Lumu Pawpads                   | otomo/wp/ot_we011 |
+| 9         | Felyne Rathian Rapier                 | otomo/wp/ot_we009 |
+| 13        | Felyne Baan Ball                      | otomo/wp/ot_we013 |
+| 30        | Kitty-of-the-Valley Rod               | otomo/wp/ot_we030 |
+| 12        | Felyne Legiana Sword                  | otomo/wp/ot_we012 |
+| 14        | Felyne Garon Chainblade               | otomo/wp/ot_we014 |
+| 16        | Felyne Rathalos Blade                 | otomo/wp/ot_we016 |
+| 17        | Felyne Diablos Hammer                 | otomo/wp/ot_we017 |
+| 18        | Felyne Godsblade Zapurr               | otomo/wp/ot_we018 |
+| 27        | Felyne Deathgear Scythe               | otomo/wp/ot_we027 |
+| 32        | Felyne Acorn Spade<ICON ALPHA>        | otomo/wp/ot_we001 |
+| 33        | Felyne Bone Hammer<ICON ALPHA>        | otomo/wp/ot_we028 |
+| 34        | Felyne Iron Sword<ICON ALPHA>         | otomo/wp/ot_we029 |
+| 35        | Felyne Jag Gunhammer<ICON ALPHA>      | otomo/wp/ot_we002 |
+| 36        | Felyne Kulu Lute<ICON ALPHA>          | otomo/wp/ot_we003 |
+| 37        | Felyne Pukei Bow<ICON ALPHA>          | otomo/wp/ot_we004 |
+| 38        | Felyne Barroth Mace<ICON ALPHA>       | otomo/wp/ot_we005 |
+| 39        | Felyne Jyura Sword<ICON ALPHA>        | otomo/wp/ot_we006 |
+| 40        | Felyne Kadachi Fork<ICON ALPHA>       | otomo/wp/ot_we007 |
+| 19        | Felyne Zorah Puppet<ICON ALPHA>       | otomo/wp/ot_we019 |
+| 41        | Felyne Anja Bonehammer<ICON ALPHA>    | otomo/wp/ot_we008 |
+| 42        | Felyne Lumu Pawpads<ICON ALPHA>       | otomo/wp/ot_we011 |
+| 43        | Felyne Rathian Rapier<ICON ALPHA>     | otomo/wp/ot_we009 |
+| 44        | Felyne Baan Ball<ICON ALPHA>          | otomo/wp/ot_we013 |
+| 45        | Kitty-of-the-Valley Rod<ICON ALPHA>   | otomo/wp/ot_we030 |
+| 46        | Felyne Legiana Sword<ICON ALPHA>      | otomo/wp/ot_we012 |
+| 47        | Felyne Garon Chainblade<ICON ALPHA>   | otomo/wp/ot_we014 |
+| 48        | Felyne Rathalos Blade<ICON ALPHA>     | otomo/wp/ot_we016 |
+| 49        | Felyne Diablos Hammer<ICON ALPHA>     | otomo/wp/ot_we017 |
+| 50        | Felyne Godsblade Zapurr<ICON ALPHA>   | otomo/wp/ot_we018 |
+| 20        | Felyne Lava Mace<ICON ALPHA>          | otomo/wp/ot_we020 |
+| 21        | Felyne Uragaan Ironslab<ICON ALPHA>   | otomo/wp/ot_we021 |
+| 26        | Felyne Bazel Mace<ICON ALPHA>         | otomo/wp/ot_we026 |
+| 51        | Felyne Deathgear Scythe<ICON ALPHA>   | otomo/wp/ot_we027 |
+| 52        | Felyne Gajalaka Sword<ICON ALPHA>     | otomo/wp/ot_we031 |
+| 10        | Felyne Nergigante Hammer<ICON ALPHA>  | otomo/wp/ot_we010 |
+| 15        | Felyne Hazak Sword<ICON ALPHA>        | otomo/wp/ot_we015 |
+| 22        | Felyne Kaiser Mace<ICON ALPHA>        | otomo/wp/ot_we022 |
+| 23        | Felyne Daora's Wand<ICON ALPHA>       | otomo/wp/ot_we023 |
+| 24        | Felyne Xeno Bouquet<ICON ALPHA>       | otomo/wp/ot_we024 |
+| 25        | Unavailable                           | otomo/wp/ot_we001 |
+| 53        | Felyne Gajalaka Sword                 | otomo/wp/ot_we200 |
+| 54        | Grimalkyne Pickaxe                    | otomo/wp/ot_we100 |
+| 100       | Cursed Staff<ICON ALPHA>              | otomo/wp/ot_we073 |
+| 101       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 102       | Unavailable                           | otomo/wp/ot_we001 |
+| 55        | Felyne Kulve Fan<ICON ALPHA>          | otomo/wp/ot_we025 |
+| 56        | Felyne Vangis Mace<ICON ALPHA>        | otomo/wp/ot_we033 |
+| 57        | Felyne Eliza Parasol<ICON ALPHA>      | otomo/wp/ot_we034 |
+| 58        | Mega Buster<ICON ALPHA>               | otomo/wp/ot_we035 |
+| 59        | HARDUMMY                              | otomo/wp/ot_we036 |
+| 60        | Felyne Azure Star Baton               | otomo/wp/ot_we037 |
+| 61        | Gold Chocobo Rod<ICON ALPHA>          | otomo/wp/ot_we038 |
+| 62        | Felyne Samurai Sword<ICON ALPHA>      | otomo/wp/ot_we039 |
+| 63        | Felyne Butterfly Wand                 | otomo/wp/ot_we040 |
+| 64        | Felyne Aloha Ukulele                  | otomo/wp/ot_we041 |
+| 65        | Felyne Jack-o'-Lantern                | otomo/wp/ot_we042 |
+| 66        | Felyne Snowcat Bell                   | otomo/wp/ot_we043 |
+| 67        | Felyne Star Mic Stand                 | otomo/wp/ot_we044 |
+| 68        | Felyne Butterfly Wand<ICON ALPHA>     | otomo/wp/ot_we040 |
+| 69        | Felyne Aloha Ukulele<ICON ALPHA>      | otomo/wp/ot_we041 |
+| 70        | Felyne Jack-o'-Lantern<ICON ALPHA>    | otomo/wp/ot_we042 |
+| 71        | Felyne Snowcat Bell<ICON ALPHA>       | otomo/wp/ot_we043 |
+| 72        | Felyne Star Mic Stand<ICON ALPHA>     | otomo/wp/ot_we044 |
+| 110       | Felyne Trekker Peckaxe<ICON ALPHA>+   | otomo/wp/ot_we060 |
+| 111       | Felyne Bone Hammer<ICON ALPHA>+       | otomo/wp/ot_we028 |
+| 112       | Felyne Iron Sword<ICON ALPHA>+        | otomo/wp/ot_we029 |
+| 113       | Felyne Jag Gunhammer<ICON ALPHA>+     | otomo/wp/ot_we002 |
+| 114       | Felyne Kulu Lute<ICON ALPHA>+         | otomo/wp/ot_we003 |
+| 115       | Felyne Pukei Bow<ICON ALPHA>+         | otomo/wp/ot_we004 |
+| 116       | Felyne Barroth Mace<ICON ALPHA>+      | otomo/wp/ot_we005 |
+| 117       | Felyne Jyura Sword<ICON ALPHA>+       | otomo/wp/ot_we006 |
+| 118       | Felyne Beo Board<ICON ALPHA>+         | otomo/wp/ot_we051 |
+| 119       | Felyne Kadachi Fork<ICON ALPHA>+      | otomo/wp/ot_we007 |
+| 120       | Felyne Grimalkyne Doll<ICON ALPHA>+   | otomo/wp/ot_we052 |
+| 121       | F Anja Bonehammer<ICON ALPHA>+        | otomo/wp/ot_we008 |
+| 122       | F Rathian Rapier<ICON ALPHA>+         | otomo/wp/ot_we009 |
+| 123       | Felyne Lumu Pawpads<ICON ALPHA>+      | otomo/wp/ot_we011 |
+| 124       | Felyne Baan Ball<ICON ALPHA>+         | otomo/wp/ot_we013 |
+| 125       | Kitty-of-the-Valley Rod<ICON ALPHA>+  | otomo/wp/ot_we030 |
+| 126       | F Deathgear Scythe<ICON ALPHA>+       | otomo/wp/ot_we027 |
+| 127       | Felyne Barioth Knife<ICON ALPHA>+     | otomo/wp/ot_we046 |
+| 128       | Felyne Rathalos Blade<ICON ALPHA>+    | otomo/wp/ot_we016 |
+| 129       | Felyne Diablos Hammer<ICON ALPHA>+    | otomo/wp/ot_we017 |
+| 130       | Felyne Legiana Sword<ICON ALPHA>+     | otomo/wp/ot_we012 |
+| 131       | Felyne Garon Chainblade<ICON ALPHA>+  | otomo/wp/ot_we014 |
+| 132       | Felyne Lava Mace<ICON ALPHA>+         | otomo/wp/ot_we020 |
+| 133       | Felyne Uragaan Ironslab<ICON ALPHA>+  | otomo/wp/ot_we021 |
+| 134       | Felyne Narga Shuriken<ICON ALPHA>+    | otomo/wp/ot_we047 |
+| 135       | F Scorching Blade<ICON ALPHA>+        | otomo/wp/ot_we048 |
+| 136       | Felyne Brachy Punch<ICON ALPHA>+      | otomo/wp/ot_we049 |
+| 137       | Felyne Tigrex Whammer<ICON ALPHA>+    | otomo/wp/ot_we050 |
+| 138       | Felyne Hoarcry Sword<ICON ALPHA>+     | otomo/wp/ot_we056 |
+| 139       | Felyne Artian Disc<ICON ALPHA>+       | otomo/wp/ot_we061 |
+| 140       | Felyne Gajalaka Sword<ICON ALPHA>+    | otomo/wp/ot_we031 |
+| 141       | F Boaboa Bonehammer<ICON ALPHA>+      | otomo/wp/ot_we062 |
+| 142       | Felyne Rimeguard Lance<ICON ALPHA>+   | otomo/wp/ot_we053 |
+| 143       | Felyne Pride Mace<ICON ALPHA>+        | otomo/wp/ot_we059 |
+| 144       | Felyne Specter Scepter<ICON ALPHA>+   | otomo/wp/ot_we057 |
+| 145       | Felyne Nami Rod<ICON ALPHA>+          | otomo/wp/ot_we054 |
+| 146       | Felyne Kaiser Mace<ICON ALPHA>+       | otomo/wp/ot_we022 |
+| 147       | Felyne Daora's Wand<ICON ALPHA>+      | otomo/wp/ot_we023 |
+| 148       | Felyne Godsblade Zapurr<ICON ALPHA>+  | otomo/wp/ot_we018 |
+| 149       | Felyne Ishvalda Orb<ICON ALPHA>+      | otomo/wp/ot_we055 |
+| 150       | Felyne Ruinous Claw<ICON ALPHA>+      | otomo/wp/ot_we058 |
+| 151       | Felyne Esurient Bone<ICON ALPHA>+     | otomo/wp/ot_we069 |
+| 152       | F Wyvern Blade "Green"<ICON ALPHA>+   | otomo/wp/ot_we072 |
+| 153       | Felyne Garuga Fan<ICON ALPHA>+        | otomo/wp/ot_we064 |
+| 154       | Felyne Mewsurper's Peal<ICON ALPHA>+  | otomo/wp/ot_we065 |
+| 155       | Felyne Zorah Puppet<ICON ALPHA>+      | otomo/wp/ot_we019 |
+| 156       | F Golden Gadget<ICON ALPHA>+          | otomo/wp/ot_we066 |
+| 157       | F Grand God's Peer Staff<ICON ALPHA>+ | otomo/wp/ot_we071 |
+| 158       | Felyne Crusher Punch<ICON ALPHA>+     | otomo/wp/ot_we070 |
+| 159       | Felyne Safi Spear<ICON ALPHA>+        | otomo/wp/ot_we067 |
+| 160       | Felyne Escador Scythe<ICON ALPHA>+    | otomo/wp/ot_we068 |
+| 161       | Felyne Eliza Parasol<ICON ALPHA>+     | otomo/wp/ot_we034 |
+| 162       | Felyne Kulve Fan<ICON ALPHA>+         | otomo/wp/ot_we025 |
+| 163       | Mega Buster<ICON ALPHA>+              | otomo/wp/ot_we035 |
+| 164       | Gold Chocobo Rod<ICON ALPHA>+         | otomo/wp/ot_we038 |
+| 165       | HARDUMMY                              | otomo/wp/ot_we037 |
+| 166       | HARDUMMY                              | otomo/wp/ot_we036 |
+| 167       | Felyne Samurai Sword<ICON ALPHA>+     | otomo/wp/ot_we039 |
+| 168       | Felyne Butterfly Wand<ICON ALPHA>+    | otomo/wp/ot_we040 |
+| 169       | Felyne Aloha Ukulele<ICON ALPHA>+     | otomo/wp/ot_we041 |
+| 170       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 171       | Felyne Snowcat Bell<ICON ALPHA>+      | otomo/wp/ot_we043 |
+| 172       | Felyne Star Mic Stand<ICON ALPHA>+    | otomo/wp/ot_we044 |
+| 173       | Felyne Acorn Spade<ICON ALPHA>+       | otomo/wp/ot_we001 |
+| 174       | Felyne Bazel Mace<ICON ALPHA>+        | otomo/wp/ot_we026 |
+| 175       | Felyne Vangis Mace<ICON ALPHA>+       | otomo/wp/ot_we033 |
+| 176       | Felyne Nergigante Hammer<ICON ALPHA>+ | otomo/wp/ot_we010 |
+| 177       | Felyne Hazak Sword<ICON ALPHA>+       | otomo/wp/ot_we015 |
+| 178       | Felyne Xeno Bouquet<ICON ALPHA>+      | otomo/wp/ot_we024 |
+| 179       | Felyne Guild Book<ICON ALPHA>+        | otomo/wp/ot_we063 |
+| 180       | Felyne Rose Basket<ICON ALPHA>+       | otomo/wp/ot_we075 |
+| 181       | Felyne Pukei Horn<ICON ALPHA>+        | otomo/wp/ot_we076 |
+| 182       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 183       | Felyne Shishi-mai Lamp<ICON ALPHA>+   | otomo/wp/ot_we078 |
+| 184       | Space Machine<ICON ALPHA>+            | otomo/wp/ot_we079 |
+| 185       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 186       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 187       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 188       | HARDUMMY                              | otomo/wp/ot_we080 |
+| 189       | HARDUMMY                              | otomo/wp/ot_we081 |
+| 190       | Wiggler Coral<ICON ALPHA>+            | otomo/wp/ot_we082 |
+| 191       | Boaboa Bonehammer                     | otomo/wp/ot_we062 |
+| 192       | Felyne Frostfang Sabre<ICON ALPHA>+   | otomo/wp/ot_we083 |
+| 193       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 194       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 195       | Felyne Maestro's Baton<ICON ALPHA>+   | otomo/wp/ot_we085 |
+| 196       | Felyne Rural Pickaxe<ICON ALPHA>+     | otomo/wp/ot_we086 |
+| 197       | Cursed Staff<ICON ALPHA>+             | otomo/wp/ot_we073 |
+| 198       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 199       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
+| 200       | Felyne Acorn Spade                    | otomo/wp/ot_we000 |
 
 # Palico Helmet Data
 
