@@ -1,4 +1,3 @@
-## Textures with [Paint.NET](https://www.getpaint.net/download.html)
 ## Updates
 UPDATE: 9/11/2020
 
