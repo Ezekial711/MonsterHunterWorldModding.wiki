@@ -1,6 +1,21 @@
 ## Textures with [Paint.NET](https://www.getpaint.net/download.html)
+## Updates
+UPDATE: 9/11/2020
+
+### **PSA: Make sure you have the latest version of Paint.NET** 
+
+There is a bug with sRGB color space on .dds files that will cause colors to appear incorrectly when opening files and saving files that have sRGB color space. 
+
+I got the bug fixed, but you need to update Paint.NET in the settings. 
+
+**If you downloaded Paint.NET after August 4th 2020, you already have the update and can ignore this.**
+
+![Update Paint.NET](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/paintnet_update_psa.png?raw=true)
 
 UPDATE: 7/7/2020 - Added Modify Channels plugin and clarified some wording. I will be cleaning up this article a bit more when I have time.
+
+## Introduction
+**Guide by NSACloud2#5771**
 
 This is a general guide to textures in Monster Hunter World using [Paint.NET](https://www.getpaint.net/download.html).
 
@@ -41,7 +56,10 @@ Change the type to "BC1 (Linear, DXT1)". If your texture has transparency, chang
 #### NM (Normal Map)
 
 For the normal map texture, make sure that it is in the standard format.
-![Screenshot3](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot3.png?raw=true)![Screenshot4](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot4.png?raw=true)
+
+![Screenshot3](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot3.png?raw=true)
+
+![Screenshot4](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Screenshot4.png?raw=true)
 
 If it does not look like the image on the bottom, use Normal Map Plus to generate a normal map. You can access Normal Map Plus by going to Effects > Stylise > Normal Map Plus. You can change the settings around but the default settings are usually good enough.
  
@@ -125,4 +143,3 @@ This guide covers the most important and commonly used texture types. See these 
 #### [EM (Emission Map)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EM-Textures-(Emission-Maps))
 #### [FM (Fur Map)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FM-Textures-(Fur-Maps))
 #### [XM (Specular Map)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/XM-Textures-(Specular-Maps))
-**Guide by NSACloud2#5771**
