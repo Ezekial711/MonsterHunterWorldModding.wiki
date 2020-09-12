@@ -1,6 +1,6 @@
 Install Blender to the default location. [Download Blender](https://www.blender.org/download/)
 
-Download Asterisk's Plugin. [Asterisk's Plugin is Located Here](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer/releases)
+Download Asterisk's Plugin. [Asterisk's Plugin is Located Here](https://github.com/AsteriskAmpersand/Mod3-MHW-Importer)
 
 A more extensive video tutorial into importing models. [Covers some common issues and most of the workflow and plugin properties.](https://www.youtube.com/watch?v=_jmbTEJFiFA)
 
