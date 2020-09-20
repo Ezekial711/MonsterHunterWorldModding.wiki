@@ -17,8 +17,10 @@
 
   * [[external page] Introduction to Audio Modding](https://docs.google.com/document/d/11GobpuJNfdFC-E81Aw9LBG_-EZy0Qr96cEWv8m4FS70/edit)
   * [[external page] Looping Tutorial](https://docs.google.com/document/d/1C_Pai2rjT2npa00ELNl2_-hjuJTr4TBM8E9YC88aFFU/edit)
+  * [[external page] Making a Small Audio Mod using ArgosyPack](https://github.com/Silvris/MHW-Audio-Research/wiki/Making-a-Small-Audio-Mod-utilizing-ArgosyPack)
   * [[external page] wwiseutil Audio Tool Download](https://github.com/hpxro7/wwiseutil/releases/tag/1.1)
   * [[external page] wwiseutil Audio Tool Tutorial](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
+  * [[external page] MHW Audio Research Github](https://github.com/Silvris/MHW-Audio-Research)
 </details>
 
 # File IDs:
