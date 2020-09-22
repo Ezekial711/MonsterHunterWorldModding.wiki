@@ -266,6 +266,19 @@ Documented by Silvris
 |07| Extended Health Recovery/Max Stamina Up+Recovery/Speed Boost+Evade Window Up/Elemental Effectiveness Up|
 |08| inner particles of continuous echo efx|
 
+Note Colors
+
+| Record Group | Note Color |
+| - | ----------|
+| 0 | White |
+| 1 | Purple |
+| 2 | Red |
+| 3 | Green |
+| 4 | Dark Blue |
+| 5 | Light Blue |
+| 6 | Orange |
+| 7 | Yellow |
+
 ### Lance
 wp06/wp06_XXX.efx
 
