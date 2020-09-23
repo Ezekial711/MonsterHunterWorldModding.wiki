@@ -2,7 +2,7 @@
 
 This is a wiki written and maintained by people from the [Monster Hunter World Modding Discord](https://discord.gg/gJwMdhK). We have several help channels to aid with modding endeavors so if you feel lost feel free to hop in and ask away.  
 
-Here is a list of starting points for the different topics. 
+Here is a list of starting points for the different topics.  
 
 It's recommended you follow the Starting Up guide first to be able to access the games files for editing.
 
