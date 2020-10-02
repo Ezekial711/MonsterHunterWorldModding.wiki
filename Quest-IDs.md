@@ -514,6 +514,13 @@
 | 66858    | The Naked Truth | Slay a Shara Ishvalda | 
 | 66861    | Mew are Number One! | Hunt a Furious Rajang | 
 | 66867    | Old Dog, New Trick | Hunt a Frostfang Barioth | 
+| 66845    | Fade to Black | Slay Fatalis | 
+| 66850    | The Place Where Winter Sleeps | Slay a Velkhana | 
+| 66862    | Kadachi Twins | Hunt all target monsters | 
+| 66863    | Tears from Nirvana | Slay a Blackveil Vaal Hazak | 
+| 66864    | Mighty Muscle Monkey Madness | Hunt 2 Furious Rajang | 
+| 67806    | USJ: Shine On Forever | Slay a Velkhana | 
+| 67809    | USJ: Ballet of Frost | Hunt a Frostfang Barioth | 
 
 
 # Mission IDs
