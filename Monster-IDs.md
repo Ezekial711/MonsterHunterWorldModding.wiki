@@ -16,6 +16,7 @@
 | EM007 | Diablos  | ChunkG0 |
 | EM007_01 | Black Diablos  | ChunkG0 |
 | EM011 | Kirin  | ChunkG0 |
+| EM013 | Fatalis  | ChunkG7 |
 | EM018 | Yian Garuga| ChunkG0 |
 | EM018_05 | Scarred Yian Garuga| ChunkG0 |
 | EM023 | Rajang | ChunkG1 |
