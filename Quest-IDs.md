@@ -521,6 +521,8 @@
 | 66864    | Mighty Muscle Monkey Madness | Hunt 2 Furious Rajang | 
 | 67806    | USJ: Shine On Forever | Slay a Velkhana | 
 | 67809    | USJ: Ballet of Frost | Hunt a Frostfang Barioth | 
+| 66865    | A Farewell to Zinogre | Hunt a Zinogre | 
+| 66866    | Brand New Brute | Hunt a Brute Tigrex | 
 
 
 # Mission IDs
