@@ -39,7 +39,7 @@ st413 | Origin Isle (Shara fight version)
 st414 | Ancient Forest (Legiana Track Quest)
 st415 | Secluded Valley
 st416 | Secluded Valley (Alatreon)
-st417 |
+st417 | Castle Schrade
 st500 |
 st501 | Living Quarters
 st502 | Private Quarters
