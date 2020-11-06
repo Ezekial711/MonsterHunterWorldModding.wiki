@@ -186,4 +186,4 @@
   * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)  
 </details>
 
-## [Wiki To Do List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
+## [Wiki To Do List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/To-Do-List)
