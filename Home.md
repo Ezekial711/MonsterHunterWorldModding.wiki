@@ -6,7 +6,7 @@ Here is a list of starting points for the different topics.
 
 It's recommended you follow the Starting Up guide first to be able to access the games files for editing. 
 
-You can find more in-depth topics by looking through the side bar.
+You can find more in-depth topics by looking through the side bar.  
 
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437035158011904/Start_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
 [<img src="https://cdn.discordapp.com/attachments/521438182311460879/646437033623027713/Modelling_Header.fw.png" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Guide-to-Importing-Custom-Models-(Blender2.79))
