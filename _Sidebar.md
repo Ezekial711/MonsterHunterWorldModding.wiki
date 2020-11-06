@@ -105,7 +105,6 @@
   <summary>NPC Editing</summary>
 
   * [Notes on Editing npc_basic.nbsc, Gen Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-Editing-npc_basic.nbsc,-Gen-Files)
-  * [How to Make an NPC Skin Material Support Skin Color Customization](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-an-NPC-Skin-Material-Support-Skin-Color-Customization)
   * [How to Fix NPC Models Causing Crashes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Fix-NPC-Models-Causing-Crashes)
   * [How to Make Character Presets Customize NPC Appearance](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-Character-Presets-Customize-NPC-Appearance)
 </details>  
@@ -150,13 +149,11 @@
 <details>
   <summary>Asterisk's Plugin Notes</summary>
 
+  * [Warnings, Errors, Critical Errors and how to deal with them.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Warnings,-Errors-and-Critical-Errors)
   * [Mod3 Structure](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Mod3-Structure-Notes)
   * [Asterisk's Plugin Importer Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Importer-Settings)
   * [Asterisk's Plugin Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Exporter-Settings)
   * [Asterisk's Plugin's Features](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Asterisk's-Plugin-Features)
-  * [Plugin Comparison](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Plugin-Comparison)
-  * [Warnings, Errors, Critical Errors and how to deal with them.](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Warnings,-Errors-and-Critical-Errors)
-  * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
   * [Batch Rendering Directories](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Batch-Rendering-All-Models-from-Multiple-Angles)
   * [Auto Rig Mesh to Armature](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hook-Mesh-to-Empty-Tree)
   * [Semiautomatic Weight Transfer](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Semiautomatic-Weight-Transfer)
@@ -166,20 +163,27 @@
 <details>
   <summary>Miscellaneous Tutorials</summary>
 
-  * [Monster Hunter World Save Editor Tutorial](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Hunter-World-Save-Editor)
-  * [Making Copies of a Save Slot](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-Copies-of-a-Save-Slot-(Copying-1-to-2))
-  * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
-  * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
-  * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
-  * [Editing EVWP Files (placement of pendants, weapon on rack, sheathed weapon, and special effects)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-EVWP-Files)
+* [Editing EVWP Files (placement of pendants, weapon on rack, sheathed weapon, and special effects)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-EVWP-Files)
+
+* [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
+  
 </details>
 
 # Outdated Tutorials:
 <details>
   <summary>Outdated Tutorials</summary>  
 
+  * [How to Make an NPC Skin Material Support Skin Color Customization](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Make-an-NPC-Skin-Material-Support-Skin-Color-Customization)
+  * [Plugin Comparison](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Plugin-Comparison)
+  * [A Theoretical Proposal on Skeleton Extension](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skeleton-Extension-(Theoretical-and-Untested))
+  * [Monster Hunter World Save Editor Tutorial](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Hunter-World-Save-Editor)
+  * [Making Copies of a Save Slot](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-Copies-of-a-Save-Slot-(Copying-1-to-2))
+  * [Making a Green Screen](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Green-Screen)
+  * [Notes on CTC Physics Jiggle Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Notes-on-CTC-Physics-Jiggle-Files)
   * [Opening MRL3 file with a template](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Opening-MRL3-file-With-a-Template)
   * [Transferring MRL3 Files Between Models](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Transferring-MRL3-Between-Models)
   * [Expanding mrl3 Reference List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Expanding-MRL3-Reference-List)  
   * [How to Edit Eye Color in mrl3 Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Edit-Eye-Color-in-mrl3-Files)  
 </details>
+
+## [Wiki To Do List](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki)
