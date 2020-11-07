@@ -25,11 +25,17 @@
 ## Audio Tools
 [WwiseUtil](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W) - Tool used to open various audio files used by Monster Hunter World.
 
-[ww2ogg](https://github.com/hcs64/ww2ogg) - Tool used to convert .wem audio files into .ogg for editing.
+[foobar2000](https://www.foobar2000.org/) - Program that lets you listen to audio and convert it into several different formats.
 
+[vgmstream](https://github.com/vgmstream/vgmstream/releases) - Program/plugin for foobar2000 that allows playback and conversion of many audio formats used by video games, including WWise Wems.
+
+[WWise](https://www.audiokinetic.com/products/wwise/) - The (free) program used to make MHW's audio formats itself, required for the creation of new Wems.
+
+[ArgosyPack](https://github.com/Silvris/ArgosyPack) - Tool to create custom NPCKs from Wems.
 ## Misc. Tools
 
 [Cirilla GMD Editor](https://www.nexusmods.com/monsterhunterworld/mods/110) - Allows you to edit .gmd (localization) files. 
+
 
 [010 Editor](https://www.sweetscape.com/010editor/) - General purpose hex editor. You can use other editors, but the community has created various templates to make certain files easier to edit.
 
