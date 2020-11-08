@@ -7,9 +7,14 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 ## TO DO:
 
 ### General
-* Full weapon import guide (model,materials,efx,audio)
- 
+* Full weapon import guide (model,materials,efx,audio) - Silvris
 * Update extracting game files page
+
+### File IDs
+* Update NPC IDs
+* Update Endemic Critters IDs
+* Update Decoration IDs
+* Update Medal IDs
 
 ### Modeling
 * Full armor import guide
@@ -23,9 +28,11 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 * Material presets (collection of pre configured mrl3s for specific effects)
 * Update paint.net guide - NSA Cloud
 ### EFX
-* Basic EFX Guide (Structure, EPV, editing) -NSA Cloud
+* Basic EFX Guide (Structure, EPV, editing) - NSA Cloud
 * Advanced EFX Guide (Animated textures, VMs, 2D EFX, advanced attributes) - NSA Cloud
 * TIML
+* Update Weapon EFX list
+* Update Misc EFX IDs page
 
 ### Monster Editing
 * File formats and editing
