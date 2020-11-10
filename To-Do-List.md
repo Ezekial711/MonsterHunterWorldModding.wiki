@@ -11,10 +11,10 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 * Update extracting game files page
 
 ### File IDs
-* Update NPC IDs
-* Update Endemic Critters IDs
-* Update Decoration IDs
-* Update Medal IDs
+* Update NPC IDs - Asterisk
+* Update Endemic Critters IDs - Asterisk
+* Update Decoration IDs - Asterisk (I'm not updating the drop tables, they shouldn't even be there anyway)
+* Update Medal IDs - Asterisk
 
 ### Modeling
 * Full armor import guide
