@@ -1,134 +1,113 @@
 ## ID From Game
-|ECName|Name|Desc|
-|----|----|----|
-|EC_001|Sheperd Hare|Invalid Message|
-|EC_001_01|Pilot Hare|Invalid Message|
-|EC_002|Archaeopteryx|Archaeopteryx|
-|EC_002_01|Invalid Message|Invalid Message|
-|EC_003|Butterfly|Butterfly|
-|EC_003_01|Invalid Message|Invalid Message|
-|EC_004|Treeskipper|Treeskipper|
-|EC_005|Gecko|Gecko|
-|EC_005_01|Invalid Message|Invalid Message|
-|EC_005_02|Invalid Message|Invalid Message|
-|EC_005_03|Invalid Message|Invalid Message|
-|EC_006|Spider|Spider|
-|EC_006_01|Invalid Message|Invalid Message|
-|EC_007|Bird|Bird|
-|EC_007_01|Invalid Message|Invalid Message|
-|EC_008|Megaloptera|Megaloptera|
-|EC_008_01|Invalid Message|Invalid Message|
-|EC_009|Bat|Bat|
-|EC_009_01|Invalid Message|Invalid Message|
-|EC_010|Dung Beetle|Scarab|
-|EC_010_01|Bomb Beetle|Invalid Message|
-|EC_011|Fish|Fish|
-|EC_011_01|Invalid Message|Invalid Message|
-|EC_012|Invalid Message|Invalid Message|
-|EC_012_01|Invalid Message|Invalid Message|
-|EC_012_02|Invalid Message|Invalid Message|
-|EC_012_03|Invalid Message|Invalid Message|
-|EC_013|Invalid Message|Invalid Message|
-|EC_013_01|Invalid Message|Invalid Message|
-|EC_014|Invalid Message|Invalid Message|
-|EC_015|Invalid Message|Invalid Message|
-|EC_015_01|Invalid Message|Invalid Message|
-|EC_016|Flying Fish|Flying Fish|
-|EC_017|Coelacanth|Coelacanth|
-|EC_018|Paratoad|These creatures emit a paralyzing gas when struck.|
-|EC_018_01|Sleeptoad|These creatures emit a gas with potent tranquilizing effects when struck.|
-|EC_018_02|Nitrotoad|These curiosities of evolution explode when struck.|
-|EC_019|Invalid Message|Invalid Message|
-|EC_019_01|Invalid Message|Invalid Message|
-|EC_020|Vigorwasp|An industrious insect that releases its healing honey when struck.|
-|EC_020_01|Giant Vigorwasp|An industrious insect that releases its healing honey when struck.|
-|EC_021|Invalid Message|Invalid Message|
-|EC_022|Ant|Ant|
-|EC_023|Beetle|Beetle|
-|EC_023_01|Invalid Message|Invalid Message|
-|EC_023_02|Invalid Message|Invalid Message|
-|EC_024|Invalid Message|Invalid Message|
-|EC_024_01|Invalid Message|Invalid Message|
-|EC_025|Flashfly|An insect that releases a blinding flash of light when struck.|
-|EC_026|Louse|Louse|
-|EC_027|Fly|Fly|
-|EC_028|Bee|Bee|
-|EC_029|Invalid Message|Invalid Message|
-|EC_030|Invalid Message|Invalid Message|
-|EC_031|Iron Helmcrab|Invalid Message|
-|EC_031_01|Soldier Helmcrab|Invalid Message|
-|EC_031_02|,|Emerald Helmcrab|Invalid Message|
-|EC_031_03|Gold Helmcrab|Invalid Message|
-|EC_031_04|Shiny Gold Helmcrab|Invalid Message|
-|EC_032_01|Bitterbug|The bitter extract taken from these bugs accelerates the body|s natural healing.|
-|EC_032_02|Flashbug|A material used to craft flash bombs.|
-|EC_032_03|Godbug|A material used to craft lifecrystals.|
-|EC_032_04|Thunderbug|An insect that discharges electricity when struck.|
-|EC_032_05|Feastbug|An insect used as fishing bait.|
-|EC_033|Invalid Message|Invalid Message|
-|EC_033_1|Invalid Message|Invalid Message|
-|EC_034|Glutton Tuna|Glutton Tuna|
-|EC_034_1|Great Gastronome Tuna|Great Gastronome Tuna|
-|EC_035|Invalid Message|Invalid Message|
-|EC_035_1|Invalid Message|Invalid Message|
-|EC_036|Wedge Beetle|Wedge Beetle|
-|EC_037|Invalid Message|Invalid Message|
-|EC_037_1|Invalid Message|Invalid Message|
-|EC_037_2|Invalid Message|Invalid Message|
-|EC_037_3|Invalid Message|Invalid Message|
-|EC_038|Invalid Message|Invalid Message|
-|EC_038_1|Invalid Message|Invalid Message|
-|EC_039|Invalid Message|Invalid Message|
-|EC_039_1|Invalid Message|Invalid Message|
-|EC_040|Invalid Message|Invalid Message|
-|EC_040_1|Invalid Message|Invalid Message|
-|EC_041|Copper Calappa|s Haul|Invalid Message|
-|EC_041_1|Gold Calappa|s Haul|Invalid Message|
-|EC_042|Invalid Message|Invalid Message|
-|EC_043|Unavailable|Unavailable|
-|EC_043_1|Unavailable|Unavailable|
+|EC ID|EC SubID|Item ID|EC Name|
+| 0|0|-1|Unavailable|
+| 1|0|659|Shepherd Hare|
+| 1|1|660|Pilot Hare|
+| 2|0|661|Woodland Pteryx|
+| 2|1|662|Forest Pteryx|
+| 3|0|663|Cobalt Flutterfly|
+| 3|1|664|Phantom Flutterfly|
+| 4|0|665|Climbing Joyperch|
+| 5|0|666|Forest Gekko|
+| 5|1|667|Wildspire Gekko|
+| 5|2|668|Gloom Gekko|
+| 5|3|669|Moonlight Gekko|
+| 6|0|670|Vaporonid|
+| 6|1|671|Scavantula|
+| 7|0|672|Revolture|
+| 7|1|673|Blissbill|
+| 7|2|1792|Stonebill|
+| 8|0|674|Omenfly|
+| 8|1|675|Augurfly|
+| 9|0|676|Scalebat|
+| 9|1|945|Gold Scalebat|
+| 10|0|677|Dung Beetle|
+| 10|1|678|Bomb Beetle|
+| 10|2|1793|Rime Beetle|
+| 11|0|679|Pink Parexus|
+| 11|1|680|Great Pink Parexus|
+| 12|0|681|Burst Arowana|
+| 12|1|682|Bomb Arowana|
+| 12|2|683|Great Burst Arowana|
+| 12|3|684|Great Bomb Arowana|
+| 13|0|685|Elegant Coralbird|
+| 13|1|686|Dapper Coralbird|
+| 14|0|687|Andangler|
+| 15|0|688|Downy Crake|
+| 15|1|689|Bristly Crake|
+| 16|0|690|Hopguppy|
+| 17|0|691|Petricanths|
+| 18|0|692|Paratoad|
+| 18|1|693|Sleeptoad|
+| 18|2|694|Nitrotoad|
+| 19|0|695|Wiggler|
+| 19|1|696|Wiggler Queen|
+| 20|0|697|Vigorwasp|
+| 20|1|698|Giant Vigorwasp|
+| 21|0|699|Flying Meduso|
+| 22|0|700|Carrier Ant|
+| 23|0|701|Hercudrome|
+| 23|1|702|Gold Hercudrome|
+| 23|2|703|Prism Hercudrome|
+| 24|0|704|Emperor Hopper|
+| 24|1|705|Tyrant Hopper|
+| 25|0|706|Flashfly|
+| 26|0|-1|羽虫|
+| 27|0|-1|ハエ|
+| 28|0|-1|ハチ|
+| 29|0|-1|蛍|
+| 30|0|707|Grandfather Mantagrell|
+| 31|0|708|Iron Helmcrab|
+| 31|1|709|Soldier Helmcrab|
+| 31|2|710|Emerald Helmcrab|
+| 31|3|946|Gold Helmcrab|
+| 31|4|947|Shiny Gold Helmcrab|
+| 32|1|-1|苦蟲|
+| 32|2|-1|光蟲|
+| 32|3|-1|不死蟲|
+| 32|4|-1|雷光蟲|
+| 32|5|-1|佳餚蟲|
+| 33|0|711|Whetfish|
+| 33|1|712|Great Whetfish|
+| 34|0|713|Gastronome Tuna|
+| 34|1|714|Great Gastronome Tuna|
+| 35|0|715|King Marlin|
+| 35|1|716|Great King Marlin|
+| 36|0|-1|楔虫|
+| 37|0|717|Goldenfish|
+| 37|1|718|Platinumfish|
+| 37|2|719|Great Goldenfish|
+| 37|3|720|Great Platinumfish|
+| 38|0|721|Goldenfry|
+| 38|1|722|Great Goldenfry|
+| 39|0|723|Sushifish|
+| 39|1|724|Great Sushifish|
+| 40|0|725|Gunpowderfish|
+| 40|1|726|Great Gunpowderfish|
+| 41|0|948|Copper Calappa|
+| 41|1|949|Gold Calappa|
+| 42|0|950|Tsuchinoko|
+| 43|0|968|Cactuar|
+| 43|1|951|Cactuar Cutting|
+| 43|2|967|Flowering Cactuar Cutting|
+| 44|0|958|Nekker|
+| 50|0|1455|Pearlspring Macaque|
+| 50|1|1456|Goldspring Macaque|
+| 51|0|1458|Crowned Prawn|
+| 52|0|1459|Moon Slug|
+| 53|0|1460|Duffel Penguin|
+| 54|0|1461|Arrowhead Gekko|
+| 55|0|1462|Blue Diva|
+| 56|0|1463|Sealord's Crestfish|
+| 57|0|1464|Glass Parexus|
+| 57|1|1473|Great Glass Parexus|
+| 58|0|1465|Wintermoon Nettle|
+| 59|0|1466|Moly|
+| 59|1|1467|Mossy Moly|
+| 59|2|1468|Rocky Moly|
+| 59|3|1469|Fluffy Moly|
+| 59|4|1470|Spiny Moly|
+| 59|5|1471|Rowdy Moly|
+| 59|6|1472|Frosty Moly|
 
-## Researched List
-|ID | Endemic Critter|
-|------------|----------------|
-ec001 | Shepherd / Pilot Hare
-ec002 | Pteryx
-ec003 | Flutterfly
-ec004 | Joyperch
-ec005 | Gecko
-ec006 | Scavantula
-ec007 | Revolture / Blissbill
-ec008 | Fly
-ec009 | Scalebat
-ec010 | Beetle
-ec011 | Parexus
-ec012 | Arowana
-ec013 | Coralbird
-ec014 | Andangler
-ec015 | Crake
-ec016 | Hopguppy
-ec017 | Petricanths
-ec018 | Toad
-ec019 | Wiggler
-ec020 | Vigorwasp
-ec021 | Meduso
-ec022 | Ant
-ec023 | Hercudrome
-ec024 | Hopper
-ec026 | Flashfly
-ec030 | Mantagrell
-ec031 | Helmcrab
-ec032 | XBug (Godbug Thunderbug etc)
-ec033 | Whetfish
-ec034 | Tuna
-ec035 | Marlin
-ec036 | WedgeBeetle
-ec037 | Goldenfish
-ec038 | Goldenfry
-ec039 | Sushifish
-ec040 | Gunpowderfish
-ec041 | Calappa
-ec042 | Tsuchinoko
-ec043 | Cactuar
-
-_Credit to Asterisk_
+_Credit to UNOwen/Ice and Asterisk_
