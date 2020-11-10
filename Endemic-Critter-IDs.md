@@ -1,5 +1,6 @@
 ## ID From Game
 |EC ID|EC SubID|Item ID|EC Name|
+|--|---|----|--|
 | 0|0|-1|Unavailable|
 | 1|0|659|Shepherd Hare|
 | 1|1|660|Pilot Hare|
