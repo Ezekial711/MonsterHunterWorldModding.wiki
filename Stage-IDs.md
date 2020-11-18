@@ -23,13 +23,14 @@ st304 | Leads to a cutscene but freezes
 st305 | Seliana
 st306 | Seliana Gathering Hub
 st307 | Seliana Gathering Hub (Ending Credits)
+st311 | ?????????????
 st400 | _Crashes game_
 st401 | Ancient Forest (Flooded / Intro)
 st402 | Nothing
 st403 | Everstream
 st405 | Confluence of Fates
 st406 | Ancient Forest (Tutorial)
-st407 | _Infinity of Nothing_
+st407 | Character Creation
 st408 | Debug Map
 st409 | Caverns of El Dorado 
 st410 | Hoarfrost Reach (Bare Bones)
