@@ -28,5 +28,5 @@ While it was previously mentioned how blacking out the Normal Map Texture works,
 <img width="400" src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/Normal%20map%20Settings.png?"
 </p>
 
-_Credits to Akkokoro_
+_Credit to Akkokoro_
  
