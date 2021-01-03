@@ -12,6 +12,9 @@ Each channel corresponds to one of the properties.
 
 Lower values will indicate that the surface is glossy, while higher values make the area more matte. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different compared to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
 
+An important note about Roughness, Black Red channel will turn the surface into 100% glossy, meanwhile a full white red channel will turn it 100% opaque.
+It's the best to never use 100% white unless you want to apply it on baked shadows (like the inner barrel of a gun shadows).
+
 **Green corresponds to Metalness.** This is an example of a MHW metalness texture:
 
 ![](https://media.discordapp.net/attachments/521438182311460879/539429630474453003/unknown.png?width=818&height=580)
@@ -19,6 +22,8 @@ Lower values will indicate that the surface is glossy, while higher values make 
 This applies a dark highly reflective tint to the area. The higher the value the more it's darkened and the more it will reflect.
 
 While it's true, it makes the area darker, it has a reason. It literally is the metalness of the object. White = the area is metallic, black = the area is dielectric. Since it's PBR (physical base rendering) this will make an impact on how the light is reflected, thus making it "darker". Usually areas that are metallic are painted with very light, desaturated colors in the albedo.
+
+The biggest difference on darkness and metalness applied happens from 50% white to 100% white on the Green Channel.
 
 **Blue corresponds to Translucency.** This is an example of a MHW translucency texture:
 
@@ -30,7 +35,6 @@ The recommended value for Translucency is from 0.01 to 0.7, higher than that wil
 
 On top of the mapping the way the mappings are applied (roughness radius and green darkness tinting) are also controlled by the mrl3. Different mrl3 have this values in different locations within the material's float array.
 
-An important note to keep in mind is that because roughness is maxed at 0 making a black RMT is not the same as no RMT. A pure red RMT is equivalent to null RMT.
 
 **Alpha corresponds to Subsurface Scattering.** This is an example of a MHW Subsurface Scattering texture:
 
