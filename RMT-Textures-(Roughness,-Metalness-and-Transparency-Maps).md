@@ -12,7 +12,7 @@ Each channel corresponds to one of the properties.
 
 Lower values will indicate that the surface is glossy, while higher values make the area more matte. The curve is not uniform on most of the samples I have checked. it's very aggressive around the 200 mark. 180 and 220 are EXTREMELY different compared to 140 to 180 for example and the converse also holds at 220 and 255 being extremely similar.
 
-An important note about Roughness, Black Red channel will turn the surface into 100% glossy, meanwhile a full white red channel will turn it 100% opaque.
+An important note about Roughness, Red channel will turn the surface into 100% glossy, meanwhile a full white red channel will turning Roughness to 100%.
 It's the best to never use 100% white unless you want to apply it on baked shadows (like the inner barrel of a gun shadows).
 
 **Green corresponds to Metalness.** This is an example of a MHW metalness texture:
@@ -29,7 +29,7 @@ The biggest difference on darkness and metalness applied happens from 50% white 
 
 ![](https://media.discordapp.net/attachments/521438182311460879/539430015515885578/unknown.png?width=825&height=580)
 
-This is rarely used by MHW much, which is what gives it some of its style. Adds transparency to the model, typically used for lighting through a mesh. 
+Translucency is used often in World on Fur and Bone surfaces, which is what gives it some of its style. 
 
 The recommended value for Translucency is from 0.01 to 0.7, higher than that will turn the surface very bright.
 
