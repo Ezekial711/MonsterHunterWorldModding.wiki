@@ -26,6 +26,8 @@ While it's true, it makes the area darker, it has a reason. It literally is the 
 
 This is rarely used by MHW much, which is what gives it some of its style. Adds transparency to the model, typically used for lighting through a mesh. 
 
+The recommended value for Translucency is from 0.01 to 0.7, higher than that will turn the surface very bright.
+
 On top of the mapping the way the mappings are applied (roughness radius and green darkness tinting) are also controlled by the mrl3. Different mrl3 have this values in different locations within the material's float array.
 
 An important note to keep in mind is that because roughness is maxed at 0 making a black RMT is not the same as no RMT. A pure red RMT is equivalent to null RMT.
@@ -42,7 +44,13 @@ We can see an example of this on a Petal:
 
 ![](https://raw.githubusercontent.com/Ezekial711/MonsterHunterWorldModding/master/images/Subsurface%201.png)
 
-It's important to point out, without Blue channel, Alpha channel will not show any difference. Also, RMT with Alpha channel must have the same DDS format BML Textures has. 
+It's important to point out that Alpha channel will consume any lightning on the surface created by EFX, Dual blades Demon mode Glowing or a charged Hammer will oddly display the EFX lightning inside the model rather than outside of it's surface, trying to mimic an effect known as Subsurface Scattering. The amount of light absorbed will depend on the intensity of the texture on the Alpha channel.
+
+The Alpha Channel can easily clash on the Translucency channel, creating a rough difference of light between where there should be Translucency or Subsurface Scattering so it's best to avoid overlapping both maps by slightly creating a shade of black in between both.
+
+The recommended values for Subsurface Scattering are from 0.01 to 0.5, higher than that will turn the subsurface into a very noisy red blur.
+
+**RMT with Alpha channel must have the same DDS format BML Textures has. **
 
 _Credit to Ezekial, Asterisk, Starflare and Akkokoro_
 
