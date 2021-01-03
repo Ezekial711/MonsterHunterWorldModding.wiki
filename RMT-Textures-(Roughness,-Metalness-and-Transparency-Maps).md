@@ -57,5 +57,7 @@ The recommended values for Subsurface Scattering are from 0.01 to 0.5, higher th
 
 **RMT with Alpha channel must have the same DDS format BML Textures has.**
 
+**We would recommend to not use subsurface scattering higher than 0.2 unless you're working with organic creatures, Translucency can help alone on any armor and weapon.**
+
 _Credit to Ezekial, Asterisk, Starflare and Akkokoro_
 
