@@ -50,7 +50,7 @@ The Alpha Channel can easily clash on the Translucency channel, creating a rough
 
 The recommended values for Subsurface Scattering are from 0.01 to 0.5, higher than that will turn the subsurface into a very noisy red blur.
 
-**RMT with Alpha channel must have the same DDS format BML Textures has. **
+**RMT with Alpha channel must have the same DDS format BML Textures has.**
 
 _Credit to Ezekial, Asterisk, Starflare and Akkokoro_
 
