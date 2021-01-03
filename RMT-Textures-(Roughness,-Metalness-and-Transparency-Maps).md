@@ -48,7 +48,8 @@ We can see an example of this on a Petal:
 
 ![](https://raw.githubusercontent.com/Ezekial711/MonsterHunterWorldModding/master/images/Subsurface%201.png)
 
-It's important to point out that Alpha channel will consume any lightning on the surface created by EFX, Dual blades Demon mode Glowing or a charged Hammer will oddly display the EFX lightning inside the model rather than outside of it's surface, trying to mimic an effect known as Subsurface Scattering. The amount of light absorbed will depend on the intensity of the texture on the Alpha channel.
+It's important to point out that Alpha channel will also consume any lightning on the surface created by EFX and any type of visible auras, Dual blades Demon mode Glowing or a charged Hammer will oddly display the EFX lightning inside the model rather than outside of it's surface, trying to mimic an effect known as Subsurface Scattering. The amount of light absorbed will depend on the intensity of the texture on the Alpha channel.
+This makes Subsurface Scattering more important for creatures, like having a Deviljho with "Base Emissive Color" setting turned up on the MRL3 plus subsurface scattering, so the internal emission is also spread around the skin giving it a living flesh effect.
 
 The Alpha Channel can easily clash on the Translucency channel, creating a rough difference of light between where there should be Translucency or Subsurface Scattering so it's best to avoid overlapping both maps by slightly creating a shade of black in between both.
 
