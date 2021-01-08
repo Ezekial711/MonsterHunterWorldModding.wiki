@@ -149,19 +149,19 @@ wp00/wp00_XXX.efx.
 |   |Third epv call - full charged|
 |**190**| **Natural release from ground from any charge**|
 ### Wyvern Ignition
-vfx -> efx ->wp_TU -> two -> two010.efx 
+**wp\two\two010\epv\two010.epv3**
  
-Thanks to Moonklu for the research.
+Documented by Crimson
 
-| Animation ID | Animation Name |
+| Function  | EFX Path|
 | ------------- | ------------------- |
-|two010_000 | second and third charge small spark effect|
-|two010_001 | first charge rocket effect |
-|two010_002 | second charge rocket effect |
-|two010_003 | third charge rocket effect |
-|two010_004 | first charge cutting effect (white glow and rocket) |
-|two010_005 | second charge cutting effect (white glow and rocket) |
-|two010_006 | third charge cutting effect (white glow and rocket) |
+|Transition sparks to level 2 and 3 | vfx\efx\wp_TU\two\two010_000 |
+|Level 1 charge| vfx\efx\wp_TU\two\two010_001  |
+|Level 2 charge| vfx\efx\wp_TU\two\two010_002 |
+|Level 3 charge| vfx\efx\wp_TU\two\two010_003 |
+|Level 1 trail| vfx\efx\wp_TU\two\two010_004 |
+|Level 2 and overcharge trail| vfx\efx\wp_TU\two\two010_005 |
+|Level 3 trail on both hits | vfx\efx\wp_TU\two\two010_006 |
 
 ### Greatsword Miscellaneous
 vfx\efx\cm\cm_hm\ground\cm_hm_XXXXX
@@ -195,22 +195,43 @@ wp02/wp02_0XX.efx
 |99| General effects file|
 
 ### Longsword
-wp03/wp03_0XX.efx
 
-| Animation ID | Animation Name |
-| ------------- | ------------------- |
-|00| Air blade 斩 series weapon attack special effects (all include air blade too roundabout, etc.)|
-|10| Whiteblade weapon special effects (may have to take the knife first)|
-|11| Yellow blade weapon special effects (may have to close the knife first)|
-|12| Red-blade weapon special effects (may have to take the knife first)|
-|20| Use the cut, the blade, or the body effect after the blade (I don't know what it is, it is easy to appear)|
-|30| Air blade big swing body effect|
-|40| See the cut (see broken) successful effects|
-|50| Deng Longjian special effects|
-|60| (I didn't measure what it was, I guess it might be to avoid the physical effects when the monster attack succeeded)|
+Documented by Crimson
 
-PS: EX curry stick really can be done (weapon special effects replace jet light column)
-        If the body effect is replaced by a belt (continuous), it will always exist.
+**wp\swo\epv\hm_wp03.epv3**
+
+|Group ID|Record ID|Function                    |EFX                           |
+|--------|---------|----------------------------|------------------------------|
+|2500    |0        |Spirit Slashes Trail        |vfx\efx\wp\wp03\wp03_000      |
+|2001    |0        |Charge Level 1              |vfx\efx\wp\wp03\wp03_010      |
+|2001    |1        |Charge Level 2              |vfx\efx\wp\wp03\wp03_011      |
+|2001    |2        |Charge Level 3              |vfx\efx\wp\wp03\wp03_012      |
+|2002    |0        |Spirit Slashes player EFX   |vfx\efx\wp\wp03\wp03_020      |
+|2003    |0        |Spirit Roundslash player EFX|vfx\efx\wp\wp03\wp03_030      |
+|2004    |0        |Foresight Slash             |vfx\efx\wp\wp03\wp03_040      |
+|2005    |0        |Helmbreaker stab fail       |vfx\efx\wp\wp03\wp03_050      |
+|2005    |1        |Helmbreaker ground strike   |vfx\efx\wp\wp03\wp03_050      |
+|2005    |2        |Helmbreaker pre stab        |vfx\efx\wp\wp03\wp03_050      |
+|2005    |3        |Helmbreaker stab successful |vfx\efx\wp\wp03\wp03_050      |
+|2006    |0        |Unknown                     |vfx\efx\wp\wp03\wp03_060      |
+|1010    |0        |Clutch Claw                 |vfx\efx\wp\wp03\wp03_001      |
+|1011    |0        |Player counter EFX          |vfx\efx\wp\wp03\wp03_005      |
+|1012    |0        |Iai sheath sword glow       |vfx\efx\wp\wp03\wp03_002      |
+|1012    |1        |Iai sheath flair            |vfx\efx\wp\wp03\wp03_002      |
+|1012    |2        |Clear trails for iai slash  |vfx\efx\wp\wp03\wp03_003      |
+|1012    |3        |Clear trails for iai slash  |vfx\efx\wp\wp03\wp03_003      |
+|1012    |4        |Iai slash                   |vfx\efx\wp\wp03\wp03_004      |
+|1012    |5        |Spirit slash level 1        |vfx\efx\wp\wp03\wp03_004      |
+|1012    |6        |Spirit slash level 2        |vfx\efx\wp\wp03\wp03_004      |
+|1012    |7        |Spirit slash level 3        |vfx\efx\wp\wp03\wp03_004      |
+|2007    |0        |Player counter EFX          |vfx\efx\wp\wp03\wp03_005      |
+|2012    |0        |Spirit Slashes player EFX   |vfx\efx\wp\wp03\wp03_020      |
+|0       |0        |Frostcraft Unknown          |vfx\efx\wp\wp03\wp03_skill_000|
+|0       |1        |Frostcraft Unknown          |vfx\efx\wp\wp03\wp03_skill_000|
+|0       |2        |Frostcraft Unknown          |vfx\efx\wp\wp03\wp03_skill_000|
+|1       |0        |Frostcraft Unknown          |vfx\efx\wp\wp03\wp03_skill_000|
+|1       |1        |Frostcraft Unknown          |vfx\efx\wp\wp03\wp03_skill_000|
+|1       |2        |Frostcraft Unknown          |vfx\efx\wp\wp03\wp03_skill_000|
 
 ### Hammer
 wp04/wp04_XXX.efx.
@@ -280,6 +301,8 @@ Note Colors
 | 7 | Yellow |
 
 ### Lance
+Translated by Aragaki from a chinese forum, original author unknown.
+
 wp06/wp06_XXX.efx
 
 | Animation ID | Animation Name |
@@ -300,41 +323,47 @@ PS: What I didn't measure is probably the special effect after the protection is
 I tested it in the driving range, so there is no defense test.
 
 ### Gunlance
-wp07/wp07_XXX.efx
+**wp\gun\epv\hm_wp07.epv3**
 
-| Animation ID | Animation Name |
-| ------------- | ------------------- |
-|000| Dragon Gun Charger Effect|
-|001| Dragon Attack Special Effects|
-|002| Accumulating gunpowder accumulator effect|
-|003| Not measured|
-|004| Long Hang gun shot special effects|
-|005| Weapon overheating effect|
-|006| Not measured|
-|007| Shelling and shelling effects (normal type)|
-|008| Shelling and shelling effects (radiation type)|
-|009| Shelling and shelling effects (diffusion type)|
-|011| Fill in special effects|
-|012| Not measured|
-|013| The special effect of the dragon-hanging gun shot from the moment of the rifle|
-|020| Full bursting of shelling effects (full bomb launch) (normal type)|
-|021| Shelling effect (full bomb launch) in full air burst (normal type)|
-|022| The shelling effect of the complete burst of the ride (full-bomb launch) (normal type) (see the speculation table because it is not used in the training ground)|
-|023| Full-blown shelling effect (full-elastic launch) (radial type)|
-|024| Full-bodied bombardment effect in air (full-elastic launch) (radiation type)|
-|025| The shelling effect of the complete burst (the full-elastic launch) (radiation type) at the end of the ride (see the speculation table because it is not used in the training ground)|
-|026| Full bursting of shelling effects (full bomb launch) (diffusion type)|
-|027| Full-bodied bombardment effect in air (full-elastic launch) (diffusion type)|
-|028| The shelling effect of the full burst of the ride (the full-elastic launch) (diffusion type) (see the speculation table because it is not used in the training ground)|
-|110| Dragon Artillery Shelling Special Effects|
-|200| Not measured|
-|202| Shelling Explosion Effects|
-|203| Not measured|
-|500| Special effects when pulling out the weapon and filling the gun head back|
-|501| Special effects when gaining weapons|
-|900| Explosive special effects of full burst ((full bomb launch) (all types)|
-|901| Explosive effects in full air burst (full bomb launch) (all types)|
-|902| Explosive special effects (all-round launch) (full type) of the complete burst of the ride (see the speculation table, because it is not used in the training ground)|
+Documented by Crimson
+|Function|EFX Path|
+|--------|--------|
+| Wyvern's Fire Buildup|vfx\efx\wp\wp07\wp07_000|
+| Wyvern's Fire Blast|vfx\efx\wp\wp07\wp07_001|
+| Charged Shelling Buildup|vfx\efx\wp\wp07\wp07_002|
+| Not used|vfx\efx\wp\wp07\wp07_003|
+| Wyrmstake Cannon smoke efx before launching it|vfx\efx\wp\wp07\wp07_004|
+| Wyvern's Fire Overheat|vfx\efx\wp\wp07\wp07_005|
+| not found|vfx\efx\wp\wp07\wp07_006|
+| Normal Shelling|vfx\efx\wp\wp07\wp07_007|
+| Long Shelling|vfx\efx\wp\wp07\wp07_008|
+| Wide Shelling|vfx\efx\wp\wp07\wp07_009|
+| Reload/Quick Reload Shell Model|vfx\efx\wp\wp07\wp07_011|
+| not found|vfx\efx\wp\wp07\wp07_012|
+| Wyrmstake Cannon Sparks|vfx\efx\wp\wp07\wp07_013|
+| Normal Full Burst|vfx\efx\wp\wp07\wp07_020|
+| Normal Aerial Burst|vfx\efx\wp\wp07\wp07_021|
+| Normal Mounted Burst|vfx\efx\wp\wp07\wp07_022|
+| Long Full Burst|vfx\efx\wp\wp07\wp07_023|
+| Long Aerial Burst|vfx\efx\wp\wp07\wp07_024|
+| Long Mounted Burst|vfx\efx\wp\wp07\wp07_025|
+| Wide Full Burst|vfx\efx\wp\wp07\wp07_026|
+| Wide Aerial Burst|vfx\efx\wp\wp07\wp07_027|
+| Wide Mounted Burst|vfx\efx\wp\wp07\wp07_028|
+| Softening Buildup|vfx\efx\wp\wp07\wp07_031|
+| Softening Blast|vfx\efx\wp\wp07\wp07_032|
+| Wyvern's Fire Smoke|vfx\efx\wp\wp07\wp07_110|
+| Wyvern's Fire Ground efx|vfx\efx\wp\wp07\wp07_111|
+| Wyrmstake Cannon Spark efx|vfx\efx\wp\wp07\wp07_200|
+| Wyrmstake Cannon Smoke|vfx\efx\wp\wp07\wp07_201|
+| Shelling Smoke|vfx\efx\wp\wp07\wp07_202|
+| Wyrmstake Cannon Model|vfx\efx\wp\wp07\wp07_203|
+| Unsheathing and Reload Sparks|vfx\efx\wp\wp07\wp07_500|
+| Sheathing sparks|vfx\efx\wp\wp07\wp07_501|
+| Full Burst Smoke|vfx\efx\wp\wp07\wp07_900|
+| Normal/Long Aerial Burst Smoke|vfx\efx\wp\wp07\wp07_901|
+| Wide Aerial Burst Smoke|vfx\efx\wp\wp07\wp07_902|
+
 
 ### Switch Axe
 wp08/wp08_XXX.efx
@@ -384,27 +413,121 @@ wp08/wp08_XXX.efx
 |500| Sword extra explosions when charged (weapon)|
 
 ### Charge Blade
-wp09/wp09_XXX.efx.
+**wp\caxe\epv\hm_wp09.epv3**
 
-| Animation ID | Animation Name |
-| ------------- | ------------------- |
-|000| Attribute emancipation, chopping, brandishing and super-high-powered Attribute emancipation, chopping and smashing the ground special effects|
-|010| Attribute Liberation Chop Hit Special Effect|
-|020| Weak Slash (Impact Phial)|
-|030| Sword| Condesed Element Slash (Impact Phial)|
-|034| Ice Elemental Discharge|
-|040| Red Shield (Continous Effect)|
-|050| Yellow or Red Phial Limit (Continuous Effect)|
-|060| Red Sword (Impact Phial)|
-|070| Shield Thrust Special Effect|
-|080| Sword| Condesed Element Slash|
-|099| Melee Attack Effects|
-|100| The special effect of deforming the axe to change the sword and drawing the sword directly.|
-|200| The special effects of deformed chopping, changing and directly drawing axes, each sword inserting into and pulling out the shield|
-|201| Second Special Effect of Shield Burst|
+Documented by Crimson
+
+|Group ID|Record ID|Function                            |EFX                           |
+|--------|---------|------------------------------------|------------------------------|
+|2000    |0        |Start of AED (Impact)               |vfx\efx\wp\wp09\wp09_000      |
+|2000    |1        |Start of AED (Fire)                 |vfx\efx\wp\wp09\wp09_000      |
+|2000    |2        |Start of AED (Thunder)              |vfx\efx\wp\wp09\wp09_000      |
+|2000    |3        |Start of AED (Water)                |vfx\efx\wp\wp09\wp09_000      |
+|2000    |4        |Start of AED (Ice)                  |vfx\efx\wp\wp09\wp09_000      |
+|2000    |5        |Start of AED (Dragon)               |vfx\efx\wp\wp09\wp09_000      |
+|2001    |0        |Pre AED electricity (Impact)        |vfx\efx\wp\wp09\wp09_010      |
+|2001    |1        |Pre AED electricity (Fire)          |vfx\efx\wp\wp09\wp09_010      |
+|2001    |2        |Pre AED electricity (Thunder)       |vfx\efx\wp\wp09\wp09_010      |
+|2001    |3        |Pre AED electricity (Water)         |vfx\efx\wp\wp09\wp09_010      |
+|2001    |4        |Pre AED electricity (Ice)           |vfx\efx\wp\wp09\wp09_010      |
+|2001    |5        |Pre AED electricity (Dragon)        |vfx\efx\wp\wp09\wp09_010      |
+|2002    |0        |AED (Impact)                        |vfx\efx\wp\wp09\wp09_020      |
+|2002    |1        |AED (Fire)                          |vfx\efx\wp\wp09\wp09_021      |
+|2002    |2        |AED (Thunder)                       |vfx\efx\wp\wp09\wp09_022      |
+|2002    |3        |AED (Water)                         |vfx\efx\wp\wp09\wp09_023      |
+|2002    |4        |AED (Ice)                           |vfx\efx\wp\wp09\wp09_024      |
+|2002    |5        |AED (Dragon)                        |vfx\efx\wp\wp09\wp09_025      |
+|2003    |0        |SAED (Impact)                       |vfx\efx\wp\wp09\wp09_030      |
+|2003    |1        |SAED (Fire)                         |vfx\efx\wp\wp09\wp09_031      |
+|2003    |2        |SAED (Thunder)                      |vfx\efx\wp\wp09\wp09_032      |
+|2003    |3        |SAED (Water)                        |vfx\efx\wp\wp09\wp09_033      |
+|2003    |4        |SAED (Ice)                          |vfx\efx\wp\wp09\wp09_034      |
+|2003    |5        |SAED (Dragon)                       |vfx\efx\wp\wp09\wp09_035      |
+|2004    |0        |Shield Charge                       |vfx\efx\wp\wp09\wp09_040      |
+|2005    |0        |Overcharge                          |vfx\efx\wp\wp09\wp09_050      |
+|2006    |0        |Unknown (Impact)                    |vfx\efx\wp\wp09\wp09_070      |
+|2006    |1        |Unknown (Fire)                      |vfx\efx\wp\wp09\wp09_071      |
+|2006    |2        |Unknown (Thunder)                   |vfx\efx\wp\wp09\wp09_072      |
+|2006    |3        |Unknown (Water)                     |vfx\efx\wp\wp09\wp09_073      |
+|2006    |4        |Unknown (Ice)                       |vfx\efx\wp\wp09\wp09_074      |
+|2006    |5        |Unknown (Dragon)                    |vfx\efx\wp\wp09\wp09_075      |
+|2007    |0        |ED (Impact)                         |vfx\efx\wp\wp09\wp09_020      |
+|2007    |1        |ED (Fire)                           |vfx\efx\wp\wp09\wp09_021      |
+|2007    |2        |ED (Thunder)                        |vfx\efx\wp\wp09\wp09_022      |
+|2007    |3        |ED (Water)                          |vfx\efx\wp\wp09\wp09_023      |
+|2007    |4        |ED (Ice)                            |vfx\efx\wp\wp09\wp09_024      |
+|2007    |5        |ED (Dragon)                         |vfx\efx\wp\wp09\wp09_025      |
+|2008    |0        |AED/ED (Impact)                     |vfx\efx\wp\wp09\wp09_020      |
+|2008    |1        |AED/ED (Fire)                       |vfx\efx\wp\wp09\wp09_021      |
+|2008    |2        |AED/ED (Thunder)                    |vfx\efx\wp\wp09\wp09_022      |
+|2008    |3        |AED/ED (Water)                      |vfx\efx\wp\wp09\wp09_023      |
+|2008    |4        |AED/ED (Ice)                        |vfx\efx\wp\wp09\wp09_024      |
+|2008    |5        |AED/ED (Dragon)                     |vfx\efx\wp\wp09\wp09_025      |
+|2009    |0        |Condensed Sword Slam (Impact)       |vfx\efx\wp\wp09\wp09_060      |
+|2009    |1        |Condensed Sword Slam (Fire)         |vfx\efx\wp\wp09\wp09_061      |
+|2009    |2        |Condensed Sword Slam (Thunder)      |vfx\efx\wp\wp09\wp09_062      |
+|2009    |3        |Condensed Sword Slam (Water)        |vfx\efx\wp\wp09\wp09_063      |
+|2009    |4        |Condensed Sword Slam (Ice)          |vfx\efx\wp\wp09\wp09_064      |
+|2009    |5        |Condensed Sword Slam (Dragon)       |vfx\efx\wp\wp09\wp09_065      |
+|2010    |0        |Phial Charge Levels                 |vfx\efx\wp\wp09\wp09_050      |
+|2011    |0        |Unknown                             |vfx\efx\wp\wp09\wp09_036      |
+|2012    |0        |Sword Charging EFX Start (Impact)   |vfx\efx\wp\wp09\wp09_060      |
+|2012    |1        |Sword Charging EFX Start (Fire)     |vfx\efx\wp\wp09\wp09_061      |
+|2012    |2        |Sword Charging EFX Start (Thunder)  |vfx\efx\wp\wp09\wp09_062      |
+|2012    |3        |Sword Charging EFX Start (Water)    |vfx\efx\wp\wp09\wp09_063      |
+|2012    |4        |Sword Charging EFX Start (Ice)      |vfx\efx\wp\wp09\wp09_064      |
+|2012    |5        |Sword Charging EFX Start (Dragon)   |vfx\efx\wp\wp09\wp09_065      |
+|2012    |6        |Sword Charging EFX End (Impact)     |vfx\efx\wp\wp09\wp09_060      |
+|2012    |7        |Sword Charging EFX End (Fire)       |vfx\efx\wp\wp09\wp09_061      |
+|2012    |8        |Sword Charging EFX End (Thunder)    |vfx\efx\wp\wp09\wp09_062      |
+|2012    |9        |Sword Charging EFX End (Water)      |vfx\efx\wp\wp09\wp09_063      |
+|2012    |10       |Sword Charging EFX End (Ice)        |vfx\efx\wp\wp09\wp09_064      |
+|2012    |11       |Sword Charging EFX End (Dragon)     |vfx\efx\wp\wp09\wp09_065      |
+|2012    |12       |Sword Charging EFX Fail (Impact)    |vfx\efx\wp\wp09\wp09_060      |
+|2012    |13       |Sword Charging EFX Fail (Fire)      |vfx\efx\wp\wp09\wp09_060      |
+|2012    |14       |Sword Charging EFX Fail (Thunder)   |vfx\efx\wp\wp09\wp09_060      |
+|2012    |15       |Sword Charging EFX Fail (Water)     |vfx\efx\wp\wp09\wp09_060      |
+|2012    |16       |Sword Charging EFX Fail (Ice)       |vfx\efx\wp\wp09\wp09_060      |
+|2012    |17       |Sword Charging EFX Fail (Dragon)    |vfx\efx\wp\wp09\wp09_060      |
+|2013    |0        |Constant Electric Aura (Impact)     |vfx\efx\wp\wp09\wp09_060      |
+|2013    |1        |Constant Electric Aura (Fire)       |vfx\efx\wp\wp09\wp09_061      |
+|2013    |2        |Constant Electric Aura (Thunder)    |vfx\efx\wp\wp09\wp09_062      |
+|2013    |3        |Constant Electric Aura (Water)      |vfx\efx\wp\wp09\wp09_063      |
+|2013    |4        |Constant Electric Aura (Ice)        |vfx\efx\wp\wp09\wp09_064      |
+|2013    |5        |Constant Electric Aura (Dragon)     |vfx\efx\wp\wp09\wp09_065      |
+|2014    |0        |Condensed Slash (Impact)            |vfx\efx\wp\wp09\wp09_080      |
+|2014    |1        |Condensed Slash (Fire)              |vfx\efx\wp\wp09\wp09_080      |
+|2014    |2        |Condensed Slash (Thunder)           |vfx\efx\wp\wp09\wp09_080      |
+|2014    |3        |Condensed Slash (Water)             |vfx\efx\wp\wp09\wp09_080      |
+|2014    |4        |Condensed Slash (Ice)               |vfx\efx\wp\wp09\wp09_080      |
+|2014    |5        |Condensed Slash (Dragon)            |vfx\efx\wp\wp09\wp09_080      |
+|2015    |0        |Charge Sword / Double Slash         |vfx\efx\wp\wp09\wp09_060      |
+|2016    |0        |Savage Axe Slash (Impact)           |vfx\efx\wp\wp09\wp09_002      |
+|2016    |1        |Savage Axe Slash (Fire)             |vfx\efx\wp\wp09\wp09_002      |
+|2016    |2        |Savage Axe Slash (Thunder)          |vfx\efx\wp\wp09\wp09_002      |
+|2016    |3        |Savage Axe Slash (Water)            |vfx\efx\wp\wp09\wp09_002      |
+|2016    |4        |Savage Axe Slash (Ice)              |vfx\efx\wp\wp09\wp09_002      |
+|2016    |5        |Savage Axe Slash (Dragon)           |vfx\efx\wp\wp09\wp09_002      |
+|2017    |0        |Constant Savage Axe Sparks (Impact) |vfx\efx\wp\wp09\wp09_204      |
+|2017    |1        |Constant Savage Axe Sparks (Fire)   |vfx\efx\wp\wp09\wp09_204      |
+|2017    |2        |Constant Savage Axe Sparks (Thunder)|vfx\efx\wp\wp09\wp09_204      |
+|2017    |3        |Constant Savage Axe Sparks (Water)  |vfx\efx\wp\wp09\wp09_204      |
+|2017    |4        |Constant Savage Axe Sparks (Ice)    |vfx\efx\wp\wp09\wp09_204      |
+|2017    |5        |Constant Savage Axe Sparks (Dragon) |vfx\efx\wp\wp09\wp09_204      |
+|2500    |0        |Sword Trail                         |vfx\efx\wp\wp09\wp09_099      |
+|2500    |1        |Axe Trail                           |vfx\efx\wp\wp09\wp09_099      |
+|0       |0        |Frostcraft Unknown                  |vfx\efx\wp\wp09\wp09_skill_000|
+|0       |1        |Frostcraft Unknown                  |vfx\efx\wp\wp09\wp09_skill_000|
+|0       |2        |Frostcraft Unknown                  |vfx\efx\wp\wp09\wp09_skill_000|
+|1       |0        |Frostcraft Unknown                  |vfx\efx\wp\wp09\wp09_skill_000|
+|1       |1        |Frostcraft Unknown                  |vfx\efx\wp\wp09\wp09_skill_000|
+|1       |2        |Frostcraft Unknown                  |vfx\efx\wp\wp09\wp09_skill_000|
+
 
 ### Insect Glaive
 wp10/wp10_XXX.efx
+
+Translated by Aragaki from a chinese forum, original author unknown.
 
 | Animation ID | Animation Name |
 | ------------- | ------------------- |
@@ -424,36 +547,41 @@ wp10/wp10_XXX.efx
 PS| What is not measured is the difference between the dust of the bug or the difference. I use the worm that blasts the dust.
 
 ### Bow
-wp11/wp11_XXX.efx
+**wp\bow\epv\hm_wp11.epv3**
 
-| Animation ID | Animation Name |
-| ------------- | ------------------- |
-|000 | Charge Control Lv1 |
-|001 | Charge Control Lv2 |
-|002 | Charge Control Lv3 |
-|003 | Charge Control Lv4 |
-|004 | Charge Power Lv1 |
-|005 | Charge Power Lv2 |
-|006 | Charge Power Lv3 |
-|010 | Unknown |
-|011 | Special Effect falling shoots |
-|012 | Use Coating |
-|013 | Remove Coating |
-|014 | Spare shoots |
-|015 | Dragonpierce Shoots |
-|016 | Dragonpierce Ground Effect |
-|017 | Dragonpierce Charging Effect |
-|018 | Dragonpierce Hit Effect |
-|019 | Unknown |
-|050 | Special Effect shoot without power-coating |
-|051 | Charge Lv1 (Power-coating) |
-|052 | Charge Lv2 (Power-coating) |
-|053 | Charge Lv3 (Power-coating) |
-|054 | Dragonpierce shoots another special effect |
-|055 | Unknown |
-|060 | Dragonpierce ground another special effect |
-|065 | Unknown |
-|100 | Falling Arrow |
-|102 | Dragonpierce hit another special effect |
-|103 | Unknown |
-|120 | Falling Arrow |
+Documented by Crimson
+
+|Function|EFX Path|
+|--------|--------|
+|Charge 1 (arrow)|vfx\efx\wp\wp11\wp11_000|
+|Charge 2 (arrow)|vfx\efx\wp\wp11\wp11_001|
+|Charge 3 (arrow)|vfx\efx\wp\wp11\wp11_002|
+|not used|vfx\efx\wp\wp11\wp11_003|
+|Charge 1 (player)|vfx\efx\wp\wp11\wp11_004|
+|Charge 2 (player)|vfx\efx\wp\wp11\wp11_005|
+|Charge 3 (player)|vfx\efx\wp\wp11\wp11_006|
+|Arc shots opening|vfx\efx\wp\wp11\wp11_010|
+|Arc shots landing|vfx\efx\wp\wp11\wp11_011|
+|Close, Power, Para, Poison, Sleep, Blast|vfx\efx\wp\wp11\wp11_012|
+|Every shot (particle trail)|vfx\efx\wp\wp11\wp11_013|
+|Every shot (distortion)|vfx\efx\wp\wp11\wp11_014|
+|DP fired sparks|vfx\efx\wp\wp11\wp11_015|
+|DP igniting|vfx\efx\wp\wp11\wp11_016|
+|DP heat on start|vfx\efx\wp\wp11\wp11_017|
+|DP/1000 dragons impacts |vfx\efx\wp\wp11\wp11_018|
+|Arrow deflected|vfx\efx\wp\wp11\wp11_019|
+|Clutch Claw melee attack|vfx\efx\wp\wp11\wp11_020|
+|1000 dragons shot|vfx\efx\wp\wp11\wp11_021|
+|1000 dragons prep|vfx\efx\wp\wp11\wp11_022|
+|Charge 1 rapid fire/quick shot, DP/1000 dragons, arc shots|vfx\efx\wp\wp11\wp11_050|
+|Charge 2 rapid fire, spread shots/DP, arc shots|vfx\efx\wp\wp11\wp11_051|
+|Charge 3 rapid fire, spread shots/DP, arc shots|vfx\efx\wp\wp11\wp11_052|
+|Charge 4 rapid fire, spread shots/DP/wall shots, arc shots|vfx\efx\wp\wp11\wp11_053|
+|DP wind |vfx\efx\wp\wp11\wp11_054|
+|Unknown |vfx\efx\wp\wp11\wp11_055|
+|DP ground sparks|vfx\efx\wp\wp11\wp11_060|
+|Arc shots marker|vfx\efx\wp\wp11\wp11_065|
+|DP ground sparks|vfx\efx\wp\wp11\wp11_100|
+|DP deflected (ground)|vfx\efx\wp\wp11\wp11_102|
+|DP deflected (wall)|vfx\efx\wp\wp11\wp11_103|
+|Arc shots dirt kick up|vfx\efx\wp\wp11\wp11_120|
