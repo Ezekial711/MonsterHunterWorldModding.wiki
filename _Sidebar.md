@@ -36,6 +36,7 @@
   * [Gimmick IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Gimmick-IDs)
   * [Hairstyle IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hairstyle-IDs)
   * [Item IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Item-IDs)
+  * [LMT IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/LMT-IDs)
   * [Material IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Material-Previews)
   * [Medal IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Medal-IDs)
   * [Model Bone Function IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/3d-Model-Bone-Function-Tables)
