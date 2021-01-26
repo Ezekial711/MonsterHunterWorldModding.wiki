@@ -1,4 +1,4 @@
-**NOTE: This page is out of date. See here for an up to date list of monster IDs:** https://mhw.poedb.tw/eng/em
+**NOTE: For a more detailed list of monster IDs, see:** https://mhw.poedb.tw/eng/em
 
 ## List of Monsters
 
@@ -9,7 +9,7 @@
 | EM001 | Rathian | ChunkG0 | 
 | EM001_01 | Pink Rathian  | ChunkG0 |
 | EM001_02 | Gold Rathian  | ChunkG0 |
-| EM001_99 | ??? Rathian  | Chunk0 |
+| EM001_99 | ??? Rathian  | Chunk0 (removed as of Iceborne)|
 | EM002 | Rathalos  | ChunkG0 |
 | EM002_01 | Azure Rathalos  | ChunkG0 |
 | EM002_02 | Silver Rathalos  | ChunkG0 |
@@ -33,7 +33,7 @@
 | EM043_05 | Savage Deviljho  | ChunkG0 |
 | EM044 | Barroth  | ChunkG0 |
 | EM045 | Uragaan  | ChunkG0 |
-| EM050 | Unavailable  | Chunk0 |
+| EM050 | Alatreon | ChunkG6 |
 | EM057 | Zinogre  | ChunkG0 |
 | EM057_01 | Stygian Zinogre  | ChunkG2 |
 | EM063 | Brachydios  | ChunkG0 |
@@ -56,7 +56,7 @@
 | EM110 | Paolumu  | ChunkG0 |
 | EM110_01 | NightShade Paolumu  | ChunkG0 |
 | EM111 | Legiana  | ChunkG0 |
-| EM111_06 | Shreiking Legiana  | ChunkG0 |
+| EM111_05 | Shreiking Legiana  | ChunkG0 |
 | EM112 | Great Girros  | ChunkG0 |
 | EM113 | Odogaron  | ChunkG0 |
 | EM114 | Radobaan  | ChunkG0 |
@@ -89,12 +89,11 @@
 | EMS050 | Mernos  | ChunkG0 |
 | EMS051 | Kestodon (Male)  | ChunkG0 |
 | EMS051_05 | Kestodon (Female)  | ChunkG0 |
-| EMS051_99 | Kestodon  | ChunkG0 |
+| EMS051_99 | Kestodon  | Chunk0 (Removed as of Iceborne) |
 | EMS053 | Raphinos  | ChunkG0 |
 | EMS054 | Shamos  | ChunkG0 |
 | EMS055 | Barnos  | ChunkG0 |
 | EMS056 | Girros  | ChunkG0 |
-| EMS057 | Invalid messsage  | Chunk0 |
 | EMS058 | Gastodon  | ChunkG0 |
 | EMS059 | Noios   | ChunkG0 |
 | EMS060_00 | Magmacore | ChunkG0 |
