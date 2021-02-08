@@ -7,8 +7,11 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 ## TO DO:
 
 ### General
-* Full weapon import guide (model,materials,efx,audio) - Silvris
 * Update extracting game files page
+
+### Audio
+* Create new audio editing walkthrough using new workflow
+* Loop editing, in-depth
 
 ### File IDs
 * Update NPC IDs - Asterisk
@@ -20,7 +23,7 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 * Full armor import guide
 * Full guide to CTC and CCL
 * Unique CTC presets (Single axis CTC rotation, butterfly pendant, etc.)
-* VM models
+* VM models - Silvris
 
 ### Materials
 * Full guide to materials (File formats, how they work, etc.) -NSA Cloud
@@ -46,7 +49,7 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 * Editing of NPC filetypes
 ### Quest Editing
 
-* Using the custom quest editor
+* Using the custom quest editor - Silvris
 * Adding monsters to another map
 
 ### Animation Editing
