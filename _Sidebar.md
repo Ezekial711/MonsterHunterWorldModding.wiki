@@ -120,6 +120,13 @@
   * [[external page] Dave uRrr Tutorial Playlist](https://www.youtube.com/watch?v=DOUioBcSuYg&list=PL29sYR9xAOPnOp_7YMyf1_OmadHC1RyhP)
 </details>
 
+# Quest Editing:
+<details>
+  <summary>Quest Editing</summary>
+
+  * [Creating a Custom Subspecies using the Subspecies Loader](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-custom-Subspecies-using-the-Subspecies-Loader)
+</details>
+
 # Texture Tutorials:
 <details>
   <summary>General Texture Tutorials</summary>
