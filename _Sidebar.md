@@ -124,6 +124,7 @@
 <details>
   <summary>Quest Editing</summary>
 
+  * [Quest Editor Breakdown](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quest-Editor-Breakdown)
   * [Creating a Custom Subspecies using the Subspecies Loader](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-custom-Subspecies-using-the-Subspecies-Loader)
 </details>
 
