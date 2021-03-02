@@ -10,8 +10,8 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 * Update extracting game files page
 
 ### Audio
-* Create new audio editing walkthrough using new workflow
-* Loop editing, in-depth
+* Create new audio editing walkthrough using new workflow - Silvris (after nbnk editor is made)
+* Loop editing, in-depth - Silvris (after nbnk editor is made)
 
 ### File IDs
 * Update NPC IDs - Asterisk
@@ -33,7 +33,7 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 ### EFX
 * Basic EFX Guide (Structure, EPV, editing) - NSA Cloud
 * Advanced EFX Guide (Animated textures, VMs, 2D EFX, advanced attributes) - NSA Cloud
-* TIML
+* TIML - Silvris (also this is like minimum 4 categories, where do we put it)
 * Update Weapon EFX list
 * Update Misc EFX IDs page
 
@@ -49,7 +49,6 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 * Editing of NPC filetypes
 ### Quest Editing
 
-* Using the custom quest editor - Silvris
 * Adding monsters to another map
 
 ### Animation Editing
