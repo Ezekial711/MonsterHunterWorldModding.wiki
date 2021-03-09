@@ -156,6 +156,14 @@
   * [XM Textures (Specular Maps)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/XM-Textures-(Specular-Maps))
 </details>
 
+# TIML Editing
+<details>
+   <summary>TIML Editing</summary>
+   
+   * [Editing TIML files as JSON](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-TIML-files-as-JSON)
+   * [TIML Effect and Material Animation Hashes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/TIML-Effect-and-Material-Animation-Hashes)
+</details>
+
 # Asterisk's Plugin Notes:
 <details>
   <summary>Asterisk's Plugin Notes</summary>
