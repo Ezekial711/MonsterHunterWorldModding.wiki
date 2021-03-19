@@ -33,7 +33,7 @@ This is not a full conclusive list. If you feel a topic should be here and isn't
 ### EFX
 * Basic EFX Guide (Structure, EPV, editing) - NSA Cloud
 * Advanced EFX Guide (Animated textures, VMs, 2D EFX, advanced attributes) - NSA Cloud
-* TIML - Silvris (also this is like minimum 4 categories, where do we put it)
+* Creating custom global epvs - Silvris
 * Update Weapon EFX list
 * Update Misc EFX IDs page
 
