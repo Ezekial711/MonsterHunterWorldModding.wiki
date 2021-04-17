@@ -234,41 +234,72 @@ Documented by Crimson
 |1       |2        |Frostcraft Unknown          |vfx\efx\wp\wp03\wp03_skill_000|
 
 ### Hammer
-wp04/wp04_XXX.efx.
 
-Compiled by Asterisk
+Contributed by Asterisk and Eddie Oliver#1254
 
-| Group ID | Action |
-|--------|------------------------------------------------------|
-|2000 | Charge|
-|2001 | Charge Mid-Attack Cues|
-|2002 | Power Charge|
-|2003 | Spin Midpoint Energy|
-|1000 | Overhead Smash (Ground)|
-|1001 | Charge Follow Up (Ground)|
-|1002 | Charged Brutal Upswing (Ground)|
-|1003 | Spinning Follow Up/Strong Upswing (Ground)|
-|1004 | Charged Side Blow (Ground)|
-|1005 | Jumping Charge Smash (Ground)|
-|1006 | Big Bang (Ground)|
-|1009 | Ground Slash (Any attack that scrapes the ground)|
+**wp\ham\epv\hm_wp04.epv3**
 
-Originally Translated IDs
+|Group ID|Record ID|Function                                               |EFX                                    |
+|--------|---------|-------------------------------------------------------|---------------------------------------|
+|2000    |0        |Start Charging Body Glow                               |vfx\efx\wp\wp04\wp04_000               |
+|2000    |1        |First Charge                                           |vfx\efx\wp\wp04\wp04_001               |
+|2000    |2        |Second Charge                                          |vfx\efx\wp\wp04\wp04_002               |
+|2000    |3        |Third Charge                                           |vfx\efx\wp\wp04\wp04_003               |
+|2001    |0        |Charged Side Blow                                      |vfx\efx\wp\wp04\wp04_005               |
+|2001    |1        |Charged Upswing & Charged Brutal Upswing               |vfx\efx\wp\wp04\wp04_006               |
+|2001    |2        |Charged Big Bang & Charged Brutal Big Bang             |vfx\efx\wp\wp04\wp04_007               |
+|2001    |3        |Spinning Side Smash                                    |vfx\efx\wp\wp04\wp04_007               |
+|2001    |4        |Jumping Charged Attack                                 |vfx\efx\wp\wp04\wp04_005               |
+|2001    |5        |Jumping Charged Attack II                              |vfx\efx\wp\wp04\wp04_006               |
+|2001    |6        |Jumping Charged Attack III                             |vfx\efx\wp\wp04\wp04_007               |
+|2001    |7        |Midair Spinning Bludgeon                               |vfx\efx\wp\wp04\wp04_005               |
+|2001    |8        |Midair Spinning Bludgeon (II Charges)                  |vfx\efx\wp\wp04\wp04_006               |
+|2001    |9        |Midair Spinning Bludgeon (III Charges)                 |vfx\efx\wp\wp04\wp04_007               |
+|2002    |0        |Power Charge (Hammer Pulse Glow)                       |vfx\efx\wp\wp04\wp04_008               |
+|2002    |1        |Power Charge (Body Glow)                               |vfx\efx\wp\wp04\wp04_008               |
+|2003    |0        |Spin Midpoint Energy                                   |vfx\efx\wp\wp04\wp04_160               |
+|1000    |0        |Overhead Smash (Ground) (Unknown)                      |vfx\efx\cm\cm_hm\ground\cm_hm_thump_000|
+|1000    |1        |Overhead Smash (Ground) (Unknown)                      |vfx\efx\cm\cm_hm\ground\cm_hm_thump_000|
+|1000    |2        |Overhead Smash (Ground) (Unknown)                      |vfx\efx\cm\cm_hm\ground\cm_hm_thump_002|
+|1000    |3        |Overhead Smash (Ground) (Unknown)                      |vfx\efx\cm\cm_hm\ground\cm_hm_thump_002|
+|1000    |4        |Overhead Smash (Ground) (Unknown)                      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_003|
+|1000    |5        |Overhead Smash (Ground) (Unknown)                      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_003|
+|1000    |6        |Overhead Smash (Ground) (Unknown)                      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_003|
+|1001    |0        |Charge Follow Up (Ground)(Unknown)                     |vfx\efx\cm\cm_hm\ground\cm_hm_thump_000|
+|1001    |1        |Charge Follow Up (Ground)(Unknown)                     |vfx\efx\cm\cm_hm\ground\cm_hm_thump_001|
+|1002    |0        |Charged Brutal Upswing (Ground)                        |vfx\efx\cm\cm_hm\ground\cm_hm_thump_001|
+|1003    |0        |Spinning Follow Up/Strong Upswing (Ground) (Unknown)   |vfx\efx\cm\cm_hm\ground\cm_hm_thump_001|
+|1003    |1        |Spinning Follow Up/Strong Upswing (Ground) (Unknown)   |vfx\efx\cm\cm_hm\ground\cm_hm_thump_001|
+|1004    |0        |Charged Side Blow (Ground) (Unknown)                   |vfx\efx\cm\cm_hm\ground\cm_hm_thump_001|
+|1004    |1        |Charged Side Blow (Ground) (Unknown)                   |vfx\efx\cm\cm_hm\ground\cm_hm_touch_003|
+|1005    |0        |Jumping Charge Smash (Ground)(Unknown)                 |vfx\efx\cm\cm_hm\ground\cm_hm_thump_002|
+|1005    |1        |Jumping Charge Smash (Ground)(Unknown)                 |vfx\efx\cm\cm_hm\ground\cm_hm_thump_000|
+|1005    |2        |Jumping Charge Smash (Ground)(Unknown)                 |vfx\efx\cm\cm_hm\ground\cm_hm_thump_000|
+|1006    |0        |Big Bang (Ground) (Unknown)                            |vfx\efx\cm\cm_hm\ground\cm_hm_thump_002|
+|1006    |1        |Big Bang (Ground) (Unknown)                            |vfx\efx\cm\cm_hm\ground\cm_hm_thump_001|
+|1006    |2        |Big Bang (Ground) (Unknown)                            |vfx\efx\cm\cm_hm\ground\cm_hm_thump_000|
+|1009    |0        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_000|
+|1009    |1        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_001|
+|1009    |2        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_002|
+|1009    |3        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_003|
+|1009    |4        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_004|
+|1009    |5        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_005|
+|1009    |6        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_006|
+|1009    |7        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_007|
+|1009    |8        |Ground Slash (Any attack that scrapes the ground)      |vfx\efx\cm\cm_hm\ground\cm_hm_touch_008|
+|1010    |0        |Spinning Bludgeon (Hammer Glow)                        |vfx\efx\wp\wp04\wp04_004               |
+|1020    |0        |Claw Finisher Smash                                    |vfx\efx\wp\wp04\wp04_009               |
+|1020    |1        |Claw Finisher Post Smash Hits effects (Descending hits)|vfx\efx\cm\cm_hm\etc\cm_claw_wp_000    |
+|1020    |2        |Unknown                                                |vfx\efx\wp\wp04\wp04_009               |
+|1500    |0        |Sharpen                                                |vfx\efx\cm\cm_hm\etc\cm_hm_sharpen_001 |
+|1500    |1        |Unknown                                                |vfx\efx\cm\cm_hm\ground\cm_hm_touch_000|
+|1500    |2        |Unknown                                                |vfx\efx\cm\cm_hm\ground\cm_hm_drop_000 |
+|0       |0        |Frostcraft (Unknown)                                   |vfx\efx\wp\wp04\wp04_skill_000         |
+|0       |1        |Frostcraft (Unknown)                                   |vfx\efx\wp\wp04\wp04_skill_000         |
+|0       |2        |Frostcraft (Unknown)                                   |vfx\efx\wp\wp04\wp04_skill_000         |
+|50      |0        |Unknown                                                |vfx\efx\cm\cm_hm\ground\cm_hm_drop_000 |
+|50      |1        |Unknown                                                |vfx\efx\cm\cm_hm\ground\cm_hm_drop_000 |
 
-| Animation ID | Animation Name |
-| ------------- | ------------------- |
-|000| Not detected|
-|001|1 Stage Accumulation Special Effect|
-|002|2 Phase Accumulation Special Effect|
-|003|3 Stage Accumulation Special Effect|
-|004| Powerful (Strong) Strike (3rd-order Powerful Attack) Special Effect|
-|005| Intensive Swing (First-order Intensive Attack) Special Effect|
-|006| Accelerated Pressure (2nd-order Accelerated Attack) Special Effect|
-|007| Boost (Strong) Strike (3rd-order Boost Attack) Another special effect (maybe, because my 04 file for 07 is the same special effect)|
-|008| Accumulation effect (Accumulation stage press the right button of the Accumulation)|
-|160| I can't figure out what it is.|
-
-PS Because no hammer has been used, the possible test method is incomplete.
 
 ### Hunting Horn
 wp05/wp05_0XX.efx
