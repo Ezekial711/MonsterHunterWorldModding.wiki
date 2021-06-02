@@ -70,6 +70,7 @@
   * [Rotating, Moving and Resizing in Blender](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Rotating,-Moving-and-Resizing-in-Blender)
   * [How to Split a Single Mesh Outfit into Player Equippable Parts](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/How-to-Split-a-Single-Mesh-Outfit-into-Player-Equippable-Parts)
   * [Jigglebone Chains (.ctc) and Colliders (.ccl)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Jigglebone-Chains-(CTC)-and-Colliders-(CCL))
+  * [Axial CTC Rotations](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Axial-Limitation-Tracking-Constraint)
   * [Editing Hair Models and Materials](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Hair-Models-and-Materials)
   * [Useful Blender Scripts](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Useful-Blender-Scripts)
   * [[external page] How to Make All Polygons Into Triangles (Required for MHW models)](https://blender.stackexchange.com/questions/19253/how-to-make-all-polygons-into-triangles)
