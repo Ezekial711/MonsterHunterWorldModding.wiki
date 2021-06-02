@@ -73,10 +73,12 @@ def serializeMatrix(m):
 sm = lambda : serializeMatrix(bpy.context.active_object.matrix_world)
 ```
 
-and calling     
+and calling 
+    
 `
 sm()
 `  
+
 we get  
 
 ```
