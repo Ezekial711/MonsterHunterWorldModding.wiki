@@ -294,14 +294,15 @@ struct AlignedStructure{
 ## Bitfields
 As mentioned at the very beginning, very formally speaking the file is not bytes but BITS. This means one can have multiple variables crammed inside of bytes. Even worse, nothing really stops one from just ramming multibyte abominations that have weird bit separations. This aren't standard but still present. Particularly horrible examples include the way weights are stored in the mod3 format. Weights fit in an int32 but in reality there's 3 10-bit values and 2 bits used for "other". In general bit variables are fitted inside a byte aligned variable.
 
-To declare bit level sub-variables on some byte aligned container 010 provides the syntax:
+To declare bit level sub-variables on some byte aligned container 010 provides the syntax:  
 
-´´´ 
+´´´   
    int16 field1:3;
    int16 field2:4;
    int16 field3:8; 
    int8 field4:6;
-´´´
+´´´  
+
 Where the value after the colon is the number of bits the variable is made of. Missing bits are autocompleted to align with the field they belong to, in this case there's an implicit 1-bit field after field3 so that the next field starts on a byte alignment as the underlying bound changed and 2-bit field after field4.
 
 ## Size Prefaced Arrays
