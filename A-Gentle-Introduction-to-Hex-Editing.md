@@ -307,7 +307,12 @@ Comparative Analysis is based on comparing multiple files with the same extensio
 With knowledge of programming languages it's possible to extend this to massed analysis. Pooling what values can be found under certain variables which is helpful if, for example, a certain float is always between -360 and 360, odds are it's an angle. Experience tends to inform what certain value pools can represent. Integers with bounded values tend to be counts or enumerations.
 
 ## Poke and Prod
-Modifying a file and loading into the game and seeing what has changed. It's a quick and dirty approach that yields 
+Modifying a file and loading into the game and seeing what has changed. It's a quick and dirty approach that yields results fast. Replacing files with another with the same extension allows one to know what set of things a file might control.
 
 ## Documentation Lookup
-* The Data Type Information Approach
+Looking up either official documentation for similar formats (or formats on the same family, for example looking at fbx and obj when analyzing mod3 as all are model formats), previously reversed formats for older versions of the engine, or other formats in the same game tends to be good starting points. Furthermore documentation about function, specifically what the file controls and how is helpful for labelling variables but also for understanding some more complex functionality specially when complex structures such as trees and graphs are involved.
+
+# The Data Type Information Approach
+This approach is limited to games where there's a Data Type enumeration and will focus on SOME of the many avenues for exploiting this very rich source of information.
+
+## Set-Up
