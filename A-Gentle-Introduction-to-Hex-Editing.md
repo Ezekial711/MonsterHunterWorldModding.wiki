@@ -299,5 +299,15 @@ struct PascalString{
 }
 ´´´
 
-* Common Approaches: Comparative Analysis, Poke and Prod, Documentation Lookup
+# Common Approaches
+Some of the more common high-level approaches to mapping a file are listed below
+## Comparative Analysis 
+Comparative Analysis is based on comparing multiple files with the same extension. Comparing between file sizes is extremely useful at finding substructure counts, identifying the presence of variable sized structures (for example if the file sizes always jump between specific sizes it probably means there are no variable sized structures, only variable count of fixed size structure), and when comparing headers. It's also useful for testing consistency within the template variables, it allows cross referencing if type hypothesis are valid within the sample.
+
+With knowledge of programming languages it's possible to extend this to massed analysis. Pooling what values can be found under certain variables which is helpful if, for example, a certain float is always between -360 and 360, odds are it's an angle. Experience tends to inform what certain value pools can represent. Integers with bounded values tend to be counts or enumerations.
+
+## Poke and Prod
+Modifying a file and loading into the game and seeing what has changed. It's a quick and dirty approach that yields 
+
+## Documentation Lookup
 * The Data Type Information Approach
