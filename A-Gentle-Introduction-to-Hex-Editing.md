@@ -1,0 +1,273 @@
+# Preface
+One of the more important skills for modding research is Hex Editing. Most articles cover practical aspects of hex editing for specific edits. This is a general guide to hex editing and templating, it covers:
+* Understanding Computer Storage of Primitive Variables and Values
+* Intermediate Structures (Structs) and writing 010 Templates
+* Common Patterns: Alignment and Padding, Bitflags, Size Prefaced Arrays, Pascal Strings, Pointer List
+* Common Approaches: Comparative Analysis, Poke and Prod, Documentation Lookup
+* The Data Type Information Approach
+
+The guide assumes you have 010 Editor (either the paid version or repeatedly reinstalling it to continue having access to templates).
+
+# Data Storage and Representation
+Computers store all data as numbers. In fact, when looking at a file at "raw" level, one simply gets a soup of numbers.  
+
+![Number Soup](https://cdn.discordapp.com/attachments/521438182311460879/855883729565515806/unknown.png)  
+
+Even text and more complex data ends up as just series of numbers. Even the hex view itself is misleading, data can stored straight out as binary numbers (string of 0s and 1s), with no real delimitation of where values start and end. Most of the time though data is compartmentalized in groupings of 8 bits (a bit being a 0/1), this groupings are labelled bytes which is what the hex view displays.
+
+A file doesn't store information on itself about how it should be interpreted. Even a tiny file consisting only of 4 bytes can be interpreted in nearly infinite ways. It's up to the application reading the file to decide how to parse the data contained there. Reverse engineering a file consists of making best-effort guesses into how to interpret the hex soup that makes up a file. 
+
+## Primitive Data Types
+
+In most cases, because of the above mentioned compartmentalization of data, there's a few immediate candidates on how to read groupings of hex on a file. This are known as Primitive Datatypes. Programming languages have preferential treatment of this "interpretations" of data and at some level they are the smallest (standard) units within a file:
+
+* Byte (Int8 - 1 Byte/8 Bits)
+* Short (Int16 - 2 Bytes/16 Bits)
+* Long (Int32 or Int - 4 Bytes/32 Bits)
+* Quad (Int64 - 8 Bytes/64 Bits)
+* Half-Float (HFloat - 2 Bytes/16 Bits)
+* Float (Float32 or Float - 4 Bytes/32 Bits)
+* Double (Float64 - 8 Bytes/64 Bits)
+* Char (Char - 1 Bytes/8 Bits)
+
+Of this, the integer datatypes (Byte to Quad) can be either signed or unsigned. Signed means that the number can be positive or negative, Unsigned means it can only be positive. Signed Values have the same AMOUNT of POSSIBLE VALUES, however their max range is half of the Unsigned possible values. For example SInt32 (Signed Int32) can take values between -2,147,483,648 and 2,147,483,647 while UInt32 (Unsigned Int32) can take values between 0 and 4,294,967,295. Both have a total of 4,294,967,296 possible values, but UInt32 has double the max possible value at the expense of negatives. Keep in mind Signed values are not symmetric on their range, they have one more possible value on the negatives than on the positives because 0 is considered within the positives.
+
+### Integer Data Types
+
+| Datatype    | Hex Values (Positive Range/Negative Range)| Positive Data Range | Negative Data Range | 
+| ----------- | ----------- | ----------- | ----------- |
+| UByte       | 00 - FF     | 255 | | 
+| Byte/SByte  | 00 - 7F / 80-FF | 127 | -128|
+| UInt16 | 0000 - FFFF     | 65535 | |
+| Int16/SInt16  | 0000 - 7FFF / 8000-FFFF | 32767 | -32768|
+| UInt32 | 0000 0000 - FFFF FFFF | 4,294,967,295 | |
+| Int32/SInt32  | 0000 0000 - 7FFF FFFF / 8000 0000-FFFF FFFF | 2,147,483,647 | -2,147,483,648|
+| UInt64 | 0000 0000 0000 0000- FFFF FFFF FFFF FFFF | 9,223,372,036,854,775,807 | |
+| Int64/SInt64  | 0000 0000 0000 0000 - 7FFF FFFF FFFF FFFF/ 8000 0000 0000 0000 - FFFF FFFF FFFF FFFF | 9,223,372,036,854,775,807 | -9,223,372,036,854,775,808|
+
+This data types represent Integer (or in the case of Unsigned versions of them Natural) values. They represent the "most plain" reading of the hex values and are simply the hex representation of a number (a quick primer to what exactly this means can be found on the web as Base 16 or Hex representation but isn't actually required). In 010 we can get the decimal value of a group of hex in the inspector window:
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/855892881657823252/unknown.png)
+
+The reason Byte, Short, Int and Int64 have different values is because the inspector only takes as many bytes as the datatype allows, signed and unsigned coincide when the value of the number is below the signed max value.
+
+### Floating Point Data Types 
+
+| Datatype    | Size | Representation of 1 | 
+| ----------- | ----------- | ----------- |
+| HFloat | 2 Bytes | 00 3C | 
+| Float | 4 Bytes | 00 00 80 3F | 
+| Double | 8 Bytes | 00 00 00 00 00 00 F0 3F| 
+
+Floating points represent Real numbers. Normally one can identify them because of the distinct appearance of floating point 1.0 (00 00 80 3F). They are converted from the binary representation of the hex value by interpreting the bits as sign, exponent and mantissa (a more complete overview can be found in the [Wikipedia article](https://en.wikipedia.org/wiki/Floating-point_arithmetic))
+
+### Character Data Type
+
+Strings are a somewhat more complicated topic. At the simplest case a character is a single byte which is read on a table and converted to a recognizable character. For example 41 (in hex) corresponds to the character "A" (capital A). However there's other ways to convert text to hex values, this is called the encoding. Encoding is the rule through which text is converted to hex, there's a few standard encodings (ASCII, UTF-8, UTF-16, JIST). 010 provides a helpful view of how a file looks under certain encodings:
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/855901949916741643/unknown.png)  
+UTF-16 (called Unicode by 010)  
+![](https://cdn.discordapp.com/attachments/521438182311460879/855901939341197312/unknown.png)  
+UTF-8 (called Unicode by most people)  
+![](https://cdn.discordapp.com/attachments/521438182311460879/855901929451945994/unknown.png)  
+ASCII  
+![](https://cdn.discordapp.com/attachments/521438182311460879/855901929451945994/unknown.png)  
+
+ASCII and Unicode overlap on the ASCII Range. UTF-8 coincides with ASCII on the ASCII range, but also allows non-ASCII characters such as tildes, Asian languages, etc. UTF-8 is variable size, a character can require multiple bytes and use control sequences. Control Sequences are special bytes at the start of a character that instruct the parser to read multiple bytes as a single character. UTF-16 is fixed size (2 bytes), it's not a superset or subset of UTF-8 and ASCII. It's an alternate encoding that expands the ASCII range, XX 00 in UTF-16 is equivalent to ASCII XX, but because ASCII is characters one after another they aren't properly interchangeable as seen above.
+
+A C-String, also called a null-terminated string, is a sequence of consecutive characters (not necessarily bytes, a character is a collection of bytes that map to a single text "point") with a final character called the null terminator (in all encodings the null terminator consists of only 0s, for UTF-16 the null terminator is 0000 while for ASCII and UTF-8 it's 00). C-Strings aren't a primitive per se, but they are a very low level structure that's extremely common.
+
+### Data Polysemy
+
+As mentioned before, data on a file is polysemic. There is no canonical or unique reading. One simply has bits that are read as hex sequences and those are up to the reader to interpret them as meaningful data. So a data sequence on a file can be seen as any combination of data types and used for anything the reader intends. For example the sequence:
+
+`5B 63 75 62 61 73 65 00`
+
+Can be read as 8 Int8, 4 Int16, 2 Int32 or 1 Int64, it can be read as 2 Int8 and 2 Int6, it can be read as 2 Floats or 1 Double, etc. 
+
+
+| Interpretation | Values | 
+| ----------- | ----------- |
+| 8 UInt8 | 91, 99, 117, 98, 97, 115, 101, 0 |
+| 4 UInt16 | 25435, 25205, 29537, 101 |
+| 2 UInt32 | 1651860315, 6648673 |
+| 2 UInt8 2 UInt6 | 91, 99, 25205, 29537 |
+| 2 Floats | 1.131653e+21, 9.316775e-39 |
+| 1 Double | 9.5458804643068e-307 |
+
+Of those only the 8 UInt8 really looks plausible.
+However if we take this to 010 and we look at the right side of the screen we quickly notice:
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/855907496488861716/unknown.png)
+
+We are probably dealing with a string.
+
+# Intermediate Structures (Structs)
+
+As seen before, interpreting a file is based on reading a soup of hex values in such a way that the values one gets for each field have some measure of plausibility. Data in a file (for the most part) has a reason. For example a file that we know is for models will have to store vertex position data somewhere, so we are bound to find some float in the file which corresponds to the X coordinates of a vertex in the file. At a simpler level we would have an integer somewhere which is the vertex count at some point (this isn't strictly true, some file formats have data in arrays that are meant to be read until one finds a sentinel, a specific value or set of values that indicates that an array is finished). In general interpreting a file is based on two levels, knowing the data types of every hex sequence on a file, but also labelling each of those data entries, and understanding how each variable is linked with each other and with the game.
+
+Given a byte sequence at the start of a file:
+``` 
+43 54 43 00 1C 00 00 00 00 00 00 00 E8 03 00 00 01 00 00 00 02 00 00 00
+```
+From looking at other files with the same extension we notice that the first 16 characters are always the same, furthermore when we look at them on 010 character panel:
+![](https://cdn.discordapp.com/attachments/521438182311460879/855912651359125538/unknown.png)
+
+So we can make educated guesses. We normally prefer "longer" data types than shorter since everything is plausible when read as bytes. in this case, we notice that 
+``` 
+43 54 43 00 / 1C 00 00 00 / 00 00 00 00 / E8 03 00 00 / 01 00 00 00 / 02 00 00 00
+```
+Would have relative reasonable int32 values for everything after the first value. Furthermore because we compared with other files with the same extension we know the first 3 ints are constant.
+
+In 010 we can open the template editor to help our work in figuring out how the file works:
+![](https://cdn.discordapp.com/attachments/521438182311460879/855914146847784970/unknown.png)
+
+Most files begin with what's known as a header, this normally has counts for all substructures inside a file, size declarations and other "global properties" related to the whole file. Templates are written in a C-like language, though for the purposes of hex editing and mapping one doesn't need extensive knowledge of the programming language for most basic things.
+
+The quick rules are that one starts a structure by declaring it as 
+```
+struct StructName{
+};
+```
+and then starts adding variables inside in the format of `type name;`, we can even make groupings of a same type by using the syntax `type name[n];`. For now we have:
+
+```
+struct CTCHeader{
+    char    unkn0[4];
+    int     constInt[3];
+    int     unkn1;
+    int     unkn2;
+};
+```
+Keen readers might also remember our talk about null terminated strings, also known as C-Strings, we could also write this template with the exact same results as
+```
+struct CTCHeader{
+    string  unkn0[4];
+    int     constInt[3];
+    int     unkn1;
+    int     unkn2;
+};
+```
+And we could also have permutations such as
+```
+struct CTCHeader{
+    string  unkn0;
+    int     unknInt[5];
+};
+```
+Writing templates and structuring a file is an organic process. We group and ungroup variables as we go, we add labels and comment out things as we work on a file.
+
+This is how it will look in the editor:
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/855916267441881138/unknown.png)
+
+And we can run it on the file at hand by clicking the arrow next to `Run Template`. And ... we'd get nothing back.
+
+This is because we've only said there's a structure called CTCHeader, we haven't actually said it's in the file. The `struct` keyword indicates that it's an "abstract container" we need to actually tell the template that there's an instance of one in the file. We do this by treating our struct as if it were a primitive type and giving a field a name outside any structure declaration:
+
+```
+struct CTCHeader{
+    string  unkn0;
+    int     constInt[3];
+    int     unkn1;
+    int     unkn2;
+};
+
+CTCHeader Header;
+```
+Running this yields promising results:
+![](https://cdn.discordapp.com/attachments/521438182311460879/855917395725254676/unknown.png)
+Additionally we can make some eye-candy edits by adding `< >` commands. This are not related to how the file is read (with the exception of `optimization = false>`) but how it displays on the editor. Some useful fields are `name` which changes the variable display name, `comment` which allows adding a comment and `bgcolor` which highlights the variable in our editor window.
+
+```
+struct CTCHeader{
+    string  type<name = "File Type", comment = "Always CTC", bgcolor=0xffff56>;
+    int     constInt[3]<name = "Constant Int Triplet", comment = "28,0,1000">;
+    int     unkn1;
+    int     unkn2;
+};
+```
+![](https://cdn.discordapp.com/attachments/521438182311460879/855918728860008478/unknown.png)
+
+
+CTCHeader Header;
+```
+After some comparisons on file size and whatnot we arrive to the conclussion that even the smallest file always has at least 80 bytes so we hypothesize that the header has the following structure:
+```
+struct CTCHeader {
+    string  type<name = "File Type", comment = "Always CTC", bgcolor=0xffff56>;
+    int     constInt[3]<name = "Constant Int Triplet", comment = "28,0,1000">;
+    int     unkn1;
+    int     unkn2;
+    byte    unkn3[0x38];
+};
+
+CTCHeader Header;
+```
+We then notice that the file size is somewhat related to unkn1 and unkn2. In particular, that unkn1 increases the file by 80 bytes per, and unkn2 by 112 bytes. This makes us consider that they are counts for substructures, one 80 bytes and another 112 bytes long.
+
+```
+struct CTCHeader {
+    string  type<name = "File Type", comment = "Always CTC", bgcolor=0xffff56>;
+    int     constInt[3]<name = "Constant Int Triplet", comment = "28,0,1000">;
+    int     count1;
+    int     count2;
+    byte    unkn3[0x38];
+};
+struct CTCSubstructure1{
+    byte    unkn[80];
+};
+struct CTCSubstructure2{
+    byte    unkn[112];
+};
+
+CTCHeader Header;
+```
+We still need a way of saying we have count1 of CTCSubstructure1 and count2 of CTCSubstructure2. We'd also prefer to start grouping things in some bigger structure that encapsulates the whole file. We can use any structure defined on the file as if it were a primitive (in fact we did this before in the template to have it show up on the results) and then assign it a name. We can then use members (sub-properties) of a previously defined property by using the dot. For example `Header.count1` would give us the value at count1 if we had a variable called Header of type CTCHeader.
+```
+struct CTCHeader {
+    string  type<name = "File Type", comment = "Always CTC", bgcolor=0xffff56>;
+    int     constInt[3]<name = "Constant Int Triplet", comment = "28,0,1000">;
+    int     count1;
+    int     count2;
+    byte    unkn3[0x38];
+};
+struct CTCSubstructure1{
+    byte    unkn[80];
+};
+struct CTCSubstructure2{
+    byte    unkn[112];
+};
+struct CTCFile{
+    CTCHeader Header;
+    CTCSubstructure1 Subs1[Header.count1];
+    CTCSubstructure2 Subs2[Header.count2];
+};
+
+CTCFile Ctc;
+```
+The dot operator also can be chained, for example `Ctc.Header.count1` would return the count1 value in this case. From this point on, we'd start trying to find reliable groupings of bytes and interpreting them in similar manner. We test this template on files with the same extension to confirm if it manages to both, cover all files completely (no untemplated bytes), exactly (template doesn't fail because no values left to read) and consistently (a field we say is a float, is always a reasonable value for a float and not strange 1e-32 in some files but not in others). This last condition, consistency, sometimes might have issues, sometimes a value before can indicate that the type of a field is different. Sometimes a variable has special sentinel values that indicate it should be read differently (for example FFFFFFFF is an invalid float value in most cases but might be used as a special value to indicate that the float will operate in some special manner). This DO require some knowledge of basic C to work with (conditionals) and will not be covered by this guide.
+
+
+
+
+
+
+
+
+
+
+
+
+```
+struct HEADER {
+    char    filetype[4] <name="File Type">;
+    int     unknownsConstantIntSet[3];
+    int     numARecords <name="Number of Bone Chains", bgcolor=0xffff56, comment = "Chain Count">;
+    int     numBRecords <name="Number of Bones", bgcolor=0xffff60, comment = "Node Count">;
+};
+```
+
+* Common Patterns: Alignment and Padding, Bitflags, Size Prefaced Arrays, Pascal Strings, Pointer List
+* Common Approaches: Comparative Analysis, Poke and Prod, Documentation Lookup
+* The Data Type Information Approach
