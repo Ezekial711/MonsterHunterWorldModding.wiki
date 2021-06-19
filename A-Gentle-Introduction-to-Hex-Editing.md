@@ -153,25 +153,23 @@ and then starts adding variables inside in the format of `type name;`, we can ev
 ```
 struct CTCHeader{
     char    unkn0[4];
-    int     constInt[3];
-    int     unkn1;
-    int     unkn2;
+    int     unkns[5];
 };
 ```
 Keen readers might also remember our talk about null terminated strings, also known as C-Strings, we could also write this template with the exact same results as
 ```
 struct CTCHeader{
-    string  unkn0[4];
-    int     constInt[3];
-    int     unkn1;
-    int     unkn2;
+    string  unkn0;
+    int     unkns[5];
 };
 ```
-And we could also have permutations such as
+And with our knowledge that 3 of those Ints are fixed we can write thus.
 ```
 struct CTCHeader{
     string  unkn0;
-    int     unknInt[5];
+    int     constInt[3];
+    int     unkn1;
+    int     unkn2;
 };
 ```
 Writing templates and structuring a file is an organic process. We group and ungroup variables as we go, we add labels and comment out things as we work on a file.
@@ -182,7 +180,7 @@ This is how it will look in the editor:
 
 And we can run it on the file at hand by clicking the arrow next to `Run Template`. And ... we'd get nothing back.
 
-This is because we've only said there's a structure called CTCHeader, we haven't actually said it's in the file. The `struct` keyword indicates that it's an "abstract container" we need to actually tell the template that there's an instance of one in the file. We do this by treating our struct as if it were a primitive type and giving a field a name outside any structure declaration:
+This is because we've only said there's a structure called CTCHeader, we haven't actually said it's in the file. The `struct` keyword indicates that it's a possible data type we need to actually tell the template that there's an instance of one in the file. We do this by treating our struct as if it were a primitive type and giving a field a name outside any structure declaration:
 
 ```
 struct CTCHeader{
@@ -210,7 +208,7 @@ CTCHeader Header;
 ```
 ![](https://cdn.discordapp.com/attachments/521438182311460879/855918728860008478/unknown.png)
 
-After some comparisons on file size and whatnot we arrive to the conclussion that even the smallest file always has at least 80 bytes so we hypothesize that the header has the following structure:
+After some comparisons on file size and whatnot we arrive to the conclusion that even the smallest file always has at least 80 bytes so we hypothesize that the header has the following structure:
 ```
 struct CTCHeader {
     string  type<name = "File Type", comment = "Always CTC", bgcolor=0xffff56>;
@@ -264,7 +262,7 @@ struct CTCFile{
 
 CTCFile Ctc;
 ```
-The dot operator also can be chained, for example `Ctc.Header.count1` would return the count1 value in this case. From this point on, we'd start trying to find reliable groupings of bytes and interpreting them in similar manner. We test this template on files with the same extension to confirm if it manages to both, cover all files completely (no untemplated bytes), exactly (template doesn't fail because no values left to read) and consistently (a field we say is a float, is always a reasonable value for a float and not strange 1e-32 in some files but not in others). This last condition, consistency, sometimes might have issues, sometimes a value before can indicate that the type of a field is different. Sometimes a variable has special sentinel values that indicate it should be read differently (for example FFFFFFFF is an invalid float value in most cases but might be used as a special value to indicate that the float will operate in some special manner). This DO require some knowledge of basic C to work with (conditionals) and will not be covered by this guide.
+The dot operator also can be chained, for example `Ctc.Header.count1` would return the count1 value in this case. From this point on, we'd start trying to find reliable groupings of bytes and interpreting them in similar manner. We test this template on files with the same extension to confirm if it manages to both, cover all files completely (there are no untemplated bytes), exactly (the template doesn't fail because no values left to read) and consistently (a field we say is a float, is always a reasonable value for a float and not a strange 1e-32 in some files but not in others). This last condition, consistency, sometimes might have issues, sometimes a value before can indicate that the type of a field is different. Sometimes a variable has special sentinel values that indicate it should be read differently (for example FFFFFFFF is an invalid float value in most cases but might be used as a special value to indicate that the float will operate in some special manner). This DO require some knowledge of basic C to work with (conditionals) and will not be covered by this guide.
 
 Templates allow us to quickly edit files by using the interpreted fields directly instead of by hex fiddling. Double Clicking on the value on a template variable changes it on the corresponding editor window.
 
