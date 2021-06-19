@@ -7,6 +7,7 @@ One of the more important skills for modding research is Hex Editing. Most artic
 * The Data Type Information Approach
 
 The guide assumes you have 010 Editor (either the paid version or repeatedly reinstalling it to continue having access to templates).
+If you have observations, recommendations, corrections or requests to expand sections you can contact me under *&#7932 (Asterisk Ampersand) in Discord.
 
 # Data Storage and Representation
 Computers store all data as numbers. In fact, when looking at a file at "raw" level, one simply gets a soup of numbers.  
