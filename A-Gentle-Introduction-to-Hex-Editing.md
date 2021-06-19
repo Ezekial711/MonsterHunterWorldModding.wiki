@@ -2,7 +2,7 @@
 One of the more important skills for modding research is Hex Editing. Most articles cover practical aspects of hex editing for specific edits. This is a general guide to hex editing and templating, it covers:
 * Understanding Computer Storage of Primitive Variables and Values
 * Intermediate Structures (Structs) and writing 010 Templates
-* Common Data Patterns: Alignment and Padding, Bitflags, Size Prefaced Arrays, Pascal Strings, Pointer List
+* Common Data Patterns: Alignment and Padding, Bitfields, Size Prefaced Arrays, Pascal Strings
 * Common Approaches: Comparative Analysis, Poke and Prod, Documentation Lookup
 * The Data Type Information Approach
 
@@ -251,12 +251,53 @@ Templates allow us to quickly edit files by using the interpreted fields directl
 
 ![](https://cdn.discordapp.com/attachments/521438182311460879/855924008993030154/unknown.png)
 
-
 # Common Data Patterns
+There's some common "irregularities" that might show up sometimes.
 ## Alignment and Padding
-## Bitflags
+On occasions the size of some substructures might seem to vary, but the "extra bytes" are always 0. Furthermore it happens that those extra bytes happen to make the next structure start at an editor position that lines up nicely with the vertical divisions (4,8,16 bytes from the start of the file). This extra bytes are called padding, and the whole idea is called alignment. This tend to be common in visual formats because GPUs have considerably faster read times for data that happens to be aligned like this. 
+
+When dealing with alignment, the following template code is useful to declare that a field will be aligned with the start of the file.
+
+```
+struct padding(int bitalignment){
+    local int bytealign;
+    bytealign = bitalignment/8;
+    local uint64 start = FTell();
+    byte paddingBytes[(-start)%bytealign];
+};
+
+struct AlignedStructure{
+    int exampleInt[8];
+    string varSizeString;
+    float moreExample;
+    padding alignment(16);//8 for byte, 16 for short, 32 for int, 64 for int64
+};
+```
+
+## Bitfields
+As mentioned at the very beginning, very formally speaking the file is not bytes but BITS. This means one can have multiple variables crammed inside of bytes. Even worse, nothing really stops one from just ramming multibyte abominations that have weird bit separations. This aren't standard but still present. Particularly horrible examples include the way weights are stored in the mod3 format. Weights fit in an int32 but in reality there's 3 10-bit values and 2 bits used for "other". In general bit variables are fitted inside a byte aligned variable.
+
+To declare bit level sub-variables on some byte aligned container 010 provides the syntax:
+
+´´´ 
+   int16 field1:3;
+   int16 field2:4;
+   int16 field3:8; 
+   int8 field4:6;
+´´´
+Where the value after the colon is the number of bits the variable is made of. Missing bits are autocompleted to align with the field they belong to, in this case there's an implicit 1-bit field after field3 so that the next field starts on a byte alignment as the underlying bound changed and 2-bit field after field4.
+
 ## Size Prefaced Arrays
+As a general pattern it's common for arrays of a datatype to be prefaced by an int which determines the number of entries.
+
 ## Pascal Strings
-## Pointer List
+Pascal Strings, named after the programming language Pascal, are char arrays prefaced by an int indicating their size. They are size prefaced arrays of type char but for historical reasons are given explicit mention.
+´´´ 
+struct PascalString{
+   byte len;
+   char string[len];
+}
+´´´
+
 * Common Approaches: Comparative Analysis, Poke and Prod, Documentation Lookup
 * The Data Type Information Approach
