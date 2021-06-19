@@ -353,8 +353,17 @@ with open("CTCNode.ct","w") as outTable:
 ```
 
 ### Preparing Files
-A next step is trying to tie values seen in files to values in memory. A simple approach to doing this is having "unique" values on each field on a file, even if this values would otherwise be irregular or illegal for the file. In this particular case we write sequential values starting from 80 and increasing one by one for each field, even for floats. The resulting CTC file does not properly display but it IS loaded into memory. If the file were to fail to load one would have to compromise and allow some fields to be unaltered.
+A next step is trying to tie values seen in files to values in memory. A simple approach to doing this is having "unique" values on each field on a file, even if this values would otherwise be irregular or illegal for the file. In this particular case we write sequential values starting from 1 (a higher value such as 80 would have been better) and increasing one by one for each field, even for floats. The resulting CTC file does not properly display but it IS loaded into memory. If the file were to fail to load one would have to compromise and allow some fields to be unaltered.
 
+### Analyzing in Memory
 Loading up the game, Cheat Engine, and loading the table. One enters a restricted environment to minimize the number of instances of the class of interest. In the case of CTCs for example the training arena with a character in an armor without ctcs except the prepared one, a weapon with CTCs dummied out, and a palico in an armor without ctcs.
 
-We scan for the class vftable (in this case: vftable:0x1435715C8) this value is present at offset 0 for each occurrence of the class.
+![An armor without CTCs, all weapon ctcs dummied out, and a palico without CTCs](https://cdn.discordapp.com/attachments/521438182311460879/855946434225897492/unknown.png)
+
+![Cheat engine table loaded](https://cdn.discordapp.com/attachments/521438182311460879/855946743492116520/unknown.png)
+
+We scan for the class vftable (in this case: vftable:0x1435715C8) this value is present at offset 0 for each occurrence of the class. Because of the careful setup there's only one instance of the class. If you get multiple instances it will require some more work.
+![](https://cdn.discordapp.com/attachments/521438182311460879/855946974136893450/unknown.png)
+We recalculate the table base address to the one of our result (Control+C on the Address on the results list and ´Recalculate New Address´ will immediately set it to that.
+![](https://cdn.discordapp.com/attachments/521438182311460879/855947641086935050/unknown.png)
+We notice that some of our prepared values went through (17,9,10,18) and we can now label the variables that we gave those values with the names that the DTI provided for us.
