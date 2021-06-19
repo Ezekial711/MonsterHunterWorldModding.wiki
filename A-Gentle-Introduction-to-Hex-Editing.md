@@ -315,5 +315,46 @@ Looking up either official documentation for similar formats (or formats on the 
 # The Data Type Information Approach
 This approach is limited to games where there's a Data Type enumeration and will focus on SOME of the many avenues for exploiting this very rich source of information. In particular this will focus on MHW iteration of the DTI Property Enumeration. DTI stands for Data Type Information and consists of a reverse engineering of all of the classes in the game (in the Object Oriented Programming sense). It includes a wealth of information of what fields a structure has, it includes a lot of memory analysis utilities, etc. It might be the single most valuable general format reversing document around outside of someone having direct leaks of the MTFramework documentation.
 
+This section has higher technical requirements than the ones before. It's recommended to have python installed and some familiarity with running it. Cheat Engine is also required to make the most of the contents of the following section.
+
 ## Set-Up
 The DTI dump was developed by Andoryuuta and the dumper utility can be found at this [link](https://github.com/Andoryuuta/MHW-ClassPropDump). An existing premade dump can be found at this [link](https://github.com/Andoryuuta/MHW-DTI-Dumps/blob/main/dti_prop_dump.h). It's recommended to download it with `Save Link As`, the document is gargantuan and will make most browsers die. It's recommended to use Notepad++ to open the file for cursory checks. 
+
+At this instance one can browse the DTI for classes named similarly to the file one is working on or which imply functionality similar to the file of interest. Sometimes the fields in memory align with the fields in the file and one's work is basically done as the DTI has the type and variable name. Sometimes they don't and they are shuffled around and one side has more or less fields.
+
+## File to Memory
+### Exploiting Classes
+One needs to have a good guess for relevant classes in the DTI related to the file in question. Copying the class declarations from the DTI and feeding them to the CT converter found [here](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/DTI_Prop_CT_Generator.py) will create a Cheat Table to more directly visualize classes in memory.
+
+A usage example within the python interpreter:
+```python
+dtt = """// uCnsTinyChain::cChainNode vftable:0x1435715C8, Size:0x1E0, CRC32:0x4AF2141C
+class uCnsTinyChain::cChainNode /*: uCnsGroup::cNode, MtObject*/ {
+	s32 'mJointNo'                                    ; // Offset:0x8, Var, CRC32:0x673E4986, Flags:0x0
+	f32 'mR'                                          ; // Offset:0x1C, Var, CRC32:0xEB10C832, Flags:0x0
+	matrix44 'mAngleAxis'                             ; // Offset:0x30, Var, CRC32:0x50680E2B, Flags:0x0
+	f32 'mMass'                                       ; // Offset:0x70, Var, CRC32:0xB50A905A, Flags:0x0
+	f32 'mElasticCoef'                                ; // Offset:0x74, Var, CRC32:0xA8EB81C7, Flags:0x0
+	f32 'mWindCoef'                                   ; // Offset:0x78, Var, CRC32:0xDD2AE1AD, Flags:0x0
+	matrix44 'mMat'                                   ; // Offset:0x90, Var, CRC32:0x443BFE6D, Flags:0x0
+	vector3 'mJointScale'                             ; // Offset:0x1D0, Var, CRC32:0x6A417252, Flags:0x1000
+	f32 'mWidthRate'                                  ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x1402EB6E0, Setter:0x142390A60, CRC32:0xF969DBD0, Flags:0x80000
+	f32 'mAngleLimit'                                 ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x14238EC90, Setter:0x142390A50, CRC32:0x5C958227, Flags:0x80000
+	u32 'mAngleMode'                                  ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x141191820, Setter:0x142390AE0, CRC32:0x42ADCF7A, Flags:0x80000
+	u32 'ShapeScroll'                                 ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x14238F250, Setter:0x1423913F0, CRC32:0xD2AB4C91, Flags:0x80000
+	u32 'ShapeObject'                                 ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x14238F240, Setter:0x1423913D0, CRC32:0x9711D9FE, Flags:0x80000
+	u32 'mAttr'                                       ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x142370230, Setter:0x142390B00, CRC32:0xDD77E828, Flags:0x80000
+	u32 'mRefJntNo'                                   ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x1402EB760, Setter:0x14044EA90, CRC32:0x8D4FE80A, Flags:0x80000
+	u32 'mRotMode'                                    ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x14238F230, Setter:0x1423913C0, CRC32:0x8635A16B, Flags:0x80000
+	u32 'mAttach'                                     ; // Offset:0x7FFFFFFFFFFFFFFF, PSEUDO-PROP, Getter:0x1422F4540, Setter:0x142390AF0, CRC32:0xE055D5B0, Flags:0x80000
+};""".split("\n")
+with open("CTCNode.ct","w") as outTable:
+     outTable.write(createCT(*parseEntries(dtt)))
+```
+
+### Preparing Files
+A next step is trying to tie values seen in files to values in memory. A simple approach to doing this is having "unique" values on each field on a file, even if this values would otherwise be irregular or illegal for the file. In this particular case we write sequential values starting from 80 and increasing one by one for each field, even for floats. The resulting CTC file does not properly display but it IS loaded into memory. If the file were to fail to load one would have to compromise and allow some fields to be unaltered.
+
+Loading up the game, Cheat Engine, and loading the table. One enters a restricted environment to minimize the number of instances of the class of interest. In the case of CTCs for example the training arena with a character in an armor without ctcs except the prepared one, a weapon with CTCs dummied out, and a palico in an armor without ctcs.
+
+We scan for the class vftable (in this case: vftable:0x1435715C8) this value is present at offset 0 for each occurrence of the class.
