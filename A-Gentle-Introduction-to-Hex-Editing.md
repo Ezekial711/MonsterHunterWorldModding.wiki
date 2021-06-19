@@ -385,3 +385,5 @@ We scan for the class vftable (in this case: vftable:0x1435715C8) this value is 
 We recalculate the table base address to the one of our result (Control+C on the Address on the results list and ´Recalculate New Address´ will immediately set it to that.
 ![](https://cdn.discordapp.com/attachments/521438182311460879/855947641086935050/unknown.png)
 We notice that some of our prepared values went through (17,9,10,18) and we can now label the variables that we gave those values with the names that the DTI provided for us.
+
+From this point it's possible to poke around in memory and in the files and seeing how values in files reflect in memory, and similarly how they are called by using breakpoints and traces.
