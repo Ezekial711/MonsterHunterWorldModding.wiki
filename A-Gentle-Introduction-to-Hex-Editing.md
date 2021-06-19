@@ -2,7 +2,7 @@
 One of the more important skills for modding research is Hex Editing. Most articles cover practical aspects of hex editing for specific edits. This is a general guide to hex editing and templating, it covers:
 * Understanding Computer Storage of Primitive Variables and Values
 * Intermediate Structures (Structs) and writing 010 Templates
-* Common Patterns: Alignment and Padding, Bitflags, Size Prefaced Arrays, Pascal Strings, Pointer List
+* Common Data Patterns: Alignment and Padding, Bitflags, Size Prefaced Arrays, Pascal Strings, Pointer List
 * Common Approaches: Comparative Analysis, Poke and Prod, Documentation Lookup
 * The Data Type Information Approach
 
@@ -186,12 +186,11 @@ struct CTCHeader{
     int     unkn1;
     int     unkn2;
 };
-```
-![](https://cdn.discordapp.com/attachments/521438182311460879/855918728860008478/unknown.png)
-
 
 CTCHeader Header;
 ```
+![](https://cdn.discordapp.com/attachments/521438182311460879/855918728860008478/unknown.png)
+
 After some comparisons on file size and whatnot we arrive to the conclussion that even the smallest file always has at least 80 bytes so we hypothesize that the header has the following structure:
 ```
 struct CTCHeader {
@@ -248,26 +247,16 @@ CTCFile Ctc;
 ```
 The dot operator also can be chained, for example `Ctc.Header.count1` would return the count1 value in this case. From this point on, we'd start trying to find reliable groupings of bytes and interpreting them in similar manner. We test this template on files with the same extension to confirm if it manages to both, cover all files completely (no untemplated bytes), exactly (template doesn't fail because no values left to read) and consistently (a field we say is a float, is always a reasonable value for a float and not strange 1e-32 in some files but not in others). This last condition, consistency, sometimes might have issues, sometimes a value before can indicate that the type of a field is different. Sometimes a variable has special sentinel values that indicate it should be read differently (for example FFFFFFFF is an invalid float value in most cases but might be used as a special value to indicate that the float will operate in some special manner). This DO require some knowledge of basic C to work with (conditionals) and will not be covered by this guide.
 
+Templates allow us to quickly edit files by using the interpreted fields directly instead of by hex fiddling. Double Clicking on the value on a template variable changes it on the corresponding editor window.
+
+![](https://cdn.discordapp.com/attachments/521438182311460879/855924008993030154/unknown.png)
 
 
-
-
-
-
-
-
-
-
-
-```
-struct HEADER {
-    char    filetype[4] <name="File Type">;
-    int     unknownsConstantIntSet[3];
-    int     numARecords <name="Number of Bone Chains", bgcolor=0xffff56, comment = "Chain Count">;
-    int     numBRecords <name="Number of Bones", bgcolor=0xffff60, comment = "Node Count">;
-};
-```
-
-* Common Patterns: Alignment and Padding, Bitflags, Size Prefaced Arrays, Pascal Strings, Pointer List
+# Common Data Patterns
+## Alignment and Padding
+## Bitflags
+## Size Prefaced Arrays
+## Pascal Strings
+## Pointer List
 * Common Approaches: Comparative Analysis, Poke and Prod, Documentation Lookup
 * The Data Type Information Approach
