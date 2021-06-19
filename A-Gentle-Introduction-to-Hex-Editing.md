@@ -1,10 +1,28 @@
 # Preface
 One of the more important skills for modding research is Hex Editing. Most articles cover practical aspects of hex editing for specific edits. This is a general guide to hex editing and templating, it covers:
-* Understanding Computer Storage of Primitive Variables and Values
-* Intermediate Structures (Structs) and writing 010 Templates
-* Common Data Patterns: Alignment and Padding, Bitfields, Size Prefaced Arrays, Pascal Strings
-* Common Approaches: Comparative Analysis, Poke and Prod, Documentation Lookup
-* The Data Type Information Approach
+
+- [Data Storage and Representation](#data-storage-and-representation)
+  * [Primitive Data Types](#primitive-data-types)
+    + [Integer Data Types](#integer-data-types)
+    + [Floating Point Data Types](#floating-point-data-types)
+    + [Character Data Type](#character-data-type)
+    + [Data Polysemy](#data-polysemy)
+- [Intermediate Structures (Structs) and 010 Template Writing and Editing](#intermediate-structures--structs-)
+- [Common Data Patterns](#common-data-patterns)
+  * [Alignment and Padding](#alignment-and-padding)
+  * [Bitfields](#bitfields)
+  * [Size Prefaced Arrays](#size-prefaced-arrays)
+  * [Pascal Strings](#pascal-strings)
+- [Common Approaches](#common-approaches)
+  * [Comparative Analysis](#comparative-analysis)
+  * [Poke and Prod](#poke-and-prod)
+  * [Documentation Lookup](#documentation-lookup)
+- [The Data Type Information Approach](#the-data-type-information-approach)
+  * [Set-Up](#set-up)
+  * [File to Memory](#file-to-memory)
+    + [Exploiting Classes](#exploiting-classes)
+    + [Preparing Files](#preparing-files)
+    + [Analyzing in Memory](#analyzing-in-memory)
 
 The guide assumes you have 010 Editor (either the paid version or repeatedly reinstalling it to continue having access to templates).  
 If you have observations, recommendations, corrections or requests to expand sections you can contact me under *&#7932 (Asterisk Ampersand) in Discord.
