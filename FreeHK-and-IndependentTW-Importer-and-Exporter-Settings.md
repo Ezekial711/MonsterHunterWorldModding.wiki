@@ -1,8 +1,14 @@
+![](https://cdn.discordapp.com/attachments/521438182311460879/875109897333788712/TinyLogo.fw.png)
+
 # Importer Options
+![](https://cdn.discordapp.com/attachments/521438182311460879/875133059022864414/unknown.png)
+
 ## Mod3 Importer
 When importing a model with a skeleton for use with animations, remember to set "Animation Armature" on the skeleton drop down, otherwise animations won't work on the meshes.
 
 ## LMT Importer
+![](https://cdn.discordapp.com/attachments/521438182311460879/875100055537848320/unknown.png)
+
 ### Clear Actions before Import
 Deletes all actions on the scene before importing.
 
@@ -32,6 +38,8 @@ Tether (with update) all of the actions to the selected skeleton upon import.
 Automatically calculates the TIML remap properties based on the existing TIML properties. Recommended to keep it set.
 
 # Export Settings
+![](https://cdn.discordapp.com/attachments/521438182311460879/875099922880405534/unknown.png)
+
 ## Error Handling
 Determines what to do with each type of error. Fix will attempt to remediate on export (not on Blender), Omit will simply ignore the entire entry where the error happens, Error will stop the export process before going into the next level if an error of this type occurrs.
 
