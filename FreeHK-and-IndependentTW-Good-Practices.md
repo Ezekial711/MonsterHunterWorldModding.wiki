@@ -1,3 +1,5 @@
+![](https://cdn.discordapp.com/attachments/521438182311460879/875109897333788712/TinyLogo.fw.png)
+
 # LMT Good Practices
 ## Reference Frame
 Ensure every track has a keyframe at time 0 as an interpolation reference frame. Ensure every track has a frame at time 1 since all MHW animations must have their real frame at time 1.
