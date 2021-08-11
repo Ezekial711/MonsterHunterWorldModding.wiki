@@ -7,7 +7,6 @@ Timeline properties declare what family of objects the properties will modify. E
 Because one of the most common uses for TIMLs is to modify the position of objects (efx, colliders, etc). The IndependentTW engine allows mapping commonly used geometry transformations to blender properties. This is done both on import and export. Because of how this relationship hold in terms of usability and how blender animation system operates the UI might be confusing.
 
 The TIML Remapping list visible on the tools menu indicates what the Blender properties will be mapped to when exporting. If one wants to "switch the properties around visually", the remap properties button (plus F6 to access the operator's options) will allow swapping the properties around within blender. The remapping on the panel only determines where Blender native properties are mapped to, it does not affect the tracks themselves.
-## IndependentTW
 
 ## IndependentTW Parameters
 TIML keyframes have additional information on every keyframe of the animation. This parameters or control values are used to perform easement and interpolation modifications, it's not fully understood how this operate and they are different for every interpolation type and property type. Some properties don't have value for the second parameter. The exporter will inform you if you are trying to set a value that isn't valid for the property type.
