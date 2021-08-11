@@ -12,6 +12,19 @@
 
 </details>
 
+# Animation Tutorials
+<details>
+  <summary>Animation Tutorials</summary>
+ * [Free Hyperkinetics and Independent TIML Works Overview](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Free-Hyperkinetics-and-Independent-TIML-Works-Overview)
+ * [FreeHK Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Terminology)
+ * [IndependentTW Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/IndependentTW-Terminology)
+ * [FreeHK Property Notes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Property-Notes)
+ * [FreeHK Graphs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Graphs)
+ * [FreeHK and IndependentTW Good Practices](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Good-Practices)
+ * [FreeHK and IndependentTW Importer and Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Importer-and-Exporter-Settings)
+
+</details>
+
 # Audio Tutorials:
 <details>
   <summary>Audio Tutorials</summary>
