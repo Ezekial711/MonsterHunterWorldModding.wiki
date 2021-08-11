@@ -5,3 +5,11 @@ Free Hyperkinetics is a Blender Extension for editing MHW's LMT, TIML and EFX fi
 FreeHK attempts to be a WYISWYG tool. Whenever the exporter has to fill in missing data it will attempt to do so in a way that it matches what's visible in blender. In cases where the metadata conflicts with what's presented it will defer to what's visible. There's tools for ensuring visual and metadata coincide and also to coerce visuals to fall in line with metadata, and it's possible to change exporter settings to modify part of this behaviour.
 
 This documentation assumes a baseline understanding of animations and blender's terminology. Basic concepts relating to how to acquire or make base animations are not covered. This guide focuses on taking a finalized animation and bringing it to MHW.
+
+Be sure to familiarize yourself with the following documentation pages:
+ * [FreeHK Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Terminology)
+ * [IndependentTW Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/IndependentTW-Terminology)
+ * [FreeHK Property Notes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Property-Notes)
+ * [FreeHK Graphs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Graphs)
+ * [FreeHK and IndependentTW Good Practices](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Good-Practices)
+ * [FreeHK and IndependentTW Importer and Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Importer-and-Exporter-Settings)
