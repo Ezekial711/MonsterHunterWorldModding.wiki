@@ -1,4 +1,4 @@
-# Free Hyperkinetics
+![Free Hyper-Kinetics](https://cdn.discordapp.com/attachments/521438182311460879/875109896562044948/HKLogo.fw.png)
 
 Free Hyperkinetics is a Blender Extension for editing MHW's LMT, TIML and EFX files. Free Hyperkinetics consists of 3 interconected modules. The titular Free Hyperkinectics (FreeHK) which consists of an extension of Blender's skeleton, actions and fcurves to MHW LMT animations and tracks. Independent TIML Works (IndependentTW) which extends Blender's actions and keyframes to MHW TIML animations and tracks. And finally an extension to Blender's node system to unify the  two and interact with MHW Animation metadata hierarchies.
 
