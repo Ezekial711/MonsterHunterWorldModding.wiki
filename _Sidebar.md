@@ -15,6 +15,7 @@
 # Animation Tutorials
 <details>
   <summary>Animation Tutorials</summary>
+
  * [Free Hyperkinetics and Independent TIML Works Overview](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Free-Hyperkinetics-and-Independent-TIML-Works-Overview)
  * [FreeHK Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Terminology)
  * [IndependentTW Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/IndependentTW-Terminology)
