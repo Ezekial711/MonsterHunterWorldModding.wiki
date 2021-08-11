@@ -6,6 +6,8 @@ FreeHK attempts to be a WYISWYG tool. Whenever the exporter has to fill in missi
 
 This documentation assumes a baseline understanding of animations and blender's terminology. Basic concepts relating to how to acquire or make base animations are not covered. This guide focuses on taking a finalised animation and bringing it to MHW.
 
+
+### Table of Contents
   * [FreeHK Terminology](#freehk-terminology)
     + [Star Type](#star-type)
     + [Transform](#transform)
@@ -60,8 +62,6 @@ This documentation assumes a baseline understanding of animations and blender's 
   * [Error Handling](#error-handling)
   * [Descriptiveness](#descriptiveness)
   * [Filter Errors Output](#filter-errors-output)
-
-### Table of Contents
 
 ### FreeHK Terminology
 #### Star Type
