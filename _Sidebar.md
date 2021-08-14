@@ -23,6 +23,7 @@
  * [FreeHK Graphs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Graphs)
  * [FreeHK and IndependentTW Good Practices](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Good-Practices)
  * [FreeHK and IndependentTW Importer and Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Importer-and-Exporter-Settings)
+ * [A Quick Primer to Importing Animations](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Primer-to-Importing-Animations)
 
 </details>
 
