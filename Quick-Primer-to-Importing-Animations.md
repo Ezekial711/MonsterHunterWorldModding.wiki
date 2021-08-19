@@ -16,7 +16,8 @@ Option 2 is ideal if you are developing a rig for use by others. It ensures that
 Option 3 is ideal when creating an animation rig in foreign software from a MHW Skeleton. In particular it's designed for CAT Rigs which can be generated from existing skeletons while keeping the names of the original bones. In this case ensure that the MHW Skeleton bone names are the default ones on import as it will extract the bone function from the bone name.
 
 ## Transferring Back
-![](https://cdn.discordapp.com/attachments/521438182311460879/877879929407168562/unknown.png)
+![](https://cdn.discordapp.com/attachments/521438182311460879/877879929407168562/unknown.png)  
+
 Once you have finished animating in your main rig, you can use the transfer tools to transfer the animation data back to a MHW Skeleton. Make sure the skeletons more or less line up before performing the transfer.
 
 As noted before, transferring normally operates on the custom property "boneFunction", to override this either Transfer by Name, or use the CAT Rig transfer (which extracts bone function information from the bone names).
