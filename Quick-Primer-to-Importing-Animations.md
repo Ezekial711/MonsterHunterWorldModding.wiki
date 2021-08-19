@@ -1,70 +1,36 @@
 ![](https://cdn.discordapp.com/attachments/521438182311460879/875109897333788712/TinyLogo.fw.png)
 
-## Quick Primer to Importing Animations:
+## Creating Animation Rigs:
 
-### Rest pose needs to be T-Posed
-If your animation skeleton is in A-Pose or anything else make a copy of it, take it to a T-Pose, do not apply the T-Pose as rest pose yet. Be careful about playing the animation while T-Posing it becuase it will undo all of your efforts.
+If you want to animate using a custom rig it's recommended that you use an existing MHW Skeleton as a reference for bone position and structure. To export correctly animations need to be transferred back to a MHW Skeleton (Animation Armature in import settings), to accomplish this the rig must store information about the bones that correspond on the MHW Skeleton.
 
-Have the Non-T-Pose skeleton be the animation you are porting, and have an empty animation for the T-Pose Skeleton and let it be the currently active animation. Use the following script:
+There's three ways of doing this:
+1. Name the bones in the rig after bones in the MHW Skeleton. When transferring back remember to check "Transfer by Name"
+1. Add a custom property "boneFunction" to each of your rig's bones with the bone function of the corresponding bone on the MHW Skeleton. 
+1. Use the BoneFunction.XXX syntax to set a bone's bone function. When transferring back remember to check "CAT Rig".
 
-```
-import bpy
-import sys
+Option 1 is the simplest if you are transferring an animation from a different game which also has it's own skeleton. Simply rename the bones on your rig to match the closest bone in the MHW Skeleton. 
 
-# add constrains and link them with source bones
-def add_constraints(source,target):
-    #global target, source    
-    target_ob = bpy.data.objects[target]    
-    for bone in target_ob.pose.bones:
-        #sel_bone=target_ob.data.bones[bone.name]
-        #sel_bone.select=True
-        #print(bone.name)
-        #bpy.context.object.data.bones.active=sel_bone
-        #trans_bone = bpy.context.object.pose.bones[bone.name]
-        if bpy.context.object.data.bones.active:
-            if bone.constraints.find('Copy Transforms') == -1:
-                if bpy.data.objects[source].pose.bones.get(bone.name) is not None:
-                    try:
-                        c = bone.constraints.new(type = "COPY_TRANSFORMS")
-                        c.target = bpy.data.objects[source]
-                        c.subtarget = bone.name
-                    except:
-                        print("Couldn't Add Constraint to Bone %s"%bone.name)
+Option 2 is ideal if you are developing a rig for use by others. It ensures that you can have descriptive names on your rig while still keeping a link to the MHW Skeleton. This is used by Statyk's Rigs, using his premade rigs requires no work on the way back, they already have the required properties to map your animations to the base MHW Skeleton. If you make an animation rig for new situations not already covered in the Mod3Toolbox feel free to contact *&#7932 on Discord for their inclusion on the toolbox.
 
-source = "NameOfSourcePose"
-target = "NameOfTargetPose"
-add_constraints(source, target)
-```
-In Pose Mode go to menu Pose > Animation > Bake Action
+Option 3 is ideal when creating an animation rig in foreign software from a MHW Skeleton. In particular it's designed for CAT Rigs which can be generated from existing skeletons while keeping the names of the original bones. In this case ensure that the MHW Skeleton bone names are the default ones on import as it will extract the bone function from the bone name.
 
-```
-Check: Visual Keying
-Check: Clear Constraints
-Bake Data: Pose
-OK
-```
-## Generating the Guide Bones
+## Transferring Back
+![](https://cdn.discordapp.com/attachments/521438182311460879/877879929407168562/unknown.png)
+Once you have finished animating in your main rig, you can use the transfer tools to transfer the animation data back to a MHW Skeleton. Make sure the skeletons more or less line up before performing the transfer.
 
-In edit mode hide all of the bones that you aren't going to need in the MHW armature. You'll need to generate "guide bones" for the MHW armature bones to follow. This script generates them by adding them with a "P" in front.
-```
-from mathutils import Vector
+As noted before, transferring normally operates on the custom property "boneFunction", to override this either Transfer by Name, or use the CAT Rig transfer (which extracts bone function information from the bone names).
 
-boneDisplacement = Vector((0,1,0))
+If you wish to preview how the animation will look on the MHW Skeleton disable baking. Disabling baking makes the transfer tool stop after setting the bone constraints on the MHW Skeleton and before baking and removing said constraints. This enables checking if there's missing bones or issues with the matching between rigs.
 
-bpy.ops.object.mode_set(mode='EDIT', toggle=False)
-obArm = bpy.context.active_object #get the armature object
-additions = []
-for bone in obArm.data.edit_bones:
-	if bone.hide == False:
-		head = bone.head
-		additions.append(("P"+bone.name,head,bone))
-```
+Baking will keep the original animation untouched, and creates a copy and assigns it to the MHW Skeleton. Setting the Root as Ground Level ensures the animation matches MHW expecctation of the Root being the ground level reference, disable at your own risk.
 
-## Use Constraints to transfer the animation to the MHW Armature
-Then you can use bone constraints to have the MHW armature follow the guide bones (Rotation ideally, Translation for the Root and Bone Function 0).
+Specifying a rig type let's the transfer tool suggest default settings for certain Platform Targets. It's recommended to leave it as it is for the Humanoid Rig and manually fill in the bone function for the limbs for monster rigs. A generic rig option is provided with more freedom over the Platform Bone Functions.
 
-For LMT Export it's recommended to run the following operators:
-Global Enable FCurves
-Synchronize FCurves
-Complete Channels
-Update Bone Functions
+If your skeleton has explicit bones set up for the platforms this will always override the settings in the panel.
+
+Platform Targets are guides used by the IK system to determine where the ground is relative to the character's IK end points. For limbs they are used to track objects attached to the character's grasp. The neck platforms are more obscure, they only track the position of specific neck bones, and it's not clear what they are for.
+
+It's recommended to leave the default tracking settings as they are unless you know what you are doing.
+
+At the end of the transfer process (with bake enabled) you should have a FreeHK Compatible action, and you should be able to plug it into any LMT Action node on the FreeHK Node Editor.
