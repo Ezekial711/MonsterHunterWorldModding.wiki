@@ -41,7 +41,7 @@
 
 # In Game IDs:
 <details>
-  <summary>In Game IDs - IDs that are used in Files and in Game</summary>
+  <summary>In Game IDs</summary>
   * [ Monsters IDs ]
   * [ NPC IDs ] 
 </details>
@@ -215,7 +215,7 @@
 
 # Memory Editing Plugins Tutorials:
 <details>
-   <summary>Memory Editing Tutorials regarding Plugins</summary>
+   <summary>Memory Editing Plugin Tutorials</summary>
 
   * [ Reading / Writing to Pointers] Simple Plugin Read/Write Tutorial by Fexty
   * [ ASM Modifying Functions ] Overwriting Bytes of Data by Fexty
