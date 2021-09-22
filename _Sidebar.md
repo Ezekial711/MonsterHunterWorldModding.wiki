@@ -141,8 +141,8 @@
 # Plugins and Memory Editing:
 <details>
   <summary>Plugins and Memory Editing</summary>
-  * [ Fundamentals of Memory Editing ] (https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Memory-Editing)
-  * [ Fundamentals of Plugin Writing ] (https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Plugin-Writing)
+  * [Fundamentals of Memory Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Memory-Editing)
+  * [Fundamentals of Plugin Writing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Plugin-Writing)
 </details>
 
 # Quest Editing:
