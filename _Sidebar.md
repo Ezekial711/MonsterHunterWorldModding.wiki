@@ -138,6 +138,13 @@
   * [[external page] Dave uRrr Tutorial Playlist](https://www.youtube.com/watch?v=DOUioBcSuYg&list=PL29sYR9xAOPnOp_7YMyf1_OmadHC1RyhP)
 </details>
 
+# Plugins and Memory Editing:
+<details>
+  <summary>Plugins and Memory Editing</summary>
+  * [ Fundamentals of Memory Editing ] (https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Memory-Editing)
+  * [ Fundamentals of Plugin Writing ] (https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Plugin-Writing)
+</details>
+
 # Quest Editing:
 <details>
   <summary>Quest Editing</summary>
@@ -204,16 +211,6 @@
 
   * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
   
-</details>
-
-# Memory Editing Plugins Tutorials:
-<details>
-   <summary>Memory Editing Plugin Tutorials</summary>
-
-  * [ Reading / Writing to Pointers] Simple Plugin Read/Write Tutorial by Fexty
-  * [ ASM Modifying Functions ] Overwriting Bytes of Data by Fexty
-  * [ Hooking Functions ] In the Deep with Hooks by Fexty
-
 </details>
 
 # Outdated Tutorials:
