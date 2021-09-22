@@ -39,16 +39,9 @@
   * [[external page] MHW Audio Research Github](https://github.com/Silvris/MHW-Audio-Research)
 </details>
 
-# In Game IDs:
+# IDs:
 <details>
-  <summary>In Game IDs</summary>
-  * [ Monsters IDs ]
-  * [ NPC IDs ] 
-</details>
-
-# File IDs:
-<details>
-  <summary>File IDs</summary>
+  <summary>File & In Game IDs</summary>
 
   * [Accessory and Specialized Tool IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Accessory-and-Specialized-Tool-IDs)
   * [Armor IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Armor-IDs)
