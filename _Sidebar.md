@@ -206,6 +206,16 @@
   
 </details>
 
+# Memory Editing Plugins Tutorials:
+<details>
+   <summary>Memory Editing Tutorials regarding Plugins</summary>
+
+* [ Reading / Writing to Pointers] Simple Plugin Read/Write Tutorial by Fexty
+* [ ASM Modifying Functions ] Overwriting Bytes of Data by Fexty
+* [ Hooking Functions ] In the Deep with Hooks by Fexty
+
+</details>
+
 # Outdated Tutorials:
 <details>
   <summary>Outdated Tutorials</summary>  
