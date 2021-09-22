@@ -16,14 +16,14 @@
 <details>
   <summary>Animation Tutorials</summary>
 
- * [Free Hyperkinetics and Independent TIML Works Overview](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Free-Hyperkinetics-and-Independent-TIML-Works-Overview)
- * [FreeHK Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Terminology)
- * [IndependentTW Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/IndependentTW-Terminology)
- * [FreeHK Property Notes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Property-Notes)
- * [FreeHK Graphs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Graphs)
- * [FreeHK and IndependentTW Good Practices](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Good-Practices)
- * [FreeHK and IndependentTW Importer and Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Importer-and-Exporter-Settings)
- * [A Quick Primer to Importing Animations](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Primer-to-Importing-Animations)
+  * [Free Hyperkinetics and Independent TIML Works Overview](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Free-Hyperkinetics-and-Independent-TIML-Works-Overview)
+  * [FreeHK Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Terminology)
+  * [IndependentTW Terminology](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/IndependentTW-Terminology)
+  * [FreeHK Property Notes](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Property-Notes)
+  * [FreeHK Graphs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-Graphs)
+  * [FreeHK and IndependentTW Good Practices](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Good-Practices)
+  * [FreeHK and IndependentTW Importer and Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Importer-and-Exporter-Settings)
+  * [A Quick Primer to Importing Animations](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Primer-to-Importing-Animations)
 
 </details>
 
@@ -37,6 +37,13 @@
   * [[external page] wwiseutil Audio Tool Download](https://github.com/hpxro7/wwiseutil/releases/tag/1.1)
   * [[external page] wwiseutil Audio Tool Tutorial](https://github.com/hpxro7/wwiseutil/wiki/Modding-MH:W)
   * [[external page] MHW Audio Research Github](https://github.com/Silvris/MHW-Audio-Research)
+</details>
+
+# In Game IDs:
+<details>
+  <summary>In Game IDs - IDs that are used in Files and in Game</summary>
+  * [ Monsters IDs ]
+  * [ NPC IDs ] 
 </details>
 
 # File IDs:
@@ -200,9 +207,9 @@
 <details>
   <summary>Miscellaneous Tutorials</summary>
 
-* [Editing EVWP Files (placement of pendants, weapon on rack, sheathed weapon, and special effects)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-EVWP-Files)
+  * [Editing EVWP Files (placement of pendants, weapon on rack, sheathed weapon, and special effects)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-EVWP-Files)
 
-* [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
+  * [[external page] Editing itemData.itm](https://forums.nexusmods.com/index.php?/topic/6966336-tutorial-itemdataitm/)
   
 </details>
 
@@ -210,9 +217,9 @@
 <details>
    <summary>Memory Editing Tutorials regarding Plugins</summary>
 
-* [ Reading / Writing to Pointers] Simple Plugin Read/Write Tutorial by Fexty
-* [ ASM Modifying Functions ] Overwriting Bytes of Data by Fexty
-* [ Hooking Functions ] In the Deep with Hooks by Fexty
+  * [ Reading / Writing to Pointers] Simple Plugin Read/Write Tutorial by Fexty
+  * [ ASM Modifying Functions ] Overwriting Bytes of Data by Fexty
+  * [ Hooking Functions ] In the Deep with Hooks by Fexty
 
 </details>
 
