@@ -24,7 +24,7 @@
   * [FreeHK and IndependentTW Good Practices](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Good-Practices)
   * [FreeHK and IndependentTW Importer and Exporter Settings](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/FreeHK-and-IndependentTW-Importer-and-Exporter-Settings)
   * [A Quick Primer to Importing Animations](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Primer-to-Importing-Animations)
-
+  * [Working with CAT Rigs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Working-with-CATS-Rigs)
 </details>
 
 # Audio Tutorials:
