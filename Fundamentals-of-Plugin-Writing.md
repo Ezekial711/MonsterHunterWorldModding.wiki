@@ -20,7 +20,7 @@ First and foremost you should install an IDE to assist you. For windows developm
 
 Go ahead and download the *Visual Studio 2019 Community Edition*, the community edition is free. After downloading, install the software like any other. After it is done installing, the *Visual Studio Installer* should open, this is the package manager for the IDE. You're gonna want to install *Desktop Development with C++*.
 
-![image](./installer.png, "Title")
+![image](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/vs-installer.jpg, "Title")
 
 ## Creating a project
 Once you have Visual Studio open, click on *File > New > Project*.
