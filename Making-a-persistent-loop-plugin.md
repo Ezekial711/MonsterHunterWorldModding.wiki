@@ -20,7 +20,7 @@ In this guide you will learn how to read and write simple values from and to mem
 To follow this guide you should know
 - what a pointer is
 - what it means to 'dereference' a pointer
-- how to [create a plugin for the game](link-to-plugin-making-here)
+- how to [create a plugin for the game](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Plugin-Writing)
 - the basics of the C language
   
 ## Setting a goal
