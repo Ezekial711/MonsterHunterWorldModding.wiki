@@ -1,4 +1,4 @@
-If you don't know what a *Persistent Loop Plugin* is you can check it out on the [introductory page](link-to-memory-editing.md#pointers).
+If you don't know what a *Persistent Loop Plugin* is you can check it out on the [introductory page](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Memory-Editing#pointers).
 
 In this guide you will learn how to read and write simple values from and to memory via pointers.
 
