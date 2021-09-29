@@ -46,7 +46,7 @@ If you know what a pointer is it should already be pretty apparent what this app
 
 To elaborate, a multilevel pointer is a pointer which you may need to dereference multiple times, possibly adding additional offsets between each step.
 
-[Get Started (Coming soon)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-a-persistent-loop-plugin)
+[Get Started](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-a-persistent-loop-plugin)
 
 ### Assembly
 The assembly modification approach is a bit more technical than the pointer one. In this approach we replace certain assembly instructions with our own to influence control flow or game state.
@@ -70,7 +70,7 @@ You can do more advanced changes such as modifying function parameters, doing co
 
 If you don't know basic assembly I *highly* recommend checking out one of the other two guides instead.
 
-[Get Started]()
+[Get Started (Coming soon)]()
 
 ## External vs. Internal
 There are 2 primary methods of accessing program memory.
