@@ -144,6 +144,7 @@
 
   * [Fundamentals of Memory Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Memory-Editing)
   * [Fundamentals of Plugin Writing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Plugin-Writing)
+  * [Making a Persistent Loop Plugin](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-a-persistent-loop-plugin)
 </details>
 
 # Quest Editing:
