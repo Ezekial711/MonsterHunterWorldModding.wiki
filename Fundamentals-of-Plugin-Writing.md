@@ -68,7 +68,7 @@ Drag both of those files into your project directory. Following that you need to
 
 Go to *Linker > Input > Additional Dependencies* and add `loader.lib` to it.
 
-
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/properties.jpg)
 
 Then save and close the project properties, right-click the *Header Files* filter in the *Solution Explorer* and click *Add > Existing Item*. From the file explorer window, select the `loader.h` file.
 
