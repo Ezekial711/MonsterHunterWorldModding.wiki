@@ -46,7 +46,7 @@ If you know what a pointer is it should already be pretty apparent what this app
 
 To elaborate, a multilevel pointer is a pointer which you may need to dereference multiple times, possibly adding additional offsets between each step.
 
-[Get Started]()
+[Get Started (Coming soon)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-a-persistent-loop-plugin)
 
 ### Assembly
 The assembly modification approach is a bit more technical than the pointer one. In this approach we replace certain assembly instructions with our own to influence control flow or game state.
@@ -59,7 +59,7 @@ You should know at least a little bit about x86_64 assembly to follow this guide
 
 I will be explaining some common instructions in the guide as we go.
 
-[Get Started]()
+[Get Started (Coming soon)]()
 
 ### Hooking
 Hooking functions is the most "difficult" approach of the three. Understanding it requires some more indepth knowledge about assembly.
