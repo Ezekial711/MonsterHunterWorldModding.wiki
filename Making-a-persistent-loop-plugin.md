@@ -1,10 +1,8 @@
-# Making a persistent loop plugin
 If you don't know what a *Persistent Loop Plugin* is you can check it out on the [introductory page](link-to-memory-editing.md#pointers).
 
 In this guide you will learn how to read and write simple values from and to memory via pointers.
 
 ## Table of contents
-- [Making a persistent loop plugin](#making-a-persistent-loop-plugin)
   - [Table of contents](#table-of-contents)
   - [Requirements](#requirements)
   - [Setting a goal](#setting-a-goal)
