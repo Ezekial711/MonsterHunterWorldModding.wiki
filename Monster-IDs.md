@@ -29,6 +29,7 @@
 | EM036     | 019 | Lavasioth  | ChunkG0 |
 | EM037     | 062 | Nargacuga  | ChunkG0 |
 | EM042     | 063 | Barioth  | ChunkG0 |
+| EM042_05  | 100 | Frostfang Barioth  | ChunkG0 |
 | EM043     | 020 | Deviljho  | ChunkG0 |
 | EM043_05  | 064 | Savage Deviljho  | ChunkG0 |
 | EM044     | 021 | Barroth  | ChunkG0 |
