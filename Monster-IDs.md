@@ -53,6 +53,7 @@
 | EM107     | 027 | Kulu-Ya-Ku  | ChunkG0 |
 | EM108     | 029 | Jyuratodus  | ChunkG0 |
 | EM109     | 030 | Tobi-Kadachi  | ChunkG0 |
+| EM109_01  | 071 | Viper Tobi-Kadachi  | ChunkG0 |
 | EM110     | 031 | Paolumu  | ChunkG0 |
 | EM110_01  | 072 | NightShade Paolumu  | ChunkG0 |
 | EM111     | 032 | Legiana  | ChunkG0 |
@@ -97,15 +98,15 @@
 | EMS056    | 050 | Girros  | ChunkG0 |
 | EMS058    | 052 | Gastodon  | ChunkG0 |
 | EMS059    | 053 | Noios   | ChunkG0 |
-| EMS060_00 |     | Magmacore | ChunkG0 |
-| EMS060_01 |     | Magmacore | ChunkG0 |
+| EMS060_00 | 054 | Magmacore | ChunkG0 |
+| EMS060_01 | 055 | Magmacore | ChunkG0 |
 | EMS061    | 056 | Gajalaka  | ChunkG0 |
 | EMS061_00_g |    | Golden Tribe  | ChunkG0 |
 | EMS061_01 | 086 | Boaboa  | ChunkG0 |
-| EMS062    |     | Small Training Barrel  | ChunkG0 |
-| EMS062_01 |     | Large Training Barrel  | ChunkG0 |
-| EMS062_02 |     | Training Pole  | ChunkG0 |
-| EMS062_03 |     | Training Wagon  | ChunkG0 |
+| EMS062    | 057 | Small Training Barrel  | ChunkG0 |
+| EMS062_01 | 058 | Large Training Barrel  | ChunkG0 |
+| EMS062_02 | 059 | Training Pole  | ChunkG0 |
+| EMS062_03 | 060 | Training Wagon  | ChunkG0 |
 | EMS063    | 084 | Wulg   | ChunkG0 |
 | EMS064    | 085 | Cortos  | ChunkG0 |
 
