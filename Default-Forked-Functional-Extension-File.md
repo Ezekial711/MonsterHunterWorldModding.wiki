@@ -85,6 +85,7 @@ F: vertical_distance_to_target().gt(parameter1)
    parameter1 == 2B: miasmaed()
    parameter1 == 2D: mudded()
 }
+2F: target_is({em_enum:parameter1})
 37{
    parameter1 == 0: quest_id(parameter2)
 }
@@ -99,5 +100,5 @@ B8{
    parameter1 == 2: (rank.MR)
    parameter1 == 3: (rank.AT)
 }
-BF: in_map(parameter1).in_area(parameter2)
+BF: in_map({st_enum:parameter1}).in_area(parameter2)
 ```
