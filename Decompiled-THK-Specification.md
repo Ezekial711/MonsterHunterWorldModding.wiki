@@ -259,7 +259,7 @@ When using an assignment the value to the right is ignored. |- sets the value to
 Value is an integer literal, variable is any variable identifier for an integer literal.
 
 A possible language extension would be enabling the full arithmetic complement:
-+ - * // %
+\+ - * // %
 and enabling registers on the right side
 
 ##### Register Variables
