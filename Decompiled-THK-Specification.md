@@ -38,7 +38,17 @@ For the most part segments are heavily syntactically-sugared. With the function 
 FlowControl FunctionType -> Action => Directive @ Additional_Parameter : Value, Additional_Parameter : Value, ... \\ Comments
 ```
 Every element is optional. An empty line will not compile into a segment it will simply be omitted.  
-The syntax attempts to mirror (except in one specific regard) how the game reads thks. 
+The syntax attempts to mirror (except in one specific regard) how the game reads thks.
+
+It's possible to continue on the next line using the line continuation character `\`:
+```
+FlowControl FunctionType -> Action \
+						 => Directive \
+						 @ Additional_Parameter : Value, \
+							Additional_Parameter : Value, \
+							... \\ Comments
+```
+This code is identical to the one specified before.
 
 ### Flow Control
 Flow Control statements come in 3 varieties:
