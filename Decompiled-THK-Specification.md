@@ -310,7 +310,7 @@ Register MyRegister as $A
 
 Registers are allocated at thkl level. The compiler must analyze the entire project to avoid conflict between register usage in multiple modules conflicting.
 
-### The Unsafe Directive (Fandirus Operator)
+### The Unsafe Directive
 It's possible to specify the content of a segment directly in hex through the use of the `unsafe` directive
 ```
 unsafe 00 AC 01 BB000104 AA ...
