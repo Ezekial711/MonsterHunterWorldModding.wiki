@@ -187,9 +187,9 @@ It's possible to allow a translating enumeration to be used during the decompila
 ...
 BF: in_map({st_enum:parameter1}).in_area(parameter2)
 ```
-The enums are hard-coded as part of the compiler for complexity reasons. Currently there's the large monster enum (em_enum) which uses the internal ID and the stage enum (st_enum). 
+The enums are hard-coded as part of the compiler for complexity reasons. Currently there's the large monster enum (em_enum) which uses the monster internal ID, and the stage enum (st_enum). 
 
-This syntax also can be abused for expressing floating point fields throught the cast-to-float (float_cast), for example: 
+This syntax is also used for expressing floating point fields through the cast-to-float (float_cast), for example: 
 ```
 1000: precise_location({float_cast : parameter1})
 ```
