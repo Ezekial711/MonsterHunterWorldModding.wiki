@@ -1,3 +1,4 @@
+The file has roughly the following form.
 ```
 :HEADER:
 AT LOCATION
