@@ -15,9 +15,9 @@ FUNCTION := PATH @ DATA
 Has COUNT entries
 ```
 
-LOCATION := THKRELATIVEPATH | ABSPATH
-MONSTER := MONSTERID_MONSTERSUBSPECIES | MONSTERNAME 
-MONSTERID_MONSTERSUBSPECIES = ddd_dd
+LOCATION := THKRELATIVEPATH | ABSPATH 
+MONSTER := MONSTERID_MONSTERSUBSPECIES | MONSTERNAME  
+MONSTERID_MONSTERSUBSPECIES = ddd_dd  
 MONSTERNAME = MONSTER_NAME_STRING | MONSTER_NAME dd 
 
 THKRELATIVEPATH = "PathToChunk"
@@ -27,7 +27,7 @@ ABSPATH = ABS"AbsSysPath"
 Thk that are found on the path get decompiled as well and called by their decompiled name.
 Thk that are not found keep the .thk prefix.
 
-During compilation a single .thk will cause warnings to be raised because register optimization
+During compilation a single missing .thk will cause warnings to be raised because register optimization
 and code flow analysis are no longer possible.
 
 
