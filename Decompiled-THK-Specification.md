@@ -97,14 +97,14 @@ acts as an inline conditional where if the condition is satisfied the action is 
 
 The above rule showcases a few of the intended languge features:
 
-### F-Extensions-Y**
+### F-Extensions-Y
 F-Extensions-Y provide a prettified way of calling the check functions. The compiler-decompiler provides a default set that can be dynamically extended.
 `self.enrage_time_left().leq(parameter2)`
 A non-prettified version is also legal and writes thus:
 `self.function_2B(0,22)`
 F-Extensions-Y are covered in their own spec document.
 
-### Action Syntax**
+### Action Syntax
 Actions can be referred in a multitude of ways inteded to allow flexible use cases. Actions can be tied to Monster Action Name Namespaces, can be tied to variable names, or can be referred absolutely.
 
 Monster Action Namespaces allow importing libraries of action names tied to each monster. 
