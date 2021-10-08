@@ -7,7 +7,6 @@ The decompiler can decompile a .thkl file. The .thkl is treated as a project. It
 | Decompiled | Compiled |
 |------------|----------|
 | .thk - Think | .nack |
-
 | .thkl - Think List | .fand |
 | .fexty - Forked Function Extension | .py |
 
