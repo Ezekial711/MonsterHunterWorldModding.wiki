@@ -37,10 +37,58 @@ For the most part segments are heavily syntactically-sugared. With the function 
 ```
 FlowControl FunctionType -> Action => Directive @ Additional_Parameter : Value, Additional_Parameter : Value, ... \\ Comments
 ```
-Every element is optional. An empty line will not compile into a segment it will simply be omitted.
-
+Every element is optional. An empty line will not compile into a segment it will simply be omitted.  
 The syntax attempts to mirror (except in one specific regard) how the game reads thks. 
 
+### Flow Control
+Flow Control statements come in 3 varieties:
+
+Node Level Flow Control of the form:
+```
+return
+reset
+repeat
+```
+`return` will go back to the F-Node who called the current F-Node.
+`reset` will go go to the main F-Node on the thk who called the current F-Node.
+`repeat` will go to the first segment on the current F-Node.
+
+Conditional Branching Flow Control of the form:
+```
+if condition -> action => call
+	code1
+elif condition -> action => call
+	code2
+else 
+	code3
+endif
+```
+Where the elif and else blocks are optional as well as the condition -> action => call elements.
+or
+```
+if condition -> action => call
+	code1
+elif condition -> action => call
+	code2
+else 
+	code3
+endwith  condition -> action => call
+```
+which is functionally equivalent to 
+```
+if condition -> action => call
+	code1
+elif condition -> action => call
+	code2
+else 
+	code3
+	condition -> action => call
+endif
+```
+And exists solely for preservation of the decompilation->compilation identity, because of Capcom design desicions.
+This is the syntactical exception alluded before.
+
+### Inline conditionals
 As it's well known, the following:
 ```
 self.enrage_time_left().leq(22) -> generic.take_off => Global.Function_52
@@ -49,14 +97,14 @@ acts as an inline conditional where if the condition is satisfied the action is 
 
 The above rule showcases a few of the intended languge features:
 
-### F-Extensions-Y
+### F-Extensions-Y**
 F-Extensions-Y provide a prettified way of calling the check functions. The compiler-decompiler provides a default set that can be dynamically extended.
 `self.enrage_time_left().leq(parameter2)`
 A non-prettified version is also legal and writes thus:
 `self.function_2B(0,22)`
 F-Extensions-Y are covered in their own spec document.
 
-### Action Syntax
+### Action Syntax**
 Actions can be referred in a multitude of ways inteded to allow flexible use cases. Actions can be tied to Monster Action Name Namespaces, can be tied to variable names, or can be referred absolutely.
 
 Monster Action Namespaces allow importing libraries of action names tied to each monster. 
@@ -153,7 +201,7 @@ ACTION#2B
 
 There's one more way of performing this, however this is, again, heavily disinsentivized because the compiler treats this syntax separately and cannot reason about it:
 ```
-@action_id : 0x2B
+@action_id = 0x2B
 ```
 The meta-syntactical operator allows manually setting ANY field. In the case that the left side and the right side bind to the same fields the right-side will be favoured.
 
@@ -183,9 +231,9 @@ FUNCTION#3C
 #### Randomization
 Following the rules of randomization in the game, the syntax for random choice is summarized as 
 ```
-Chance (firstChance) -> action => call
+chance (firstChance) -> action => call
 	...
-Chance (secondChance) -> aciton => call
+chance (secondChance) -> aciton => call
 	...
 endc
 ```
