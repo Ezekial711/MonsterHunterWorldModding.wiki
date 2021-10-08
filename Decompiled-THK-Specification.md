@@ -4,15 +4,16 @@
 F-Nodes decompile from nodes to relatively formulaic names, however it' possible to both freely rename F-Nodes as well as give them aliases.
 F-Node definition syntax follows the quasi-pythonic format:
 ```
-def F-NodeName
+Def F-NodeName
 
-endf
+EndF
 ```
-F-Nodes can be given simultaneous alternate names through aliasing
+The EndF directive also has aliases: EndFunction and EndDef.
+F-Nodes can be given simultaneous alternate names through aliasing.
 ```
-def F-NodeName0 & F-NodeName1 & ... & F-NodeNameN
+Def F-NodeName0 & F-NodeName1 & ... & F-NodeNameN
 
-endf
+EndF
 ```
 Aliasing allows renaming a F-Node without having to refactor all references to it in separate files.
 
@@ -25,9 +26,9 @@ Coercion is performed through the "meta" operator which is the character @. Thro
 
 An example of a coerced and aliased F-Node
 ```
-def Function_52 & SummonEcliptic & GlobalEclipticCallBeforeDeath @ 126
+Def Function_52 & SummonEcliptic & GlobalEclipticCallBeforeDeath @ 126
 	...
-endf
+EndF
 ```
 This F-Node can be called through either of it's 3 names or through a direct index call to 126 (more on this further ahead). 
 
@@ -65,35 +66,35 @@ repeat
 
 Conditional Branching Flow Control of the form:
 ```
-if condition -> action => call
+If condition -> action => call
 	code1
-elif condition -> action => call
+Elif condition -> action => call
 	code2
-else 
+Else 
 	code3
-endif
+EndIf
 ```
 Where the elif and else blocks are optional as well as the condition -> action => call elements.
 or
 ```
-if condition -> action => call
+If condition -> action => call
 	code1
-elif condition -> action => call
+Elif condition -> action => call
 	code2
-else 
+Else 
 	code3
 endwith  condition -> action => call
 ```
 which is functionally equivalent to 
 ```
-if condition -> action => call
+If condition -> action => call
 	code1
-elif condition -> action => call
+Elif condition -> action => call
 	code2
-else 
+Else 
 	code3
 	condition -> action => call
-endif
+EndIf
 ```
 And exists solely for preservation of the decompilation->compilation identity, because of Capcom design desicions.
 This is the syntactical exception alluded before.
@@ -154,50 +155,50 @@ For example:
 
 Library File
 ```
-def lib_func
+Def lib_func
 	self.above_area() -> local.attack_var => local.Function_31
-endf
+EndF
 ```
 Implementation File 1
 ```
 importLibrary Lib
 attack_var = safi.take_off
 
-def test
+Def test
 	=> Lib.lib_func
-endf
+EndF
 ```
 Implementation File 2
 ```
 attack_var = safi.land
 
-def test
+Def test
 	=> Lib.lib_func
-endf
+EndF
 ```
 
 Will compile to 
 
 Implementation File 1
 ```
-def test
+Def test
 	=> library_import
-endf
+EndF
 
-def library_import
+Def library_import
 	self.above_area() -> safi.take_off => Function_31
-endf
+EndF
 ```
 and
 Implementation File 2
 ```
-def test
+Def test
 	=> library_import
-endf
+EndF
 
-def library_import
+Def library_import
 	self.above_area() -> safi.land => Function_31
-endf
+EndF
 ```
 When the file using the library invokes library functions the variable names resolve to their local binding. This enables reverse dependency injection and treating library files as frameworks.
 Take note that the Global thk has no such feature. Because it's statically compiled into a thk all of it's bindings must be resolved in some shape or form and thus cannot be treated like a generic library. It's function space however is imported with the same syntax `importLibrary Global`, however this resolves correctly to external call, not mirrored local copies of the library F-Nodes.
@@ -241,31 +242,32 @@ FUNCTION#3C
 #### Randomization
 Following the rules of randomization in the game, the syntax for random choice is summarized as 
 ```
-chance (firstChance) -> action => call
+Chance (firstChance) -> action => call
 	...
-chance (secondChance) -> aciton => call
+Chance (secondChance) -> aciton => call
 	...
-endc
+EndC
 ```
 Similar to conditionals the unadvisable syntax:
 ```
-chance (firstChance) -> action => call
+Chance (firstChance) -> action => call
 	...
-chance (secondChance) -> action => call
+Chance (secondChance) -> action => call
 	...
-endcwith function -> action => call
+EndCWith function -> action => call
 ```
 which is equivalent to
 ```
-chance (firstChance) -> action => call
+Chance (firstChance) -> action => call
 	...
-chance (secondChance) -> action => call
+Chance (secondChance) -> action => call
 	...
 	function -> action => call
-endc
+EndC
 ```
+EndC also has alias EndChance.
 
-Actions and Calls format has been described before. Chance itself is a keyword, firstChance can be a variable or an integer literal. The compiler handles determining what type of chance node each Chance must be labelled as, as well as terminating the chance block.
+Actions and Calls format has been described before. Chance itself is a keyword, firstChance can be a variable or an integer literal. The compiler handles determining what type of Chance node each Chance must be labelled as, as well as terminating the chance block.
 
 #### Registers
 Possibly the most complex part of the compiler-decompiler.
