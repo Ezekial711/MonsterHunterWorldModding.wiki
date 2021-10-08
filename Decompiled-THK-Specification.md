@@ -315,6 +315,6 @@ It's possible to specify the content of a segment directly in hex through the us
 ```
 unsafe 00 AC 01 BB000104 AA ...
 ```
-The unsafe directive cannot be combined with nothing else except line continuations and comments. Leftover bytes will be filled with 0s. The compiler cannot reason about unsafe segments during most analysis. It will be treated as an empty line during most of the parsing process, register allocations will ignore the contents of the segment. Resolutions and library calls will also ignore it.
+The unsafe directive cannot be combined with anything else except line continuations and comments. Leftover bytes will be filled with 0s. The compiler cannot reason about unsafe segments during most analysis. It will be treated as an empty line during most of the parsing process, register allocations will ignore the contents of the segment. Resolutions and library calls will also ignore it.
 
 Decompilations will never produce this segment. It's preferable to use the meta-syntactic operator to specify fields explicitly. If it's necessary to create an empty segment for some reason, it's recommended to use `*&` the Useless Segment Directive instead.
