@@ -237,6 +237,24 @@ chance (secondChance) -> aciton => call
 	...
 endc
 ```
+Similar to conditionals the unadvisable syntax:
+```
+chance (firstChance) -> action => call
+	...
+chance (secondChance) -> action => call
+	...
+endcwith function -> action => call
+```
+which is equivalent to
+```
+chance (firstChance) -> action => call
+	...
+chance (secondChance) -> action => call
+	...
+	function -> action => call
+endc
+```
+
 Actions and Calls format has been described before. Chance itself is a keyword, firstChance can be a variable or an integer literal. The compiler handles determining what type of chance node each Chance must be labelled as, as well as terminating the chance block.
 
 #### Registers
