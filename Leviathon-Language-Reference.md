@@ -111,8 +111,6 @@ The following is a terse description of the Leviathon language. This is not inte
     + [Resolution Rule](#resolution-rule)
   * [Function Enumeration](#function-enumeration)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 
 # NACK Files
 
