@@ -322,11 +322,11 @@ Funcions correspond to ingame checks. Functions always have a boolean return, th
 
 Functions can take up to 2 meaningful parameters, but as part of their definition they can have multiple dummy parameters. Functions arguments additioanlly can belong to special scopes that are resolved separately from scopes.
 
-Function signatures determine the syntax and positions of the arguments and parenthesis. This are specified by the [FEXTY File](#fexty-file) used in the compilation process.
+Function signatures determine the syntax and positions of the arguments and parenthesis. This are specified by the [FEXTY File](#fexty-files) used in the compilation process.
 ### Function Literal
 Funciton Literals allow specifying the function through their ID. They consist of the keyword `function` followed by the pound literal `#`, the function ID in decimal and a matched pair of parenthesis. Optionally up to 2 arguments can be provided. Example: `function#102()`
 ### FEXTY Function
-Non-Literal functions are always prefaced by the keyword `self`, however their syntax is entirely dependent on the FEXTY File used for compilation. The [FEXTY File](#fexty-file) specification explains how to read FEXTY Files to produce the valid function expressions. Because this files run through a separate compilation process with significant freedoms, while the syntax is formalized it can be as expressive as the author of the file wishes. Leviathon provides a default fexty file and the exhaustive syntax of its functions is provided within the specification example.
+Non-Literal functions are always prefaced by the keyword `self`, however their syntax is entirely dependent on the FEXTY File used for compilation. The [FEXTY File](#fexty-files) specification explains how to read FEXTY Files to produce the valid function expressions. Because this files run through a separate compilation process with significant freedoms, while the syntax is formalized it can be as expressive as the author of the file wishes. Leviathon provides a default fexty file and the exhaustive syntax of its functions is provided within the specification example.
 
 An example from the default fexty file: `self.targetEnemy(target_em.last_attacker)`
 
