@@ -81,10 +81,10 @@ Imports consist of two parts. A resource identifier and an alias. The alias must
 Library imports allow accessing the local identifiers in a separate source file, this includes both assignment and node names. 
 
 #### Internal Library Import
-Internal Library Imports correspond to imports where the resource identifier is a  THK Identifiers declared in the [FAND File](#fand-file). This is resolved to the path bound to the THK Identifier, with a metadata tag related to the entry's id on the FAND File.
+Internal Library Imports correspond to imports where the resource identifier is a  THK Identifiers declared in the [FAND File](#fand-file). This is resolved to the path bound to the THK Identifier, with a metadata tag related to the entry's id on the FAND File. Example: `importlibrary Global as Global`
 
 #### External Library Import
-External Library Imports are imports where the resource identifier is a quoted windows path. Relative paths are resolved relative to the [FAND File](#fand-file) used for project level compilation, or the current file for file level compilation.
+External Library Imports are imports where the resource identifier is a quoted windows path. Relative paths are resolved relative to the [FAND File](#fand-file) used for project level compilation, or the current file for file level compilation. Example: `importlibrary "./CombatOpening.nack" as opening`
 
 ### Action Import
 Action Imports correspond to a monster's named list of actions. They correspond to the relevant monster named by the action import. Example: `importactions Behemoth as behemoth`, `importactions Odogaron as clifford`
