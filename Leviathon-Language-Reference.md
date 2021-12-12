@@ -96,6 +96,12 @@ The following is a terse description of the Leviathon language. This is not inte
   * [Explicit ID and Index Overrides](#explicit-id-and-index-overrides)
   * [Register Resolution](#register-resolution)
 - [FAND Files](#fand-files)
+  * [Chunk Path](#chunk-path)
+  * [Relative Path](#relative-path)
+  * [Monster Specifier](#monster-specifier)
+  * [Register Declaration](#register-declaration)
+  * [Scope Resolution Entry](#scope-resolution-entry)
+  * [Entry Count](#entry-count)
 - [FEXTY Files](#fexty-files)
   * [Function String](#function-string)
     + [Replaceable Argument](#replaceable-argument)
@@ -104,6 +110,9 @@ The following is a terse description of the Leviathon language. This is not inte
   * [FEXTY Rule](#fexty-rule)
     + [Resolution Rule](#resolution-rule)
   * [Function Enumeration](#function-enumeration)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 
 # NACK Files
 
@@ -411,14 +420,10 @@ The extended literals:
 * `#>` Checks if time elapsed relative to the value stored on the register is greater than the operand
 * `#<` Checks if time elapsed relative to the value stored on the register is less than the operand
 * `%=` Modulos by the operand and stores the result on the register
-* `<:=` Assigns the value present at the monster's memory offset equal to the operand to the register
-* `=:>` Assign the value on the register to the monster's memory offset at the operand.
-
-The last two operators require special care. Because they are raw memory reads and writes they have a significant risk of crashing the game if you don't know what you are doing. This are equivalent to `Reg = *(int32 *)(Monster + operand)` and `*(int32 *)(Monster + operand) = (int32) Reg`.
 
 All of the ETL binary operators except the Time Elapsed checks return false.
 
-Examples: `[RegisterVar1 == 1]`, `[FlightTimer == #<6000]`, `[MonsterCurrentHP <:= 0x64]`
+Examples: `[RegisterVar1 == 1]`, `[FlightTimer == #<6000]`
 
 ### Function Arguments
 
@@ -774,7 +779,64 @@ Its possible to explicitly set node id and indices. Explicit Indices are used to
 Registers can be harcoded to specific letters on the FAND File. During compilation the FAND File is parsed first for hardcoded register mappings and register names. Then all of the FAND File NACK files are parsed to extract register identifiers. From the complete list each register is assigned an unused letter. In case there are more registers than there are possible letters the compiler outputs an error.
 
 # FAND Files
+FAND Files are project orchestrators which specify the mapping of THK to concrete game situations. The function on the ith slot is consistently used for the same purpose in most cases. This is why Global THK are often referred as THK 55, as this is the index in the THKLST which determines what file is used for the Global Table.
 
+FAND Files consist of an optional [Chunk Path](#chunk-path), followed by a mandatory [Relative Path](#relative-path), followed by an optional [Monster Specifier](#monster-specifier), followed by an optional list of [Register Declarations](#register-declaration), followed by a list of [Scope Resolution Entries](#scope-resolution-entry) and finally an optional [Entry Count](#entry-count).
+
+Example:
+```
+at D:\Games SSD\MHW\chunk
+through em\em121\00\data
+is Behemoth
+
+Register AreaChangeCommunication
+Register GlobalVar0 as $B
+
+Combat_Main = tu0Event/em121_00.nack @ 1131A51E
+THK_06 = em121_03.nack @ 0A3FC6CC
+Rage_Enter = em121_07.nack @ 0A3FC6CC
+Global = em121_55.nack @ 54F7F8EC
+
+has 72 entries
+```
+## Chunk Path
+Optionally specifies the chunk location. Discarded by the compiler, mostly for documentation purposes. Prepended by the keyword `at`
+
+## Relative Path
+Specifies the path to prepend to all of the NACK File paths during compilation. Corresponds to the relative path to the highest common folder between the THKLST and all of its summoned THKs. Prepended by the keyword `through`.
+
+## Monster Specifier
+Optionally specifies to which monster action resolution scope all of the generic `monster` scope within the NACK files will resolve. Prepended by `is`
+
+## Register Declaration
+Optionally reserves identifiers as registers, optionally can hardcode the target register letter trough the keyword `as` and prepending the dollar sign `$` to the register letter. Prepended by the keyword `Register`. Example: `Register RegisterVar4 as $V`
+
+## Scope Resolution Entry
+A scope resolution entry maps a NACK File to a THKLST entry. Consists of either a known context or an indexed THK identifier of the form `THK_%02d`, followed by an equality sign `=`, followed by the implementation path, and optionally a metadata specifier prefaced by the at sign `@`. At the time it is not known what this metadata specifier does. The metadata specifier is in hexadecimal by default.
+Example: `THK_29 = em121_29.nack @ 8A8254DB`, `Global= em092/05/data/em092_55.nack @ 8A8254DB`
+The list of known contexts:
+```
+THK_00 = Combat_Main
+THK_01 = Combat_Enter
+THK_02 = Search
+THK_03 = Discover
+THK_07 = Rage_Enter
+THK_09 = Exhaust_Enter
+THK_10 = Exhaust_End
+THK_11 = Mount
+THK_15 = Non_Combat_Main
+THK_17 = Combat_Area_Change
+THK_18 = Non_Combat_Hit
+THK_20 = Combat_Critical_HP
+THK_23 = Combat_Turf_War_A
+THK_36 = Combat_Blinded
+THK_37 = Combat_Blinded_Recovery
+THK_50 = Combat_Turf_War_B
+THK_55 = Global
+```
+
+## Entry Count
+Optionally specifies the size of the THKLST list (filling empty spaces with empty paths). Prepended by the keyword `has`, optionally can have the keyword `entries` after but the compiler discards it regardless.
 
 # FEXTY Files
 FEXTY Files provide function resolution mechanisms through a simple syntax. The language is kept relatively simple but highly extensible. Permitting strong expressive constructions for use with Leviathon.
