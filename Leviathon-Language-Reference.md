@@ -546,6 +546,7 @@ Treat calls to the Global THK as inline functions. Performing the inlining opera
 `-projectNames`
 
 Options: 
+
 `Function` 
 
 Names the output THK to the THKLST context connected to the THK. Example: `Global.thk`
