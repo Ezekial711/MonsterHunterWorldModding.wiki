@@ -626,7 +626,7 @@ Names the output THK after the output THKLST and the THKLST index of the node. E
 ### Preprocessor
 `-preprocessor`
 
-Executes the Macro preprocessor on all of hte NACK files before performing the compilation. [Details on the Preprocessor](#macros)
+Executes the Macro preprocessor on all of the NACK files before performing the compilation. [Details on the Preprocessor](#macros)
 
 ### Force Critical
 `-forceCritical`
@@ -641,7 +641,7 @@ Treats all warnings as errors.
 ### Repeated Property
 `-repeatedProperty`
 
-Set the error level for property repetition (due to metadata entries adding fields that already exist on hte segment.
+Set the error level for property repetition (due to metadata entries adding fields that already exist on the segment.
 
 ### THKLST Name
 `-outputName`
@@ -841,7 +841,7 @@ self.targetEnemy(target_em.nearest_monster)
 self.targetEnemy(target_em.last_target)
 self.targetEnemy(parameter1)
 ```
-Where all of hte functionss except the last are basically literals, and the last takes a single argument which is then assigned to the parameter1 field on compilation.
+Where all of the functions except the last are basically literals, and the last takes a single argument which is then assigned to the parameter1 field on compilation.
 
 ### Resolution Rule
 A resolution rule consists of comma separated list of pairs of [THK Field Name](#metadata) and a numerical value, separated by the equality comparison `==` or the fallthough rule `otherwise` which catches any set of values not specified by previous rules. Reoslution rules are used during decompilation to map function id and segment parameters into a function string, and during compilation to map functions into their low level binary representation. Example `parameter1 == 1 , parameter2 == 0`, `otherwise`
