@@ -4,19 +4,19 @@ The following is a terse description of the Leviathon language. This is not inte
 # NACK Files
 
 ## Assignment
-Asignments consist of a pair of [Local Identifier](#Local Identifier) and [Numeric Literal](#Numeric Literal) joined by an equal sign `=`. The compiler will resolve all instances of the local identifier to the numeric liteeral on the right side.
+Asignments consist of a pair of [Local Identifier](#local-identifier) and [Numeric Literal](#numeric-literal) joined by an equal sign `=`. The compiler will resolve all instances of the local identifier to the numeric liteeral on the right side.
 
 ## Import
-Imports consist of two parts. A resource identifier and an alias. The alias must be a [Local Identifier](#Local Identifier). The resource identifier can either be an enquoted windows path (either relative or absolute) or a THK Identifier declared in the [FAND File](#FAND File).
+Imports consist of two parts. A resource identifier and an alias. The alias must be a [Local Identifier](#local-identifier). The resource identifier can either be an enquoted windows path (either relative or absolute) or a THK Identifier declared in the [FAND File](#fand-file).
 
 ### Library Import 
 Library imports allow accessing the local identifiers in a separate source file, this includes both assignment and node names. 
 
 #### Internal Library Import
-Internal Library Imports correspond to imports where the resource identifier is a  THK Identifiers declared in the [FAND File](#FAND File). This is resolved to the path bound to the THK Identifier, with a metadata tag related to the entry's id on the FAND File.
+Internal Library Imports correspond to imports where the resource identifier is a  THK Identifiers declared in the [FAND File](#fand-file). This is resolved to the path bound to the THK Identifier, with a metadata tag related to the entry's id on the FAND File.
 
 #### External Library Import
-External Library Imports are imports where the resource identifier is a quoted windows path. Relative paths are resolved relative to the [FAND File](#FAND File) used for project level compilation, or the current file for file level compilation.
+External Library Imports are imports where the resource identifier is a quoted windows path. Relative paths are resolved relative to the [FAND File](#fand-file) used for project level compilation, or the current file for file level compilation.
 
 ### Action Import
 Action Imports correspond to a monster's named list of actions. They correspond to the relevant monster named by the action import. Example: `importactions Behemoth as behemoth`, `importactions Odogaron as clifford`
@@ -26,40 +26,40 @@ It's possible to specify different action sets through compiler directives. This
 |   |   |   |   |   |
 |---|---|---|---|---|
 | Anjanath| Rathalos| Aptonoth| Jagras| Zorah_Magdaros |
-Mosswine| Gajau| Great_Jagras| KestodonM| Rathian|
-Pink_Rathian| Azure_Rathalos| Diablos| Black_Diablos| Kirin|
-Behemoth| Kushala_Daora| Lunastra| Teostra| Lavasioth|
-Deviljho| Barroth| Uragaan| Leshen| PukeiPukei|
-Nergigante| Xeno'jiiva| KuluYaKu| TzitziYaKu| Jyuratodus|
-TobiKadachi| Paolumu| Legiana| Great_Girros| Odogaron|
-Radobaan| Vaal_Hazak| Dodogama| Kulve_Taroth| Bazelgeuse|
-Apceros| Kelbi| Kelbi2| Hornetaur| Vespoid|
-Mernos| KestodonF| Raphinos| Shamos| Barnos|
-Girros| Ancient_Leshen| Gastodon| Noios| Magmacore|
-Magmacore2| Gajalaka| Magmacore3| Tigrex| Nargacuga|
-Barioth| Savage_Deviljho| Brachydios| Glavenus|Acidic_Glavenus|
- Fulgur_Anjanath| Coral_PukeiPukei| Ruiner_Nergigante| Viper_TobiKadachi|Nightshade_Paolumu| 
-Shrieking_Legiana| Ebony_Odogaron| Blackveil_Vaal_Hazak| Seething_Bazelgeuse|Beotodus| 
-Banbaro| Velkhana| Namielle| Shara_Ishvalda|Popo| 
-Anteka| Wulg| Cortos| Boaboa|Alatreon| 
-Gold_Rathian| Silver_Rathalos| Yian_Garuga| Rajang|Furious_Rajang| 
-Brute_Tigrex| Zinogre| Stygian_Zinogre| Raging_Brachydios|Safi'jiiva| 
-Scarred_Yian_Garuga| Frostfang_Barioth| Fatalis| ||
+|Mosswine| Gajau| Great_Jagras| KestodonM| Rathian|
+|Pink_Rathian| Azure_Rathalos| Diablos| Black_Diablos| Kirin|
+|Behemoth| Kushala_Daora| Lunastra| Teostra| Lavasioth|
+|Deviljho| Barroth| Uragaan| Leshen| PukeiPukei|
+|Nergigante| Xeno'jiiva| KuluYaKu| TzitziYaKu| Jyuratodus|
+|TobiKadachi| Paolumu| Legiana| Great_Girros| Odogaron|
+|Radobaan| Vaal_Hazak| Dodogama| Kulve_Taroth| Bazelgeuse|
+|Apceros| Kelbi| Kelbi2| Hornetaur| Vespoid|
+|Mernos| KestodonF| Raphinos| Shamos| Barnos|
+|Girros| Ancient_Leshen| Gastodon| Noios| Magmacore|
+|Magmacore2| Gajalaka| Magmacore3| Tigrex| Nargacuga|
+|Barioth| Savage_Deviljho| Brachydios| Glavenus|Acidic_Glavenus| 
+|Fulgur_Anjanath| Coral_PukeiPukei| Ruiner_Nergigante| Viper_TobiKadachi|Nightshade_Paolumu| 
+|Shrieking_Legiana| Ebony_Odogaron| Blackveil_Vaal_Hazak| Seething_Bazelgeuse|Beotodus| 
+|Banbaro| Velkhana| Namielle| Shara_Ishvalda|Popo| 
+|Anteka| Wulg| Cortos| Boaboa|Alatreon| 
+|Gold_Rathian| Silver_Rathalos| Yian_Garuga| Rajang|Furious_Rajang| 
+|Brute_Tigrex| Zinogre| Stygian_Zinogre| Raging_Brachydios|Safi'jiiva| 
+|Scarred_Yian_Garuga| Frostfang_Barioth| Fatalis| ||
 
 ## Node
-A node is a grouping of execution sections. It's equivalent to a subprocess in imperative languages. Nodes start with a [Node Header](#Node Header), have a body consisting of [Segments](#Segment) and end with the keyword `endf`. Nodes are executed sequentially, segment by segment. If execution reaches a node's end it does not return it halts.
+A node is a grouping of execution sections. It's equivalent to a subprocess in imperative languages. Nodes start with a [Node Header](#node-header), have a body consisting of [Segments](#segment) and end with the keyword `endf`. Nodes are executed sequentially, segment by segment. If execution reaches a node's end it does not return it halts.
 
 ### Node Header
-A node header consists of the keyword `def` followed by the [Node Aliases](#Node Aliases). It can optionally be followed by an [Explicit ID](#Explicit ID) which is followed optionally by an [Explicit Index](#Explicit Index)
+A node header consists of the keyword `def` followed by the [Node Aliases](#node-aliases). It can optionally be followed by an [Explicit ID](#explicit-id) which is followed optionally by an [Explicit Index](#explicit-index)
 
 ### Node Aliases
-Node aliases are a list of [Unscoped Identifiers](#Identifiers) separated by `&`. They are used by [Named Calls](#Named Call) to jump execution to the node. During compilation node aliases are discarded and only used for resolving jumps.
+Node aliases are a list of [Unscoped Identifiers](#identifiers) separated by `&`. They are used by [Named Calls](#named-call) to jump execution to the node. During compilation node aliases are discarded and only used for resolving jumps.
 
 ### Explicit ID
-Explicit ID enable overriding the compiler's auto-generation of ids to explicitly assign an id to a node. An Explicit ID consists of `:` and a [Numeric Literal](#Numeric Literal). IDs are used by the underlying compiled THK for resolving [external references](#Call).
+Explicit ID enable overriding the compiler's auto-generation of ids to explicitly assign an id to a node. An Explicit ID consists of `:` and a [Numeric Literal](#numeric-literal). IDs are used by the underlying compiled THK for resolving [external references](#call).
 
 ### Explicit Index
-Explicit Indices enable specifying the node's index, overriding the file's positional ordering and the compiler's auto-generation of indices. An Explicit Index consists of `@` and a [Numeric Literal](#Numeric Literal). Indices are relevant during compilation as it changes the ordering of nodes in the resulting file. Additionally compiled THK use indices for resolving [internal references](#Call).
+Explicit Indices enable specifying the node's index, overriding the file's positional ordering and the compiler's auto-generation of indices. An Explicit Index consists of `@` and a [Numeric Literal](#numeric-literal). Indices are relevant during compilation as it changes the ordering of nodes in the resulting file. Additionally compiled THK use indices for resolving [internal references](#call).
 
 ### Node Format
 The Node Format can roughly be read:
@@ -88,13 +88,13 @@ endf
 ## Segment
 A segment is the smallest unit of reorderable code exection (a segment is however NOT atomic, parts of the segment are executed sequentially in a specific order).
 
-A segment is either the [finalizer](#Finalier), or a any combination of the following optional elements in the given order:
-- [Flow Control](#Flow Control)
-- [Function](#Function)
-- [Action](#Action)
-- [Call](#Call)
-- [Directive](#Directive)
-- [Metadata](#Metadata)
+A segment is either the [finalizer](#finalier), or a any combination of the following optional elements in the given order:
+- [Flow Control](#flow-control)
+- [Function](#function)
+- [Action](#action)
+- [Call](#call)
+- [Directive](#directive)
+- [Metadata](#metadata)
 
 Formally speaking the sub-elements of a segment execute in the following order:
 - Function
@@ -132,10 +132,10 @@ self.distance_3d_to_target().leq(700) >> node_022  => return
 ```
 
 ## Flow Control 
-Flow Control redirects the flow of execution locally by defining sub-execution scopes. There are two types of flow control operators, [Conditionals](#Conditional) and [Randomization](#Random).
+Flow Control redirects the flow of execution locally by defining sub-execution scopes. There are two types of flow control operators, [Conditionals](#conditional) and [Randomization](#random).
 
 ### Conditionals
-Conditionals alter the flow of execution based on the return of the [Function](#Function) within the same segment. Conditionals manipulate context and are not meaningful as single segments but as a contiguous grouping of segments within a node. 
+Conditionals alter the flow of execution based on the return of the [Function](#function) within the same segment. Conditionals manipulate context and are not meaningful as single segments but as a contiguous grouping of segments within a node. 
 
 #### If
 The keyword `if` opens a conditional scope which is only executed if the function on the same segment evaluates to true. It also starts the series of conditional scopes. A scope spans multiple segments until a scope close is found. It's a syntax error if there is no corresponding scope close before the node's end.
@@ -198,7 +198,7 @@ Examples of conditional usage.
 ## Random
 Randomization alter the flow of execution based on the result of a random value. Randomization Elements manipulate context and are not meaningful as single segments but as a contiguous grouping of segments within a node. Randomization Elements are accompanied by the percentage chance of its scope being executed. Only one scope is executed per series of randomization blocks.
 
-The following two randomization elements must be followed by a parenthesis with an [identifier](#Identifier) that should resolve to an integer which is the chance of the subsequent scope being executed.
+The following two randomization elements must be followed by a parenthesis with an [identifier](#identifier) that should resolve to an integer which is the chance of the subsequent scope being executed.
 
 ### Random Start
 The keyword `random` indicates the start of a random scope and a random sequence. 
@@ -254,24 +254,24 @@ Funcions correspond to ingame checks. Functions always have a boolean return, th
 
 Functions can take up to 2 meaningful parameters, but as part of their definition they can have multiple dummy parameters. Functions arguments additioanlly can belong to special scopes that are resolved separately from scopes.
 
-Function signatures determine the syntax and positions of the arguments and parenthesis. This are specified by the [FEXTY File](#Fexty File) used in the compilation process.
+Function signatures determine the syntax and positions of the arguments and parenthesis. This are specified by the [FEXTY File](#fexty-file) used in the compilation process.
 ### Function Literal
 Funciton Literals allow specifying the function through their ID. They consist of the keyword `function` followed by the pound literal `#`, the function ID in decimal and a matched pair of parenthesis. Optionally up to 2 arguments can be provided. Example: `function#102()`
 ### FEXTY Function
-Non-Literal functions are always prefaced by the keyword `self`, however their syntax is entirely dependent on the FEXTY File used for compilation. The [FEXTY File](#FEXTY File) specification explains how to read FEXTY Files to produce the valid function expressions. Because this files run through a separate compilation process with significant freedoms, while the syntax is formalized it can be as expressive as the author of the file wishes. Leviathon provides a default fexty file and the exhaustive syntax of its functions is provided within the specification example.
+Non-Literal functions are always prefaced by the keyword `self`, however their syntax is entirely dependent on the FEXTY File used for compilation. The [FEXTY File](#fexty-file) specification explains how to read FEXTY Files to produce the valid function expressions. Because this files run through a separate compilation process with significant freedoms, while the syntax is formalized it can be as expressive as the author of the file wishes. Leviathon provides a default fexty file and the exhaustive syntax of its functions is provided within the specification example.
 
 An example from the default fexty file: `self.targetEnemy(target_em.last_attacker)`
 
 ### Register
 Register operations are considered functions in terms of their syntactical role, however they have unique syntax. Register operations are always enclodes in pairs of matching angled brackets `[ ... ]`. Register Operations can be classified in 2 ways. By the number of arguments they take: Unary and Binary Operations. By wether they are part of the default THK Register Operations or if they are part of the Extended THK Library. Extended operations are tagged as `[ETL]` and will simply not execute when the game interpreting the resulting THK is missing the ETL Plugin.
 
-All register operations consist of minimally a register, which can be a [Register Literal](#Register Literal) or a [Register Identifier](#Register Identifier), and an operator represented as a valid symbol.
+All register operations consist of minimally a register, which can be a [Register Literal](#register-literal) or a [Register Identifier](#register-identifier), and an operator represented as a valid symbol.
 
 #### Register Literal
 A register literal consists of the dollar sign `$` followed by a valid register character (any capital letter from `A` to `V`). Example `$S`
 
 #### Register Identifier
-A register identifier is simply any valid [Identifier](#Identifier). The identifier is treated separately from others and can only be coerced at project level within the [FAND File](#FAND File). Multipler register usages throughout a project using the same identifier will be mapped to the same register on compilation. Example: `RegVar1`.
+A register identifier is simply any valid [Identifier](#identifier). The identifier is treated separately from others and can only be coerced at project level within the [FAND File](#fand-file). Multipler register usages throughout a project using the same identifier will be mapped to the same register on compilation. Example: `RegVar1`.
 
 #### Unary Operation Register
 Unary operations consist of a Register Identifier followed by either one of the two traditional unary operation literals or one of the three ETL unary operation literals.
@@ -288,7 +288,7 @@ The extended literals are:
 Example: `[$A ++]`, `[RegVar |-]`
 
 #### Binary Operation Register
-Binary operations consist of a Register Identifier followed by either one of the six traditional unary operation literals or one of the eight ETL binary operation literals, which is then followed by the operand. Without the ETL the operand must be an [Identifier](#Identifier) which correctly resolves to a numeric value. Within the ETL the operand can also be a non-conflicting [Register Identifier](#Register Identifier). The non-conflicting condition means that the register identifier cannot be a valid numeric-resolving identifier within the current namespace otherwise it will simply resolve to a number first. This means the ETL allows operations between registers, which combined with the extended literals enables the full range of arithmetic operators and makes them function identical to regular assembly registers.
+Binary operations consist of a Register Identifier followed by either one of the six traditional unary operation literals or one of the eight ETL binary operation literals, which is then followed by the operand. Without the ETL the operand must be an [Identifier](#identifier) which correctly resolves to a numeric value. Within the ETL the operand can also be a non-conflicting [Register Identifier](#register-identifier). The non-conflicting condition means that the register identifier cannot be a valid numeric-resolving identifier within the current namespace otherwise it will simply resolve to a number first. This means the ETL allows operations between registers, which combined with the extended literals enables the full range of arithmetic operators and makes them function identical to regular assembly registers.
 
 The binary comparison literals are:
 * `==`: Equal
@@ -327,13 +327,13 @@ All calls must be prepended by the call sign `>>`.
 A call literal consists of the keyword `call` followed by the pound literal `#` and finally the node index in decimal. Example: `>> call#122`.
 
 ### Local Call
-A local call consists of an [identifier](#Identifier). The identiier must resolve to an existing node alias in the same NACK file. Example: `>> node_000`
+A local call consists of an [identifier](#identifier). The identiier must resolve to an existing node alias in the same NACK file. Example: `>> node_000`
 
 ### Scoped Call
-A scoped call consists of a [scoped identifier](#Scoped Identifier). The identifier must resolve to an existing node alias in the import corresponding to the [scope](#Library Import). Example: `>> Global.node_032`
+A scoped call consists of a [scoped identifier](#scoped-identifier). The identifier must resolve to an existing node alias in the import corresponding to the [scope](#library-import). Example: `>> Global.node_032`
 
 ### Scoped Call Literal
-A scoped call consists of an [identifier](#Identifier), the dot literal `.`, the pound literal `#` and finally the node id in decimal. The identifier must resolve to an existing [scope](#Library Import). Example: `>> Global.#152`
+A scoped call consists of an [identifier](#identifier), the dot literal `.`, the pound literal `#` and finally the node id in decimal. The identifier must resolve to an existing [scope](#library-import). Example: `>> Global.#152`
 
 ## Directive
 Directives modify the segment pointer, which determines the next segment that will be executed. 
@@ -356,13 +356,13 @@ All actions must be prefaced with the action sign `->` and be followed by matche
 An action literal consists of the keyword `action` followed by the pound literal `#` and finally the action id in hexadecimal. Example: `-> action#2B()`
 
 ### Scoped Action
-A scoped action consists of a [scoped identifier](#Scoped Identifier). The scope must correspond to an [action import](#Action Import) and the target must correespond to a valid action with the action import. Example: `-> behemoth.normal_turn() `
+A scoped action consists of a [scoped identifier](#scoped-identifier). The scope must correspond to an [action import](#action-import) and the target must correespond to a valid action with the action import. Example: `-> behemoth.normal_turn() `
 
 ### Action Argumets
-An action can have up to 5 arguments. Each argument must be an [identifier](#Identifier) and resolve to a number. Example: `-> behemoth.dying_walk(2,Global.PARAMETER_VAL,0,PARAMETER_CONSTANT)` 
+An action can have up to 5 arguments. Each argument must be an [identifier](#identifier) and resolve to a number. Example: `-> behemoth.dying_walk(2,Global.PARAMETER_VAL,0,PARAMETER_CONSTANT)` 
 
 ## Numeric Literal
-A numeric literal ccan be either a decimal literal or a hexadecimal literal. A decimal literal consists of a string of numeric characters that start with a non-zero character. A hexadecimal literal consists of numeric characters or the letters A to F, it must be prefaced with the hex identifier `0x`. This preface is omitted in [function literals](#Function Literal) which are hexadecimal in all instances. Example: `0xDEADBEEF`, `314159`, `0x1E62A32`.
+A numeric literal ccan be either a decimal literal or a hexadecimal literal. A decimal literal consists of a string of numeric characters that start with a non-zero character. A hexadecimal literal consists of numeric characters or the letters A to F, it must be prefaced with the hex identifier `0x`. This preface is omitted in [function literals](#function-literal) which are hexadecimal in all instances. Example: `0xDEADBEEF`, `314159`, `0x1E62A32`.
 
 ## Identifier
 
@@ -370,10 +370,10 @@ A numeric literal ccan be either a decimal literal or a hexadecimal literal. A d
 Local or Unscoped Identifiers consist of any alphabetic character followed any number of alphanumeric characters or the underscore or the apostrophe character ([A-Za-z][a-zA-Z_'0-9]*). Local Identifiers resolve only on the current namespace. Example: `Safi'Jiiva`, `node_000`, `integral_area`,`varNumber5`. 
 
 ### Scoped Identifier
-A scoped identifier is a pair of [Local Identifiers](#Local Identifiier) separated by a dot literal `.`. The first identifier must correspond to an imported scope name, either a [Library Import](#Library Import) or an [Action Import](#Action Import) or one of the reserved scopes. The seccond identifier must be a valid identifier within the scope define by the first identifier. Example: `Global.node_005`, `Global.DISTANCE_MID`, `behemoth.walk`, `ImportedLib.CHANCE_LOW`.
+A scoped identifier is a pair of [Local Identifiers](#local-identifiier) separated by a dot literal `.`. The first identifier must correspond to an imported scope name, either a [Library Import](#library-import) or an [Action Import](#action-import) or one of the reserved scopes. The seccond identifier must be a valid identifier within the scope define by the first identifier. Example: `Global.node_005`, `Global.DISTANCE_MID`, `behemoth.walk`, `ImportedLib.CHANCE_LOW`.
 
 ## Metadata
-A metadata declaration is preceded by the meta literal `@`. It consists of pairs of THK Field and [numeric literal](#Numeric Literal), separated by a colon `:`. The valid THK Field names are:
+A metadata declaration is preceded by the meta literal `@`. It consists of pairs of THK Field and [numeric literal](#numeric-literal), separated by a colon `:`. The valid THK Field names are:
 
 |   |   |   |   |   |   |   |   |
 |---|---|---|---|---|---|---|---|
@@ -509,66 +509,83 @@ optional arguments:
 ### Input
 ### Verbose
 `-verbose`
+
 Outputs all compilation intermediate phases.
 
 ### Display
 `-display`
+
 Set a file as output for ccompiler messages.
 
 ### Monster Library
 `-monLib`
+
 Set a folder with custom monster action listings to be used as the monster library during compilation.
 
 ### Fexty File
 `-fexty`
+
 Set a custom FEXTY File to resolve function names and argument positions.
 
 ### THK Mapping:
 `-thkNames`
+
 Overrides the default THKLST index to function mapping with a custom one.
 
 ### Foreign Imports as External Calls
 `-directForeign`
+
 Treat internal imports from non-Global nodes as external calls, reeplacing the inlining operation to substituting it for an external call with the THK Index as its External THK ID and the node ID as External Node ID.
 
 ### Inline Global Nodes
 `-inlineGlobal`
+
 Treat calls to the Global THK as inline functions. Performing the inlining operation instead of resolving to a single segment call.
 
 ### Project Naming Scheme
 `-projectNames`
+
 Options: 
 `Function` 
+
 Names the output THK to the THKLST context connected to the THK. Example: `Global.thk`
 
 `Nackfile` 
+
 Names the output THK after the NACK file used to compile it.
 
 `Index`
+
 Names the output THK after the output THKLST and the THKLST index of the node. Example: `em001_02.thk`
 
 ### Preprocessor
 `-preprocessor`
-Executes the Macro preprocessor on all of hte NACK files before performing the compilation. [Details on the Preprocessor](#Macros)
+
+Executes the Macro preprocessor on all of hte NACK files before performing the compilation. [Details on the Preprocessor](#macros)
 
 ### Force Critical
 `-forceCritical`
+
 Treats all errors as critical errors and immediately stops compilation on them.
 
 ### Force Errors
 `-forceError`
+
 Treats all warnings as errors.
 
 ### Repeated Property
 `-repeatedProperty`
+
 Set the error level for property repetition (due to metadata entries adding fields that already exist on hte segment.
 
 ### THKLST Name
 `-outputName`
+
 Set the output thklst name. Defaults to `em000.thklst`.
 
 ### Output Folder
 `-outputRoot`
+
 Set the folder where the compiled files will be output. Defaults to the folder with the FAND File.
 
 ## Macros
@@ -660,12 +677,12 @@ FEXTY Files provide function resolution mechanisms through a simple syntax. The 
 FEXTY Files consist of an optional numerical type specification (Use hex will cause all values in the file to be read as hexadecimal without a starting prefix), followed by a series of function id resolution rules.
 
 ## Function String
-A function string consists of [identifiers](#Identifier) optionally followed by a matched parenthesis pair with either comma separated [replaceable arguments](#Replaceable Argument) or a [dummy identifier](#Dummy Identifier) inside, which is in turn followed by a dot `.`.
+A function string consists of [identifiers](#identifier) optionally followed by a matched parenthesis pair with either comma separated [replaceable arguments](#replaceable-argument) or a [dummy identifier](#dummy-identifier) inside, which is in turn followed by a dot `.`.
 
 Example: `distance_3d_to_target().leq(parameter1)`, `target_em.random_player_or_cat`
 
 ### Replaceable Argument
-A replaceable argument is any [THK Field Name](#Metadata). During ccompilation this are treated as formal arguments and will accept numeric values and evaluate the relevant field to the value passed as argument on the given position.
+A replaceable argument is any [THK Field Name](#metadata). During ccompilation this are treated as formal arguments and will accept numeric values and evaluate the relevant field to the value passed as argument on the given position.
 
 Its possible to specify special enum elements. This translate a parameter to a scoped identifier during decompilation and a scoped identifier to an integer during compilation. This are expresed through a matching brackets expression with the scope separated from the THK Field by a colon `:`. The 3 special translation elements are: em_enum and st_enum. Example: `in_map({st_enum:parameter1}).in_area(parameter2)`
 
@@ -673,12 +690,12 @@ Its possible to specify special enum elements. This translate a parameter to a s
 Dummy identifier are strings not meant to resolve to anything and simply acting as syntactic sugar for function decompilation and compilation. Example: `current_quest().is_rank(rank.HR)`
 
 ## Inline Rule
-An inline rule consists of the function id in the specified numerical format continued by a colon `:` and followed by a single [function string](#Function String). 
+An inline rule consists of the function id in the specified numerical format continued by a colon `:` and followed by a single [function string](#function-string). 
 
 Example: `1A: angular_1A(parameter1,parameter2)`
 
 ## FEXTY Rule
-A rule consists of the function id in the specified numerical format, continued by a bracket which starts a scope which must be evnetually closed. The scope consists of an optional prefix which will be included in all of the successive [function strings](#Function String), followed by a series of [resolution rules](#Resolution Rule). 
+A rule consists of the function id in the specified numerical format, continued by a bracket which starts a scope which must be evnetually closed. The scope consists of an optional prefix which will be included in all of the successive [function strings](#function-string), followed by a series of [resolution rules](#resolution-rule). 
 Example:
 ```
 3{
@@ -705,7 +722,7 @@ self.targetEnemy(parameter1)
 Where all of hte functionss except the last are basically literals, and the last takes a single argument which is then assigned to the parameter1 field on compilation.
 
 ### Resolution Rule
-A resolution rule consists of comma separated list of pairs of [THK Field Name](#Metadata) and a numerical value, separated by the equality comparison `==` or the fallthough rule `otherwise` which catches any set of values not specified by previous rules. Reoslution rules are used during decompilation to map function id and segment parameters into a function string, and during compilation to map functions into their low level binary representation. Example `parameter1 == 1 , parameter2 == 0`, `otherwise`
+A resolution rule consists of comma separated list of pairs of [THK Field Name](#metadata) and a numerical value, separated by the equality comparison `==` or the fallthough rule `otherwise` which catches any set of values not specified by previous rules. Reoslution rules are used during decompilation to map function id and segment parameters into a function string, and during compilation to map functions into their low level binary representation. Example `parameter1 == 1 , parameter2 == 0`, `otherwise`
 
 ## Function Enumeration
 The following is the list of all function rules provided by the default fexty file:
