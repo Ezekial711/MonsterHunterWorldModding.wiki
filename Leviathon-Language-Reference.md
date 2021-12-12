@@ -412,7 +412,7 @@ The extended literals:
 * `#<` Checks if time elapsed relative to the value stored on the register is less than the operand
 * `%=` Modulos by the operand and stores the result on the register
 * `<:=` Assigns the value present at the monster's memory offset equal to the operand to the register
-* `=:>` Assign he value on the register to the monster's memory offset at the operand.
+* `=:>` Assign the value on the register to the monster's memory offset at the operand.
 
 The last two operators require special care. Because they are raw memory reads and writes they have a significant risk of crashing the game if you don't know what you are doing. This are equivalent to `Reg = *(int32 *)(Monster + operand)` and `*(int32 *)(Monster + operand) = (int32) Reg`.
 
