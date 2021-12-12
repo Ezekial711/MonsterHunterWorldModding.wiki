@@ -155,6 +155,14 @@
   * [Creating a Custom Subspecies using the Subspecies Loader](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Creating-a-custom-Subspecies-using-the-Subspecies-Loader)
 </details>
 
+# Monster AI Editing:
+<details>
+  <summary>Monster AI Editing</summary>
+
+  * [Leviathon Language Reference](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Leviathon-Language-Reference#random)
+  * [Monster AI Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/A-Brief-Survey-of-Monster-AI-Files)
+</details>
+
 # Texture Tutorials:
 <details>
   <summary>General Texture Tutorials</summary>
