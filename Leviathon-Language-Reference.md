@@ -1,5 +1,8 @@
+![Project Logo](https://github.com/AsteriskAmpersand/Leviathon/blob/main/assets/Leviathon.fw.png?raw=true)
 # Leviathon Language Reference
 The following is a terse description of the Leviathon language. This is not intended to be read as prose but act as encyclopedic entries on the different data types as seen by the compiler.
+
+The Leviathon language has a reference compiler, the Amsterdan-Bucharest Compiler which can be downloaded from [here](https://github.com/AsteriskAmpersand/Leviathon/releases). The project page can be found [here](https://github.com/AsteriskAmpersand/Leviathon).
 
 - [Leviathon Language Reference](#leviathon-language-reference)
 - [NACK Files](#nack-files)
