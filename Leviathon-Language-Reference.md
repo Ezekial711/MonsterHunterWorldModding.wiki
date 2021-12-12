@@ -18,10 +18,7 @@ The following is a terse description of the Leviathon language. This is not inte
     + [Segment Format](#segment-format)
   * [Flow Control](#flow-control)
     + [Conditionals](#conditionals)
-  * [Random](#random)
-    + [Random Start](#random-start)
-    + [Random Else](#random-else)
-    + [End Random](#end-random)
+    + [Random](#random)
   * [Function](#function)
     + [Function Literal](#function-literal)
     + [FEXTY Function](#fexty-function)
@@ -263,24 +260,24 @@ Examples of conditional usage.
 	endwith >> node_084
 ```
 
-## Random
+### Random
 Randomization alter the flow of execution based on the result of a random value. Randomization Elements manipulate context and are not meaningful as single segments but as a contiguous grouping of segments within a node. Randomization Elements are accompanied by the percentage chance of its scope being executed. Only one scope is executed per series of randomization blocks.
 
 The following two randomization elements must be followed by a parenthesis with an [identifier](#identifier) that should resolve to an integer which is the chance of the subsequent scope being executed.
 
-### Random Start
+#### Random Start
 The keyword `random` indicates the start of a random scope and a random sequence. 
 
-### Random Else
+#### Random Else
 The keyword `elseRandom` and `elser` close the previous randomization scope and opens a separate one.
 
-### End Random
+#### End Random
 The keywords `endr` and `endrandom` close the previous scope and terminates the seuqence of randomization blocks. It cannot be followed by any other segment contents except metaparameters.
 
-#### End Random With
+##### End Random With
 The keyword `endwith` and `endrwith` closes the previous conditional scope and ends the series of randomization blocks. It executes the remaining contents of the segment BEFORE closing the scope IF the previous scope was executed.
 
-#### Random Formats
+##### Random Formats
 Random follows the following rough formats:
 ```
 random(chance)
