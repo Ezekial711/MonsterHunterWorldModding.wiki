@@ -1,7 +1,7 @@
 ![Project Logo](https://github.com/AsteriskAmpersand/Leviathon/blob/main/assets/Leviathon.fw.png?raw=true)
 The following is a terse description of the Leviathon language. This is not intended to be read as prose but act as encyclopedic entries on the different data types as seen by the compiler.
 
-The Leviathon language has a reference compiler, the Amsterdan-Bucharest Compiler which can be downloaded from [here](https://github.com/AsteriskAmpersand/Leviathon/releases). The project page can be found [here](https://github.com/AsteriskAmpersand/Leviathon).
+The Leviathon language has a reference compiler, the Amsterdam-Bucharest Compiler which can be downloaded from [here](https://github.com/AsteriskAmpersand/Leviathon/releases). The project page can be found [here](https://github.com/AsteriskAmpersand/Leviathon).
 
 The language was first proposed by AsteriskAmpersand as a way of realizing an earlier proposal by Stracker to define a compillable higher level language for monster THKs. The language syntax and semantics were agreed upon by the Leviathon Language Design Committee which included NackDN, Fandirus, Silvris, Fexty and AsteriskAmpersand. The compiler-decompiler was written by AsteriskAmpersand who had help in verification and testing from Fandirus.
 
