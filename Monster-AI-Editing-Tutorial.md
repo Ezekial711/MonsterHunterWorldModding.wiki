@@ -286,7 +286,7 @@ Nodes in the diagram do not represent a single THK node, they are groupings of t
 #### Capcom AI Design
 Capcom's AI template is not followed strictly. Several monsters have very different AI function distributions, and some might are absolute unorganized messes. The following design is what can be extracted as their most coherent pattern and can be found in a respectable amount of monsters, specifically those whose AI has moderately competent structure. Such an example is Pukei-Pukei. In constrast some monsters are unorganized crimes against humanity that hedge everything into a single file with very little logic distribution or organization, such as Safi'Jiiva.
 
-[TODO - Include image of the Capcom Pattern]
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/CapcomTHKDesign.fw.png)
 
 At the core of it there's a main execution loop which deals with monster incidentals, such as the need to change areas, limp back to nest, etc. Mostly concerned with monster specific general transition behaviors. all of this nodes call a target controller node before advancing. The target controller identifies any immediately relevant actions, such as cheap shot when the player is paralyzed or stunned. Additionally it updates targets such as deciding which target to focus (monster, player or cat) as well as area leashes (check if the monster is inside the area it's navigation path sent it). 
 
@@ -311,7 +311,7 @@ In summary, it makes the monsters more random, and reduces player agency. It is 
 #### Stateful Design
 The following is the design approach that this tutorial will be following. We select a stateful approach where the monster has modes. Modes can transition to (logically) neighboring modes during execution based on conditions. Actions still have the sub-selection paradigm from Capcom design where small variations (such as right and left pawswipe dependent on player position), but the general distance and state selection is instead used to define the mode changes. Additionally modes are stateful (within some consideration). We have an opening and ending mode, which are designed as fight opener and closer. We could abstract this as simply other modes but we keep them separate as they have different transition dynamics. 
 
-[TODO - Include Image of Mode Controller Design Pattern]
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/ModeControllerDesign.fw.png)
 
 To handle interrupts we need a way to resume and to keep track of modes. This is possible within the THK language. However using Leviathon and the ETL we can more efficiently (in terms of execution time) and cleanly (in terms of code) include this capabilities.
 
@@ -332,13 +332,13 @@ Notes:
 #### The Framework Pattern
 This is not strictly speaking an AI pattern but mostly a software design pattern. While it's not significant to our choice of Stateful Design, it's a significant paradigm that Leviathon design enables.
 
-[TODO - Include Image of Framework]
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/FrameworkDesign.fw.png)
 
 A framework pattern is a library design pattern where, instead of accessing a library for concrete functions, the library produces the code flow structure and we simply provide the concrete elements that the library needs. A framework is an inversion of the traditional library pattern. The value of frameworks comes from them being able to abstract code flow notions. In the case of monster AI, it allows us to reuse libraries that only deal with code flow. In fact we can combine implementation libraries with code flow libraries (with the help of the wrapper pattern). 
 
 For example we can convert the traditional Capcom Monster AI Design to an application of the Framework Pattern.
 
-[TODO - Include Image of Capcom Design Framework]
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/CapcomTHKFrameworkDesign.fw.png)
 
 The implementation of Frameworks on Leviathon is done through the Monster, Caller and Terminal Scopes. Whenever we need behavior to be provided by the file that imports our framework we can use the Caller scope and document that, so anyone that uses our framework knows to implement targets for those calls. Additionally we can use the Terminal scope when we expect our library or framework to be within nested imports by other libraries or frameworks but we only care about the start of the import chain.
 
@@ -478,9 +478,9 @@ It might not look like a big improvement, but moving the code to a framework all
 ### Library Imports
 My design approach in this case (and for pedagogical effect) is going to make 9 "modes" for the monster. Depending on the mode it will react differently to different player events. It will transition between modes under certain conditions. Of this 9 modes, 1 will be reserved for the battle opening and one for the end of the battle. So from the start I already know I want to be importing 9 library files. In turn I will implement an additional layer below this one to handle common functionality between modes. In particular I'll have 5 broad categories of actions which will be consumed by the "Mode" libraries.
 
-We allow modes to transition between each other as per the upper links on the diagram. With the addition that under the right conditions any mode can transition to BLU, OP or CL (Blue Mage, Opening and Close). And similarly they depend on the undderlying libraries bellow them.
+We allow modes to transition between each other as per the upper links on the diagram. With the addition that under the right conditions any mode can transition to BLU, OP or CL (Blue Mage, Opening and Close). And similarly they depend on the underlying libraries bellow them.
 
-[TODO - Insert class diagram]
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/BehemothDesign.fw.png)
 
 While at it, I'll also delete almost everything in the Combat Main NACK. If I need to sample code I'll do so deliberately from a copy of the file. But in general I don't want any of the original Capcom for this project outside maybe some calls to the Global THK.
 
