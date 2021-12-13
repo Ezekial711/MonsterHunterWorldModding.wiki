@@ -159,7 +159,7 @@
 <details>
   <summary>Monster AI Editing</summary>
 
-  * [Leviathon Language Reference](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Leviathon-Language-Reference#random)
+  * [Leviathon Language Reference](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Leviathon-Language-Reference)
   * [Monster AI Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/A-Brief-Survey-of-Monster-AI-Files)
 </details>
 
