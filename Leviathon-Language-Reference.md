@@ -121,7 +121,7 @@ A node is a grouping of execution sections. It's equivalent to a subprocess in i
 A node header consists of the keyword `def` followed by the [Node Aliases](#node-aliases). It can optionally be followed by an [Explicit ID](#explicit-id) which is followed optionally by an [Explicit Index](#explicit-index)
 
 ### Node Aliases
-Node aliases are a list of [Unscoped Identifiers](#identifiers) separated by `&`. They are used by [Named Calls](#named-call) to jump execution to the node. During compilation node aliases are discarded and only used for resolving jumps.
+Node aliases are a list of [Unscoped Identifiers](#identifiers) separated by `&`. They are used by [Named Calls](#call) to jump execution to the node. During compilation node aliases are discarded and only used for resolving jumps.
 
 ### Explicit ID
 Explicit ID enable overriding the compiler's auto-generation of ids to explicitly assign an id to a node. An Explicit ID consists of `:` and a [Numeric Literal](#numeric-literal). IDs are used by the underlying compiled THK for resolving [external references](#call).
