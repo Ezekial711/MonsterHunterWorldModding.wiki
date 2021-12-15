@@ -352,6 +352,7 @@ The extended literals are:
 * `--`: Decrement the register by 1
 * `##`: Write current system time to the register
 * `#-`: Write difference from stored time to current time to the register
+* `||`: Writes the absolute value of the stored value to the register
 
 Example: `[$A ++]`, `[RegVar |-]`
 
