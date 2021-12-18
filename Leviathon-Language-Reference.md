@@ -318,7 +318,7 @@ endrwith >> 522
 ```
 
 ## Function
-Funcions correspond to ingame checks. Functions always have a boolean return, they might or might nnot have side-effects. Functions with side-effects as convention tend to have a fixed return of false. It's possible to negate a function or a register comparison's return by prepending `not`.
+Funcions correspond to ingame checks. Functions always have a boolean return, they might or might nnot have side-effects. Functions with side-effects as convention tend to have a fixed return of false. Using the ETL, it's possible to negate a function or a register comparison's return by prepending `not`.
 
 Functions can take up to 2 meaningful parameters, but as part of their definition they can have multiple dummy parameters. Functions arguments additioanlly can belong to special scopes that are resolved separately from scopes.
 
