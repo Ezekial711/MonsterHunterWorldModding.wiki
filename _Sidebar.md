@@ -161,7 +161,7 @@
 
   * [Leviathon Language Reference](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Leviathon-Language-Reference)
   * [Monster AI Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/A-Brief-Survey-of-Monster-AI-Files)
-  * [MTE and ETL](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/The-Extended-THK-Library)
+  * [The Extended THK Library](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/The-Extended-THK-Library)
 </details>
 
 # Texture Tutorials:
