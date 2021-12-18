@@ -9,7 +9,7 @@ Without the MTE and the ETL plugins, lines of code that depend on ETL functional
 ## The MHW THK Extender
 The MHW THK Extender is a plugin framework designed by Fexty and AsteriskAmpersand and written and maintained by Fexty. It enables extending the existing library of functions already present in the game, allowing checking non-standard or more complex conditions than existing checks and also powering more adventurous edits of monster state and behavior. 
 
-[An example extension is provided within the repository.](https://github.com/Fexty12573/mhw-thk-extender/tree/master/test-extension). Additionally one specifies the function ID to be used in a JSON file named the same as the DLL generated from compiling the extension.
+[An example extension is provided within the repository](https://github.com/Fexty12573/mhw-thk-extender/tree/master/test-extension). Additionally one specifies the function ID to be used in a JSON file named the same as the DLL generated from compiling the extension.
 
 For example, if we had test-extension.dll with a function TestExtension that we wished to assign to ID 0x1001, our JSON would look like:
 ```
