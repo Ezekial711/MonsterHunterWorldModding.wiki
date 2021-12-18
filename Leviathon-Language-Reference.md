@@ -956,7 +956,4 @@ self.enrage()
 self.refresh_enrage()
 self.corpseDuration(arg:parameter2)
 self.corpseDuration.return_rax()
-self.size.scale_perdecmil(arg:parameter2)
-self.size.set_perdecmil(arg:parameter2)
-self.size.return_rax_perdecmil()
 ```
