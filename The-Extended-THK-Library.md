@@ -11,7 +11,7 @@ The MHW THK Extender is a plugin framework designed by Fexty and AsteriskAmpersa
 
 [An example extension is provided within the repository](https://github.com/Fexty12573/mhw-thk-extender/tree/master/test-extension). Additionally one specifies the function ID to be used in a JSON file named the same as the DLL generated from compiling the extension.
 
-For example, if we had test-extension.dll with a function TestExtension that we wished to assign to ID 0x1001, our JSON would look like:
+For example, if we had `test-extension.dll` with a function `TestExtension` that we wished to assign to ID `0x1001`, our JSON would look like:
 ```
 {
 "functions": [
@@ -20,9 +20,9 @@ For example, if we had test-extension.dll with a function TestExtension that we 
              ]
 }
 ```
-It's recommended to start from the range of 0x1XXX and avoid values below that as they will conflict with ingame checks. Additionally the range on 0x3XXX is also reserved for the ETL.
+It's recommended to start from the range of 0x1XXX and avoid values below that as they will conflict with in-game checks. Additionally the range on 0x3XXX is also reserved for the ETL.
 
-It's then possible to introduce this function into the compiler so one can call it through syntax sugar within NACK Files. To do this, copy the [default.fexty file](https://github.com/AsteriskAmpersand/Leviathon/blob/main/common/default.fexty) and add your entries at the bottom following the [FEXTY File Syntax](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Leviathon-Language-Reference#fexty-files).
+It's then possible to introduce this function into the compiler so one can call it by a friendly identifier within NACK Files. To do this, copy the [default.fexty file](https://github.com/AsteriskAmpersand/Leviathon/blob/main/common/default.fexty) and add your entries at the bottom following the [FEXTY File Syntax](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Leviathon-Language-Reference#fexty-files).
 
 For example in the previous case we'd add the following at the end of the file:
 ```
