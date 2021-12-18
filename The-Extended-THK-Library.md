@@ -33,5 +33,5 @@ And we could call our check within a NACK file through
 def node
    self.isRathian() -> self.takeoff()
 endf
-``
+```
 Remember to [pass the FEXTY file to the compiler](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Leviathon-Language-Reference#compiler-options) through the `-fexty` flag. Otherwise the compiler will not be able to recognize your additional functions.
