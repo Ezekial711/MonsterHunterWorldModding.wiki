@@ -318,11 +318,13 @@ endrwith >> 522
 ```
 
 ## Function
-Funcions correspond to ingame checks. Functions always have a boolean return, they might or might nnot have side-effects. Functions with side-effects as convention tend to have a fixed return of false.
+Funcions correspond to ingame checks. Functions always have a boolean return, they might or might nnot have side-effects. Functions with side-effects as convention tend to have a fixed return of false. It's possible to negate a function or a register comparison's return by prepending `not`.
 
 Functions can take up to 2 meaningful parameters, but as part of their definition they can have multiple dummy parameters. Functions arguments additioanlly can belong to special scopes that are resolved separately from scopes.
 
 Function signatures determine the syntax and positions of the arguments and parenthesis. This are specified by the [FEXTY File](#fexty-files) used in the compilation process.
+
+Example: `function#52()`, `not function#32()`, `self.enrage()`, `not self.flying()`
 ### Function Literal
 Function Literals allow specifying the function through their ID. They consist of the keyword `function` followed by the pound literal `#`, the function ID in decimal and a matched pair of parenthesis. Optionally up to 2 arguments can be provided. Example: `function#102()`
 ### FEXTY Function
@@ -938,4 +940,23 @@ self.current_quest().is_rank(rank.HR)
 self.current_quest().is_rank(rank.MR)
 self.current_quest().is_rank(rank.AT)
 self.in_map(st_enum:parameter1).in_area(arg:parameter2)
+```
+The following functions correspond to the ETL:
+```
+self.heal(arg:parameter2)
+self.heal_perdecmil(arg:parameter2)
+self.damage(arg:parameter2)
+self.damage_perdecmil(arg:parameter2)
+self.hp.return_rax()
+self.max_hp.return_rax()
+self.stamina.increase(arg:parameter2)
+self.stamina.increase_perdecmil(arg:parameter2)
+self.stamina.return_rax()
+self.enrage()
+self.refresh_enrage()
+self.corpseDuration(arg:parameter2)
+self.corpseDuration.return_rax()
+self.size.scale_perdecmil(arg:parameter2)
+self.size.set_perdecmil(arg:parameter2)
+self.size.return_rax_perdecmil()
 ```
