@@ -565,6 +565,7 @@ optional arguments:
 						Index: Outputs the thks names as their index in the thklst
   -preprocessor PREPROCESSOR
                         [Non-Standard] Run the macro prepropcessor
+  -skipVerify           Skip internal compiler state verification during compilation
   -forceCritical        Convert all errors into critical errors that automatically stop compilation
   -forceError           Convert all warnings into errors
   -repeatedProperty REPEATEDPROPERTY
@@ -630,6 +631,11 @@ Names the output THK after the output THKLST and the THKLST index of the node. E
 `-preprocessor`
 
 Executes the Macro preprocessor on all of the NACK files before performing the compilation. [Details on the Preprocessor](#macros)
+
+### Skip Verify
+`-skipVerify`
+
+Skips the compiler internal state verification which ensures there's no broken inheritance produced through erroneous in-lining or invalid internal states that result in suppressing errors. Skipping verification improves performance but might hide compilation errors.
 
 ### Force Critical
 `-forceCritical`
