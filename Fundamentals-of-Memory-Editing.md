@@ -70,7 +70,7 @@ You can do more advanced changes such as modifying function parameters, doing co
 
 If you don't know basic assembly I *highly* recommend checking out one of the other two guides instead.
 
-[Get Started (Coming soon)]()
+[Get Started](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Function-Hooking)
 
 ## External vs. Internal
 There are 2 primary methods of accessing program memory.
