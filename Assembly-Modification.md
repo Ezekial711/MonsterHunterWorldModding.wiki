@@ -171,7 +171,7 @@ Now if you follow this call, and then scroll down quite a bit you should see som
 ### The Switch Case
 
 This type of code formatting is an obvious indication of a `switch case`. Each construct
-```
+```asm
 mov edx,VALUE
 mov eax,edx
 movaps xmm6,[rsp+30]
