@@ -60,13 +60,13 @@ Before we get started, make sure you have `Use VEH Debugger` selected under `Edi
 
 To use these Data Breakpoints, simply right-click on any of the buffs in Cheat Engine and select `Find out what writes to this address`.
 
-![image](image-link-here)
+![image](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/findoutwhatwrites.png)
 
 This will open a prompt asking you if you wish to attach the debugger to the game, to this click yes. The next prompt will ask you if you wish to see what writes the pointer itself, or what writes to the address pointed to by the pointer, select the latter. Doing so will open a new window, for now don't click anything in there.
 
 Now go ahead and activate coral orchestra until you get the buff that you selected. Once you get the buff you will see some instructions pop up in the window that opened earlier.
 
-![image2](instructions.png)
+![image2](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/write-instructions.png)
 
 You should see 2 instructions, one that was executed once and one that is continuously being executed. You can now click the `Stop` button in the bottom right of the window.
 
@@ -86,21 +86,21 @@ Which means that the value we're interested in is `rax`. If we click the `Show D
 
 Now that we know that we're actually interested in `edx`, we scroll down until we find a `ret` instruction. The `ret` instruction returns from a function. Now right-click this instruction and select `Break and trace instructions`.
 
-![image3](break-and-trace.png)
+![image3](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/break-and-trace.png)
 
 In the new window that opens leave everything at default and hit `Ok`. This will open another empty window. Now we need to activate another palico buff, which will fill the newly opened Tracer window with instructions. You will see a short lag in your game, which is how you'll know that the breakpoint was hit.
 
-![image4](traced-instructions.png)
+![image4](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/traced-instructions.png)
 
 Now right-click anywhere in the window and click `Expand all`.
 
-![image5](expand-all.png)
+![image5](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/expand-all.png)
 
 At the very top of the window you should see the `ret` instruction we looked at earlier, and one below that is the return address of this function. It should be `mov rcx,[rsi+28]`, but we don't actually care about what the instruction says, simply double-click it and it will bring you to that location in the memory viewer. After doing so you can close the Tracer window.
 
 Now looking at this piece of code, we can make a couple of observations:
 
-![image6](return-address.png)
+![image6](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/return-address.png)
 
 What is marked in yellow is the function call that we just returned from. And what is marked in blue, is the instruction that moves our value of interest into `edx`:
 ```asm
@@ -108,19 +108,19 @@ mov edx,r15d
 ```
 So now our value of interest is in `r15`. If we scroll up a bit we should see how `r15d` is assigned:
 
-![image7](r15-assignment.png)
+![image7](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/r15-assignment.png)
 
 ### Breakpoints
 
 The instruction `mov r15d,[rcx+0xA2A0]` tells us that our value of interest is at the memory location pointed to by `rcx + 0xA2A0`. Now we need to know what `rcx` actually is. Doing so is actually quite simple, simply right-click the instruction and select `Set breakpoint`.
 
-![image8](set-breakpoint.png)
+![image8](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/set-breakpoint.png)
 
 Doing so will highlight that instruction in green (or red when we deselect it). Now we need to activate yet another coral orchestra buff. When you do this, your game will freeze, but don't panic. *This is intended!*
 
 Looking at the memory viewer again, a couple things have changed. At the top there should be some new buttons labelled "Run", "Step Into", "Step Over", etc. However the more interesting part is on the right side of the window. This is a snapshot of all of the cpu registers at this point in time.
 
-![image9](registers.png)
+![image9](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/registers.png)
 
 *Note: Your values will **not** be the same as mine!*
 
@@ -128,7 +128,7 @@ Now we see what `rcx` actually is. Clicking on it will open a small window allow
 
 Now we need to use the actual memory viewer, so go ahead and make that section bigger. Right-click anywhere in that section and select `Goto address`.
 
-![image10](goto-address.png)
+![image10](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/goto-address.png)
 
 In the small popup, paste in the value copied from `rcx`. And at the end of this, add a `+a2a0`. Your address might look *something* like this: `00000001C3C99D70+a2a0`. Now hit `OK`. This will bring you to the address where our value of interest is stored.
 
@@ -140,7 +140,7 @@ Now in the top left of the bottom section of the window, you should see a value 
 
 In the context menu select `Data breakpoint > Find out what writes to this address`.
 
-![image11](data-breakpoint-2.png)
+![image11](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/data-breakpoint-2.png)
 
 Doing so will highlight those bytes in green/red and will open a small window like the at the start of the guide. Now as usual, we need to activate another coral orchestra buff.
 
@@ -152,7 +152,7 @@ Once again go ahead and click `Show disassembler`. You can then close the small 
 
 The newly found section of code should look something like this:
 
-![image12](a2a0-write.png)
+![image12](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/a2a0-write.png)
 
 ### Return Values and Function Calls
 
@@ -160,13 +160,13 @@ As you can see, one instruction above the one we selected is a function call. We
 
 To follow a function call simply select the `call` instruction and hit Space. Or, you right-click:
 
-![image13](follow-function-call.png)
+![image13](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/follow-function-call.png)
 
 Note: This also works for `jmp`, `jne`, `jnz`, `ja`, etc.
 
 Now if you follow this call, and then scroll down quite a bit you should see some constructs like this:
 
-![image14](switch-case.png)
+![image14](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/switch-case.png)
 
 ### The Switch Case
 
@@ -181,7 +181,7 @@ is *one* `case` label.
 
 Above all of the cases, there is a piece of code that calculates the `jmp` needed to go to the correct case. In this case it should look something like so:
 
-![image15](jmp-calculation.png)
+![image15](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/jmp-calculation.png)
 
 Now once again we see that the value we're looking for is decided based on what `rax` is in this instance.
 
@@ -221,7 +221,7 @@ Which evaluates to the bytes: `b6 06`. Only *two* bytes! Now having less than 3 
 
 We can test this out directly in Cheat Engine. Simply right-click the `mov eax,r15d` instruction and select `Assemble`.
 
-![image16](assemble.png)
+![image16](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/assemble.png)
 
 In the small window enter the instruction `mov al,6` like decided earlier, and hit `OK`. It will open another pop-up asking you if you want to replace the unused bytes with `nop`s, hit `Yes`.
 
