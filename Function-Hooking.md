@@ -51,7 +51,7 @@ Now launch the game and x64dbg. Once launched, attach to the game using x64dbg:
 
 In the newly opened process list select `MonsterHunterWorld.exe`. Now go to `Plugins > Scylla`:
 
-![img1](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/x64dbg-scylla)
+![img1](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/x64dbg-scylla.png)
 
 Now click on `IAT Autosearch` and then click `Dump`. Once done you can close x64dbg.
 
