@@ -56,9 +56,9 @@ Go ahead and open the table and find the Palico Buffs section. Next up load into
 
 To find how the game decides which buff to give to the player, we will need to look at the code. To do that however, we will first need to find that piece of code. Cheat Engine happens to have a handy feature called "Data Breakpoints" to help with this.
 
-Before we get started, make sure you have "`Use VEH Debugger`" selected under `Edit > Settings > Debugger Options > Debugger method`.
+Before we get started, make sure you have `Use VEH Debugger` selected under `Edit > Settings > Debugger Options > Debugger method`.
 
-To use these Data Breakpoints, simply right-click on any of the buffs in Cheat Engine and select "`Find out what writes to this address`".
+To use these Data Breakpoints, simply right-click on any of the buffs in Cheat Engine and select `Find out what writes to this address`.
 
 ![image](image-link-here)
 
@@ -78,13 +78,13 @@ Which roughly means "move the floating point value in the register `xmm7` into t
 
 ### The Memory Viewer
 
-Which means that the value we're interested in is `rax`. If we click the "`Show Disassembler`" button at the right side of the window the memory viewer will open showing us the piece of code we just inspected. With some further inspection (for which I will not go into detail), we can deduce that `rax` is the second parameter passed to this function.
+Which means that the value we're interested in is `rax`. If we click the `Show Disassembler` button at the right side of the window the memory viewer will open showing us the piece of code we just inspected. With some further inspection (for which I will not go into detail), we can deduce that `rax` is the second parameter passed to this function.
 
 **A quick rundown of this deduction:** Scroll up and find the place where `rax` is assigned to, where we find `mov eax,edi`. Next we scroll up further to find where `edi` is assigned to, which happens to be at the top of the function with `mov edi,edx`. In a function that takes 2 parameters, the second one is stored in `rdx`, or rather `edx` for 32-bit integers.
 
 ### Break and Trace
 
-Now that we know that we're actually interested in `edx`, we scroll down until we find a `ret` instruction. The `ret` instruction returns from a function. Now right-click this instruction and select "`Break and trace instructions`".
+Now that we know that we're actually interested in `edx`, we scroll down until we find a `ret` instruction. The `ret` instruction returns from a function. Now right-click this instruction and select `Break and trace instructions`.
 
 ![image3](break-and-trace.png)
 
@@ -92,7 +92,7 @@ In the new window that opens leave everything at default and hit `Ok`. This will
 
 ![image4](traced-instructions.png)
 
-Now right-click anywhere in the window and click "`Expand all`".
+Now right-click anywhere in the window and click `Expand all`.
 
 ![image5](expand-all.png)
 
@@ -112,7 +112,7 @@ So now our value of interest is in `r15`. If we scroll up a bit we should see ho
 
 ### Breakpoints
 
-The instruction `mov r15d,[rcx+0xA2A0]` tells us that our value of interest is at the memory location pointed to by `rcx + 0xA2A0`. Now we need to know what `rcx` actually is. Doing so is actually quite simple, simply right-click the instruction and select "`Set breakpoint`".
+The instruction `mov r15d,[rcx+0xA2A0]` tells us that our value of interest is at the memory location pointed to by `rcx + 0xA2A0`. Now we need to know what `rcx` actually is. Doing so is actually quite simple, simply right-click the instruction and select `Set breakpoint`.
 
 ![image8](set-breakpoint.png)
 
@@ -126,11 +126,11 @@ Looking at the memory viewer again, a couple things have changed. At the top the
 
 Now we see what `rcx` actually is. Clicking on it will open a small window allowing us to copy the value. Now you may have noticed that the memory viewer is actually divided into 2 (or 3) sections. The top part is the code viewer, and the bottom part (the one with the many numbers) is the actual memory viewer. You can resize both of these sections.
 
-Now we need to use the actual memory viewer, so go ahead and make that section bigger. Right-click anywhere in that section and select "`Goto address`".
+Now we need to use the actual memory viewer, so go ahead and make that section bigger. Right-click anywhere in that section and select `Goto address`.
 
 ![image10](goto-address.png)
 
-In the small popup, paste in the value copied from `rcx`. And at the end of this, add a "`+a2a0`". Your address might look *something* like this: `00000001C3C99D70+a2a0`. Now hit `OK`. This will bring you to the address where our value of interest is stored.
+In the small popup, paste in the value copied from `rcx`. And at the end of this, add a `+a2a0`. Your address might look *something* like this: `00000001C3C99D70+a2a0`. Now hit `OK`. This will bring you to the address where our value of interest is stored.
 
 You can now remove the breakpoint in the top section that we set earlier, and then click the green "`Run`" button at the top left of the window. This will make your game resume like normal.
 
@@ -183,7 +183,7 @@ Above all of the cases, there is a piece of code that calculates the `jmp` neede
 
 ![image15](jmp-calculation.png)
 
-Now once again we see that the value we're looking for is decided based on what `rax` is in this instrance.
+Now once again we see that the value we're looking for is decided based on what `rax` is in this instance.
 
 The `jmp` is calculated with
 ```asm
@@ -219,7 +219,7 @@ mov al,6
 ```
 Which evaluates to the bytes: `b6 06`. Only *two* bytes! Now having less than 3 bytes is not an issue, we can simply replace the last byte with a `nop` instruction, which stands for "no operation" and just does nothing.
 
-We can test this out directly in Cheat Engine. Simply right-click the `mov eax,r15d` instruction and select "`Assemble`".
+We can test this out directly in Cheat Engine. Simply right-click the `mov eax,r15d` instruction and select `Assemble`.
 
 ![image16](assemble.png)
 
