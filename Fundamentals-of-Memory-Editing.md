@@ -59,7 +59,7 @@ You should know at least a little bit about x86_64 assembly to follow this guide
 
 I will be explaining some common instructions in the guide as we go.
 
-[Get Started (Coming soon)]()
+[Get Started](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Assembly-Modification)
 
 ### Hooking
 Hooking functions is the most "difficult" approach of the three. Understanding it requires some more indepth knowledge about assembly.
