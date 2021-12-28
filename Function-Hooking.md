@@ -220,7 +220,7 @@ BOOL APIENTRY DllMain(HMODULE hDll, DWORD dwReason, LPVOID lpReserved)
 }
 ```
 
-And... well, this is basically already all of the plugin code we need. Now in our hook, all we have to do is always pass action id `1` to the original, function, which is always the IDLE action. (With a few exceptions).
+And... well, this is basically already all of the plugin code we need. Now in our hook, all we have to do is always pass action id `1` to the original function, which is always the IDLE action. (With a few exceptions).
 
 We can do this like so:
 ```cpp
