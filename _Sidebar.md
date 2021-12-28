@@ -148,6 +148,7 @@
   * [Assembly Modification](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Assembly-Modification)
   * [Displaying In-Game Messages](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Displaying-Message-In-Game)
   * [Function Hooking](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Function-Hooking)
+  * [The DTI and MtFramework 2.0](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/The-DTI-and-MtFramework-2.0)
 </details>
 
 # Quest Editing:
