@@ -146,7 +146,7 @@
   * [Fundamentals of Plugin Writing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Fundamentals-of-Plugin-Writing)
   * [Making a Persistent Loop Plugin](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Making-a-persistent-loop-plugin)
   * [Assembly Modification](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Assembly-Modification)
-  * [Displaying In-Game Messages](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Displaying-Message-In-Game)
+  * [Displaying In-Game Messages](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Displaying-Messages-In-Game)
   * [Function Hooking](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Function-Hooking)
   * [The DTI and MtFramework 2.0](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/The-DTI-and-MtFramework-2.0)
 </details>
