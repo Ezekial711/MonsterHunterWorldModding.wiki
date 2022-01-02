@@ -66,6 +66,7 @@
   * [Quest IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quest-IDs)
   * [Skill IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Skill-IDs)
   * [Stage IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Stage-IDs)
+  * [Player Weapon Action IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Player-Weapon-Action-IDs)
   * [Weapon IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-IDs)
   * [Weapon ID Dump (GS,SnS,DB)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-ID-Dump-(GS,-SnS,-DB))
   * [Weapon ID Dump (LS,Ham,HH)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Weapon-ID-Dump-(Longsword,-Hammer,-Hunting-Horn))
