@@ -1,3 +1,5 @@
+Data extracted directly from exe by Fexty.
+
 # Greatsword
 | ID  | Name | Classname |
 | --- | --- | --- |
