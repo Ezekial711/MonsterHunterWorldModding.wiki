@@ -1,5 +1,38 @@
 Data extracted directly from exe by Fexty.
 
+**Note:** If you're here for FSM editing, these IDs do *not* correspond to the `mId` properties in the `mpNodeList`. Instead they correspond to the `EnumValue` property inside `ActionNo`.
+
+**Example:**
+```json
+{
+    "__TYPE": 2,
+    "mName": "回避B",
+    "mId": 22, <----------------------- NOT This
+    "mUniqueId": 781748468,
+    "mOwnerId": 0,
+    "mpSubCluster": {},
+    "mpLinkList": [],
+    "mpProcessList": {
+        "__TYPE": 4,
+        "mContainerName": "Action_W06",
+        "mCategoryName": "cAIFSMProcessContainer",
+        "mpParameter": {
+            "__TYPE": 5,
+            "ActionNo": {
+                "__TYPE": 6,
+                "EnumValue": 22 <------ Action ID
+            }
+        }
+    },
+    "mUIPos": 754069382,
+    "mColorType": 0,
+    "mSetting": 1,
+    "mUserAttribute": 0,
+    "mExistConditionTrainsitionFromAll": 0,
+    "mConditionTrainsitionFromAllId": 0
+}
+```
+
 # Greatsword
 | ID  | Name | Classname |
 | --- | --- | --- |
