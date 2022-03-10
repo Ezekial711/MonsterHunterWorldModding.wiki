@@ -326,7 +326,7 @@ Function signatures determine the syntax and positions of the arguments and pare
 
 Example: `function#52()`, `not function#32()`, `self.enrage()`, `not self.flying()`
 ### Function Literal
-Function Literals allow specifying the function through their ID. They consist of the keyword `function` followed by the pound literal `#`, the function ID in decimal and a matched pair of parenthesis. Optionally up to 2 arguments can be provided. Example: `function#102()`
+Function Literals allow specifying the function through their ID. They consist of the keyword `function` followed by the pound literal `#`, the function ID in hexadecimal and a matched pair of parenthesis. Optionally up to 2 arguments can be provided. Example: `function#A2()`
 ### FEXTY Function
 Non-Literal functions are always prefaced by the keyword `self`, however their syntax is entirely dependent on the FEXTY File used for compilation. The [FEXTY File](#fexty-files) specification explains how to read FEXTY Files to produce the valid function expressions. Because this files run through a separate compilation process with significant freedoms, while the syntax is formalized it can be as expressive as the author of the file wishes. Leviathon provides a default fexty file and the exhaustive syntax of its functions is provided within the specification example.
 
