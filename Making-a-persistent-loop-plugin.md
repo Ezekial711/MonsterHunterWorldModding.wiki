@@ -40,7 +40,7 @@ END LOOP
 ```
 
 ## Grabbing a pointer
-Now that we have a goal, we of course need a pointer to this fireblight timer. There are many ways of going about this, but the mos straight forward way is using Cheat Engine. If you don't know how to find values/pointers using CE, there are lots of tutorials on the internet that you can find with a quick google search. If you don't know where to start, here are 2 pretty good videos to get you started:
+Now that we have a goal, we of course need a pointer to this fireblight timer. There are many ways of going about this, but the most straight forward way is using Cheat Engine. If you don't know how to find values/pointers using CE, there are lots of tutorials on the internet that you can find with a quick google search. If you don't know where to start, here are 2 pretty good videos to get you started:
 
 - [Cheat Engine How to Pointer Scan with Pointermaps](https://www.youtube.com/watch?v=nQ2F2iW80Fk)
 - [How to pointer scan and find offsets for any game using Cheat Engine](https://www.youtube.com/watch?v=8oC0w6WhZ1E)
