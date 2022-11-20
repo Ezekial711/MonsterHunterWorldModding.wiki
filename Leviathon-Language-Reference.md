@@ -805,7 +805,9 @@ Optionally specifies the size of the THKLST list (filling empty spaces with empt
 # FEXTY Files
 FEXTY Files provide function resolution mechanisms through a simple syntax. The language is kept relatively simple but highly extensible. Permitting strong expressive constructions for use with Leviathon.
 
-FEXTY Files consist of an optional numerical type specification (Use hex will cause all values in the file to be read as hexadecimal without a starting prefix), followed by a series of function id resolution rules.
+FEXTY Files consist of an optional numerical type specification (Use hex will cause all values in the file to be read as hexadecimal without a starting prefix), followed by a series of function id resolution rules. 
+
+Using a substitute FEXTY file will completely replace the default (not extend). So if you want to add functionality you will have to start from the default file (found [here](https://github.com/AsteriskAmpersand/Leviathon/blob/main/common/default.fexty)) and add your extensions from there. You might also modify existing entries if you want to re-define elements of the function call syntax or targets.
 
 ## Function String
 A function string consists of [identifiers](#identifier) optionally followed by a matched parenthesis pair with either comma separated [replaceable arguments](#replaceable-argument) or a [dummy identifier](#dummy-identifier) inside, which is in turn followed by a dot `.`.
