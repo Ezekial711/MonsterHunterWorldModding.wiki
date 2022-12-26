@@ -9,6 +9,7 @@
   * [Basics of Using Custom Files](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Basics-of-Using-Custom-Files-Using-the-nativePC-folder)
   * [Modding Tools](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Modding-Tools)
   * [An Introduction to Hex Editing and Templating](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/A-Gentle-Introduction-to-Hex-Editing)
+  * [Writing file templates using the exe](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Writing-file-templates-using-the-EXE)
 
 </details>
 
