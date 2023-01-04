@@ -560,9 +560,8 @@ optional arguments:
   -inlineGlobal         Inline Global Functions
   -projectNames {function,nackFile,index}
                         Function: Outputs the thks names as their scope name. 
-						Nackfile: Outputs the thks names as the
-                        name of the nackfile. 
-						Index: Outputs the thks names as their index in the thklst
+			Nackfile: Outputs the thks names as the name of the nackfile. 
+			Index: Outputs the thks names as their index in the thklst
   -preprocessor PREPROCESSOR
                         [Non-Standard] Run the macro prepropcessor
   -skipVerify           Skip internal compiler state verification during compilation
