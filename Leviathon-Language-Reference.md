@@ -381,7 +381,7 @@ The extended literals:
 
 All of the ETL binary operators except the Time Elapsed checks return false.
 
-Examples: `[RegisterVar1 == 1]`, `[FlightTimer == #<6000]`
+Examples: `[RegisterVar1 == 1]`, `[FlightTimer #< 6000]`
 
 ### Function Arguments
 
