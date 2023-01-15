@@ -564,6 +564,7 @@ optional arguments:
 			Index: Outputs the thks names as their index in the thklst
   -preprocessor PREPROCESSOR
                         [Non-Standard] Run the macro prepropcessor
+  -symbols              Export Debugging Symbols
   -skipVerify           Skip internal compiler state verification during compilation
   -forceCritical        Convert all errors into critical errors that automatically stop compilation
   -forceError           Convert all warnings into errors
@@ -630,6 +631,11 @@ Names the output THK after the output THKLST and the THKLST index of the node. E
 `-preprocessor`
 
 Executes the Macro preprocessor on all of the NACK files before performing the compilation. [Details on the Preprocessor](#macros)
+
+### Symbols
+`-symbols`
+
+Exports debugging symbols for use with the [THK Debugger](https://github.com/Fexty12573/mhw-thk-logger). This enables line number on nodes, and readable segment names.
 
 ### Skip Verify
 `-skipVerify`
