@@ -151,6 +151,7 @@
   * [Displaying In-Game Messages](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Displaying-Messages-In-Game)
   * [Function Hooking](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Function-Hooking)
   * [The DTI and MtFramework 2.0](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/The-DTI-and-MtFramework-2.0)
+  * [Setting up Ghidra](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Setting-up-Ghidra)
 </details>
 
 # Quest Editing:
