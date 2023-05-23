@@ -7,7 +7,7 @@ This guide explains how to set up [Ghidra](https://ghidra-sre.org/) for Monster 
 ### 1. JDK 17
 To run Ghidra you will need to have at least the JDK 17 (or newer) installed. You can download it from [here](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html) or [here](https://adoptium.net/temurin/releases/). Download and install the JDK for your operating system.
 
-![](https://github.com/Ezekial711/MonsterHunterWorldModding/tree/master/images/ghidra_guide_0.png)
+![jdk](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/ghidra_guide_0.png)
 
 ### 2. Fexty's Ghidra Dump
 Unless you prefer to start analyzing the binary from scratch, I recommend downloading [Fexty's Ghidra Dump](https://drive.google.com/drive/u/0/folders/1G5O_QgQ4mue8wLQk_LFfbTBbvgPdC-fV). From that folder, download the `MonsterHunterWorld_Fexty_20230517_ghidra10.3.gzf` file (or a newer one if one is available).
@@ -17,7 +17,7 @@ Unless you prefer to start analyzing the binary from scratch, I recommend downlo
 ### 1. Download Ghidra
 Go to the [Ghidra Releases](https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_10.3_build) page and get the latest release. (10.3 at the time of writing this).
 
-![](https://github.com/Ezekial711/MonsterHunterWorldModding/tree/master/images/ghidra_guide_1.png)
+![ghidra releases](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/ghidra_guide_1.png)
 
 ### 2. Extract Ghidra
 Extract the downloaded zip file to a folder of your choice. For example `C:\Users\YourUserName\ghidra_10.3_PUBLIC`.
@@ -27,7 +27,7 @@ Run the `ghidraRun.bat` file in the extracted folder. This will open a command p
 
 Once it is open it should look something like this:
 
-![](https://github.com/Ezekial711/MonsterHunterWorldModding/tree/master/images/ghidra_guide_2.png)
+![ghidra](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/ghidra_guide_2.png)
 
 **Note 1:** If it asks you for a JDK path, point it to the JDK you installed in the prerequisites step.
 
@@ -44,4 +44,4 @@ Click Ok on any dialogs that pop up.
 ### 6. You're good to go
 Now you can open the imported binary in the CodeBrowser.
 
-![](https://github.com/Ezekial711/MonsterHunterWorldModding/tree/master/images/ghidra_guide_3.png)
+![code browser](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/ghidra_guide_3.png)
