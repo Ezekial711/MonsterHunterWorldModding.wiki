@@ -83,7 +83,7 @@ The copy stack provides a way of storing multiple objects to paste all at once. 
 It's possible to create new Records and Groups.
 
 # Searching
-![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/EPVFind.fw.png?raw=true) 
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/EPVFind.fw.png) 
 
 ## Find
 ### Result Listings (#1 and #2)
@@ -100,12 +100,12 @@ It's possible to search for colors with or without tolerance for similarity. Add
 Find Next finds the next immediate match. In multi-file mode it will jump to the next files if no more matches are found within the current file. Find All displays all of the possible matches.
 
 ## Replace
-![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/EPVReplace.fw.png?raw=true)
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/EPVReplace.fw.png)
 
 ### Customizing Replace Results (#2 - #5)
 It's possible to customize search results (changes on the replace window can also be undone or redone with Ctrl+Z and Ctrl+Y). Either to edit them by double clicking the results (#3) or by deleting them (Del Key or Button #4). This changes can be reset (#4).
 
 ## Scripting
-![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/EPVScripting.fw.png?raw=true)
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/images/EPVScripting.fw.png)
 
 It's possible to load python scripts or interact with the files dynamically through a console. There are convenience access and edit methods provided when calling the interactive console and loading scripts directly. All scripting functions invalidate Redo and Undo Stacks because of their ability to perform complex multi-file operations and set invalid values as intermediate states (or final stages).
