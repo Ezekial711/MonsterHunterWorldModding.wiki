@@ -9,11 +9,11 @@ This is an attempt at producing an exhaustive list of useful Mrl3 Materials and 
 <details>
   <summary>Reference Image on the Editor</summary>  
 
-![](https://cdn.discordapp.com/attachments/526651450919485441/584407936491716608/Desktop_Screenshot_2019.06.01_-_22.43.19.34.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_1.png?raw=true)  
 
 0 = 100% transparent  
 
-![](https://cdn.discordapp.com/attachments/526651450919485441/584408474046300186/prev.jpg)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_2.png?raw=true)  
 
 </details>
 
@@ -24,15 +24,15 @@ This is an attempt at producing an exhaustive list of useful Mrl3 Materials and 
 <details>
   <summary>Reference Images</summary>  
 
-![](https://i.imgur.com/Tdi83Q6.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_3.png?raw=true)  
 
 Transparency With Dithering
 
-![](https://i.imgur.com/wIoT9EL.png)
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_4.png?raw=true)
 
 Transparency Without Dithering 
 
-![](https://i.imgur.com/YV4Nvi9.png)
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_5.png?raw=true)
 
 </details>
 
@@ -113,19 +113,19 @@ b5a8acc8:b79217f8
  <details>
   <summary>Tornado Base</summary>  
 
-  ![](https://cdn.discordapp.com/attachments/482209747165118464/590460508445081622/unknown.png)  
+  ![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_6.png?raw=true)  
 
  </details>
  <details>
   <summary>Tornado -1f00 Surface Direction</summary>  
 
-  ![](https://cdn.discordapp.com/attachments/482209747165118464/590460987367227404/unknown.png)  
+  ![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_7.png?raw=true)  
 
  </details>
  <details>
   <summary>Tornado Emissiveness Edited (femissivepow)</summary>  
   
-  ![](https://cdn.discordapp.com/attachments/482209747165118464/590461649509679107/unknown.png)  
+  ![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_8.png?raw=true)  
   
  </details> 
  
@@ -150,7 +150,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588271962611122206/1.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_9.png?raw=true)  
 
  </details>
  
@@ -161,7 +161,7 @@ b5a8acc8:b79217f8
  Original surface direction: 110c
  </summary>  
 
- ![](https://cdn.discordapp.com/attachments/482209747165118464/588271992143347712/3.png)  
+ ![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_10.png?raw=true)  
 
  </details>
  <details>
@@ -169,7 +169,7 @@ b5a8acc8:b79217f8
  After changing it to -1f00
  </summary>  
 
-   ![](https://cdn.discordapp.com/attachments/482209747165118464/588272016495476736/22.png)  
+   ![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_11.png?raw=true)  
 
  </details>
 
@@ -183,7 +183,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588272521418375168/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_12.png?raw=true)  
 
  </details>
  
@@ -195,7 +195,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588272985916571658/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_13.png?raw=true)  
 
  </details>
  
@@ -207,7 +207,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588280894348066816/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_14.png?raw=true)  
 
  </details>
  
@@ -219,7 +219,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588282012943646722/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_15.png?raw=true)  
 
  </details>
  
@@ -232,7 +232,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588282874772455426/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_16.png?raw=true)  
 
  </details>
  
@@ -244,7 +244,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588284818010144809/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_17.png?raw=true)  
 
  </details>
  
@@ -256,7 +256,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588289567338135552/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_18.png?raw=true)  
 
  </details>
  
@@ -268,7 +268,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588290105299566593/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_19.png?raw=true)  
 
  </details>
  
@@ -280,7 +280,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588290900560445440/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_20.png?raw=true)  
 
  </details>
  
@@ -292,7 +292,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588291724900564992/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_21.png?raw=true)  
 
  </details>
  
@@ -304,7 +304,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588292858621198337/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_22.png?raw=true)  
 
  </details>
  
@@ -316,7 +316,7 @@ b5a8acc8:b79217f8
  Sample
  </summary>  
 
-![](https://cdn.discordapp.com/attachments/482209747165118464/588295932697772042/unknown.png)  
+![](https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Interesting-and-Important-Mrl3/image_23.png?raw=true)  
 
  </details>
 
