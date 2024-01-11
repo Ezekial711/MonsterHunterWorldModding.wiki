@@ -1,5 +1,12 @@
 If you would like to contribute to this list, contact #NSACloud2#5771. Please provide lists in a similar format to what's shown below.
 
+Player animations can be found in: 
+
+**hm\common\mot\\**
+
+Weapon specific animations can be found in: 
+
+**hm\wp\\**
 
 ## Switch Axe
 **Contributed by La Vie En Rose#3787**
