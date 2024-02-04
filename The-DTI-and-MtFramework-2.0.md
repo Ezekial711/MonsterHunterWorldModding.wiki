@@ -133,10 +133,10 @@ Each class has its own DTI instance somewhere in the exe. Yes, the instances the
 ```asm
 +0x00: VFT
 +0x08: Class Name
-+0x10: Unknown
-+0x18: Unknown
++0x10: Next
++0x18: Child
 +0x20: Parent
-+0x28: Next
++0x28: Link
 +0x30: Flags and Size/4
 +0x38: CRC32 Hash
 ```
@@ -150,21 +150,20 @@ And as an example, let's say we're looking at the DTI instance of class `cIconDa
 
 With this information we can declare our own `MtDTI` type to layer on-top of the game's instances:
 ```cpp
-template<class T, class PT = void, class NT = void>
 class MtDTI {
 public:
   const char* class_name;
-  u64 field_10;
-  u64 field_14;
-  MtDTI<PT>* parent;
-  MtDTI<NT>* next;
+  MtDTI* next;
+  MtDTI* child;
+  MtDTI* parent;
+  MtDTI* link;
   u32 flags_and_size_div_4;
   u32 crc_hash;
 
   virtual ~MtDTI() = 0;
-  virtual T* NewInstance() = 0;
-  virtual T* CtorInstance(T* object) = 0;
-  virtual T** CtorInstanceArray(T** objects, u32 count) = 0;
+  virtual void* NewInstance() = 0;
+  virtual void* CtorInstance(void* object) = 0;
+  virtual void** CtorInstanceArray(void** objects, u32 count) = 0;
 };
 ```
 
@@ -172,8 +171,8 @@ This means that using the header file I linked above (which has this `MtDTI` dec
 ```cpp
 struct rEmAngry {}; // Empty declaration of type so we can use it
 
-MtDTI<rEmAngry>& dti = *(MtDTI<rEmAngry>*)0x145069738; // declare reference to DTI
-rEmAngry* agr = dti.NewInstance(); // Use DTI to create new instance of rEmAngry
+MtDTI& dti = *(MtDTI*)0x145069738; // declare reference to DTI
+rEmAngry* agr = (rEmAngry*)dti.NewInstance(); // Use DTI to create new instance of rEmAngry
 ```
 
 ### Virtual Function Tables
@@ -184,7 +183,7 @@ The first 5 functions in the VFT of *any* class that inherits from `MtObject` lo
 +0x00: ~Class(); // Destructor
 +0x08: void CreateGUI(MtProperty&); // Useless function, mostly unimplemented
 +0x10: bool IsInitialized(); // Only implemented for cUnit inheriting classes
-+0x18: MtDTI<Class>& GetDTI(); // Returns a reference/pointer to the DTI instance of the class
++0x18: MtDTI& GetDTI(); // Returns a reference/pointer to the DTI instance of the class
 +0x20: void PopulatePropertyList(MtPropertyList&); // Fills out the PropertyList (if implemented)
 ```
 These five functions will always be there, whether they're implemented or not, they will always be there. This also means that class-specific virtual functions will always start at offset `0x28`, i.e. entry 6 and higher.
@@ -213,7 +212,7 @@ Also, `A`'s VFT will look like this:
 +0x00: A::~A();
 +0x08: void MtObject::CreateGUI(MtProperty&);
 +0x10: bool MtObject::IsInitialized();
-+0x18: MtDTI<Class>& MtObject::GetDTI();
++0x18: MtDTI& MtObject::GetDTI();
 +0x20: void MtObject::PopulatePropertyList(MtPropertyList&);
 ```
 
