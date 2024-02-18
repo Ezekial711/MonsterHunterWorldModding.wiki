@@ -9290,7 +9290,7 @@
 </details>
 
 <details>
-    <summary>ZorahMagdaros_andMagmacore</summary>
+    <summary>ZorahMagdaros/Magmacore</summary>
     <ul>
         <li>
             <summary><b>[1 Shell] Action ID: FORCED 5 ACTION::CROSS_SHOOT</b></summary>
