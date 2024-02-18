@@ -59,6 +59,8 @@
   * [Medal IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Medal-IDs)
   * [Model Bone Function IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/3d-Model-Bone-Function-Tables)
   * [Monster IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-IDs)
+  * [Monster Shell IDs (A-K)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Action-%E2%80%90-Shell-Mappings-(A%E2%80%90K))
+  * [Monster Shell IDs (L-Z)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Monster-Action-%E2%80%90-Shell-Mappings-(L%E2%80%90Z))
   * [NPC IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NPC-IDs)
   * [NPC Base Model (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/NPCBs-IDs)
   * [Palico Equipment IDs (Asset)](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Palico-Equipment-IDs)
