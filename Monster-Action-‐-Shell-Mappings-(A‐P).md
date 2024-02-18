@@ -4,6 +4,7 @@
 
 
 
+
 <details>
     <summary>AcidicGlavenus</summary>
     <ul>
@@ -8286,6 +8287,2884 @@
                 <li><code>em\em024\00\shell\em024_86\data\em024_86.shlp</code></li>
                 <li><code>em\em024\00\shell\em024_87\data\em024_87.shlp</code></li>
                 <li><code>em\em024\00\shell\em024_88\data\em024_88.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>Lavasioth</summary>
+    <ul>
+        <li>
+            <summary><b>[2 Shells] Action ID: 16 ACTION::SWIM_JUMP_UP</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[11 Shells] Action ID: 17 ACTION::SWIM_JUMP_DOWN</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 30 ACTION::STAND_TO_DIVING</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 31 ACTION::STAND_TO_DIVING_TERRITORY</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 32 ACTION::SWIM_TO_DIVING</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 60 ACTION::BITE_HALF_DIVING_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 63 ACTION::BREATH_SHOT</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_00\data\em036_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 64 ACTION::BREATH_GIMMICK_SHOT</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_00\data\em036_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 66 ACTION::BREATH_HALF_DIVING_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_00\data\em036_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 67 ACTION::SWIM_UPPER_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_08\data\em036_08.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 69 ACTION::SPECIAL_BREATH_STAND_SHOT</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_04\data\em036_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 71 ACTION::SPECIAL_BREATH_SWIM_SHOT</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_04\data\em036_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 72 ACTION::SPECIAL_BREATH_DIVING</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_04\data\em036_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 74 ACTION::DIVE_TO_STAND_BODY_PRESS_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 76 ACTION::SLIDE_HOMING_ATTACK_PRE</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[19 Shells] Action ID: 77 ACTION::SLIDE_HOMING_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[5 Shells] Action ID: 82 ACTION::SNAKE_TURN_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[5 Shells] Action ID: 83 ACTION::SNAKE_TURN_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 85 ACTION::APPEAR_ATTACK_FROM_DIVING_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 87 ACTION::APPEAR_ATTACK_FROM_DIVING_TO_SWIM_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[66 Shells] Action ID: 88 ACTION::DOLPHIN_JUMP</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[67 Shells] Action ID: 89 ACTION::DOLPHIN_JUMP_TO_NEAREST_DEST</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[134 Shells] Action ID: 90 ACTION::DOLPHIN_JUMP_DOUBLE</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[71 Shells] Action ID: 91 ACTION::DOLPHIN_JUMP_TO_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_30\data\em036_30.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 92 ACTION::SWIM_BITE</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 93 ACTION::SWIM_SINGLE_BITE</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 94 ACTION::SWIM_RUSH_PRE</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 95 ACTION::SWIM_RUSH</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 97 ACTION::SWIM_TACKLE</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 98 ACTION::SWIM_BREATH_DOUBLE</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_00\data\em036_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 99 ACTION::SWIM_BREATH_DOUBLE_SECOND</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_00\data\em036_00.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 100 ACTION::SWIM_DIVING_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 101 ACTION::SWIM_DIVING_ATTACK_APPEAR</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 102 ACTION::SWIM_TRIPLE_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_00\data\em036_00.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_00\data\em036_00.shlp</code></li>
+                <li><code>em\em036\00\shell\em036_00\data\em036_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 207 ACTION::EXIT_STAGE</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\common\data\em036_magma_tl.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 208 ACTION::GETTING_BUSY_MAGMA_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em036\00\shell\em036_35\data\em036_35.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>Legiana</summary>
+    <ul>
+        <li>
+            <summary><b>[1 Shell] Action ID: 16 ACTION::LANDING</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_01\data\em111_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 86 ACTION::DASH_TIGHT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_01\data\em111_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 89 ACTION::DASH_TUNNEL_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_01\data\em111_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 97 ACTION::GLIDE_WALL_DOWN</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_01\data\em111_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 98 ACTION::GLIDE_WALL_UP</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_01\data\em111_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 100 ACTION::DOUBLE_FLOOR_DOWN</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_01\data\em111_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 110 ACTION::VERTICAL_KICK</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_07\data\em111_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 111 ACTION::VERTICAL_KICK_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_07\data\em111_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[18 Shells] Action ID: 117 ACTION::CHILL_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_03\data\em111_03.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_09\data\em111_09.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_03\data\em111_03.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_09\data\em111_09.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_03\data\em111_03.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_09\data\em111_09.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_03\data\em111_03.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_09\data\em111_09.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_03\data\em111_03.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_09\data\em111_09.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_03\data\em111_03.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_09\data\em111_09.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_15\data\em111_15.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_16\data\em111_16.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_15\data\em111_15.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_16\data\em111_16.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_16\data\em111_16.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_16\data\em111_16.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 118 ACTION::WIDE_CHILL_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_93\data\em111_93.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 123 ACTION::SIDE_ATTACK_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_90\data\em111_90.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 124 ACTION::SIDE_ATTACK_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_91\data\em111_91.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[6 Shells] Action ID: 125 ACTION::FRONT_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_13\data\em111_13.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_14\data\em111_14.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_13\data\em111_13.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_14\data\em111_14.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_13\data\em111_13.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_14\data\em111_14.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 126 ACTION::THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 127 ACTION::THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 128 ACTION::THREAT_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 129 ACTION::THREAT_SHORT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 227 ACTION::PREDATOR_GIVE_UP_ACTION</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 228 ACTION::PREDATOR_GIVE_UP_ACTION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 251 ACTION::GRAPPLE_GLIDE</b></summary>
+            <ul type="disc">
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+                <li><code>em\em111\00\shell\em111_00\data\em111_00.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>Lunastra</summary>
+    <ul>
+        <li>
+            <summary><b>[2 Shells] Action ID: 36 ACTION::DISCOVER</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_00\data\em026_00.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_02\data\em026_02.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 37 ACTION::DISCOVER_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_00\data\em026_00.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_01\data\em026_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 120 ACTION::BARRIER_UP</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_00\data\em026_00.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_02\data\em026_02.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 121 ACTION::BARRIER_UP_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_00\data\em026_00.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_01\data\em026_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 122 ACTION::SCRATCH</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 123 ACTION::BACK_SCRATCH</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 124 ACTION::FRONT_SCRATCH</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[8 Shells] Action ID: 125 ACTION::TAIL_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_86\data\em026_86.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_90\data\em026_90.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_86\data\em026_86.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_90\data\em026_90.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 126 ACTION::TAIL_ATTACK_SIDE</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_86\data\em026_86.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_90\data\em026_90.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[7 Shells] Action ID: 132 ACTION::SIDE_WING_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_71\data\em026_71.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_92\data\em026_92.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_108\data\em026_108.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_89\data\em026_89.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[15 Shells] Action ID: 133 ACTION::HEAT_WIND_BLOW</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_72\data\em026_72.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_93\data\em026_93.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_109\data\em026_109.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_84\data\em026_84.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_89\data\em026_89.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_84\data\em026_84.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_88\data\em026_88.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[6 Shells] Action ID: 134 ACTION::CLOSE_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_57\data\em026_57.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_57\data\em026_57.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_57\data\em026_57.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_58\data\em026_58.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_58\data\em026_58.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_59\data\em026_59.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 135 ACTION::POWERFUL_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_81\data\em026_81.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[6 Shells] Action ID: 137 ACTION::DUST_BLOW_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_86\data\em026_86.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_90\data\em026_90.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[114 Shells] Action ID: 138 ACTION::HELL_FLARE</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_110\data\em026_110.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_91\data\em026_91.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_110\data\em026_110.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 139 ACTION::CHARGE</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_111\data\em026_111.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 140 ACTION::CHARGE_END</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_00\data\em026_00.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_02\data\em026_02.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[15 Shells] Action ID: 141 ACTION::CHARGE_CANCEL_COUNTER</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_72\data\em026_72.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_93\data\em026_93.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_109\data\em026_109.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_84\data\em026_84.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_89\data\em026_89.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_84\data\em026_84.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_83\data\em026_83.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_88\data\em026_88.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_87\data\em026_87.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 142 ACTION::TURN_AROUND_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_06\data\em026_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 143 ACTION::TURN_AROUND_BREATH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_07\data\em026_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 144 ACTION::REPELED_THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_00\data\em026_00.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_02\data\em026_02.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 151 ACTION::GRAPPLE_MAIN_VS103</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_110\data\em026_110.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_91\data\em026_91.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[114 Shells] Action ID: 165 ACTION::COMBINATION_MAIN_MAIN</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_110\data\em026_110.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_91\data\em026_91.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_110\data\em026_110.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_95\data\em026_95.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 170 ACTION::COMBINATION_SUB_MAIN</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_05\data\em026_05.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[28 Shells] Action ID: 171 ACTION::PETIT_FLARE</b></summary>
+            <ul type="disc">
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_122\data\em026_122.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_121\data\em026_121.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_123\data\em026_123.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_124\data\em026_124.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_84\data\em026_84.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_84\data\em026_84.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_84\data\em026_84.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_84\data\em026_84.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_85\data\em026_85.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+                <li><code>em\em026\00\shell\em026_82\data\em026_82.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>Namielle</summary>
+    <ul>
+        <li>
+            <summary><b>[6 Shells] Action ID: 47 ACTION::TURN_SPIN_QUICK_END_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[6 Shells] Action ID: 49 ACTION::TURN_SPIN_QUICK_END_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_31\data\em125_31.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 56 ACTION::DISCOVER</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_00\data\em125_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 57 ACTION::DISCOVER_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_00\data\em125_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 64 ACTION::REST</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 88 ACTION::DAMAGE_HIGH</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_33\data\em125_33.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 134 ACTION::SPARK_COUNTER</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_33\data\em125_33.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[6 Shells] Action ID: 135 ACTION::ALL_DIRECTION_WAVE</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_40\data\em125_40.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_40\data\em125_40.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_40\data\em125_40.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 146 ACTION::WATER_LASER_S_ATTACK_FAST</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_17\data\em125_17.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_58\data\em125_58.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 150 ACTION::WATER_LASER_SIDE_AWAY_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_18\data\em125_18.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_59\data\em125_59.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 151 ACTION::WATER_LASER_SIDE_AWAY_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_18\data\em125_18.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_59\data\em125_59.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 152 ACTION::WATER_LASER_3WAY</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_26\data\em125_26.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_26\data\em125_26.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_29\data\em125_29.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[26 Shells] Action ID: 154 ACTION::SPECIAL_SPARK</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_34\data\em125_34.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_57\data\em125_57.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_13\data\em125_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 155 ACTION::SPECIAL_SPARK_END</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_13\data\em125_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 156 ACTION::BODY_PRESS</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_45\data\em125_45.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_44\data\em125_44.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 158 ACTION::WATER_CLAW_ATTACK_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_47\data\em125_47.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 159 ACTION::WATER_CLAW_ATTACK_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_46\data\em125_46.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 161 ACTION::TURN_WATER_SPRAY</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_25\data\em125_25.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 162 ACTION::QUICK_CLAW_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_46\data\em125_46.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_47\data\em125_47.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 163 ACTION::WATER_QUICK_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_15\data\em125_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 164 ACTION::WATER_BREATH_DOUBLE_ONE</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_15\data\em125_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 165 ACTION::WATER_BREATH_DOUBLE_TOW</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_15\data\em125_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 170 ACTION::WATER_CHARGE_LEGENDARY_START</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_14\data\em125_14.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 171 ACTION::WATER_CHARGE_START</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_14\data\em125_14.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 174 ACTION::SPARK_CHARGE_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_00\data\em125_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 176 ACTION::WATER_LASER_S_REV_ATTACK_FAST</b></summary>
+            <ul type="disc">
+                <li><code>em\em125\00\shell\em125_17\data\em125_17.shlp</code></li>
+                <li><code>em\em125\00\shell\em125_58\data\em125_58.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>Nargacuga</summary>
+    <ul>
+        <li>
+            <summary><b>[1 Shell] Action ID: 29 ACTION::THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_00\data\em037_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 30 ACTION::SHORT_THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_01\data\em037_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 120 ACTION::PREDATOR_ATTACK_THORN</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_08\data\em037_08.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 197 ACTION::TAIL_STRIKE</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_50\data\em037_50.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 198 ACTION::D_TAIL_STRIKE_BEGIN</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_50\data\em037_50.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 199 ACTION::D_TAIL_STRIKE_END</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_50\data\em037_50.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[6 Shells] Action ID: 208 ACTION::SKIP_THORN_SHORT_RANGE</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[5 Shells] Action ID: 211 ACTION::D_SKIP_THORN_MIDDLE_RANGE</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_06\data\em037_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 214 ACTION::COUNTER_TAIL_ATTACK_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_50\data\em037_50.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 215 ACTION::COUNTER_TAIL_ATTACK_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_50\data\em037_50.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 219 ACTION::GRAPPLE_WITH_EM002_MEDIATION</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_00\data\em037_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 220 ACTION::GRAPPLE_WITH_EM002_RECEIVER_MEDIATION</b></summary>
+            <ul type="disc">
+                <li><code>em\em037\00\shell\em037_00\data\em037_00.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_00\data\em037_00.shlp</code></li>
+                <li><code>em\em037\00\shell\em037_00\data\em037_00.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>Nergigante</summary>
+    <ul>
+        <li>
+            <summary><b>[1 Shell] Action ID: 27 ACTION::DOUBLE_FLOOR_UP</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\05\shell\em103_80\data\em103_80.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 28 ACTION::DOUBLE_FLOOR_DOWN</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\05\shell\em103_80\data\em103_80.shlp</code></li>
+                <li><code>em\em103\05\shell\em103_80\data\em103_80.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 29 ACTION::DISCOVER</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_00\data\em103_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 30 ACTION::THREAT_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_00\data\em103_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 40 ACTION::SUPER_MODE_BEGIN</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_00\data\em103_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 43 ACTION::TO_PUNCH</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_20\data\em103_20.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_21\data\em103_21.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 51 ACTION::TO_CHANGE_PUNCH</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_20\data\em103_20.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_21\data\em103_21.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 65 ACTION::RARM_JUMP_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\05\shell\em103_80\data\em103_80.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 66 ACTION::RARM_JUMP_ATTACK_SMODE</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_35\data\em103_35.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_36\data\em103_36.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_37\data\em103_37.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_38\data\em103_38.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 69 ACTION::FLYING_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_01\data\em103_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[7 Shells] Action ID: 71 ACTION::TO_FLYING_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\05\shell\em103_80\data\em103_80.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_13\data\em103_13.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_05\data\em103_05.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_03\data\em103_03.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_09\data\em103_09.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_07\data\em103_07.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_11\data\em103_11.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 73 ACTION::TO_HEAD_ATTACK_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_23\data\em103_23.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_24\data\em103_24.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 74 ACTION::TO_HEAD_ATTACK_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_23\data\em103_23.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_24\data\em103_24.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[5 Shells] Action ID: 77 ACTION::TO_JUMP_PUNCH_WING_MODE</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\05\shell\em103_80\data\em103_80.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_20\data\em103_20.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_21\data\em103_21.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_23\data\em103_23.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_24\data\em103_24.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 84 ACTION::WALL_BREAK_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_01\data\em103_01.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 88 ACTION::TO_EX_JUMPING_PUNCH</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_30\data\em103_30.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_31\data\em103_31.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 89 ACTION::JUMP_ATTACK_UP</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\05\shell\em103_80\data\em103_80.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 90 ACTION::JUMP_ATTACK_UP_SMODE</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_35\data\em103_35.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_36\data\em103_36.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_37\data\em103_37.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_38\data\em103_38.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 91 ACTION::JUMP_ATTACK_WALL_DOWN</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\05\shell\em103_80\data\em103_80.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 92 ACTION::JUMP_ATTACK_WALL_DOWN_SMODE</b></summary>
+            <ul type="disc">
+                <li><code>em\em103\00\shell\em103_35\data\em103_35.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_36\data\em103_36.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_37\data\em103_37.shlp</code></li>
+                <li><code>em\em103\00\shell\em103_38\data\em103_38.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>NightshadePaolumu</summary>
+    <ul>
+        <li>
+            <summary><b>[1 Shell] Action ID: 31 ACTION::MAX_SHORT_UP_STEP_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 32 ACTION::MAX_SHORT_DOWN_STEP_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 45 ACTION::THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_06\data\em110_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 46 ACTION::THREAT_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 47 ACTION::THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_06\data\em110_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 48 ACTION::MAX_THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_06\data\em110_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 49 ACTION::THREAT_FLY_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 50 ACTION::MAX_THREAT_FLY_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 84 ACTION::MAX_REFRESH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 122 ACTION::NEST_GLIDE_START_APPEAL</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 140 ACTION::MAX_DAMAGE_LOW_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 144 ACTION::MAX_DAMAGE_HIGH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 147 ACTION::MAX_DAMAGE_FLASH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 149 ACTION::MAX_DAMAGE_FLASH_FLY_G</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 172 ACTION::MAX_DAMAGE_DROP_TO_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 175 ACTION::MAX_DAMAGE_PARALYSE_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 181 ACTION::MAX_DAMAGE_STUN_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 190 ACTION::BALLOON_DAMAGE_TRAP_MASK_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 214 ACTION::MAX_DAMAGE_RIDE_ACCEPT_AIR</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 228 ACTION::TRANSITION_AND_TAKE_OFF</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_13\data\em110_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 229 ACTION::AIR_SUCTION_TRANSITION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_13\data\em110_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 230 ACTION::MAX_AIR_SUCTION_TRANSITION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_13\data\em110_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 231 ACTION::MAX_SPITTING_AIR_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 232 ACTION::SMALL_AIR_SUCTION_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 233 ACTION::SMALL_AIR_SUCTION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 234 ACTION::BALLOON_SMALL_AIR_SUCTION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 239 ACTION::BALLOON_IDLE_MOVE_LEFT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 241 ACTION::BALLOON_IDLE_TURN_LEFT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 242 ACTION::BALLOON_IDLE_OVER_THE_PLAYER</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 247 ACTION::AIR_BREATH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_00\data\em110_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 248 ACTION::AIR_BREATH_FLY2</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_00\data\em110_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 249 ACTION::AIR_BREATH_FROM_GLIDE</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_00\data\em110_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 257 ACTION::MAX_NEAR_PRESS</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_15\data\em110_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 258 ACTION::BALLOON_NEST_PRESS</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 262 ACTION::TAKE_DOWN_PRESS_START</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 267 ACTION::TAKE_DOWN_PRESS_FINISH</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_15\data\em110_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 269 ACTION::MID_DIST_KICK_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 270 ACTION::MID_DIST_KICK_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 272 ACTION::GRAPPLE_MEDIATION_THREAT_FLY_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_13\data\em110_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 273 ACTION::GRAPPLE_TO_EM111_ADJUST</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[8 Shells] Action ID: 274 ACTION::GRAPPLE_TO_EM111_START_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 278 ACTION::GRAPPLE_WITH_EM113_ADJUST_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_13\data\em110_13.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_03\data\em110_03.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 280 ACTION::GRAPPLE_WITH_EM113_START</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+                <li><code>em\em110\01\shell\em110_51\data\em110_51.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 285 ACTION::GRAPPLE_WITH_EM023_MEDIATION_RECEIVER_MAX_SPITTING_AIR_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 332 ACTION::ECO_SLEEP_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\01\shell\em110_00\data\em110_00.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>Odogaron</summary>
+    <ul>
+        <li>
+            <summary><b>[1 Shell] Action ID: 8 ACTION::DISCOVER</b></summary>
+            <ul type="disc">
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 12 ACTION::THREAT_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 78 ACTION::ANGRY_BEGIN</b></summary>
+            <ul type="disc">
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 79 ACTION::POWER_UP_BEGIN</b></summary>
+            <ul type="disc">
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 194 ACTION::GRAPPLE_WITH_EM063_MEDIATION_REVERSE</b></summary>
+            <ul type="disc">
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 199 ACTION::GRAPPLE_WITH_EM080_MEDIATION_RECEIVER</b></summary>
+            <ul type="disc">
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 204 ACTION::GRAPPLE_WITH_EM080_01_MEDIATION_RECEIVER</b></summary>
+            <ul type="disc">
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+                <li><code>em\em113\00\shell\em113_00\data\em113_00.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>Paolumu</summary>
+    <ul>
+        <li>
+            <summary><b>[1 Shell] Action ID: 31 ACTION::MAX_SHORT_UP_STEP_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 32 ACTION::MAX_SHORT_DOWN_STEP_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 45 ACTION::THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_06\data\em110_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 46 ACTION::THREAT_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 47 ACTION::THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_06\data\em110_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 48 ACTION::MAX_THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_06\data\em110_06.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 49 ACTION::THREAT_FLY_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 50 ACTION::MAX_THREAT_FLY_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 122 ACTION::NEST_GLIDE_START_APPEAL</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 140 ACTION::MAX_DAMAGE_LOW_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 144 ACTION::MAX_DAMAGE_HIGH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 147 ACTION::MAX_DAMAGE_FLASH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 149 ACTION::MAX_DAMAGE_FLASH_FLY_G</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 172 ACTION::MAX_DAMAGE_DROP_TO_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 175 ACTION::MAX_DAMAGE_PARALYSE_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 181 ACTION::MAX_DAMAGE_STUN_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 190 ACTION::BALLOON_DAMAGE_TRAP_MASK_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 214 ACTION::MAX_DAMAGE_RIDE_ACCEPT_AIR</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 228 ACTION::TRANSITION_AND_TAKE_OFF</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_13\data\em110_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 229 ACTION::AIR_SUCTION_TRANSITION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_13\data\em110_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 230 ACTION::MAX_AIR_SUCTION_TRANSITION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_13\data\em110_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 231 ACTION::MAX_SPITTING_AIR_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 232 ACTION::SMALL_AIR_SUCTION_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 233 ACTION::SMALL_AIR_SUCTION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 234 ACTION::BALLOON_SMALL_AIR_SUCTION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 238 ACTION::BALLOON_IDLE_MOVE_RIGHT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 239 ACTION::BALLOON_IDLE_MOVE_LEFT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 240 ACTION::BALLOON_IDLE_TURN_RIGHT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 241 ACTION::BALLOON_IDLE_TURN_LEFT</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 242 ACTION::BALLOON_IDLE_OVER_THE_PLAYER</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 243 ACTION::MAX_BALLOON_TURN</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 244 ACTION::MAX_BALLOON_TURN_APPROACH</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 245 ACTION::MAX_BALLOON_TURN_LEAVE</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 247 ACTION::AIR_BREATH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_00\data\em110_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 248 ACTION::AIR_BREATH_FLY2</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_00\data\em110_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 249 ACTION::AIR_BREATH_FROM_GLIDE</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_00\data\em110_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 257 ACTION::MAX_NEAR_PRESS</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_15\data\em110_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 258 ACTION::BALLOON_NEST_PRESS</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 267 ACTION::TAKE_DOWN_PRESS_FINISH</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_15\data\em110_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 269 ACTION::MID_DIST_KICK_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 270 ACTION::MID_DIST_KICK_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_12\data\em110_12.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 272 ACTION::GRAPPLE_MEDIATION_THREAT_FLY_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_13\data\em110_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 273 ACTION::GRAPPLE_TO_EM111_ADJUST</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[8 Shells] Action ID: 274 ACTION::GRAPPLE_TO_EM111_START_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 278 ACTION::GRAPPLE_WITH_EM113_ADJUST_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_13\data\em110_13.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_03\data\em110_03.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_07\data\em110_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 280 ACTION::GRAPPLE_WITH_EM113_START</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+                <li><code>em\em110\00\shell\em110_31\data\em110_31.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 285 ACTION::GRAPPLE_WITH_EM023_MEDIATION_RECEIVER_MAX_SPITTING_AIR_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em110\00\shell\em110_04\data\em110_04.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>PinkRathian</summary>
+    <ul>
+        <li>
+            <summary><b>[1 Shell] Action ID: 11 ACTION::LANDING</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 22 ACTION::DASH_TIGHT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 24 ACTION::DASH_TUNNEL_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 32 ACTION::SHORT_BACK_STEP</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 40 ACTION::GLIDE_WALL_DOWN</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 41 ACTION::GLIDE_WALL_UP</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 43 ACTION::DOUBLE_FLOOR_DOWN</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[13 Shells] Action ID: 54 ACTION::GLIDE_CHARGE</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 58 ACTION::SNAKE_TURN_STEP_FLY_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 59 ACTION::SNAKE_TURN_STEP_FLY_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 60 ACTION::THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 61 ACTION::THREAT_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 62 ACTION::THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 63 ACTION::THREAT_FLY_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 67 ACTION::LIFE_SEARCH_TRACE_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_16\data\em001_16.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 78 ACTION::NORMAL_BREATH_SHOT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_00\data\em001_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 79 ACTION::NORMAL_BREATH_TO_ENEMY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_09\data\em001_09.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 80 ACTION::BACK_STEP_BREATH_TO_AIR</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_05\data\em001_05.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 81 ACTION::BACK_STEP_BREATH_TO_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_05\data\em001_05.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 82 ACTION::BACK_STEP_BREATH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_05\data\em001_05.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 88 ACTION::RASH_BITE_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 90 ACTION::BREATH_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_00\data\em001_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 91 ACTION::BREATH_TO_ENEMY_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_09\data\em001_09.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[6 Shells] Action ID: 92 ACTION::BREATH_NAGIHARAI_FLY_LOW</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_13\data\em001_13.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_13\data\em001_13.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_13\data\em001_13.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_13\data\em001_13.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_13\data\em001_13.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_13\data\em001_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 94 ACTION::KICK_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 96 ACTION::KICK_FLY_SHORT_RANGE</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 98 ACTION::DOUBLE_KICK_FLY2</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 99 ACTION::KICK_PROGRESS_FLY_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 100 ACTION::KICK_PROGRESS_FLY_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[15 Shells] Action ID: 116 ACTION::PEEP_GRASS_SEARCH</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_22\data\em001_22.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 123 ACTION::PREDATOR_GIVE_UP_ACTION_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_00\data\em001_00.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 124 ACTION::EAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 136 ACTION::RIDE_RAGE_THREAT_SMALL</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 147 ACTION::CATCH_ATTACK</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 160 ACTION::DAMAGE_TO_DOUBLE_KICK</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 177 ACTION::DAMAGE_TRAP_FALL_PARALYSE</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 180 ACTION::DAMAGE_TRAP_FALL_CONDITION_END</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 220 ACTION::DYING_GLIDE_DIRECT_MOVE</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 223 ACTION::GRAPPLE_MEDIATION_THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 227 ACTION::GRAPPLE_WITH_EM113_MEDIATION</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 228 ACTION::GRAPPLE_WITH_EM113_MEDIATION_RECEIVER</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 232 ACTION::GRAPPLE_WITH_EM037_MEDIATION</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 233 ACTION::GRAPPLE_WITH_EM037_RECEIVER_MEDIATION</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 242 ACTION::GRAPPLE_WITH_EM043_MEDIATION_THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 247 ACTION::GRAPPLE_WITH_EM032_MEDIATION</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 248 ACTION::GRAPPLE_WITH_EM032_MEDIATION_RECEIVER</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 253 ACTION::GRAPPLE_WITH_EM080_VER1_MEDIATION</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 263 ACTION::GRAPPLE_WITH_EM057_MEDIATION_RECEIVER_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 279 ACTION::GRAPPLE_WITH_EM063_MEDIATION_THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 280 ACTION::GRAPPLE_WITH_EM063_MEDIATION_THREAT_FLY_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_07\data\em001_07.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 286 ACTION::DASH_TAKE_OFF</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 290 ACTION::HIGH_POWER_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_23\data\em001_23.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 291 ACTION::THREE_WAY_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_90\data\em001_90.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_27\data\em001_27.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_27\data\em001_27.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 300 ACTION::SOMERSAULT_KICK_FLY_TO_LANDING</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 302 ACTION::SOMERSAULT_KICK_FLY_TO_LAND_NO_ADJUST</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 308 ACTION::SOMERSAULT_KICK_FLY_TO_LANDING_TAIL_CUT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 310 ACTION::SOMERSAULT_KICK_FLY_TO_LAND_NO_ADJUST_TAIL_CUT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 312 ACTION::GLIDE_ATTACK_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 332 ACTION::GRAPPLE_MEDIATION_THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 334 ACTION::GRAPPLE_TRIPLE_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_30\data\em001_30.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_30\data\em001_30.shlp</code></li>
+                <li><code>em\em001\01\shell\em001_30\data\em001_30.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 343 ACTION::SOMERSAULT_KICK_SIDE_FLY_TO_LANDING</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 344 ACTION::ADJUST_TURN_TAKE_OFF_R</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 345 ACTION::ADJUST_TURN_TAKE_OFF_L</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_15\data\em001_15.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 348 ACTION::HIGH_POWER_BREATH_COMBO</b></summary>
+            <ul type="disc">
+                <li><code>em\em001\01\shell\em001_23\data\em001_23.shlp</code></li>
+           </ul>
+        </li>
+    </ul>
+</details>
+
+<details>
+    <summary>PukeiPukei</summary>
+    <ul>
+        <li>
+            <summary><b>[1 Shell] Action ID: 42 ACTION::THREAT</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_20\data\em102_20.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 43 ACTION::THREAT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_20\data\em102_20.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 44 ACTION::THREAT_SHORT</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_20\data\em102_20.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 45 ACTION::THREAT_SHORT_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_20\data\em102_20.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 73 ACTION::MARKING_POISON</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_24\data\em102_24.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 74 ACTION::ANGRY_BEGIN</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_20\data\em102_20.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 75 ACTION::ANGRY_BEGIN_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_20\data\em102_20.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 80 ACTION::POP_EAT_TO_HAPPY_FLY</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_25\data\em102_25.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 81 ACTION::POP_EAT_TO_HAPPY_FLY2</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_25\data\em102_25.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 97 ACTION::TO_BREATH_CHECK_LOW</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_29\data\em102_29.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[4 Shells] Action ID: 100 ACTION::TO_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_03\data\em102_03.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_07\data\em102_07.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_10\data\em102_10.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_13\data\em102_13.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[15 Shells] Action ID: 102 ACTION::TO_BREATH_3WAY</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_90\data\em102_90.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_12\data\em102_12.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_17\data\em102_17.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_02\data\em102_02.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_05\data\em102_05.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_09\data\em102_09.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_12\data\em102_12.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_17\data\em102_17.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_02\data\em102_02.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_05\data\em102_05.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_09\data\em102_09.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_12\data\em102_12.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_17\data\em102_17.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_02\data\em102_02.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_05\data\em102_05.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 103 ACTION::TAIL_BREATH</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_18\data\em102_18.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_19\data\em102_19.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[3 Shells] Action ID: 104 ACTION::BACK_STEP_BREATH_TO_GROUND</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_26\data\em102_26.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_27\data\em102_27.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_28\data\em102_28.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[2 Shells] Action ID: 105 ACTION::STAMP</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_23\data\em102_23.shlp</code></li>
+                <li><code>em\em102\00\shell\em102_23\data\em102_23.shlp</code></li>
+           </ul>
+        </li>
+        <li>
+            <summary><b>[1 Shell] Action ID: 117 ACTION::TO_JUMP_KICK_2</b></summary>
+            <ul type="disc">
+                <li><code>em\em102\00\shell\em102_21\data\em102_21.shlp</code></li>
            </ul>
         </li>
     </ul>
