@@ -8,9 +8,9 @@ It's recommended you follow the Starting Up guide first to be able to access the
 
 You can find more in-depth topics by looking through the side bar.  
 
-[<img src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Home/starting_up.png?raw=true" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
+[<img src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Home/starting-up.png?raw=true" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Extracting-Game-Files)
 [<img src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Home/3d-modelling.png?raw=true" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Quick-Guide-to-Importing-Custom-Models-(Blender2.79))
-[<img src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Home/texture_editing.png?raw=true" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
+[<img src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Home/texture-editing.png?raw=true" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Obtaining,-Converting-and-Replacing-Textures)
 [<img src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Home/audio-editing.png?raw=true" width="233"/>](https://docs.google.com/document/d/11GobpuJNfdFC-E81Aw9LBG_-EZy0Qr96cEWv8m4FS70/edit)
 [<img src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Home/effects-editing.png?raw=true" width="233"/>](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Effect-Editing)
 [<img src="https://github.com/Ezekial711/MonsterHunterWorldModding/blob/master/Home/map-editing.png?raw=true" width="233"/>](https://www.youtube.com/watch?v=DOUioBcSuYg&list=PL29sYR9xAOPnOp_7YMyf1_OmadHC1RyhP)
