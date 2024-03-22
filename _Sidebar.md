@@ -116,6 +116,13 @@
   * [Misc EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Listing)  
 </details>
 
+# FSM Tutorials
+<details>
+  <summary>FSM Editing</summary>
+
+  * [[external page] Making Custom Weapon Movesets](https://www.youtube.com/watch?v=IZ79QlnElxQ)
+</details>
+
 # MRL3 Tutorials:
 <details>
   <summary>MRL3 Tutorials</summary>  
