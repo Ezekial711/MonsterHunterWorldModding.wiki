@@ -1,5 +1,5 @@
-## A Quick Primer on EFX
-Editing by Asterisk and Crimson
+## A Quick Primer on EFX Editing 
+by Asterisk and Crimson
   * Note 1: In all picture examples of hex code use purple for signatures or showing "FF".\
  "FF" is a good tell of if you found color for auras or attributes of efx files.
   * Note 2: Float(s) are just 4 bytes groupings reads as a float32, if are using a hex editor it should be readable in the inspection window.
