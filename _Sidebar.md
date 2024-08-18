@@ -114,6 +114,7 @@
   * [EPV Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Editing-EPV-Files)
   * [Weapon EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-IDs)  
   * [Misc EFX IDs](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-Listing)  
+  * [EFX PL Editing](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/EFX-PL-Editing)
 </details>
 
 # FSM Tutorials
